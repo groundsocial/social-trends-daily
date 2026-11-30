@@ -1,0 +1,260 @@
+{
+  "updated_at": "2026-11-30T02:14:03.128Z",
+  "date": "2026-11-30",
+  "credits_spent": 46,
+  "feeds": [
+    {
+      "id": "google-trends",
+      "title": "Google trending searches",
+      "description": "The top 25 trending searches of the past 24 hours by search volume, in five countries.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "US",
+          "label": "United States, past 24 hours",
+          "items": 25
+        },
+        {
+          "group": "GB",
+          "label": "United Kingdom, past 24 hours",
+          "items": 25
+        },
+        {
+          "group": "IN",
+          "label": "India, past 24 hours",
+          "items": 25
+        },
+        {
+          "group": "DE",
+          "label": "Germany, past 24 hours",
+          "items": 25
+        },
+        {
+          "group": "BR",
+          "label": "Brazil, past 24 hours",
+          "items": 25
+        }
+      ],
+      "latest": "data/latest/google-trends.json",
+      "history_csv": "data/history/google-trends.csv",
+      "errors": 0
+    },
+    {
+      "id": "youtube-trending",
+      "title": "YouTube trending videos",
+      "description": "The videos on YouTube's US trending shelves for music, gaming, news and sports.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "music",
+          "label": "Music (US)",
+          "items": 12
+        },
+        {
+          "group": "gaming",
+          "label": "Gaming (US)",
+          "items": 12
+        },
+        {
+          "group": "news",
+          "label": "News (US)",
+          "items": 50
+        },
+        {
+          "group": "sports",
+          "label": "Sports (US)",
+          "items": 12
+        }
+      ],
+      "latest": "data/latest/youtube-trending.json",
+      "history_csv": "data/history/youtube-trending.csv",
+      "errors": 0
+    },
+    {
+      "id": "tiktok-trending",
+      "title": "TikTok trending videos and sounds",
+      "description": "TikTok's top-videos board (US, past 7 days, by views) and what a new, logged-out visitor sees on the For You feed in the US and UK, with the sounds and hashtags those videos use.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "top-videos-us",
+          "label": "Top videos board, US, past 7 days",
+          "items": 4
+        },
+        {
+          "group": "foryou-us",
+          "label": "For You feed, logged out (US)",
+          "items": 20
+        },
+        {
+          "group": "foryou-gb",
+          "label": "For You feed, logged out (GB)",
+          "items": 29
+        },
+        {
+          "group": "hashtags-us",
+          "label": "Trending hashtags board, US, past 7 days",
+          "items": 3
+        },
+        {
+          "group": "hashtags-gb",
+          "label": "Trending hashtags board, GB, past 7 days",
+          "items": 3
+        },
+        {
+          "group": "sounds",
+          "label": "Sounds used by those For You videos (US + UK), by total plays",
+          "items": 49
+        }
+      ],
+      "latest": "data/latest/tiktok-trending.json",
+      "history_csv": "data/history/tiktok-trending.csv",
+      "errors": 0
+    },
+    {
+      "id": "apple-music-top-songs",
+      "title": "Apple Music top songs",
+      "description": "The Apple Music top 50 songs chart for the US and the UK.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "us",
+          "label": "United States",
+          "items": 50
+        },
+        {
+          "group": "gb",
+          "label": "United Kingdom",
+          "items": 50
+        }
+      ],
+      "latest": "data/latest/apple-music-top-songs.json",
+      "history_csv": "data/history/apple-music-top-songs.csv",
+      "errors": 0
+    },
+    {
+      "id": "github-trending",
+      "title": "GitHub trending repositories",
+      "description": "GitHub's daily trending repositories: all languages, Python, TypeScript and Rust, ranked as GitHub ranks them, with stars gained today.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "all",
+          "label": "All languages",
+          "items": 16
+        },
+        {
+          "group": "python",
+          "label": "Python",
+          "items": 23
+        },
+        {
+          "group": "typescript",
+          "label": "Typescript",
+          "items": 18
+        },
+        {
+          "group": "rust",
+          "label": "Rust",
+          "items": 14
+        }
+      ],
+      "latest": "data/latest/github-trending.json",
+      "history_csv": "data/history/github-trending.csv",
+      "errors": 0
+    },
+    {
+      "id": "hacker-news",
+      "title": "Hacker News front page",
+      "description": "The top 30 stories on Hacker News at collection time.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "top",
+          "label": "Top stories",
+          "items": 30
+        }
+      ],
+      "latest": "data/latest/hacker-news.json",
+      "history_csv": "data/history/hacker-news.csv",
+      "errors": 0
+    },
+    {
+      "id": "reddit-tech",
+      "title": "Top Reddit posts in tech subreddits",
+      "description": "The top 10 posts of the past day in ten developer, AI and startup subreddits. Not affiliated with Reddit.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "programming",
+          "label": "r/programming",
+          "items": 4
+        },
+        {
+          "group": "webdev",
+          "label": "r/webdev",
+          "items": 7
+        },
+        {
+          "group": "MachineLearning",
+          "label": "r/MachineLearning",
+          "items": 9
+        },
+        {
+          "group": "LocalLLaMA",
+          "label": "r/LocalLLaMA",
+          "items": 10
+        },
+        {
+          "group": "artificial",
+          "label": "r/artificial",
+          "items": 10
+        },
+        {
+          "group": "ChatGPT",
+          "label": "r/ChatGPT",
+          "items": 10
+        },
+        {
+          "group": "datascience",
+          "label": "r/datascience",
+          "items": 3
+        },
+        {
+          "group": "technology",
+          "label": "r/technology",
+          "items": 10
+        },
+        {
+          "group": "startups",
+          "label": "r/startups",
+          "items": 5
+        },
+        {
+          "group": "SaaS",
+          "label": "r/SaaS",
+          "items": 10
+        }
+      ],
+      "latest": "data/latest/reddit-tech.json",
+      "history_csv": "data/history/reddit-tech.csv",
+      "errors": 0
+    },
+    {
+      "id": "bluesky-trends",
+      "title": "Bluesky trending topics",
+      "description": "What is trending on Bluesky right now, with post counts.",
+      "updated_at": "2026-11-30T02:14:03.128Z",
+      "groups": [
+        {
+          "group": "now",
+          "label": "Trending now",
+          "items": 20
+        }
+      ],
+      "latest": "data/latest/bluesky-trends.json",
+      "history_csv": "data/history/bluesky-trends.csv",
+      "errors": 0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-label="GitHub trending today">
+<style>
+.bg{fill:#fcfcfb}.bar{fill:#2a78d6}.ink{fill:#0b0b0b}.ink2{fill:#52514e}.axis{stroke:#d9d8d3}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px}
+.t{font-size:15px;font-weight:600}
+@media (prefers-color-scheme:dark){.bg{fill:#1a1a19}.bar{fill:#3987e5}.ink{fill:#f0efec}.ink2{fill:#c3c2b7}.axis{stroke:#383835}}
+</style>
+<rect class="bg" width="760" height="358" rx="10"/>
+<text class="ink t" x="16" y="28">GitHub trending today</text>
+<text class="ink2" x="16" y="47">stars today · 2026-11-30 · github.com/shivanshmehendiratta/social-trends-daily</text>
+<line class="axis" x1="328" x2="328" y1="64" y2="324"/>
+<g><title>elementalsouls/Claude-BugHunter: 1,221 stars today</title>
+<text class="ink2" x="316" y="77" text-anchor="end" dominant-baseline="middle">1. elementalsouls/Claude-BugHunter</text>
+<path class="bar" d="M328,68 h358 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-358 z"/>
+<text class="ink" x="696" y="77" dominant-baseline="middle">1.2K</text></g>
+<g><title>obra/superpowers: 826 stars today</title>
+<text class="ink2" x="316" y="103" text-anchor="end" dominant-baseline="middle">2. obra/superpowers</text>
+<path class="bar" d="M328,94 h241 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-241 z"/>
+<text class="ink" x="579" y="103" dominant-baseline="middle">826</text></g>
+<g><title>HKUDS/CLI-Anything: 622 stars today</title>
+<text class="ink2" x="316" y="129" text-anchor="end" dominant-baseline="middle">3. HKUDS/CLI-Anything</text>
+<path class="bar" d="M328,120 h180 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-180 z"/>
+<text class="ink" x="518" y="129" dominant-baseline="middle">622</text></g>
+<g><title>jingyaogong/minimind: 353 stars today</title>
+<text class="ink2" x="316" y="155" text-anchor="end" dominant-baseline="middle">4. jingyaogong/minimind</text>
+<path class="bar" d="M328,146 h101 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-101 z"/>
+<text class="ink" x="439" y="155" dominant-baseline="middle">353</text></g>
+<g><title>cursor/plugins: 175 stars today</title>
+<text class="ink2" x="316" y="181" text-anchor="end" dominant-baseline="middle">5. cursor/plugins</text>
+<path class="bar" d="M328,172 h48 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-48 z"/>
+<text class="ink" x="386" y="181" dominant-baseline="middle">175</text></g>
+<g><title>firecrawl/firecrawl: 655 stars today</title>
+<text class="ink2" x="316" y="207" text-anchor="end" dominant-baseline="middle">6. firecrawl/firecrawl</text>
+<path class="bar" d="M328,198 h190 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-190 z"/>
+<text class="ink" x="528" y="207" dominant-baseline="middle">655</text></g>
+<g><title>nginx/nginx: 94 stars today</title>
+<text class="ink2" x="316" y="233" text-anchor="end" dominant-baseline="middle">7. nginx/nginx</text>
+<path class="bar" d="M328,224 h24 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-24 z"/>
+<text class="ink" x="362" y="233" dominant-baseline="middle">94</text></g>
+<g><title>openvinotoolkit/openvino: 101 stars today</title>
+<text class="ink2" x="316" y="259" text-anchor="end" dominant-baseline="middle">8. openvinotoolkit/openvino</text>
+<path class="bar" d="M328,250 h26 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-26 z"/>
+<text class="ink" x="364" y="259" dominant-baseline="middle">101</text></g>
+<g><title>cathrynlavery/diagram-design: 530 stars today</title>
+<text class="ink2" x="316" y="285" text-anchor="end" dominant-baseline="middle">9. cathrynlavery/diagram-design</text>
+<path class="bar" d="M328,276 h153 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-153 z"/>
+<text class="ink" x="491" y="285" dominant-baseline="middle">530</text></g>
+<g><title>mvanhorn/last30days-skill: 552 stars today</title>
+<text class="ink2" x="316" y="311" text-anchor="end" dominant-baseline="middle">10. mvanhorn/last30days-skill</text>
+<path class="bar" d="M328,302 h160 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-160 z"/>
+<text class="ink" x="498" y="311" dominant-baseline="middle">552</text></g>
+<text class="ink2" x="16" y="346">Collected with the Groundsocial API (groundsocial.dev)</text>
+</svg>

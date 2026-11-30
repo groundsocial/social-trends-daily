@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="358" viewBox="0 0 760 358" role="img" aria-label="Top Google searches, US, past 24h">
+<style>
+.bg{fill:#fcfcfb}.bar{fill:#2a78d6}.ink{fill:#0b0b0b}.ink2{fill:#52514e}.axis{stroke:#d9d8d3}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px}
+.t{font-size:15px;font-weight:600}
+@media (prefers-color-scheme:dark){.bg{fill:#1a1a19}.bar{fill:#3987e5}.ink{fill:#f0efec}.ink2{fill:#c3c2b7}.axis{stroke:#383835}}
+</style>
+<rect class="bg" width="760" height="358" rx="10"/>
+<text class="ink t" x="16" y="28">Top Google searches, US, past 24h</text>
+<text class="ink2" x="16" y="47">searches · 2026-11-30 · github.com/shivanshmehendiratta/social-trends-daily</text>
+<line class="axis" x1="328" x2="328" y1="64" y2="324"/>
+<g><title>seahawks: 1,000,000 searches</title>
+<text class="ink2" x="316" y="77" text-anchor="end" dominant-baseline="middle">1. seahawks</text>
+<path class="bar" d="M328,68 h358 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-358 z"/>
+<text class="ink" x="696" y="77" dominant-baseline="middle">1M</text></g>
+<g><title>mike love: 500,000 searches</title>
+<text class="ink2" x="316" y="103" text-anchor="end" dominant-baseline="middle">2. mike love</text>
+<path class="bar" d="M328,94 h177 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-177 z"/>
+<text class="ink" x="515" y="103" dominant-baseline="middle">500K</text></g>
+<g><title>falcons vs vikings: 500,000 searches</title>
+<text class="ink2" x="316" y="129" text-anchor="end" dominant-baseline="middle">3. falcons vs vikings</text>
+<path class="bar" d="M328,120 h177 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-177 z"/>
+<text class="ink" x="515" y="129" dominant-baseline="middle">500K</text></g>
+<g><title>giants vs colts: 500,000 searches</title>
+<text class="ink2" x="316" y="155" text-anchor="end" dominant-baseline="middle">4. giants vs colts</text>
+<path class="bar" d="M328,146 h177 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-177 z"/>
+<text class="ink" x="515" y="155" dominant-baseline="middle">500K</text></g>
+<g><title>flood watch: 500,000 searches</title>
+<text class="ink2" x="316" y="181" text-anchor="end" dominant-baseline="middle">5. flood watch</text>
+<path class="bar" d="M328,172 h177 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-177 z"/>
+<text class="ink" x="515" y="181" dominant-baseline="middle">500K</text></g>
+<g><title>raiders vs browns: 200,000 searches</title>
+<text class="ink2" x="316" y="207" text-anchor="end" dominant-baseline="middle">6. raiders vs browns</text>
+<path class="bar" d="M328,198 h68 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-68 z"/>
+<text class="ink" x="406" y="207" dominant-baseline="middle">200K</text></g>
+<g><title>patriots vs chargers: 200,000 searches</title>
+<text class="ink2" x="316" y="233" text-anchor="end" dominant-baseline="middle">7. patriots vs chargers</text>
+<path class="bar" d="M328,224 h68 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-68 z"/>
+<text class="ink" x="406" y="233" dominant-baseline="middle">200K</text></g>
+<g><title>commanders vs cardinals: 200,000 searches</title>
+<text class="ink2" x="316" y="259" text-anchor="end" dominant-baseline="middle">8. commanders vs cardinals</text>
+<path class="bar" d="M328,250 h68 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-68 z"/>
+<text class="ink" x="406" y="259" dominant-baseline="middle">200K</text></g>
+<g><title>ravens vs texans: 200,000 searches</title>
+<text class="ink2" x="316" y="285" text-anchor="end" dominant-baseline="middle">9. ravens vs texans</text>
+<path class="bar" d="M328,276 h68 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-68 z"/>
+<text class="ink" x="406" y="285" dominant-baseline="middle">200K</text></g>
+<g><title>saints vs bengals: 200,000 searches</title>
+<text class="ink2" x="316" y="311" text-anchor="end" dominant-baseline="middle">10. saints vs bengals</text>
+<path class="bar" d="M328,302 h68 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-68 z"/>
+<text class="ink" x="406" y="311" dominant-baseline="middle">200K</text></g>
+<text class="ink2" x="16" y="346">Collected with the Groundsocial API (groundsocial.dev)</text>
+</svg>
