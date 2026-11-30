@@ -94,7 +94,7 @@ const FEEDS = [
     description:
       'The top 25 trending searches of the past 24 hours by search volume, in five countries.',
     source: 'Google Trends (Trending now)',
-    endpoint: 'googletrends.trending',
+    endpoint: 'googletrends.trending.get',
     metric_label: 'searches',
     calls: ['US', 'GB', 'IN', 'DE', 'BR'].map(googleTrends),
   },
@@ -197,7 +197,7 @@ const FEEDS = [
     title: 'Apple Music top songs',
     description: 'The Apple Music top 50 songs chart for the US and the UK.',
     source: 'Apple Music charts',
-    endpoint: 'applemusic.charts',
+    endpoint: 'applemusic.charts.get',
     metric_label: null,
     calls: ['us', 'gb'].map((country) => ({
       group: country,
@@ -229,7 +229,7 @@ const FEEDS = [
     metric_label: 'stars today',
     calls: [null, 'python', 'typescript', 'rust'].map((language) => ({
       group: language ?? 'all',
-      label: language ? language[0].toUpperCase() + language.slice(1) : 'All languages',
+      label: { python: 'Python', typescript: 'TypeScript', rust: 'Rust' }[language] ?? 'All languages',
       path: `/v1/github/trending/repositories?since=daily${language ? `&language=${language}` : ''}`,
       credits: 1,
       parse: (d) =>
