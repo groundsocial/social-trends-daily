@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:14:03.128Z",
+  "updated_at": "2026-11-30T02:43:25.464Z",
   "date": "2026-11-30",
   "credits_spent": 46,
   "feeds": [
@@ -7,7 +7,7 @@
       "id": "google-trends",
       "title": "Google trending searches",
       "description": "The top 25 trending searches of the past 24 hours by search volume, in five countries.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "US",
@@ -43,7 +43,7 @@
       "id": "youtube-trending",
       "title": "YouTube trending videos",
       "description": "The videos on YouTube's US trending shelves for music, gaming, news and sports.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "music",
@@ -74,7 +74,7 @@
       "id": "tiktok-trending",
       "title": "TikTok trending videos and sounds",
       "description": "TikTok's top-videos board (US, past 7 days, by views) and what a new, logged-out visitor sees on the For You feed in the US and UK, with the sounds and hashtags those videos use.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "top-videos-us",
@@ -84,7 +84,7 @@
         {
           "group": "foryou-us",
           "label": "For You feed, logged out (US)",
-          "items": 20
+          "items": 22
         },
         {
           "group": "foryou-gb",
@@ -103,8 +103,8 @@
         },
         {
           "group": "sounds",
-          "label": "Sounds used by those For You videos (US + UK), by total plays",
-          "items": 49
+          "label": "Sounds used by those For You videos (US + UK), by videos then plays",
+          "items": 50
         }
       ],
       "latest": "data/latest/tiktok-trending.json",
@@ -115,7 +115,7 @@
       "id": "apple-music-top-songs",
       "title": "Apple Music top songs",
       "description": "The Apple Music top 50 songs chart for the US and the UK.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "us",
@@ -136,7 +136,7 @@
       "id": "github-trending",
       "title": "GitHub trending repositories",
       "description": "GitHub's daily trending repositories: all languages, Python, TypeScript and Rust, ranked as GitHub ranks them, with stars gained today.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "all",
@@ -150,7 +150,7 @@
         },
         {
           "group": "typescript",
-          "label": "Typescript",
+          "label": "TypeScript",
           "items": 18
         },
         {
@@ -167,7 +167,7 @@
       "id": "hacker-news",
       "title": "Hacker News front page",
       "description": "The top 30 stories on Hacker News at collection time.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "top",
@@ -183,7 +183,7 @@
       "id": "reddit-tech",
       "title": "Top Reddit posts in tech subreddits",
       "description": "The top 10 posts of the past day in ten developer, AI and startup subreddits. Not affiliated with Reddit.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "programming",
@@ -193,7 +193,7 @@
         {
           "group": "webdev",
           "label": "r/webdev",
-          "items": 7
+          "items": 5
         },
         {
           "group": "MachineLearning",
@@ -244,7 +244,7 @@
       "id": "bluesky-trends",
       "title": "Bluesky trending topics",
       "description": "What is trending on Bluesky right now, with post counts.",
-      "updated_at": "2026-11-30T02:14:03.128Z",
+      "updated_at": "2026-11-30T02:43:25.464Z",
       "groups": [
         {
           "group": "now",

@@ -91,15 +91,15 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | # | Title | searches | days on list |
 |---:|---|---:|---:|
 | 1 | [seahawks](https://trends.google.com/trends/explore?q=seahawks&geo=US&date=now%201-d) | 1M | 1 |
-| 2 | [mike love](https://trends.google.com/trends/explore?q=mike%20love&geo=US&date=now%201-d) | 500K | 1 |
-| 3 | [falcons vs vikings](https://trends.google.com/trends/explore?q=falcons%20vs%20vikings&geo=US&date=now%201-d) | 500K | 1 |
-| 4 | [giants vs colts](https://trends.google.com/trends/explore?q=giants%20vs%20colts&geo=US&date=now%201-d) | 500K | 1 |
-| 5 | [flood watch](https://trends.google.com/trends/explore?q=flood%20watch&geo=US&date=now%201-d) | 500K | 1 |
-| 6 | [raiders vs browns](https://trends.google.com/trends/explore?q=raiders%20vs%20browns&geo=US&date=now%201-d) | 200K | 1 |
-| 7 | [patriots vs chargers](https://trends.google.com/trends/explore?q=patriots%20vs%20chargers&geo=US&date=now%201-d) | 200K | 1 |
-| 8 | [commanders vs cardinals](https://trends.google.com/trends/explore?q=commanders%20vs%20cardinals&geo=US&date=now%201-d) | 200K | 1 |
-| 9 | [ravens vs texans](https://trends.google.com/trends/explore?q=ravens%20vs%20texans&geo=US&date=now%201-d) | 200K | 1 |
-| 10 | [saints vs bengals](https://trends.google.com/trends/explore?q=saints%20vs%20bengals&geo=US&date=now%201-d) | 200K | 1 |
+| 2 | [raiders vs browns](https://trends.google.com/trends/explore?q=raiders%20vs%20browns&geo=US&date=now%201-d) | 500K | 1 |
+| 3 | [mike love](https://trends.google.com/trends/explore?q=mike%20love&geo=US&date=now%201-d) | 500K | 1 |
+| 4 | [falcons vs vikings](https://trends.google.com/trends/explore?q=falcons%20vs%20vikings&geo=US&date=now%201-d) | 500K | 1 |
+| 5 | [giants vs colts](https://trends.google.com/trends/explore?q=giants%20vs%20colts&geo=US&date=now%201-d) | 500K | 1 |
+| 6 | [flood watch](https://trends.google.com/trends/explore?q=flood%20watch&geo=US&date=now%201-d) | 500K | 1 |
+| 7 | [guadalajara - pachuca](https://trends.google.com/trends/explore?q=guadalajara%20-%20pachuca&geo=US&date=now%201-d) | 200K | 1 |
+| 8 | [patriots vs chargers](https://trends.google.com/trends/explore?q=patriots%20vs%20chargers&geo=US&date=now%201-d) | 200K | 1 |
+| 9 | [commanders vs cardinals](https://trends.google.com/trends/explore?q=commanders%20vs%20cardinals&geo=US&date=now%201-d) | 200K | 1 |
+| 10 | [ravens vs texans](https://trends.google.com/trends/explore?q=ravens%20vs%20texans&geo=US&date=now%201-d) | 200K | 1 |
 
 ![GitHub trending today](charts/github-trending.svg)
 
@@ -127,20 +127,20 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 3 | [I’m a very important piece of my wife’s entrepreneurial life. I help her by dis…](https://www.tiktok.com/@matthyams/video/7608671292362935566) | 26.4M | 1 |
 | 4 | [The final episode of #ThePaper Season 2 has me concerned about a Season 3 happe…](https://www.tiktok.com/@minisuperheroestoday/video/7684672957888711949) | 23.9M | 1 |
 
-**Sounds used by those For You videos (US + UK), by total plays**
+**Sounds used by those For You videos (US + UK), by videos then plays**
 
 | # | Title | plays of the videos using it | days on list |
 |---:|---|---:|---:|
-| 1 | [original sound - MustShareNews](https://www.tiktok.com/music/sound-7670477373503195924) | 71.8M | 1 |
-| 2 | [Sey Mami - Cinco Suave](https://www.tiktok.com/music/sound-7648818707803753229) | 54.2M | 1 |
-| 3 | [McDonalds Beeping Sound - Matthew Barrie](https://www.tiktok.com/music/sound-7214099323673791238) | 35.5M | 1 |
-| 4 | [original sound - trixitrix](https://www.tiktok.com/music/sound-7691563527194135326) | 29.4M | 1 |
-| 5 | [original sound - kikiiiiw3](https://www.tiktok.com/music/sound-7693512049325820685) | 27.3M | 1 |
-| 6 | [original sound - House of Highlights](https://www.tiktok.com/music/sound-7694309976604543757) | 25.5M | 1 |
-| 7 | [Nasty Slowed Jersey Remix - prodbysaint](https://www.tiktok.com/music/sound-7613851493862542102) | 18.7M | 1 |
-| 8 | [Sweet As Honey - The Sundries](https://www.tiktok.com/music/sound-7670467382795831323) | 18.3M | 1 |
-| 9 | [Sugar Crash Rimex - FNAF_FAN11747](https://www.tiktok.com/music/sound-7166959385183292166) | 18M | 1 |
-| 10 | [original sound - Coach Yusi](https://www.tiktok.com/music/sound-7691224723341970190) | 17.3M | 1 |
+| 1 | [original sound - chen951](https://www.tiktok.com/music/sound-0) | 1.7M | 1 |
+| 2 | [original sound - Kylie Jenner](https://www.tiktok.com/music/sound-7698601135443725087) | 86.2M | 1 |
+| 3 | [Sey Mami - Cinco Suave](https://www.tiktok.com/music/sound-7648818707803753229) | 54.2M | 1 |
+| 4 | [McDonalds Beeping Sound - Matthew Barrie](https://www.tiktok.com/music/sound-7214099323673791238) | 35.5M | 1 |
+| 5 | [origineel geluid - Abu Shalab](https://www.tiktok.com/music/sound-7691017837464259361) | 35.5M | 1 |
+| 6 | [original sound - trixitrix](https://www.tiktok.com/music/sound-7691563527194135326) | 29.4M | 1 |
+| 7 | [original sound - Olivia Rodrigo](https://www.tiktok.com/music/sound-7686561848350640909) | 27.3M | 1 |
+| 8 | [Candyland - WOOTEN](https://www.tiktok.com/music/sound-6878756929699579906) | 16.8M | 1 |
+| 9 | [original sound - ❀](https://www.tiktok.com/music/sound-7263612827293125409) | 12.6M | 1 |
+| 10 | [my dAwG - 5TRXVv💫](https://www.tiktok.com/music/sound-7276818859339025198) | 12.5M | 1 |
 
 ![YouTube trending music, US](charts/youtube-music-us.svg)
 
@@ -148,10 +148,10 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
-| 1 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 910K | 1 |
+| 1 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 911K | 1 |
 | 2 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 1.9M | 1 |
 | 3 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 610K | 1 |
-| 4 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 734K | 1 |
+| 4 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 735K | 1 |
 | 5 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 271K | 1 |
 | 6 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 435K | 1 |
 | 7 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.2M | 1 |
@@ -180,32 +180,32 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | points | days on list |
 |---:|---|---:|---:|
-| 1 | [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 138 | 1 |
-| 2 | [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum) | 78 | 1 |
-| 3 | [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) | 46 | 1 |
-| 4 | [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 219 | 1 |
-| 5 | [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | 298 | 1 |
-| 6 | [The US Lock of the Web: Let's Talk about Let's Encrypt](https://ache.one/notes/the-us-lock-of-the-web) | 55 | 1 |
-| 7 | [Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm) | 47 | 1 |
-| 8 | [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/) | 57 | 1 |
-| 9 | [Banned from Google?](https://bannedfromgoogle.com/) | 263 | 1 |
-| 10 | [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | 195 | 1 |
+| 1 | [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 161 | 1 |
+| 2 | [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum) | 97 | 1 |
+| 3 | [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) | 53 | 1 |
+| 4 | [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 241 | 1 |
+| 5 | [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | 308 | 1 |
+| 6 | [Banned from Google?](https://bannedfromgoogle.com/) | 293 | 1 |
+| 7 | [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/) | 67 | 1 |
+| 8 | [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | 198 | 1 |
+| 9 | [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) | 49 | 1 |
+| 10 | [How to Brew Solar Powered Coffee](https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/) | 18 | 1 |
 
 **r/LocalLLaMA**
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
-| 1 | [This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections,…](https://www.reddit.com/r/LocalLLaMA/comments/1y8bk3b/this_pcie_50_expansion_card_turns_a_single_x16/) | 468 | 1 |
-| 2 | [Qwat's happening? Qwhy the qwait?](https://www.reddit.com/r/LocalLLaMA/comments/1y8ifrq/qwats_happening_qwhy_the_qwait/) | 404 | 1 |
-| 3 | [Hugging Face disables five poisoned models but a copy stayed on Ollama](https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/hugging_face_disables_five_poisoned_models_but_a/) | 345 | 1 |
-| 4 | [Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model](https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/) | 143 | 1 |
+| 1 | [This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections,…](https://www.reddit.com/r/LocalLLaMA/comments/1y8bk3b/this_pcie_50_expansion_card_turns_a_single_x16/) | 472 | 1 |
+| 2 | [Qwat's happening? Qwhy the qwait?](https://www.reddit.com/r/LocalLLaMA/comments/1y8ifrq/qwats_happening_qwhy_the_qwait/) | 410 | 1 |
+| 3 | [Hugging Face disables five poisoned models but a copy stayed on Ollama](https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/hugging_face_disables_five_poisoned_models_but_a/) | 347 | 1 |
+| 4 | [Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model](https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/) | 168 | 1 |
 | 5 | [Wake up babe, new 2-bit inkling checkpoints just dropped](https://www.reddit.com/r/LocalLLaMA/comments/1y8l0q6/wake_up_babe_new_2bit_inkling_checkpoints_just/) | 88 | 1 |
 
 **r/programming**
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
-| 1 | [A Better UTF-8 Automaton](https://www.reddit.com/r/programming/comments/1y8oul1/a_better_utf8_automaton/) | 96 | 1 |
+| 1 | [A Better UTF-8 Automaton](https://www.reddit.com/r/programming/comments/1y8oul1/a_better_utf8_automaton/) | 103 | 1 |
 | 2 | [Making 3D engine for original Game Boy (not Color) technical details](https://www.reddit.com/r/programming/comments/1y88z2m/making_3d_engine_for_original_game_boy_not_color/) | 57 | 1 |
 | 3 | [CoW B+ Trees are Fun](https://www.reddit.com/r/programming/comments/1y8chni/cow_b_trees_are_fun/) | 45 | 1 |
 | 4 | [Fractal Cluster](https://www.reddit.com/r/programming/comments/1y8gqri/fractal_cluster/) | 7 | 1 |
@@ -214,19 +214,19 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | posts | days on list |
 |---:|---|---:|---:|
-| 1 | [Alleged abuse in ICE detention](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57488c531adf) | 484 | 1 |
-| 2 | [Spain heads to snap election](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014) | 2.7K | 1 |
-| 3 | [Thanksgiving Day celebrations](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6) | 23K | 1 |
-| 4 | [Mike Love dies at 85](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266) | 3.1K | 1 |
-| 5 | [Jensen Huang heads to Capitol Hill](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/716f7ca460d4) | 1.9K | 1 |
-| 6 | [Bird photography](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194) | 5.6K | 1 |
-| 7 | [Flash flood risk for Southern California](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c) | 166 | 1 |
-| 8 | [GTA VI's Jason and Lucia](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85) | 5.1K | 1 |
-| 9 | [NFL Week 12 Sunday games](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a) | 168 | 1 |
-| 10 | [CBS reveals China-owned Nvidia buyers](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f) | 2K | 1 |
+| 1 | [Spain heads to snap election](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/248b96e13014) | 2.8K | 1 |
+| 2 | [Mike Love dies at 85](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2917eb4fd266) | 3.1K | 1 |
+| 3 | [Trump family crypto token crash](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917) | 1.8K | 1 |
+| 4 | [AI may threaten encryption](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4) | 258 | 1 |
+| 5 | [Thanksgiving Day celebrations](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b30e2b26d3d6) | 23K | 1 |
+| 6 | [Macy's Thanksgiving Day Parade](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe) | 4.5K | 1 |
+| 7 | [Blade Runner 2099 on Prime Video](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/40b3fbb40d6b) | 756 | 1 |
+| 8 | [Flash flood risk for Southern California](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c) | 175 | 1 |
+| 9 | [Man secretly records dates for AI](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75f15cb115b2) | 507 | 1 |
+| 10 | [NFL Week 12 Sunday games](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a) | 176 | 1 |
 
 
-Last run: 2026-11-30T02:14:03.128Z, 8 datasets, 46 API credits.
+Last run: 2026-11-30T02:43:25.464Z, 8 datasets, 46 API credits.
 <!-- snapshot:end -->
 
 ## Notes on the sources

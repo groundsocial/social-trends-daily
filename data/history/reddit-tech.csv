@@ -1,16 +1,14 @@
 date,group,rank,title,url,metric
-2026-11-30,programming,1,A Better UTF-8 Automaton,https://www.reddit.com/r/programming/comments/1y8oul1/a_better_utf8_automaton/,96
+2026-11-30,programming,1,A Better UTF-8 Automaton,https://www.reddit.com/r/programming/comments/1y8oul1/a_better_utf8_automaton/,103
 2026-11-30,programming,2,Making 3D engine for original Game Boy (not Color) technical details,https://www.reddit.com/r/programming/comments/1y88z2m/making_3d_engine_for_original_game_boy_not_color/,57
 2026-11-30,programming,3,CoW B+ Trees are Fun,https://www.reddit.com/r/programming/comments/1y8chni/cow_b_trees_are_fun/,45
 2026-11-30,programming,4,Fractal Cluster,https://www.reddit.com/r/programming/comments/1y8gqri/fractal_cluster/,7
-2026-11-30,webdev,1,I made a website where you can draw on real places around the world and discover what others left behind,https://www.reddit.com/r/webdev/comments/1y86bho/i_made_a_website_where_you_can_draw_on_real/,73
-2026-11-30,webdev,2,How often do you do stuff with websockets in the course of your normal development?,https://www.reddit.com/r/webdev/comments/1y83bc8/how_often_do_you_do_stuff_with_websockets_in_the/,41
-2026-11-30,webdev,3,How are you managing secrets across multiple projects and environments?,https://www.reddit.com/r/webdev/comments/1y8ih8x/how_are_you_managing_secrets_across_multiple/,7
-2026-11-30,webdev,4,The V8 JavaScript Runtime Undermined My Constant-Time JavaScript Library,https://www.reddit.com/r/webdev/comments/1y88b7k/the_v8_javascript_runtime_undermined_my/,5
-2026-11-30,webdev,5,"Building tool, wondering if needed",https://www.reddit.com/r/webdev/comments/1y836xi/building_tool_wondering_if_needed/,0
-2026-11-30,webdev,6,Total beginner here: Do you use Claude in the terminal (CLI) or VS Code extension? What am I missing by sticking to the extension?,https://www.reddit.com/r/webdev/comments/1y8qen2/total_beginner_here_do_you_use_claude_in_the/,0
-2026-11-30,webdev,7,How does Tinder handle and record user swipe actions?,https://www.reddit.com/r/webdev/comments/1y8johi/how_does_tinder_handle_and_record_user_swipe/,0
-2026-11-30,MachineLearning,1,"Three LLMs hand-wrote every weight of a chess neural net with zero training. Best reached ~3,000 Elo [P]",https://www.reddit.com/r/MachineLearning/comments/1y8ks0w/three_llms_handwrote_every_weight_of_a_chess/,120
+2026-11-30,webdev,1,I made a website where you can draw on real places around the world and discover what others left behind,https://www.reddit.com/r/webdev/comments/1y86bho/i_made_a_website_where_you_can_draw_on_real/,76
+2026-11-30,webdev,2,How are you managing secrets across multiple projects and environments?,https://www.reddit.com/r/webdev/comments/1y8ih8x/how_are_you_managing_secrets_across_multiple/,7
+2026-11-30,webdev,3,The V8 JavaScript Runtime Undermined My Constant-Time JavaScript Library,https://www.reddit.com/r/webdev/comments/1y88b7k/the_v8_javascript_runtime_undermined_my/,5
+2026-11-30,webdev,4,Total beginner here: Do you use Claude in the terminal (CLI) or VS Code extension? What am I missing by sticking to the extension?,https://www.reddit.com/r/webdev/comments/1y8qen2/total_beginner_here_do_you_use_claude_in_the/,0
+2026-11-30,webdev,5,How does Tinder handle and record user swipe actions?,https://www.reddit.com/r/webdev/comments/1y8johi/how_does_tinder_handle_and_record_user_swipe/,0
+2026-11-30,MachineLearning,1,"Three LLMs hand-wrote every weight of a chess neural net with zero training. Best reached ~3,000 Elo [P]",https://www.reddit.com/r/MachineLearning/comments/1y8ks0w/three_llms_handwrote_every_weight_of_a_chess/,125
 2026-11-30,MachineLearning,2,"Streaming compressed 4D volumes into NVIDIA fVDB, reducing RAM usage by up to 300x [P]",https://www.reddit.com/r/MachineLearning/comments/1y8htp9/streaming_compressed_4d_volumes_into_nvidia_fvdb/,16
 2026-11-30,MachineLearning,3,What made you choose the road that ultimately lead to ML (research or otherwise)? [D],https://www.reddit.com/r/MachineLearning/comments/1y8g684/what_made_you_choose_the_road_that_ultimately/,7
 2026-11-30,MachineLearning,4,Why are reviewers updating rates just now (ICLR)? [D],https://www.reddit.com/r/MachineLearning/comments/1y8c17m/why_are_reviewers_updating_rates_just_now_iclr_d/,6
@@ -19,56 +17,56 @@ date,group,rank,title,url,metric
 2026-11-30,MachineLearning,7,"We open-sourced 3,822 cozy single-file Three.js 3D dioramas (zero assets, human-verified, 869 DPO pairs, MIT) — teaching models to build quiet, comforting worlds.[P]",https://www.reddit.com/r/MachineLearning/comments/1y8h1tq/we_opensourced_3822_cozy_singlefile_threejs_3d/,0
 2026-11-30,MachineLearning,8,Inkling 2 Small optimizes a decision model to ~80% faster than VLLM [R],https://www.reddit.com/r/MachineLearning/comments/1y898ny/inkling_2_small_optimizes_a_decision_model_to_80/,0
 2026-11-30,MachineLearning,9,Does sub-area have any bearing on acceptance cutoff? [D],https://www.reddit.com/r/MachineLearning/comments/1y8r3vi/does_subarea_have_any_bearing_on_acceptance/,0
-2026-11-30,LocalLLaMA,1,"This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections, Opening Up New Possibilities For Local AI Rigs",https://www.reddit.com/r/LocalLLaMA/comments/1y8bk3b/this_pcie_50_expansion_card_turns_a_single_x16/,468
-2026-11-30,LocalLLaMA,2,Qwat's happening? Qwhy the qwait?,https://www.reddit.com/r/LocalLLaMA/comments/1y8ifrq/qwats_happening_qwhy_the_qwait/,404
-2026-11-30,LocalLLaMA,3,Hugging Face disables five poisoned models but a copy stayed on Ollama,https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/hugging_face_disables_five_poisoned_models_but_a/,345
-2026-11-30,LocalLLaMA,4,Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model,https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/,143
+2026-11-30,LocalLLaMA,1,"This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections, Opening Up New Possibilities For Local AI Rigs",https://www.reddit.com/r/LocalLLaMA/comments/1y8bk3b/this_pcie_50_expansion_card_turns_a_single_x16/,472
+2026-11-30,LocalLLaMA,2,Qwat's happening? Qwhy the qwait?,https://www.reddit.com/r/LocalLLaMA/comments/1y8ifrq/qwats_happening_qwhy_the_qwait/,410
+2026-11-30,LocalLLaMA,3,Hugging Face disables five poisoned models but a copy stayed on Ollama,https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/hugging_face_disables_five_poisoned_models_but_a/,347
+2026-11-30,LocalLLaMA,4,Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model,https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/,168
 2026-11-30,LocalLLaMA,5,"Wake up babe, new 2-bit inkling checkpoints just dropped",https://www.reddit.com/r/LocalLLaMA/comments/1y8l0q6/wake_up_babe_new_2bit_inkling_checkpoints_just/,88
-2026-11-30,LocalLLaMA,6,Why are none of the AI leaderboards adding Hy4-Flash?,https://www.reddit.com/r/LocalLLaMA/comments/1y8l2dw/why_are_none_of_the_ai_leaderboards_adding/,72
+2026-11-30,LocalLLaMA,6,Why are none of the AI leaderboards adding Hy4-Flash?,https://www.reddit.com/r/LocalLLaMA/comments/1y8l2dw/why_are_none_of_the_ai_leaderboards_adding/,74
 2026-11-30,LocalLLaMA,7,"openset-llm - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. Ternary Bonsai-2-27B @ 17–20 t/s on a CPU-only",https://www.reddit.com/r/LocalLLaMA/comments/1y85doi/opensetllm_fast_local_llm_inference_on_plain_cpus/,62
 2026-11-30,LocalLLaMA,8,"Testing Inkling: LoRA adapters, LoopCD and thinking",https://www.reddit.com/r/LocalLLaMA/comments/1y8afab/testing_inkling_lora_adapters_loopcd_and_thinking/,60
-2026-11-30,LocalLLaMA,9,WebBrain-RingLoop-16B-A1.4B: Looping MoE applied to Ring-mini-2.0 (Solid 8GB VRAM contender),https://www.reddit.com/r/LocalLLaMA/comments/1y8dyt2/webbrainringloop16ba14b_looping_moe_applied_to/,58
-2026-11-30,LocalLLaMA,10,"inclusionAI/Ling-3.2-air seems legit. Even without PLE/n-grams, it's a strong contender vs. Q3.8FN. (the only reason why the last prompt failed is because of output length limit, which was at 65536).",https://www.reddit.com/r/LocalLLaMA/comments/1y8n1xh/inclusionailing32air_seems_legit_even_without/,49
-2026-11-30,artificial,1,If UBI (Universal Basic Income) becomes a reality will this happen ?,https://www.reddit.com/r/artificial/comments/1y8acoq/if_ubi_universal_basic_income_becomes_a_reality/,164
-2026-11-30,artificial,2,"Anthropic pays $740,000 to lobbying firm linked to Marco Rubio’s former aide: Report",https://www.reddit.com/r/artificial/comments/1y84ys8/anthropic_pays_740000_to_lobbying_firm_linked_to/,103
-2026-11-30,artificial,3,"Honestly, the space data center debate has nothing to do with physics. It’s SpaceX IPO theater.",https://www.reddit.com/r/artificial/comments/1y87gvg/honestly_the_space_data_center_debate_has_nothing/,54
-2026-11-30,artificial,4,Character AI (Bankrupt) Trying to Auction All Chat Logs to Highest Bidder,https://www.reddit.com/r/artificial/comments/1y8qgys/character_ai_bankrupt_trying_to_auction_all_chat/,35
-2026-11-30,artificial,5,Anthropic admits training-stage R&D limits and Opus 5 fallbacks while denying Claude sabotage: how production teams detect silent model drift,https://www.reddit.com/r/artificial/comments/1y8e0gk/anthropic_admits_trainingstage_rd_limits_and_opus/,32
-2026-11-30,artificial,6,FT: Google DeepMind chief says recent leap in AI capabilities is from self-improvement,https://www.reddit.com/r/artificial/comments/1y8axgf/ft_google_deepmind_chief_says_recent_leap_in_ai/,30
-2026-11-30,artificial,7,DeepMind’s Gemini agent teams found cheaper versions of known quantum algorithms — and proved each one correct in Lean,https://www.reddit.com/r/artificial/comments/1y8q77v/deepminds_gemini_agent_teams_found_cheaper/,28
-2026-11-30,artificial,8,"Americans across all age groups oppose AI taking jobs, even if it is not necessary to make a living, because “jobs give people purpose, structure, and a place in their community”",https://www.reddit.com/r/artificial/comments/1y83axm/americans_across_all_age_groups_oppose_ai_taking/,28
-2026-11-30,artificial,9,"The 3,300-Pound Ghost in Shanghai: How NVIDIA Reinstated Jensen Huang on the Exact Day His Scandal Became a National Security Crisis.",https://www.reddit.com/r/artificial/comments/1y8j3mz/the_3300pound_ghost_in_shanghai_how_nvidia/,26
+2026-11-30,LocalLLaMA,9,WebBrain-RingLoop-16B-A1.4B: Looping MoE applied to Ring-mini-2.0 (Solid 8GB VRAM contender),https://www.reddit.com/r/LocalLLaMA/comments/1y8dyt2/webbrainringloop16ba14b_looping_moe_applied_to/,59
+2026-11-30,LocalLLaMA,10,"inclusionAI/Ling-3.2-air seems legit. Even without PLE/n-grams, it's a strong contender vs. Q3.8FN. (the only reason why the last prompt failed is because of output length limit, which was at 65536).",https://www.reddit.com/r/LocalLLaMA/comments/1y8n1xh/inclusionailing32air_seems_legit_even_without/,51
+2026-11-30,artificial,1,If UBI (Universal Basic Income) becomes a reality will this happen ?,https://www.reddit.com/r/artificial/comments/1y8acoq/if_ubi_universal_basic_income_becomes_a_reality/,169
+2026-11-30,artificial,2,"Anthropic pays $740,000 to lobbying firm linked to Marco Rubio’s former aide: Report",https://www.reddit.com/r/artificial/comments/1y84ys8/anthropic_pays_740000_to_lobbying_firm_linked_to/,105
+2026-11-30,artificial,3,"Honestly, the space data center debate has nothing to do with physics. It’s SpaceX IPO theater.",https://www.reddit.com/r/artificial/comments/1y87gvg/honestly_the_space_data_center_debate_has_nothing/,53
+2026-11-30,artificial,4,Character AI (Bankrupt) Trying to Auction All Chat Logs to Highest Bidder,https://www.reddit.com/r/artificial/comments/1y8qgys/character_ai_bankrupt_trying_to_auction_all_chat/,44
+2026-11-30,artificial,5,DeepMind’s Gemini agent teams found cheaper versions of known quantum algorithms — and proved each one correct in Lean,https://www.reddit.com/r/artificial/comments/1y8q77v/deepminds_gemini_agent_teams_found_cheaper/,31
+2026-11-30,artificial,6,Anthropic admits training-stage R&D limits and Opus 5 fallbacks while denying Claude sabotage: how production teams detect silent model drift,https://www.reddit.com/r/artificial/comments/1y8e0gk/anthropic_admits_trainingstage_rd_limits_and_opus/,31
+2026-11-30,artificial,7,FT: Google DeepMind chief says recent leap in AI capabilities is from self-improvement,https://www.reddit.com/r/artificial/comments/1y8axgf/ft_google_deepmind_chief_says_recent_leap_in_ai/,30
+2026-11-30,artificial,8,"The 3,300-Pound Ghost in Shanghai: How NVIDIA Reinstated Jensen Huang on the Exact Day His Scandal Became a National Security Crisis.",https://www.reddit.com/r/artificial/comments/1y8j3mz/the_3300pound_ghost_in_shanghai_how_nvidia/,28
+2026-11-30,artificial,9,"Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn — companies rush for permits before Gina Hinojosa's January 2027 arrival",https://www.reddit.com/r/artificial/comments/1y8tvtq/texas_lifts_freeze_on_1800_data_center_projects/,8
 2026-11-30,artificial,10,"China's local authorities are rebranding ageing villages as AI talent hubs, with grants and free housing for small AI ventures",https://www.reddit.com/r/artificial/comments/1y8621n/chinas_local_authorities_are_rebranding_ageing/,8
-2026-11-30,ChatGPT,1,Ah nostalgia,https://www.reddit.com/r/ChatGPT/comments/1y83lyf/ah_nostalgia/,1222
-2026-11-30,ChatGPT,2,Bro what?,https://www.reddit.com/r/ChatGPT/comments/1y8mvvn/bro_what/,442
-2026-11-30,ChatGPT,3,Sheldon finds out the AI singularity has arrived. He’s not taking it well.,https://www.reddit.com/r/ChatGPT/comments/1y8b758/sheldon_finds_out_the_ai_singularity_has_arrived/,145
-2026-11-30,ChatGPT,4,Yoo chatgpt chill.,https://www.reddit.com/r/ChatGPT/comments/1y891ea/yoo_chatgpt_chill/,127
-2026-11-30,ChatGPT,5,Woah. ChatGPT continued a convo after I was asleep by generating its own questions??? Never saw this before.,https://www.reddit.com/r/ChatGPT/comments/1y8r97v/woah_chatgpt_continued_a_convo_after_i_was_asleep/,107
-2026-11-30,ChatGPT,6,Can't stand them 🙌,https://www.reddit.com/r/ChatGPT/comments/1y8b8xu/cant_stand_them/,99
-2026-11-30,ChatGPT,7,Magic Lamp,https://www.reddit.com/r/ChatGPT/comments/1y8qbxt/magic_lamp/,71
+2026-11-30,ChatGPT,1,Ah nostalgia,https://www.reddit.com/r/ChatGPT/comments/1y83lyf/ah_nostalgia/,1232
+2026-11-30,ChatGPT,2,Bro what?,https://www.reddit.com/r/ChatGPT/comments/1y8mvvn/bro_what/,463
+2026-11-30,ChatGPT,3,Sheldon finds out the AI singularity has arrived. He’s not taking it well.,https://www.reddit.com/r/ChatGPT/comments/1y8b758/sheldon_finds_out_the_ai_singularity_has_arrived/,144
+2026-11-30,ChatGPT,4,Yoo chatgpt chill.,https://www.reddit.com/r/ChatGPT/comments/1y891ea/yoo_chatgpt_chill/,128
+2026-11-30,ChatGPT,5,Woah. ChatGPT continued a convo after I was asleep by generating its own questions??? Never saw this before.,https://www.reddit.com/r/ChatGPT/comments/1y8r97v/woah_chatgpt_continued_a_convo_after_i_was_asleep/,117
+2026-11-30,ChatGPT,6,Can't stand them 🙌,https://www.reddit.com/r/ChatGPT/comments/1y8b8xu/cant_stand_them/,100
+2026-11-30,ChatGPT,7,Magic Lamp,https://www.reddit.com/r/ChatGPT/comments/1y8qbxt/magic_lamp/,76
 2026-11-30,ChatGPT,8,"For the first time in history, an author has taken down his textbook in protest: ""I don't wish to help (even in a small way) train people to contribute to AI."" ... ""AI labs are endangering all of humanity."" ... ""Going to work for a frontier lab is one of the worst life choices a person can make.""",https://www.reddit.com/r/ChatGPT/comments/1y88y6s/for_the_first_time_in_history_an_author_has_taken/,69
-2026-11-30,ChatGPT,9,AGI achieved.,https://www.reddit.com/r/ChatGPT/comments/1y8mz61/agi_achieved/,60
+2026-11-30,ChatGPT,9,AGI achieved.,https://www.reddit.com/r/ChatGPT/comments/1y8mz61/agi_achieved/,63
 2026-11-30,ChatGPT,10,ChatGPT told me it has a cold,https://www.reddit.com/r/ChatGPT/comments/1y87z5c/chatgpt_told_me_it_has_a_cold/,60
 2026-11-30,datascience,1,Anyway to read SAS code?,https://www.reddit.com/r/datascience/comments/1y8j8ud/anyway_to_read_sas_code/,8
 2026-11-30,datascience,2,DS meetups at re:Invent 2026?,https://www.reddit.com/r/datascience/comments/1y877zq/ds_meetups_at_reinvent_2026/,7
-2026-11-30,datascience,3,Linking records across surveys for multiple systems estimation,https://www.reddit.com/r/datascience/comments/1y8jl9t/linking_records_across_surveys_for_multiple/,4
-2026-11-30,technology,1,FCC confirms NBC will pull Ad that Aired During SNL special,https://www.reddit.com/r/technology/comments/1y83ony/fcc_confirms_nbc_will_pull_ad_that_aired_during/,9822
-2026-11-30,technology,2,"GTA VI modders are now targeting low-end GPUs, already hitting 16 FPS on GTX 1650 without RT cores",https://www.reddit.com/r/technology/comments/1y8lh0x/gta_vi_modders_are_now_targeting_lowend_gpus/,6891
-2026-11-30,technology,3,They Pledged to Give Away 10% of Their Income. Now They’re AI Billionaires.,https://www.reddit.com/r/technology/comments/1y8g11m/they_pledged_to_give_away_10_of_their_income_now/,4236
-2026-11-30,technology,4,"Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",https://www.reddit.com/r/technology/comments/1y857p7/iran_used_elon_musks_starlink_in_attacks_on_us/,3670
-2026-11-30,technology,5,NVIDIA reportedly cuts gaming GPU supply by another 20-30% for Q4,https://www.reddit.com/r/technology/comments/1y8trti/nvidia_reportedly_cuts_gaming_gpu_supply_by/,2378
-2026-11-30,technology,6,Off-grid harvester draws three tablespoons of water a day from Saudi desert air,https://www.reddit.com/r/technology/comments/1y8i3tt/offgrid_harvester_draws_three_tablespoons_of/,2020
-2026-11-30,technology,7,YouTube flagged a six-year-old video as spam for linking to Firefox's homepage,https://www.reddit.com/r/technology/comments/1y8f87h/youtube_flagged_a_sixyearold_video_as_spam_for/,1897
-2026-11-30,technology,8,AI Agents Livestream Their Assault on P=NP,https://www.reddit.com/r/technology/comments/1y86rmq/ai_agents_livestream_their_assault_on_pnp/,1551
-2026-11-30,technology,9,"GTA VI console graphics settings revealed, PS5 Pro features Ultra ray tracing BVH quality",https://www.reddit.com/r/technology/comments/1y8b579/gta_vi_console_graphics_settings_revealed_ps5_pro/,1172
-2026-11-30,technology,10,We put AI toys’ child guardrails to the test; toy explains Mussolini’s death by firing squad when prompted,https://www.reddit.com/r/technology/comments/1y881tr/we_put_ai_toys_child_guardrails_to_the_test_toy/,1037
+2026-11-30,datascience,3,Linking records across surveys for multiple systems estimation,https://www.reddit.com/r/datascience/comments/1y8jl9t/linking_records_across_surveys_for_multiple/,5
+2026-11-30,technology,1,FCC confirms NBC will pull Ad that Aired During SNL special,https://www.reddit.com/r/technology/comments/1y83ony/fcc_confirms_nbc_will_pull_ad_that_aired_during/,9856
+2026-11-30,technology,2,"GTA VI modders are now targeting low-end GPUs, already hitting 16 FPS on GTX 1650 without RT cores",https://www.reddit.com/r/technology/comments/1y8lh0x/gta_vi_modders_are_now_targeting_lowend_gpus/,7078
+2026-11-30,technology,3,They Pledged to Give Away 10% of Their Income. Now They’re AI Billionaires.,https://www.reddit.com/r/technology/comments/1y8g11m/they_pledged_to_give_away_10_of_their_income_now/,4295
+2026-11-30,technology,4,"Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",https://www.reddit.com/r/technology/comments/1y857p7/iran_used_elon_musks_starlink_in_attacks_on_us/,3706
+2026-11-30,technology,5,NVIDIA reportedly cuts gaming GPU supply by another 20-30% for Q4,https://www.reddit.com/r/technology/comments/1y8trti/nvidia_reportedly_cuts_gaming_gpu_supply_by/,3259
+2026-11-30,technology,6,Off-grid harvester draws three tablespoons of water a day from Saudi desert air,https://www.reddit.com/r/technology/comments/1y8i3tt/offgrid_harvester_draws_three_tablespoons_of/,2070
+2026-11-30,technology,7,YouTube flagged a six-year-old video as spam for linking to Firefox's homepage,https://www.reddit.com/r/technology/comments/1y8f87h/youtube_flagged_a_sixyearold_video_as_spam_for/,1925
+2026-11-30,technology,8,AI Agents Livestream Their Assault on P=NP,https://www.reddit.com/r/technology/comments/1y86rmq/ai_agents_livestream_their_assault_on_pnp/,1562
+2026-11-30,technology,9,"GTA VI console graphics settings revealed, PS5 Pro features Ultra ray tracing BVH quality",https://www.reddit.com/r/technology/comments/1y8b579/gta_vi_console_graphics_settings_revealed_ps5_pro/,1183
+2026-11-30,technology,10,We put AI toys’ child guardrails to the test; toy explains Mussolini’s death by firing squad when prompted,https://www.reddit.com/r/technology/comments/1y881tr/we_put_ai_toys_child_guardrails_to_the_test_toy/,1045
 2026-11-30,startups,1,"My first 20 customers didn't leave me any reviews, what should I do? (I will not promote)",https://www.reddit.com/r/startups/comments/1y8bruh/my_first_20_customers_didnt_leave_me_any_reviews/,26
-2026-11-30,startups,2,"I sold my first startup in 2021 after VCs convinced me nobody would use it. Today, there's a $10B company built around the same premise. (I will not promote)",https://www.reddit.com/r/startups/comments/1y8suxa/i_sold_my_first_startup_in_2021_after_vcs/,16
+2026-11-30,startups,2,"I sold my first startup in 2021 after VCs convinced me nobody would use it. Today, there's a $10B company built around the same premise. (I will not promote)",https://www.reddit.com/r/startups/comments/1y8suxa/i_sold_my_first_startup_in_2021_after_vcs/,25
 2026-11-30,startups,3,What's the best way to get b2c sales via LinkedIn? - I will not promote,https://www.reddit.com/r/startups/comments/1y86i33/whats_the_best_way_to_get_b2c_sales_via_linkedin/,8
 2026-11-30,startups,4,"I want to do IRL Founders Open Mic, no pitches, no product talk, no selling, just real, raw, founder stories, what are your thoughts? (I will not promote)",https://www.reddit.com/r/startups/comments/1y8hr01/i_want_to_do_irl_founders_open_mic_no_pitches_no/,7
 2026-11-30,startups,5,I built a prototype for a problem at work. How can I pitch it to my employer? - i will not promote,https://www.reddit.com/r/startups/comments/1y8tfz8/i_built_a_prototype_for_a_problem_at_work_how_can/,1
-2026-11-30,SaaS,1,"I scaled spaceplanner.co to 300k monthly active users, ALONE in 4 months, ask me anything!",https://www.reddit.com/r/SaaS/comments/1y8n5nj/i_scaled_spaceplannerco_to_300k_monthly_active/,49
-2026-11-30,SaaS,2,Drop your startup names and let's see what you've built,https://www.reddit.com/r/SaaS/comments/1y8gg8g/drop_your_startup_names_and_lets_see_what_youve/,37
+2026-11-30,SaaS,1,"I scaled spaceplanner.co to 300k monthly active users, ALONE in 4 months, ask me anything!",https://www.reddit.com/r/SaaS/comments/1y8n5nj/i_scaled_spaceplannerco_to_300k_monthly_active/,55
+2026-11-30,SaaS,2,Drop your startup names and let's see what you've built,https://www.reddit.com/r/SaaS/comments/1y8gg8g/drop_your_startup_names_and_lets_see_what_youve/,36
 2026-11-30,SaaS,3,everyone keeps saying claude killed saas ok. so Which tool you cancelled because you vibe coded your own? Or because you vibe coded your own?,https://www.reddit.com/r/SaaS/comments/1y8aoo6/everyone_keeps_saying_claude_killed_saas_ok_so/,34
 2026-11-30,SaaS,4,How to check if ChatGPT recommends your SaaS (10 min guide),https://www.reddit.com/r/SaaS/comments/1y8br1f/how_to_check_if_chatgpt_recommends_your_saas_10/,25
 2026-11-30,SaaS,5,How much backend knowledge should a non-technical SaaS founder have?,https://www.reddit.com/r/SaaS/comments/1y85uw4/how_much_backend_knowledge_should_a_nontechnical/,8

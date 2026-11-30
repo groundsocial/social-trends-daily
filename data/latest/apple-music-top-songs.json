@@ -3,10 +3,10 @@
   "title": "Apple Music top songs",
   "description": "The Apple Music top 50 songs chart for the US and the UK.",
   "source": "Apple Music charts",
-  "endpoint": "applemusic.charts",
+  "endpoint": "applemusic.charts.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-30T02:14:03.128Z",
+  "updated_at": "2026-11-30T02:43:25.464Z",
   "days_collected": 1,
   "groups": [
     {

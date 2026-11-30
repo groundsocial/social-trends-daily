@@ -6,7 +6,7 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-30T02:14:03.128Z",
+  "updated_at": "2026-11-30T02:43:25.464Z",
   "days_collected": 1,
   "groups": [
     {
@@ -20,7 +20,7 @@
           "rank": 1,
           "title": "mthu - it's like i'm not even here (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=UyNgewSEJBo",
-          "metric": 910000,
+          "metric": 911000,
           "meta": {
             "channel": "mthu",
             "channel_url": "https://www.youtube.com/@mthuonspotify",
@@ -62,7 +62,7 @@
           "rank": 4,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 734000,
+          "metric": 735000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -374,12 +374,12 @@
           "rank": 1,
           "title": "Trump reacts to Spain's election results",
           "url": "https://www.youtube.com/watch?v=lesm5C0EXeA",
-          "metric": 559,
+          "metric": 2179,
           "meta": {
             "channel": "CBS6 Albany",
             "channel_url": "https://www.youtube.com/@CBS6Albany",
             "duration_seconds": 17,
-            "published": "22 minutes ago",
+            "published": "51 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -388,7 +388,7 @@
           "rank": 2,
           "title": "After eight years of PM Sánchez, conservatives win in Spain",
           "url": "https://www.youtube.com/watch?v=5cNHJzPCnSQ",
-          "metric": 5388,
+          "metric": 6617,
           "meta": {
             "channel": "CNN",
             "channel_url": "https://www.youtube.com/@CNN",
@@ -402,12 +402,12 @@
           "rank": 3,
           "title": "BREAKING: Spanish voters OUST socialist PM Pedro Sánchez after 8 years",
           "url": "https://www.youtube.com/watch?v=oSBylZTigNg",
-          "metric": 51259,
+          "metric": 67190,
           "meta": {
             "channel": "Fox News",
             "channel_url": "https://www.youtube.com/@FoxNews",
             "duration_seconds": 306,
-            "published": "2 hours ago",
+            "published": "3 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -416,12 +416,12 @@
           "rank": 4,
           "title": "Conservatives in Spain Declare Victory in Parliament Election | WSJ News",
           "url": "https://www.youtube.com/watch?v=Zd-hoU28lDY",
-          "metric": 22595,
+          "metric": 44873,
           "meta": {
             "channel": "WSJ News",
             "channel_url": "https://www.youtube.com/@WSJNews",
             "duration_seconds": 49,
-            "published": "2 hours ago",
+            "published": "3 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -430,7 +430,7 @@
           "rank": 5,
           "title": "Trump Celebrates Spanish Prime Minister Sánchez’s Election Loss: ‘He Deserves To Lose'",
           "url": "https://www.youtube.com/watch?v=JYfZ2oQBDLA",
-          "metric": 48868,
+          "metric": 56940,
           "meta": {
             "channel": "Forbes Breaking News",
             "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
@@ -444,12 +444,12 @@
           "rank": 6,
           "title": "Spain votes in tight snap election race, right-wing expected to make gains",
           "url": "https://www.youtube.com/watch?v=wjdR293BSks",
-          "metric": 120929,
+          "metric": 130584,
           "meta": {
             "channel": "USA TODAY",
             "channel_url": "https://www.youtube.com/@USATODAY",
             "duration_seconds": 330,
-            "published": "8 hours ago",
+            "published": "9 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -458,12 +458,12 @@
           "rank": 7,
           "title": "Spaniards Vote In High-Stakes Elections as Housing Crisis Dominates and Far Right Gains Ground",
           "url": "https://www.youtube.com/watch?v=QP_jJzk9C5Y",
-          "metric": 27043,
+          "metric": 27558,
           "meta": {
             "channel": "New York Post",
             "channel_url": "https://www.youtube.com/@nypost",
             "duration_seconds": 169,
-            "published": "8 hours ago",
+            "published": "9 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -472,12 +472,12 @@
           "rank": 8,
           "title": "Spain votes in an election dominated by housing issues and potential far-right gains",
           "url": "https://www.youtube.com/watch?v=GvvgKpywMIw",
-          "metric": 18836,
+          "metric": 19034,
           "meta": {
             "channel": "Associated Press",
             "channel_url": "https://www.youtube.com/@AssociatedPress",
             "duration_seconds": 66,
-            "published": "9 hours ago",
+            "published": "10 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -486,7 +486,7 @@
           "rank": 9,
           "title": "Sanchez's gamble: Can Spain's left hold on to power?",
           "url": "https://www.youtube.com/watch?v=qfW1dE1LVnE",
-          "metric": 152020,
+          "metric": 152162,
           "meta": {
             "channel": "Reuters",
             "channel_url": "https://www.youtube.com/@Reuters",
@@ -500,7 +500,7 @@
           "rank": 10,
           "title": "Far-right heads for breakthrough in Spanish election. What you need to know",
           "url": "https://www.youtube.com/watch?v=A-plA7qrXvY",
-          "metric": 207939,
+          "metric": 208181,
           "meta": {
             "channel": "CNBC Television",
             "channel_url": "https://www.youtube.com/@CNBCtelevision",
@@ -514,7 +514,7 @@
           "rank": 11,
           "title": "What to Know Ahead of Spain’s Snap Election",
           "url": "https://www.youtube.com/watch?v=IYiOXIsXTgk",
-          "metric": 102527,
+          "metric": 102894,
           "meta": {
             "channel": "Bloomberg Television",
             "channel_url": "https://www.youtube.com/@markets",
@@ -528,7 +528,7 @@
           "rank": 12,
           "title": "Spain's Election Showdown, Massive AI Job Cuts, Preparing For Doomsday | Bloomberg Daybreak:...",
           "url": "https://www.youtube.com/watch?v=_BSDOQouMU0",
-          "metric": 2995,
+          "metric": 3121,
           "meta": {
             "channel": "Bloomberg Podcasts",
             "channel_url": "https://www.youtube.com/@BloombergPodcasts",
@@ -542,7 +542,7 @@
           "rank": 13,
           "title": "LIVE: Dateline 24/7",
           "url": "https://www.youtube.com/watch?v=a--0ab6Ffdo",
-          "metric": 3019,
+          "metric": 3108,
           "meta": {
             "channel": "Dateline NBC",
             "channel_url": "https://www.youtube.com/@DatelineNBC",
@@ -556,7 +556,7 @@
           "rank": 14,
           "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
           "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "metric": 1053,
+          "metric": 937,
           "meta": {
             "channel": "LiveNOW from FOX",
             "channel_url": "https://www.youtube.com/@livenowfox",
@@ -570,7 +570,7 @@
           "rank": 15,
           "title": "Bloomberg Business News Live",
           "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-          "metric": 2197,
+          "metric": 2280,
           "meta": {
             "channel": "Bloomberg Television",
             "channel_url": "https://www.youtube.com/@markets",
@@ -584,7 +584,7 @@
           "rank": 16,
           "title": "CNN Headlines: 24/7 Live News",
           "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
-          "metric": 1111,
+          "metric": 1145,
           "meta": {
             "channel": "CNN",
             "channel_url": "https://www.youtube.com/@CNN",
@@ -596,23 +596,9 @@
         },
         {
           "rank": 17,
-          "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
-          "url": "https://www.youtube.com/watch?v=6aEKgJxPryA",
-          "metric": 533,
-          "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 18,
           "title": "LIVE: NBC News NOW",
           "url": "https://www.youtube.com/watch?v=0vNukUbpBbU",
-          "metric": 640,
+          "metric": 631,
           "meta": {
             "channel": "NBC News",
             "channel_url": "https://www.youtube.com/@NBCNews",
@@ -623,52 +609,10 @@
           "days_on_list": 1
         },
         {
-          "rank": 19,
-          "title": "LIVE: ABC7 Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
-          "metric": 384,
-          "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "LIVE: ABC News Live - Sunday, November 29",
-          "url": "https://www.youtube.com/watch?v=uckBy26QsOw",
-          "metric": 395,
-          "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "Karen Read Netflix Documentary REACTION  to what was left out DutyRon & Forensic Expert Ed Wallace",
-          "url": "https://www.youtube.com/watch?v=Gta1DBkg80M",
-          "metric": 822,
-          "meta": {
-            "channel": "DutyRon",
-            "channel_url": "https://www.youtube.com/@DutyRon",
-            "duration_seconds": 4186,
-            "published": "Streamed 2 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
+          "rank": 18,
           "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
           "url": "https://www.youtube.com/watch?v=c660thEPeeY",
-          "metric": 5047,
+          "metric": 4874,
           "meta": {
             "channel": "Noticias Telemundo",
             "channel_url": "https://www.youtube.com/@noticias",
@@ -679,10 +623,66 @@
           "days_on_list": 1
         },
         {
-          "rank": 23,
+          "rank": 19,
+          "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
+          "url": "https://www.youtube.com/watch?v=6aEKgJxPryA",
+          "metric": 480,
+          "meta": {
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 20,
+          "title": "LIVE: ABC7 Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
+          "metric": 339,
+          "meta": {
+            "channel": "ABC7",
+            "channel_url": "https://www.youtube.com/@ABC7",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 21,
           "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
           "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
-          "metric": 526,
+          "metric": 561,
+          "meta": {
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 22,
+          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
+          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
+          "metric": 294,
+          "meta": {
+            "channel": "FOX Weather",
+            "channel_url": "https://www.youtube.com/@Foxweather",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 23,
+          "title": "LIVE: ABC News Live - Sunday, November 29",
+          "url": "https://www.youtube.com/watch?v=uckBy26QsOw",
+          "metric": 380,
           "meta": {
             "channel": "ABC News",
             "channel_url": "https://www.youtube.com/@ABCNews",
@@ -694,12 +694,12 @@
         },
         {
           "rank": 24,
-          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
-          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
-          "metric": 260,
+          "title": "[Station] Inside Trump's Head 24/7",
+          "url": "https://www.youtube.com/watch?v=5oSP0HpGNUQ",
+          "metric": 382,
           "meta": {
-            "channel": "FOX Weather",
-            "channel_url": "https://www.youtube.com/@Foxweather",
+            "channel": "The Daily Beast",
+            "channel_url": "https://www.youtube.com/@TheDailyBeast",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -710,7 +710,7 @@
           "rank": 25,
           "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
           "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
-          "metric": 192,
+          "metric": 201,
           "meta": {
             "channel": "WRAL",
             "channel_url": "https://www.youtube.com/@WRAL5",
@@ -722,34 +722,6 @@
         },
         {
           "rank": 26,
-          "title": "LIVE: ABC7 News",
-          "url": "https://www.youtube.com/watch?v=YUJl2vWNsWU",
-          "metric": 209,
-          "meta": {
-            "channel": "ABC7 News Bay Area",
-            "channel_url": "https://www.youtube.com/@abc7news",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 27,
-          "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
-          "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
-          "metric": 200,
-          "meta": {
-            "channel": "News 12",
-            "channel_url": "https://www.youtube.com/@news12",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 28,
           "title": "LIVE: ABC 7 New York Eyewitness News",
           "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
           "metric": 198,
@@ -763,13 +735,13 @@
           "days_on_list": 1
         },
         {
-          "rank": 29,
-          "title": "[Station] Inside Trump's Head 24/7",
-          "url": "https://www.youtube.com/watch?v=5oSP0HpGNUQ",
-          "metric": 327,
+          "rank": 27,
+          "title": "LIVE: ABC7 News",
+          "url": "https://www.youtube.com/watch?v=YUJl2vWNsWU",
+          "metric": 185,
           "meta": {
-            "channel": "The Daily Beast",
-            "channel_url": "https://www.youtube.com/@TheDailyBeast",
+            "channel": "ABC7 News Bay Area",
+            "channel_url": "https://www.youtube.com/@abc7news",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -777,10 +749,24 @@
           "days_on_list": 1
         },
         {
-          "rank": 30,
+          "rank": 28,
+          "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
+          "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
+          "metric": 183,
+          "meta": {
+            "channel": "News 12",
+            "channel_url": "https://www.youtube.com/@news12",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 29,
           "title": "LIVE 24/7: News, Business, Podcasts & Entertainment | LA Times Studios",
           "url": "https://www.youtube.com/watch?v=DU8WLIgLNR4",
-          "metric": 129,
+          "metric": 154,
           "meta": {
             "channel": "LA Times Studios",
             "channel_url": "https://www.youtube.com/@LATimesStudios",
@@ -791,13 +777,13 @@
           "days_on_list": 1
         },
         {
-          "rank": 31,
-          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
-          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
-          "metric": 119,
+          "rank": 30,
+          "title": "ABC13 Houston | Live Local News and Weather",
+          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
+          "metric": 92,
           "meta": {
-            "channel": "Roland S. Martin",
-            "channel_url": "https://www.youtube.com/@rolandsmartin",
+            "channel": "ABC13 Houston",
+            "channel_url": "https://www.youtube.com/@ABC13Houston",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -805,10 +791,10 @@
           "days_on_list": 1
         },
         {
-          "rank": 32,
+          "rank": 31,
           "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
           "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
-          "metric": 253,
+          "metric": 266,
           "meta": {
             "channel": "Bloomberg Podcasts",
             "channel_url": "https://www.youtube.com/@BloombergPodcasts",
@@ -819,10 +805,24 @@
           "days_on_list": 1
         },
         {
+          "rank": 32,
+          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
+          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
+          "metric": 115,
+          "meta": {
+            "channel": "Roland S. Martin",
+            "channel_url": "https://www.youtube.com/@rolandsmartin",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
           "rank": 33,
           "title": "🔴LIVE: WEBCAMS around the world | November 29 | FOX 10 Phoenix",
           "url": "https://www.youtube.com/watch?v=HYVljv6dBXc",
-          "metric": 87,
+          "metric": 79,
           "meta": {
             "channel": "FOX 10 Phoenix",
             "channel_url": "https://www.youtube.com/@Fox10Phoenix",
@@ -834,37 +834,9 @@
         },
         {
           "rank": 34,
-          "title": "ABC13 Houston | Live Local News and Weather",
-          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
-          "metric": 104,
-          "meta": {
-            "channel": "ABC13 Houston",
-            "channel_url": "https://www.youtube.com/@ABC13Houston",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 35,
-          "title": "LIVE: NBC10 Philadelphia News 24/7 Streaming Channel",
-          "url": "https://www.youtube.com/watch?v=SDIgu9pkcMA",
-          "metric": 81,
-          "meta": {
-            "channel": "NBC10 Philadelphia",
-            "channel_url": "https://www.youtube.com/@NBC10Philadelphia",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 36,
           "title": "Fascinating Conversations",
           "url": "https://www.youtube.com/watch?v=HcphWkA2tvg",
-          "metric": 98,
+          "metric": 97,
           "meta": {
             "channel": "Megyn Kelly",
             "channel_url": "https://www.youtube.com/@MegynKelly",
@@ -875,10 +847,38 @@
           "days_on_list": 1
         },
         {
+          "rank": 35,
+          "title": "🔴 24/7 NYC Live Cam | Times Square, skyline, streets, more",
+          "url": "https://www.youtube.com/watch?v=VGnFLdQW39A",
+          "metric": 109,
+          "meta": {
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 36,
+          "title": "LIVE: 6abc Philadelphia",
+          "url": "https://www.youtube.com/watch?v=sNi1KbGCJ3o",
+          "metric": 38,
+          "meta": {
+            "channel": "6abc Philadelphia",
+            "channel_url": "https://www.youtube.com/@6abcActionNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
           "rank": 37,
           "title": "Israeli leadership rival Eisenkot rebuffs Netanyahu’s power-sharing plan",
           "url": "https://www.youtube.com/watch?v=aV2HQRkBoV4",
-          "metric": 37056,
+          "metric": 40849,
           "meta": {
             "channel": "ABC 7 Chicago",
             "channel_url": "https://www.youtube.com/@ABC7Chicago",
@@ -892,7 +892,7 @@
           "rank": 38,
           "title": "Netanyahu’s last-minute pitch falls flat with rival",
           "url": "https://www.youtube.com/watch?v=pNtQzHJaYJM",
-          "metric": 56516,
+          "metric": 68354,
           "meta": {
             "channel": "CNN",
             "channel_url": "https://www.youtube.com/@CNN",
@@ -906,7 +906,7 @@
           "rank": 39,
           "title": "Netanyahu appealing to rival Eisenkot in attempt to form coalition government in Israel",
           "url": "https://www.youtube.com/watch?v=TUW79Uyy6_8",
-          "metric": 12152,
+          "metric": 14388,
           "meta": {
             "channel": "USA TODAY",
             "channel_url": "https://www.youtube.com/@USATODAY",
@@ -920,12 +920,12 @@
           "rank": 40,
           "title": "Netanyahu Makes STUNNING Move in Power Sharing Deal With Rival Eisenkot",
           "url": "https://www.youtube.com/watch?v=nbQ8PbjTU1Y",
-          "metric": 54742,
+          "metric": 62432,
           "meta": {
             "channel": "New York Post",
             "channel_url": "https://www.youtube.com/@nypost",
             "duration_seconds": 141,
-            "published": "5 hours ago",
+            "published": "6 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -934,12 +934,12 @@
           "rank": 41,
           "title": "Netanyahu offers to STEP ASIDE first in rotating government deal with rival",
           "url": "https://www.youtube.com/watch?v=XpfkEjDOb3w",
-          "metric": 176124,
+          "metric": 183610,
           "meta": {
             "channel": "Fox News",
             "channel_url": "https://www.youtube.com/@FoxNews",
             "duration_seconds": 30,
-            "published": "9 hours ago",
+            "published": "10 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -948,12 +948,12 @@
           "rank": 42,
           "title": "Netenyahu's Unity Talks Fail as Israel Faces Political Deadlock",
           "url": "https://www.youtube.com/watch?v=WxdDVtQ-BoY",
-          "metric": 16734,
+          "metric": 16820,
           "meta": {
             "channel": "The Washington Examiner",
             "channel_url": "https://www.youtube.com/@washingtonexaminer",
             "duration_seconds": 64,
-            "published": "9 hours ago",
+            "published": "10 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -962,7 +962,7 @@
           "rank": 43,
           "title": "Eisenkot supporters call for unity government in Israel without Netanyahu",
           "url": "https://www.youtube.com/watch?v=mIlBKAooCXM",
-          "metric": 212515,
+          "metric": 212729,
           "meta": {
             "channel": "AP Archive",
             "channel_url": "https://www.youtube.com/@APArchive",
@@ -976,7 +976,7 @@
           "rank": 44,
           "title": "Netanyahu’s political future still unclear",
           "url": "https://www.youtube.com/watch?v=yIJ02Z5laU4",
-          "metric": 158559,
+          "metric": 159517,
           "meta": {
             "channel": "LiveNOW from FOX",
             "channel_url": "https://www.youtube.com/@livenowfox",
@@ -990,7 +990,7 @@
           "rank": 45,
           "title": "‘IT’S POSSIBLE’: Trump on reports Iran accessed Starlink",
           "url": "https://www.youtube.com/watch?v=X_1VLPdR5bs",
-          "metric": 58309,
+          "metric": 73043,
           "meta": {
             "channel": "Fox News",
             "channel_url": "https://www.youtube.com/@FoxNews",
@@ -1004,12 +1004,12 @@
           "rank": 46,
           "title": "BREAKING NEWS: Trump Takes Questions From Reporters As Questions Grow About Iran Use Of Starlink",
           "url": "https://www.youtube.com/watch?v=xgxxTw6f7eQ",
-          "metric": 44517,
+          "metric": 61894,
           "meta": {
             "channel": "Forbes Breaking News",
             "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
             "duration_seconds": 395,
-            "published": "3 hours ago",
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1018,12 +1018,12 @@
           "rank": 47,
           "title": "‘BEYOND FAILURE’: Retired Army leader outraged over adversaries using Musk’s Starlink to attack U.S.",
           "url": "https://www.youtube.com/watch?v=NK2lstO-GLE",
-          "metric": 83613,
+          "metric": 96730,
           "meta": {
             "channel": "MS NOW",
             "channel_url": "https://www.youtube.com/@msnow",
             "duration_seconds": 556,
-            "published": "4 hours ago",
+            "published": "5 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1032,7 +1032,7 @@
           "rank": 48,
           "title": "Zelensky responds to Elon Musk and Starship",
           "url": "https://www.youtube.com/watch?v=8zVphjnWB0E",
-          "metric": 3378,
+          "metric": 3563,
           "meta": {
             "channel": "The Washington Examiner",
             "channel_url": "https://www.youtube.com/@washingtonexaminer",
@@ -1046,12 +1046,12 @@
           "rank": 49,
           "title": "Iran used Starlink to attack US forces: Report",
           "url": "https://www.youtube.com/watch?v=Aas0msHFuAg",
-          "metric": 93850,
+          "metric": 112231,
           "meta": {
             "channel": "Fox News",
             "channel_url": "https://www.youtube.com/@FoxNews",
             "duration_seconds": 24,
-            "published": "7 hours ago",
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1060,12 +1060,12 @@
           "rank": 50,
           "title": "Jim Himes Says 'SpaceX Needs To Answer For' Iran Using Elon Musk's Starshield To Target US Forces",
           "url": "https://www.youtube.com/watch?v=FgWAFP_Dzz8",
-          "metric": 8952,
+          "metric": 10659,
           "meta": {
             "channel": "Forbes Breaking News",
             "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
             "duration_seconds": 116,
-            "published": "9 hours ago",
+            "published": "10 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1081,9 +1081,37 @@
       "items": [
         {
           "rank": 1,
+          "title": "Giants erase 10-point deficit in 4th quarter to beat Colts, remain atop NFC East",
+          "url": "https://www.youtube.com/watch?v=i2R8rzosacE",
+          "metric": 2174,
+          "meta": {
+            "channel": "CBS Sports",
+            "channel_url": "https://www.youtube.com/@CBSSports",
+            "duration_seconds": 499,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 2,
+          "title": "Vikings force FOUR Penix turnovers | Can Atlanta get it together?",
+          "url": "https://www.youtube.com/watch?v=EgKsJasX9Ec",
+          "metric": 576,
+          "meta": {
+            "channel": "CBS Sports",
+            "channel_url": "https://www.youtube.com/@CBSSports",
+            "duration_seconds": 621,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
           "title": "Commanders defense force 6 turnovers vs Cardinals | Can they lead the NFC East?",
           "url": "https://www.youtube.com/watch?v=R9QHhBwFtHY",
-          "metric": 3054,
+          "metric": 4181,
           "meta": {
             "channel": "CBS Sports",
             "channel_url": "https://www.youtube.com/@CBSSports",
@@ -1094,24 +1122,24 @@
           "days_on_list": 1
         },
         {
-          "rank": 2,
-          "title": "Giants erase 10-point deficit in 4th quarter to beat Colts, remain atop NFC East",
-          "url": "https://www.youtube.com/watch?v=i2R8rzosacE",
-          "metric": 734,
+          "rank": 4,
+          "title": "NFL Week 12 Postgame Recap: Texans keep playoff hopes alive, Giants get 7th win, & More",
+          "url": "https://www.youtube.com/watch?v=4b3yLT_ZXaw",
+          "metric": 206,
           "meta": {
             "channel": "CBS Sports",
             "channel_url": "https://www.youtube.com/@CBSSports",
-            "duration_seconds": 499,
-            "published": "37 minutes ago",
+            "duration_seconds": 4752,
+            "published": "13 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
-          "rank": 3,
+          "rank": 5,
           "title": "Dissecting the biggest storylines across the NFL | Early Week 12 Recap",
           "url": "https://www.youtube.com/watch?v=Xf0t4FYUALA",
-          "metric": 3031,
+          "metric": 5055,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -1122,43 +1150,15 @@
           "days_on_list": 1
         },
         {
-          "rank": 4,
-          "title": "NFL Reaction 🏈 49ers defense OVERWHELMS Seahawks, Texans outlast Ravens in OT 👀 | SportsCenter",
-          "url": "https://www.youtube.com/watch?v=1QQSps8l0a8",
-          "metric": 4762,
-          "meta": {
-            "channel": "ESPN",
-            "channel_url": "https://www.youtube.com/@espn",
-            "duration_seconds": 1578,
-            "published": "37 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "AP Top 25 Poll Released 🚨: Alabama falls out of Top 12, Iowa and USC keep CFP hopes alive",
-          "url": "https://www.youtube.com/watch?v=npzjjOvuGII",
-          "metric": 222383,
+          "rank": 6,
+          "title": "UPDATED NFL Playoff Picture: Bengals fall to 4-Seed in AFC | Commanders stay in NFC East race 👀",
+          "url": "https://www.youtube.com/watch?v=M7JoCo3RB4I",
+          "metric": 92225,
           "meta": {
             "channel": null,
             "channel_url": null,
-            "duration_seconds": 1528,
-            "published": "6 hours ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "Vikings force FOUR Penix turnovers | Can Atlanta get it together?",
-          "url": "https://www.youtube.com/watch?v=EgKsJasX9Ec",
-          "metric": 296,
-          "meta": {
-            "channel": "CBS Sports",
-            "channel_url": "https://www.youtube.com/@CBSSports",
-            "duration_seconds": 621,
-            "published": "45 minutes ago",
+            "duration_seconds": 361,
+            "published": "5 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1167,7 +1167,7 @@
           "rank": 7,
           "title": "Liverpool v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 11/22/2026",
           "url": "https://www.youtube.com/watch?v=WyJJGWj09To",
-          "metric": 1404509,
+          "metric": 1405359,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
@@ -1181,7 +1181,7 @@
           "rank": 8,
           "title": "1-Star Major ft Grant Horvat & Bob Does Sports | Finale (Chaos) ",
           "url": "https://www.youtube.com/watch?v=1X4AbY5-g5o",
-          "metric": 1613501,
+          "metric": 1615636,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -1195,7 +1195,7 @@
           "rank": 9,
           "title": "France vs Türkiye Highlights | UEFA Nations League",
           "url": "https://www.youtube.com/watch?v=r_kNXbCLxWk",
-          "metric": 1056321,
+          "metric": 1056312,
           "meta": {
             "channel": "FOX Sports",
             "channel_url": "https://www.youtube.com/@foxsports",
@@ -1209,7 +1209,7 @@
           "rank": 10,
           "title": "No. 14 Ohio State Buckeyes vs Nebraska Cornhuskers Highlights | FOX College Football",
           "url": "https://www.youtube.com/watch?v=tyRmMgMgknU",
-          "metric": 1336792,
+          "metric": 1336980,
           "meta": {
             "channel": "FOX Sports",
             "channel_url": "https://www.youtube.com/@foxsports",
@@ -1223,7 +1223,7 @@
           "rank": 11,
           "title": "Manchester City vs. Napoli: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
           "url": "https://www.youtube.com/watch?v=gGs3UBkOV0Q",
-          "metric": 975713,
+          "metric": 975875,
           "meta": {
             "channel": "CBS Sports Golazo",
             "channel_url": "https://www.youtube.com/@cbssportsgolazo",
@@ -1237,7 +1237,7 @@
           "rank": 12,
           "title": "No. 2 Utah Utes vs No. 23 Arizona Wildcats Highlights | FOX College Football",
           "url": "https://www.youtube.com/watch?v=PvH3_L3CEmY",
-          "metric": 1026424,
+          "metric": 1027518,
           "meta": {
             "channel": "FOX Sports",
             "channel_url": "https://www.youtube.com/@foxsports",
