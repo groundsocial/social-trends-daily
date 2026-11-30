@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T02:43:25.464Z",
+  "updated_at": "2026-11-30T18:16:01.085Z",
   "date": "2026-11-30",
-  "credits_spent": 46,
+  "credits_spent": 14,
   "feeds": [
     {
       "id": "google-trends",
       "title": "Google trending searches",
       "description": "The top 25 trending searches of the past 24 hours by search volume, in five countries.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-11-30T18:16:01.085Z",
       "groups": [
         {
           "group": "US",
@@ -37,13 +37,13 @@
       ],
       "latest": "data/latest/google-trends.json",
       "history_csv": "data/history/google-trends.csv",
-      "errors": 0
+      "errors": 1
     },
     {
       "id": "youtube-trending",
       "title": "YouTube trending videos",
       "description": "The videos on YouTube's US trending shelves for music, gaming, news and sports.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-11-30T18:16:01.085Z",
       "groups": [
         {
           "group": "music",
@@ -68,13 +68,13 @@
       ],
       "latest": "data/latest/youtube-trending.json",
       "history_csv": "data/history/youtube-trending.csv",
-      "errors": 0
+      "errors": 3
     },
     {
       "id": "tiktok-trending",
       "title": "TikTok trending videos and sounds",
       "description": "TikTok's top-videos board (US, past 7 days, by views) and what a new, logged-out visitor sees on the For You feed in the US and UK, with the sounds and hashtags those videos use.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-11-30T18:16:01.085Z",
       "groups": [
         {
           "group": "top-videos-us",
@@ -104,12 +104,12 @@
         {
           "group": "sounds",
           "label": "Sounds used by those For You videos (US + UK), by videos then plays",
-          "items": 50
+          "items": 0
         }
       ],
       "latest": "data/latest/tiktok-trending.json",
       "history_csv": "data/history/tiktok-trending.csv",
-      "errors": 0
+      "errors": 5
     },
     {
       "id": "apple-music-top-songs",
@@ -130,7 +130,7 @@
       ],
       "latest": "data/latest/apple-music-top-songs.json",
       "history_csv": "data/history/apple-music-top-songs.csv",
-      "errors": 0
+      "errors": 2
     },
     {
       "id": "github-trending",
@@ -161,7 +161,7 @@
       ],
       "latest": "data/latest/github-trending.json",
       "history_csv": "data/history/github-trending.csv",
-      "errors": 0
+      "errors": 4
     },
     {
       "id": "hacker-news",
@@ -177,7 +177,7 @@
       ],
       "latest": "data/latest/hacker-news.json",
       "history_csv": "data/history/hacker-news.csv",
-      "errors": 0
+      "errors": 1
     },
     {
       "id": "reddit-tech",
@@ -238,7 +238,7 @@
       ],
       "latest": "data/latest/reddit-tech.json",
       "history_csv": "data/history/reddit-tech.csv",
-      "errors": 0
+      "errors": 10
     },
     {
       "id": "bluesky-trends",
@@ -254,7 +254,7 @@
       ],
       "latest": "data/latest/bluesky-trends.json",
       "history_csv": "data/history/bluesky-trends.csv",
-      "errors": 0
+      "errors": 1
     }
   ]
 }

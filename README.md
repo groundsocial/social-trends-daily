@@ -90,20 +90,20 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | searches | days on list |
 |---:|---|---:|---:|
-| 1 | [seahawks](https://trends.google.com/trends/explore?q=seahawks&geo=US&date=now%201-d) | 1M | 1 |
-| 2 | [raiders vs browns](https://trends.google.com/trends/explore?q=raiders%20vs%20browns&geo=US&date=now%201-d) | 500K | 1 |
-| 3 | [mike love](https://trends.google.com/trends/explore?q=mike%20love&geo=US&date=now%201-d) | 500K | 1 |
-| 4 | [falcons vs vikings](https://trends.google.com/trends/explore?q=falcons%20vs%20vikings&geo=US&date=now%201-d) | 500K | 1 |
-| 5 | [giants vs colts](https://trends.google.com/trends/explore?q=giants%20vs%20colts&geo=US&date=now%201-d) | 500K | 1 |
-| 6 | [flood watch](https://trends.google.com/trends/explore?q=flood%20watch&geo=US&date=now%201-d) | 500K | 1 |
-| 7 | [guadalajara - pachuca](https://trends.google.com/trends/explore?q=guadalajara%20-%20pachuca&geo=US&date=now%201-d) | 200K | 1 |
-| 8 | [patriots vs chargers](https://trends.google.com/trends/explore?q=patriots%20vs%20chargers&geo=US&date=now%201-d) | 200K | 1 |
-| 9 | [commanders vs cardinals](https://trends.google.com/trends/explore?q=commanders%20vs%20cardinals&geo=US&date=now%201-d) | 200K | 1 |
-| 10 | [ravens vs texans](https://trends.google.com/trends/explore?q=ravens%20vs%20texans&geo=US&date=now%201-d) | 200K | 1 |
+| 1 | [deshaun watson](https://trends.google.com/trends/explore?q=deshaun%20watson&geo=US&date=now%201-d) | 1M | 1 |
+| 2 | [mac jones](https://trends.google.com/trends/explore?q=mac%20jones&geo=US&date=now%201-d) | 500K | 1 |
+| 3 | [nick emmanwori](https://trends.google.com/trends/explore?q=nick%20emmanwori&geo=US&date=now%201-d) | 200K | 1 |
+| 4 | [guadalajara vs guadalajara](https://trends.google.com/trends/explore?q=guadalajara%20vs%20guadalajara&geo=US&date=now%201-d) | 200K | 1 |
+| 5 | [los angeles weather](https://trends.google.com/trends/explore?q=los%20angeles%20weather&geo=US&date=now%201-d) | 200K | 1 |
+| 6 | [xavier gipson](https://trends.google.com/trends/explore?q=xavier%20gipson&geo=US&date=now%201-d) | 200K | 1 |
+| 7 | [weather](https://trends.google.com/trends/explore?q=weather&geo=US&date=now%201-d) | 200K | 1 |
+| 8 | [alaska earthquake](https://trends.google.com/trends/explore?q=alaska%20earthquake&geo=US&date=now%201-d) | 100K | 1 |
+| 9 | [cruz azul - león](https://trends.google.com/trends/explore?q=cruz%20azul%20-%20le%C3%B3n&geo=US&date=now%201-d) | 100K | 1 |
+| 10 | [hawks vs knicks](https://trends.google.com/trends/explore?q=hawks%20vs%20knicks&geo=US&date=now%201-d) | 100K | 1 |
 
 ![GitHub trending today](charts/github-trending.svg)
 
-**All languages**
+**All languages** (stale: last fetch failed)
 
 | # | Title | stars today | days on list |
 |---:|---|---:|---:|
@@ -118,7 +118,7 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 530 | 1 |
 | 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 552 | 1 |
 
-**Top videos board, US, past 7 days**
+**Top videos board, US, past 7 days** (stale: last fetch failed)
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
@@ -127,39 +127,24 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 3 | [I’m a very important piece of my wife’s entrepreneurial life. I help her by dis…](https://www.tiktok.com/@matthyams/video/7608671292362935566) | 26.4M | 1 |
 | 4 | [The final episode of #ThePaper Season 2 has me concerned about a Season 3 happe…](https://www.tiktok.com/@minisuperheroestoday/video/7684672957888711949) | 23.9M | 1 |
 
-**Sounds used by those For You videos (US + UK), by videos then plays**
-
-| # | Title | plays of the videos using it | days on list |
-|---:|---|---:|---:|
-| 1 | [original sound - chen951](https://www.tiktok.com/music/sound-0) | 1.7M | 1 |
-| 2 | [original sound - Kylie Jenner](https://www.tiktok.com/music/sound-7698601135443725087) | 86.2M | 1 |
-| 3 | [Sey Mami - Cinco Suave](https://www.tiktok.com/music/sound-7648818707803753229) | 54.2M | 1 |
-| 4 | [McDonalds Beeping Sound - Matthew Barrie](https://www.tiktok.com/music/sound-7214099323673791238) | 35.5M | 1 |
-| 5 | [origineel geluid - Abu Shalab](https://www.tiktok.com/music/sound-7691017837464259361) | 35.5M | 1 |
-| 6 | [original sound - trixitrix](https://www.tiktok.com/music/sound-7691563527194135326) | 29.4M | 1 |
-| 7 | [original sound - Olivia Rodrigo](https://www.tiktok.com/music/sound-7686561848350640909) | 27.3M | 1 |
-| 8 | [Candyland - WOOTEN](https://www.tiktok.com/music/sound-6878756929699579906) | 16.8M | 1 |
-| 9 | [original sound - ❀](https://www.tiktok.com/music/sound-7263612827293125409) | 12.6M | 1 |
-| 10 | [my dAwG - 5TRXVv💫](https://www.tiktok.com/music/sound-7276818859339025198) | 12.5M | 1 |
-
 ![YouTube trending music, US](charts/youtube-music-us.svg)
 
 **Music (US)**
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
-| 1 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 911K | 1 |
+| 1 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 933K | 1 |
 | 2 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 1.9M | 1 |
-| 3 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 610K | 1 |
-| 4 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 735K | 1 |
-| 5 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 271K | 1 |
-| 6 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 435K | 1 |
+| 3 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 612K | 1 |
+| 4 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 738K | 1 |
+| 5 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 273K | 1 |
+| 6 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 438K | 1 |
 | 7 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.2M | 1 |
 | 8 | [Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)](https://www.youtube.com/watch?v=hpeibJYbln0) | 5.1M | 1 |
 | 9 | [comehelpglo - onsra (official music video)](https://www.youtube.com/watch?v=9UQGXUlMYFU) | 1.2M | 1 |
 | 10 | [pupsies- misery. (Official Visualizer)](https://www.youtube.com/watch?v=TNjRdugYuy8) | 10M | 1 |
 
-**United States**
+**United States** (stale: last fetch failed)
 
 | # | Title | days on list |
 |---:|---|---:|
@@ -176,7 +161,7 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 
 ![Hacker News front page](charts/hacker-news.svg)
 
-**Top stories**
+**Top stories** (stale: last fetch failed)
 
 | # | Title | points | days on list |
 |---:|---|---:|---:|
@@ -191,7 +176,7 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 9 | [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) | 49 | 1 |
 | 10 | [How to Brew Solar Powered Coffee](https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/) | 18 | 1 |
 
-**r/LocalLLaMA**
+**r/LocalLLaMA** (stale: last fetch failed)
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
@@ -201,7 +186,7 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 4 | [Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model](https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/) | 168 | 1 |
 | 5 | [Wake up babe, new 2-bit inkling checkpoints just dropped](https://www.reddit.com/r/LocalLLaMA/comments/1y8l0q6/wake_up_babe_new_2bit_inkling_checkpoints_just/) | 88 | 1 |
 
-**r/programming**
+**r/programming** (stale: last fetch failed)
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
@@ -210,7 +195,7 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 3 | [CoW B+ Trees are Fun](https://www.reddit.com/r/programming/comments/1y8chni/cow_b_trees_are_fun/) | 45 | 1 |
 | 4 | [Fractal Cluster](https://www.reddit.com/r/programming/comments/1y8gqri/fractal_cluster/) | 7 | 1 |
 
-**Trending now**
+**Trending now** (stale: last fetch failed)
 
 | # | Title | posts | days on list |
 |---:|---|---:|---:|
@@ -226,7 +211,7 @@ _Snapshot from 2026-11-30 (UTC). Full lists in [data/latest](data/latest)._
 | 10 | [NFL Week 12 Sunday games](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5dc4a32df54a) | 176 | 1 |
 
 
-Last run: 2026-11-30T02:43:25.464Z, 8 datasets, 46 API credits.
+Last run: 2026-11-30T18:16:01.085Z, 8 datasets, 14 API credits.
 <!-- snapshot:end -->
 
 ## Notes on the sources

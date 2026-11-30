@@ -68,7 +68,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "webdev",
@@ -142,7 +143,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "MachineLearning",
@@ -268,7 +270,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "LocalLLaMA",
@@ -407,7 +410,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "artificial",
@@ -546,7 +550,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "ChatGPT",
@@ -685,7 +690,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "datascience",
@@ -733,7 +739,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "technology",
@@ -872,7 +879,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "startups",
@@ -946,7 +954,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "SaaS",
@@ -1085,8 +1094,50 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "programming",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "webdev",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "MachineLearning",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "LocalLLaMA",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "artificial",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "ChatGPT",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "datascience",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "technology",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "startups",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "SaaS",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }

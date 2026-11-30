@@ -6,8 +6,8 @@
   "endpoint": "tiktok.videos.popular, tiktok.trending.feed, tiktok.hashtags.popular",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-30T02:43:25.464Z",
-  "days_collected": 1,
+  "updated_at": "2026-11-30T18:16:01.085Z",
+  "days_collected": 0,
   "groups": [
     {
       "group": "top-videos-us",
@@ -68,7 +68,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "foryou-us",
@@ -586,7 +587,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "foryou-gb",
@@ -1229,7 +1231,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "hashtags-us",
@@ -1268,7 +1271,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "hashtags-gb",
@@ -1307,615 +1311,36 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-11-30T02:43:25.464Z"
     },
     {
       "group": "sounds",
       "label": "Sounds used by those For You videos (US + UK), by videos then plays",
       "metric_label": "plays of the videos using it",
-      "items": [
-        {
-          "rank": 1,
-          "title": "original sound - chen951",
-          "url": "https://www.tiktok.com/music/sound-0",
-          "metric": 1712400,
-          "meta": {
-            "videos_on_feed": 2,
-            "original_sound": false,
-            "sound_id": "0"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "original sound - Kylie Jenner",
-          "url": "https://www.tiktok.com/music/sound-7698601135443725087",
-          "metric": 86200000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7698601135443725087"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Sey Mami - Cinco Suave",
-          "url": "https://www.tiktok.com/music/sound-7648818707803753229",
-          "metric": 54200000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7648818707803753229"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "McDonalds Beeping Sound - Matthew Barrie",
-          "url": "https://www.tiktok.com/music/sound-7214099323673791238",
-          "metric": 35500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7214099323673791238"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "origineel geluid - Abu Shalab",
-          "url": "https://www.tiktok.com/music/sound-7691017837464259361",
-          "metric": 35500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7691017837464259361"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "original sound - trixitrix",
-          "url": "https://www.tiktok.com/music/sound-7691563527194135326",
-          "metric": 29400000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7691563527194135326"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "original sound - Olivia Rodrigo",
-          "url": "https://www.tiktok.com/music/sound-7686561848350640909",
-          "metric": 27300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7686561848350640909"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Candyland - WOOTEN",
-          "url": "https://www.tiktok.com/music/sound-6878756929699579906",
-          "metric": 16800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "6878756929699579906"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "original sound - ❀",
-          "url": "https://www.tiktok.com/music/sound-7263612827293125409",
-          "metric": 12600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7263612827293125409"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "my dAwG - 5TRXVv💫",
-          "url": "https://www.tiktok.com/music/sound-7276818859339025198",
-          "metric": 12500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7276818859339025198"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
-          "title": "Everything On Fire - Maia Toakley",
-          "url": "https://www.tiktok.com/music/sound-7666873891742959632",
-          "metric": 11800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7666873891742959632"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "original sound - Chris",
-          "url": "https://www.tiktok.com/music/sound-7664306734927776543",
-          "metric": 9600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7664306734927776543"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "original sound - Everyday Fact",
-          "url": "https://www.tiktok.com/music/sound-7693960467579931406",
-          "metric": 9200000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7693960467579931406"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "original sound - JJ Kirwan",
-          "url": "https://www.tiktok.com/music/sound-7702166080311102240",
-          "metric": 8700000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7702166080311102240"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "original sound - mango Ψ",
-          "url": "https://www.tiktok.com/music/sound-7689633382185863957",
-          "metric": 7900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7689633382185863957"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "original sound - M A R K O",
-          "url": "https://www.tiktok.com/music/sound-7713294421798374166",
-          "metric": 7500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7713294421798374166"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 17,
-          "title": "Creepy, scary, horror, synth, tension - Sound Production Gin",
-          "url": "https://www.tiktok.com/music/sound-6817427845007017985",
-          "metric": 7300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "6817427845007017985"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 18,
-          "title": "Hide It - SWAE",
-          "url": "https://www.tiktok.com/music/sound-7680157780221184017",
-          "metric": 7300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7680157780221184017"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 19,
-          "title": "original sound - Blockical",
-          "url": "https://www.tiktok.com/music/sound-7692477907130256159",
-          "metric": 7000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7692477907130256159"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "original sound - under 🦅 cover boss",
-          "url": "https://www.tiktok.com/music/sound-7693867517227404045",
-          "metric": 5700000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7693867517227404045"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "forget everything - PROTZ MARC KEANU",
-          "url": "https://www.tiktok.com/music/sound-7601137889958709249",
-          "metric": 4200000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7601137889958709249"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
-          "title": "original sound - Story fold",
-          "url": "https://www.tiktok.com/music/sound-7692127419318160158",
-          "metric": 4000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7692127419318160158"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 23,
-          "title": "original sound - staceroo",
-          "url": "https://www.tiktok.com/music/sound-7248731382426389274",
-          "metric": 4000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7248731382426389274"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 24,
-          "title": "original sound - mnds",
-          "url": "https://www.tiktok.com/music/sound-7711335038180477726",
-          "metric": 4000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7711335038180477726"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 25,
-          "title": "original sound - S",
-          "url": "https://www.tiktok.com/music/sound-7688929027460991752",
-          "metric": 3700000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7688929027460991752"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 26,
-          "title": "music for indigo - Adrianne Lenker",
-          "url": "https://www.tiktok.com/music/sound-6883831030164277250",
-          "metric": 3600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "6883831030164277250"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 27,
-          "title": "original sound - .",
-          "url": "https://www.tiktok.com/music/sound-7693665132102109974",
-          "metric": 2400000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7693665132102109974"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 28,
-          "title": "original sound - SWFT",
-          "url": "https://www.tiktok.com/music/sound-7709893892933552918",
-          "metric": 2000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7709893892933552918"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 29,
-          "title": "ONLY THE GOATS USE THIS AUDIO - Jacko",
-          "url": "https://www.tiktok.com/music/sound-7360438767760460550",
-          "metric": 1900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7360438767760460550"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 30,
-          "title": "original sound - dollarengine",
-          "url": "https://www.tiktok.com/music/sound-7711860073047345951",
-          "metric": 1100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7711860073047345951"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 31,
-          "title": "original sound - chisbetyu81",
-          "url": "https://www.tiktok.com/music/sound-7694142668313561870",
-          "metric": 1000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7694142668313561870"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 32,
-          "title": "original sound - ⃟",
-          "url": "https://www.tiktok.com/music/sound-7654251092871777046",
-          "metric": 914500,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7654251092871777046"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 33,
-          "title": "原創音樂 - jdjdjdjfnnf",
-          "url": "https://www.tiktok.com/music/sound-7692425485103450911",
-          "metric": 827300,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7692425485103450911"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 34,
-          "title": "original sound - Mirren Mciver",
-          "url": "https://www.tiktok.com/music/sound-7702373798158371606",
-          "metric": 619500,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7702373798158371606"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 35,
-          "title": "الصوت الأصلي - QR5",
-          "url": "https://www.tiktok.com/music/sound-7633608092810939154",
-          "metric": 527600,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7633608092810939154"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 36,
-          "title": "sonido original - archierenault",
-          "url": "https://www.tiktok.com/music/sound-7713344379435502358",
-          "metric": 483100,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7713344379435502358"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 37,
-          "title": "Paper Loving xx - Rhys ceriati",
-          "url": "https://www.tiktok.com/music/sound-6632571733092240134",
-          "metric": 422800,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "6632571733092240134"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 38,
-          "title": "original sound - chloe ᢉ𐭩",
-          "url": "https://www.tiktok.com/music/sound-7539657113216453390",
-          "metric": 403100,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7539657113216453390"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 39,
-          "title": "original sound - user7370335741950",
-          "url": "https://www.tiktok.com/music/sound-7712404932330146582",
-          "metric": 358000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7712404932330146582"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 40,
-          "title": "original sound - TEESACADEMY",
-          "url": "https://www.tiktok.com/music/sound-7712920395745184534",
-          "metric": 273900,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7712920395745184534"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 41,
-          "title": "son original - Grand Theft Auto VI",
-          "url": "https://www.tiktok.com/music/sound-7653406220656757526",
-          "metric": 269500,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7653406220656757526"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 42,
-          "title": "original sound - Stories AI ✨",
-          "url": "https://www.tiktok.com/music/sound-7691699910025956109",
-          "metric": 229200,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7691699910025956109"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 43,
-          "title": "original sound - 👩🏼‍🐰‍👩🏽👩🏼‍🐰‍👩🏽",
-          "url": "https://www.tiktok.com/music/sound-7688373565564996374",
-          "metric": 178100,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7688373565564996374"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 44,
-          "title": "original sound - Mars",
-          "url": "https://www.tiktok.com/music/sound-7712492879993752359",
-          "metric": 157300,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7712492879993752359"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 45,
-          "title": "original sound - yako.lusa23",
-          "url": "https://www.tiktok.com/music/sound-7642729299786910467",
-          "metric": 130900,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7642729299786910467"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 46,
-          "title": "оригинальный звук - мымра",
-          "url": "https://www.tiktok.com/music/sound-7322539768482630405",
-          "metric": 116400,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7322539768482630405"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 47,
-          "title": "original sound - tdhfgxb cm",
-          "url": "https://www.tiktok.com/music/sound-7692107003946093326",
-          "metric": 114900,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7692107003946093326"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 48,
-          "title": "som original - 𝐊𝐈𝐓𝐀🀄",
-          "url": "https://www.tiktok.com/music/sound-7676965773767969557",
-          "metric": 68300,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7676965773767969557"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 49,
-          "title": "Pou - $XNTA SAN",
-          "url": "https://www.tiktok.com/music/sound-7247273667142338562",
-          "metric": 24400,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7247273667142338562"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 50,
-          "title": "headlights - Maher Barake",
-          "url": "https://www.tiktok.com/music/sound-7342190408923073281",
-          "metric": 18600,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7342190408923073281"
-          },
-          "days_on_list": 1
-        }
-      ]
+      "items": []
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "top-videos-us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "foryou-us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "foryou-gb",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "hashtags-us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "hashtags-gb",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }
