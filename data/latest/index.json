@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T18:16:01.085Z",
-  "date": "2026-11-30",
-  "credits_spent": 14,
+  "updated_at": "2026-12-02T01:06:32.865Z",
+  "date": "2026-12-02",
+  "credits_spent": 46,
   "feeds": [
     {
       "id": "google-trends",
       "title": "Google trending searches",
       "description": "The top 25 trending searches of the past 24 hours by search volume, in five countries.",
-      "updated_at": "2026-11-30T18:16:01.085Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "US",
@@ -37,13 +37,13 @@
       ],
       "latest": "data/latest/google-trends.json",
       "history_csv": "data/history/google-trends.csv",
-      "errors": 1
+      "errors": 0
     },
     {
       "id": "youtube-trending",
       "title": "YouTube trending videos",
       "description": "The videos on YouTube's US trending shelves for music, gaming, news and sports.",
-      "updated_at": "2026-11-30T18:16:01.085Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "music",
@@ -68,13 +68,13 @@
       ],
       "latest": "data/latest/youtube-trending.json",
       "history_csv": "data/history/youtube-trending.csv",
-      "errors": 3
+      "errors": 0
     },
     {
       "id": "tiktok-trending",
       "title": "TikTok trending videos and sounds",
       "description": "TikTok's top-videos board (US, past 7 days, by views) and what a new, logged-out visitor sees on the For You feed in the US and UK, with the sounds and hashtags those videos use.",
-      "updated_at": "2026-11-30T18:16:01.085Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "top-videos-us",
@@ -84,7 +84,7 @@
         {
           "group": "foryou-us",
           "label": "For You feed, logged out (US)",
-          "items": 22
+          "items": 20
         },
         {
           "group": "foryou-gb",
@@ -104,18 +104,18 @@
         {
           "group": "sounds",
           "label": "Sounds used by those For You videos (US + UK), by videos then plays",
-          "items": 0
+          "items": 49
         }
       ],
       "latest": "data/latest/tiktok-trending.json",
       "history_csv": "data/history/tiktok-trending.csv",
-      "errors": 5
+      "errors": 0
     },
     {
       "id": "apple-music-top-songs",
       "title": "Apple Music top songs",
       "description": "The Apple Music top 50 songs chart for the US and the UK.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "us",
@@ -130,13 +130,13 @@
       ],
       "latest": "data/latest/apple-music-top-songs.json",
       "history_csv": "data/history/apple-music-top-songs.csv",
-      "errors": 2
+      "errors": 0
     },
     {
       "id": "github-trending",
       "title": "GitHub trending repositories",
       "description": "GitHub's daily trending repositories: all languages, Python, TypeScript and Rust, ranked as GitHub ranks them, with stars gained today.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "all",
@@ -146,7 +146,7 @@
         {
           "group": "python",
           "label": "Python",
-          "items": 23
+          "items": 24
         },
         {
           "group": "typescript",
@@ -156,18 +156,18 @@
         {
           "group": "rust",
           "label": "Rust",
-          "items": 14
+          "items": 15
         }
       ],
       "latest": "data/latest/github-trending.json",
       "history_csv": "data/history/github-trending.csv",
-      "errors": 4
+      "errors": 0
     },
     {
       "id": "hacker-news",
       "title": "Hacker News front page",
       "description": "The top 30 stories on Hacker News at collection time.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "top",
@@ -177,28 +177,28 @@
       ],
       "latest": "data/latest/hacker-news.json",
       "history_csv": "data/history/hacker-news.csv",
-      "errors": 1
+      "errors": 0
     },
     {
       "id": "reddit-tech",
       "title": "Top Reddit posts in tech subreddits",
       "description": "The top 10 posts of the past day in ten developer, AI and startup subreddits. Not affiliated with Reddit.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "programming",
           "label": "r/programming",
-          "items": 4
+          "items": 7
         },
         {
           "group": "webdev",
           "label": "r/webdev",
-          "items": 5
+          "items": 8
         },
         {
           "group": "MachineLearning",
           "label": "r/MachineLearning",
-          "items": 9
+          "items": 8
         },
         {
           "group": "LocalLLaMA",
@@ -218,7 +218,7 @@
         {
           "group": "datascience",
           "label": "r/datascience",
-          "items": 3
+          "items": 0
         },
         {
           "group": "technology",
@@ -228,7 +228,7 @@
         {
           "group": "startups",
           "label": "r/startups",
-          "items": 5
+          "items": 8
         },
         {
           "group": "SaaS",
@@ -238,13 +238,13 @@
       ],
       "latest": "data/latest/reddit-tech.json",
       "history_csv": "data/history/reddit-tech.csv",
-      "errors": 10
+      "errors": 0
     },
     {
       "id": "bluesky-trends",
       "title": "Bluesky trending topics",
       "description": "What is trending on Bluesky right now, with post counts.",
-      "updated_at": "2026-11-30T02:43:25.464Z",
+      "updated_at": "2026-12-02T01:06:32.865Z",
       "groups": [
         {
           "group": "now",
@@ -254,7 +254,7 @@
       ],
       "latest": "data/latest/bluesky-trends.json",
       "history_csv": "data/history/bluesky-trends.csv",
-      "errors": 1
+      "errors": 0
     }
   ]
 }

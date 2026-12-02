@@ -75,3 +75,84 @@ date,group,rank,title,url,metric
 2026-11-30,SaaS,8,Got first MRR,https://www.reddit.com/r/SaaS/comments/1y8jy2l/got_first_mrr/,5
 2026-11-30,SaaS,9,How do we actually get validation   for our SaaS?,https://www.reddit.com/r/SaaS/comments/1y86zm1/how_do_we_actually_get_validation_for_our_saas/,5
 2026-11-30,SaaS,10,"My SaaS promo video - made with React, Remotion, and Claude.",https://www.reddit.com/r/SaaS/comments/1y84d8s/my_saas_promo_video_made_with_react_remotion_and/,5
+2026-12-02,programming,1,Understanding FAT16,https://www.reddit.com/r/programming/comments/1yaa7dn/understanding_fat16/,90
+2026-12-02,programming,2,Dragging SQL into the '90s,https://www.reddit.com/r/programming/comments/1ya22ri/dragging_sql_into_the_90s/,14
+2026-12-02,programming,3,Pattern Matching for C++29  (proposal),https://www.reddit.com/r/programming/comments/1y9xp70/pattern_matching_for_c29_proposal/,10
+2026-12-02,programming,4,Data Replication In Distributed Systems | Implement Raft From Scratch,https://www.reddit.com/r/programming/comments/1yaat3z/data_replication_in_distributed_systems_implement/,5
+2026-12-02,programming,5,Remote procedure calls for interactive applications,https://www.reddit.com/r/programming/comments/1y9zx2l/remote_procedure_calls_for_interactive/,0
+2026-12-02,programming,6,Build Your Own FinOps Tool for Cloud Cost Allocation by Team,https://www.reddit.com/r/programming/comments/1ya86nb/build_your_own_finops_tool_for_cloud_cost/,0
+2026-12-02,programming,7,Why You(r Company) Should Use Brainfuck,https://www.reddit.com/r/programming/comments/1yadok8/why_your_company_should_use_brainfuck/,0
+2026-12-02,webdev,1,"GitHub Ditches CSS-in-JS for CSS Modules, Reports 55% Faster SSR after Three-Year Migration",https://www.reddit.com/r/webdev/comments/1y9yo4g/github_ditches_cssinjs_for_css_modules_reports_55/,478
+2026-12-02,webdev,2,Principal engineer here. Is it unprofessional to ask to record a backend demo instead of doing it live?,https://www.reddit.com/r/webdev/comments/1ya8x3h/principal_engineer_here_is_it_unprofessional_to/,54
+2026-12-02,webdev,3,Laravel rebuilt in Rust by its creator,https://www.reddit.com/r/webdev/comments/1yajqzn/laravel_rebuilt_in_rust_by_its_creator/,39
+2026-12-02,webdev,4,Most mature open-source eCommerce system with a ready starter template?,https://www.reddit.com/r/webdev/comments/1y9w3nm/most_mature_opensource_ecommerce_system_with_a/,9
+2026-12-02,webdev,5,Im wanting to create a website to display a comic im making,https://www.reddit.com/r/webdev/comments/1yaaaxn/im_wanting_to_create_a_website_to_display_a_comic/,6
+2026-12-02,webdev,6,Crm and squarespace,https://www.reddit.com/r/webdev/comments/1ya9sb8/crm_and_squarespace/,2
+2026-12-02,webdev,7,Bad code is what it's all about,https://www.reddit.com/r/webdev/comments/1yajujd/bad_code_is_what_its_all_about/,0
+2026-12-02,webdev,8,Upgrading MySQL 5.7 → 8.0 on shared hosting (a live WordPress site AND my custom-coded site sharing the same DB). How do I not break the client's business?,https://www.reddit.com/r/webdev/comments/1ya0b9y/upgrading_mysql_57_80_on_shared_hosting_a_live/,0
+2026-12-02,MachineLearning,1,TMLR is changing their review process [D],https://www.reddit.com/r/MachineLearning/comments/1ya8kym/tmlr_is_changing_their_review_process_d/,71
+2026-12-02,MachineLearning,2,An explorable map of NeurIPS 2026: 882 research questions shared across ~9k papers [P],https://www.reddit.com/r/MachineLearning/comments/1ya2pmu/an_explorable_map_of_neurips_2026_882_research/,25
+2026-12-02,MachineLearning,3,CMV: Paper authors should be allowed to insert prompt injections into their papers asking for a good score [D],https://www.reddit.com/r/MachineLearning/comments/1yaahul/cmv_paper_authors_should_be_allowed_to_insert/,14
+2026-12-02,MachineLearning,4,"EEG ""foundation models"" after two years: scaling signal, or just another benchmark zoo? [D]",https://www.reddit.com/r/MachineLearning/comments/1yaf2sh/eeg_foundation_models_after_two_years_scaling/,6
+2026-12-02,MachineLearning,5,ML PHD worth it? [D],https://www.reddit.com/r/MachineLearning/comments/1y9qg51/ml_phd_worth_it_d/,6
+2026-12-02,MachineLearning,6,Interactive Machine Learning Course [P],https://www.reddit.com/r/MachineLearning/comments/1ya04er/interactive_machine_learning_course_p/,4
+2026-12-02,MachineLearning,7,Feature engineering for mixed-type time-series anomaly detection [P],https://www.reddit.com/r/MachineLearning/comments/1y9zuhr/feature_engineering_for_mixedtype_timeseries/,3
+2026-12-02,MachineLearning,8,Travel to Sydney for Neurips [D],https://www.reddit.com/r/MachineLearning/comments/1ya5ga9/travel_to_sydney_for_neurips_d/,0
+2026-12-02,LocalLLaMA,1,"Someone used AI to rewrite Nvidia's Linux driver in Rust, and its unlocked clocks already beat the original",https://www.reddit.com/r/LocalLLaMA/comments/1y9pnfw/someone_used_ai_to_rewrite_nvidias_linux_driver/,1706
+2026-12-02,LocalLLaMA,2,"Development of Heretic has been transferred to Vinay Umrethe, co-maintainer originally responsible for its abliteration datasets, refusal detection, reproducible runs, and Grimoire model archive",https://www.reddit.com/r/LocalLLaMA/comments/1y9qw51/development_of_heretic_has_been_transferred_to/,1052
+2026-12-02,LocalLLaMA,3,BEN3: State of the Art MIT Background Removal Model,https://www.reddit.com/r/LocalLLaMA/comments/1ya5r2v/ben3_state_of_the_art_mit_background_removal_model/,852
+2026-12-02,LocalLLaMA,4,Introducing Amazon Ergo,https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/introducing_amazon_ergo/,733
+2026-12-02,LocalLLaMA,5,Amazon Ergo Uncensored,https://www.reddit.com/r/LocalLLaMA/comments/1yaf5kk/amazon_ergo_uncensored/,489
+2026-12-02,LocalLLaMA,6,Never seen the contrast so extreme,https://www.reddit.com/r/LocalLLaMA/comments/1yabilu/never_seen_the_contrast_so_extreme/,382
+2026-12-02,LocalLLaMA,7,Nemotron 4 Super coming early 2027,https://www.reddit.com/r/LocalLLaMA/comments/1ya1qrk/nemotron_4_super_coming_early_2027/,217
+2026-12-02,LocalLLaMA,8,DeepSeek revealed Huawei’s Ascend 950DT inference efficiency compared to NVIDIA,https://www.reddit.com/r/LocalLLaMA/comments/1ya5m0z/deepseek_revealed_huaweis_ascend_950dt_inference/,180
+2026-12-02,LocalLLaMA,9,Three local vision models paint a fox in oil,https://www.reddit.com/r/LocalLLaMA/comments/1ya4oik/three_local_vision_models_paint_a_fox_in_oil/,147
+2026-12-02,LocalLLaMA,10,"BasinKV: Long context without the KV cache tax, No context slowdowns, drop-in RAM/NVMe KV offloading for llama.cpp, SGLang, and vLLM, no retraining, Supports models today.",https://www.reddit.com/r/LocalLLaMA/comments/1yaasvs/basinkv_long_context_without_the_kv_cache_tax_no/,145
+2026-12-02,artificial,1,"I am starting to really dislike Anthropic, even though I still pay them every month",https://www.reddit.com/r/artificial/comments/1y9whtf/i_am_starting_to_really_dislike_anthropic_even/,150
+2026-12-02,artificial,2,Your chats with an AI were never a conversation. They were inventory — and today they're up for auction.,https://www.reddit.com/r/artificial/comments/1y9upvt/your_chats_with_an_ai_were_never_a_conversation/,74
+2026-12-02,artificial,3,"Financial Times: OpenAI struggling to raise $20 billion, even after lowering target valuation and fundraising expectations",https://www.reddit.com/r/artificial/comments/1y9vv02/financial_times_openai_struggling_to_raise_20/,53
+2026-12-02,artificial,4,Would you go back to a Pre-AI era?,https://www.reddit.com/r/artificial/comments/1ya1x2l/would_you_go_back_to_a_preai_era/,48
+2026-12-02,artificial,5,"Human slop is as bad as AI slop, if not worse",https://www.reddit.com/r/artificial/comments/1yahj03/human_slop_is_as_bad_as_ai_slop_if_not_worse/,38
+2026-12-02,artificial,6,Cryptopocalypse - The irresponsible rumor mongering about AI companies cracking encryption.,https://www.reddit.com/r/artificial/comments/1ya8h3r/cryptopocalypse_the_irresponsible_rumor_mongering/,23
+2026-12-02,artificial,7,"Nvidia announces Nemotron 4 + an 8B ""decision"" model for agents. Are small routing models becoming a whole category now?",https://www.reddit.com/r/artificial/comments/1ya20od/nvidia_announces_nemotron_4_an_8b_decision_model/,22
+2026-12-02,artificial,8,Is there a 30-year-old AI still running on somebody's computer?,https://www.reddit.com/r/artificial/comments/1y9ubcl/is_there_a_30yearold_ai_still_running_on/,18
+2026-12-02,artificial,9,Feels like...,https://www.reddit.com/r/artificial/comments/1y9zmqa/feels_like/,11
+2026-12-02,artificial,10,Cloudflare and CIRG assess Anthropic's lattice cryptography papers as galactic-scale while Anthropic delays its next model by 6 weeks,https://www.reddit.com/r/artificial/comments/1ya33p8/cloudflare_and_cirg_assess_anthropics_lattice/,9
+2026-12-02,ChatGPT,1,OPENAI PRESS RELEASE: The Future of Intelligence Is Approximately Whatever You Had Before™,https://www.reddit.com/r/ChatGPT/comments/1y9zg4r/openai_press_release_the_future_of_intelligence/,189
+2026-12-02,ChatGPT,2,I am saying this without emotion: I think the most recent chatGPT planned change to combine user experiences and limit usage points to a specific user strategy: be ready to bounce at any time,https://www.reddit.com/r/ChatGPT/comments/1ya3aap/i_am_saying_this_without_emotion_i_think_the_most/,83
+2026-12-02,ChatGPT,3,Chatgpt Acting Weird,https://www.reddit.com/r/ChatGPT/comments/1y9t6l2/chatgpt_acting_weird/,58
+2026-12-02,ChatGPT,4,OpenAI's GPT-6.2 Astra solves UK's hardest cyber test in fastest run of 5 hours 18 minutes,https://www.reddit.com/r/ChatGPT/comments/1yabjvl/openais_gpt62_astra_solves_uks_hardest_cyber_test/,56
+2026-12-02,ChatGPT,5,WARNING: Using a banked reset also changed your reset day,https://www.reddit.com/r/ChatGPT/comments/1yabu1k/warning_using_a_banked_reset_also_changed_your/,45
+2026-12-02,ChatGPT,6,For those who want GPT-5.6 Sol to remain available in ChatGPT,https://www.reddit.com/r/ChatGPT/comments/1ya97xt/for_those_who_want_gpt56_sol_to_remain_available/,40
+2026-12-02,ChatGPT,7,将聊天和工作合并是 OpenAI 所做的最糟糕的决定,https://www.reddit.com/r/ChatGPT/comments/1y9qk5b/将聊天和工作合并是_openai_所做的最糟糕的决定/,33
+2026-12-02,ChatGPT,8,ChatGPT codex did all my work for me today,https://www.reddit.com/r/ChatGPT/comments/1yad4vs/chatgpt_codex_did_all_my_work_for_me_today/,30
+2026-12-02,ChatGPT,9,GPT is acting dumb for a few days,https://www.reddit.com/r/ChatGPT/comments/1ya5779/gpt_is_acting_dumb_for_a_few_days/,29
+2026-12-02,ChatGPT,10,My Chats just vanished right now in the app,https://www.reddit.com/r/ChatGPT/comments/1yaa3tm/my_chats_just_vanished_right_now_in_the_app/,26
+2026-12-02,technology,1,Republicans Block Key Intelligence Leaders From Jensen Huang Hearing,https://www.reddit.com/r/technology/comments/1ya4q4t/republicans_block_key_intelligence_leaders_from/,10998
+2026-12-02,technology,2,"“That era is behind us”: a top Microsoft exec admits reading and writing code is going the way of assembly, you’ll just describe apps in plain English, and he even recommends Claude Code",https://www.reddit.com/r/technology/comments/1y9zj1m/that_era_is_behind_us_a_top_microsoft_exec_admits/,5410
+2026-12-02,technology,3,"Valve cancels February's Steam Next Fest, citing a flood of AI-generated game submissions",https://www.reddit.com/r/technology/comments/1ya2ed5/valve_cancels_februarys_steam_next_fest_citing_a/,5235
+2026-12-02,technology,4,Administration will make ‘super intelligence’ term ‘mandatory’,https://www.reddit.com/r/technology/comments/1y9wyo6/administration_will_make_super_intelligence_term/,3585
+2026-12-02,technology,5,Jon Stewart Slams Jensen Huang’s Nvidia Reinstatement,https://www.reddit.com/r/technology/comments/1ya11ke/jon_stewart_slams_jensen_huangs_nvidia/,2827
+2026-12-02,technology,6,"Two routers that couldn't work together disrupted 18,000 US flights",https://www.reddit.com/r/technology/comments/1ya2b8h/two_routers_that_couldnt_work_together_disrupted/,2753
+2026-12-02,technology,7,Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang,https://www.reddit.com/r/technology/comments/1yac1q9/restricted_nvidia_chips_found_at_firms_in_china/,2050
+2026-12-02,technology,8,"Ricketts says Huang has ‘no credibility,’ Nvidia reinstatement ‘doesn’t absolve’ him",https://www.reddit.com/r/technology/comments/1yab8g0/ricketts_says_huang_has_no_credibility_nvidia/,1670
+2026-12-02,technology,9,"RAM prices might finally return to normal in 2028, says finance firm, with a massive 75% price drop",https://www.reddit.com/r/technology/comments/1ya6xq5/ram_prices_might_finally_return_to_normal_in_2028/,1318
+2026-12-02,technology,10,"Nvidia and partners will put 200,000 AI chips in Israel by 2030",https://www.reddit.com/r/technology/comments/1yaenlu/nvidia_and_partners_will_put_200000_ai_chips_in/,1259
+2026-12-02,startups,1,My first client wants 50% to become my partner. How should I structure it? (I will not promote),https://www.reddit.com/r/startups/comments/1ya3fk9/my_first_client_wants_50_to_become_my_partner_how/,26
+2026-12-02,startups,2,"Founders doing B2B pilots, do you charge for them? Mine was a 20–30-hour proof of concept, and the prospect never got back to me after I sent the invoice. (I will not promote)",https://www.reddit.com/r/startups/comments/1y9ux4b/founders_doing_b2b_pilots_do_you_charge_for_them/,26
+2026-12-02,startups,3,What's harder than you expected about building something from scratch? (I will not promote),https://www.reddit.com/r/startups/comments/1ya87nj/whats_harder_than_you_expected_about_building/,8
+2026-12-02,startups,4,Does picking a big existing need matter more than building a better product? (i will not promote),https://www.reddit.com/r/startups/comments/1y9sg78/does_picking_a_big_existing_need_matter_more_than/,7
+2026-12-02,startups,5,How do you go about finding the first customers for your pilot? (I will not promote),https://www.reddit.com/r/startups/comments/1y9vzlc/how_do_you_go_about_finding_the_first_customers/,5
+2026-12-02,startups,6,"For those with free trial services, how are you handling operating costs? (I will not promote)",https://www.reddit.com/r/startups/comments/1yaf1x3/for_those_with_free_trial_services_how_are_you/,3
+2026-12-02,startups,7,Ways to secure funding for a newer startup (I will not promote),https://www.reddit.com/r/startups/comments/1yad8ng/ways_to_secure_funding_for_a_newer_startup_i_will/,3
+2026-12-02,startups,8,How do you navigate discussing ideas with strangers/potential partners without people stealing them? (I will not promote),https://www.reddit.com/r/startups/comments/1ya5sje/how_do_you_navigate_discussing_ideas_with/,1
+2026-12-02,SaaS,1,Made around $150 in my first month of launching a Mac app!,https://www.reddit.com/r/SaaS/comments/1y9vxj6/made_around_150_in_my_first_month_of_launching_a/,74
+2026-12-02,SaaS,2,I can be your first user in your SAAS?,https://www.reddit.com/r/SaaS/comments/1y9xwgy/i_can_be_your_first_user_in_your_saas/,34
+2026-12-02,SaaS,3,A humble request from a heartbroken founder,https://www.reddit.com/r/SaaS/comments/1ya7pcd/a_humble_request_from_a_heartbroken_founder/,30
+2026-12-02,SaaS,4,Got my first paying user!,https://www.reddit.com/r/SaaS/comments/1yad3ix/got_my_first_paying_user/,8
+2026-12-02,SaaS,5,Does the traditional MVP approach still make sense in the age of AI coding?,https://www.reddit.com/r/SaaS/comments/1ya9vqn/does_the_traditional_mvp_approach_still_make/,7
+2026-12-02,SaaS,6,I helped 17 people make their first $1 online,https://www.reddit.com/r/SaaS/comments/1ya869z/i_helped_17_people_make_their_first_1_online/,7
+2026-12-02,SaaS,7,Got 3 paying subscribers after 3 months!,https://www.reddit.com/r/SaaS/comments/1yai0pn/got_3_paying_subscribers_after_3_months/,6
+2026-12-02,SaaS,8,What's the most expensive billing bug you've shipped?,https://www.reddit.com/r/SaaS/comments/1ya8qcq/whats_the_most_expensive_billing_bug_youve_shipped/,6
+2026-12-02,SaaS,9,How do i price my Saas ?,https://www.reddit.com/r/SaaS/comments/1ya1isz/how_do_i_price_my_saas/,6
+2026-12-02,SaaS,10,Hit $4k MRR as a solo founder and then churn started eating it. How do you tell if it's the product or the customers?,https://www.reddit.com/r/SaaS/comments/1y9x20q/hit_4k_mrr_as_a_solo_founder_and_then_churn/,6

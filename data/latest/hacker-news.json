@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-11-30T02:43:25.464Z",
-  "days_collected": 1,
+  "updated_at": "2026-12-02T01:06:32.865Z",
+  "days_collected": 2,
   "groups": [
     {
       "group": "top",
@@ -18,372 +18,366 @@
       "items": [
         {
           "rank": 1,
-          "title": "Claude and I found a dwarf planet candidate",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-          "metric": 161,
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "metric": 916,
           "meta": {
-            "comments": 74,
-            "discussion": "https://news.ycombinator.com/item?id=50693649",
-            "by": "nhatcher"
+            "comments": 385,
+            "discussion": "https://news.ycombinator.com/item?id=50718402",
+            "by": "mtw14"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Post-Quantum Encryption Adoption",
-          "url": "https://radar.cloudflare.com/post-quantum",
-          "metric": 97,
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/",
+          "metric": 346,
           "meta": {
-            "comments": 34,
-            "discussion": "https://news.ycombinator.com/item?id=50693569",
-            "by": "mfiguiere"
+            "comments": 504,
+            "discussion": "https://news.ycombinator.com/item?id=50698717",
+            "by": "saisundar"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Cyanobacterium can adapt to simulated Martian conditions",
-          "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-          "metric": 53,
+          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+          "metric": 117,
           "meta": {
-            "comments": 14,
-            "discussion": "https://news.ycombinator.com/item?id=50693623",
-            "by": "hackthemack"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-          "metric": 241,
-          "meta": {
-            "comments": 180,
-            "discussion": "https://news.ycombinator.com/item?id=50691466",
-            "by": "bifftastic"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "If you want failover to work well, use it often",
-          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-          "metric": 308,
-          "meta": {
-            "comments": 82,
-            "discussion": "https://news.ycombinator.com/item?id=50689816",
-            "by": "madflojo"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "Banned from Google?",
-          "url": "https://bannedfromgoogle.com/",
-          "metric": 293,
-          "meta": {
-            "comments": 132,
-            "discussion": "https://news.ycombinator.com/item?id=50693315",
-            "by": "ondas"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "So, I rewrote my game in C3",
-          "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-          "metric": 67,
-          "meta": {
-            "comments": 8,
-            "discussion": "https://news.ycombinator.com/item?id=50671342",
-            "by": "lerno"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-          "url": "https://arxiv.org/abs/2611.27425",
-          "metric": 198,
-          "meta": {
-            "comments": 68,
-            "discussion": "https://news.ycombinator.com/item?id=50689903",
-            "by": "hvp1621"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "Self-hosted software development factory",
-          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-          "metric": 49,
-          "meta": {
-            "comments": 26,
-            "discussion": "https://news.ycombinator.com/item?id=50693617",
-            "by": "ingve"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "How to Brew Solar Powered Coffee",
-          "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
-          "metric": 18,
-          "meta": {
-            "comments": 11,
-            "discussion": "https://news.ycombinator.com/item?id=50669096",
-            "by": "Sir_Twist"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
-          "title": "Nearly 2B credentials exposed in a publicly accessible database",
-          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-          "metric": 199,
-          "meta": {
-            "comments": 99,
-            "discussion": "https://news.ycombinator.com/item?id=50690043",
-            "by": "basilgohar"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "metric": 612,
-          "meta": {
-            "comments": 297,
-            "discussion": "https://news.ycombinator.com/item?id=50686688",
-            "by": "bloopernova"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "Mass Destruction of Weapons",
-          "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
-          "metric": 29,
-          "meta": {
-            "comments": 10,
-            "discussion": "https://news.ycombinator.com/item?id=50617489",
-            "by": "Sniffnoy"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "Why I can't sell you a €1 email inbox",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-          "metric": 688,
-          "meta": {
-            "comments": 324,
-            "discussion": "https://news.ycombinator.com/item?id=50690685",
-            "by": "amaccuish"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "Microplastics in household dust",
-          "url": "https://idw-online.de/en/news881452",
-          "metric": 149,
-          "meta": {
-            "comments": 162,
-            "discussion": "https://news.ycombinator.com/item?id=50690267",
-            "by": "randycupertino"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-          "url": "https://github.com/oxydizer/rediwm",
-          "metric": 55,
-          "meta": {
-            "comments": 21,
-            "discussion": "https://news.ycombinator.com/item?id=50693390",
-            "by": "oxydizer"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 17,
-          "title": "Underrated reasons to be thankful VI",
-          "url": "https://dynomight.net/thanks-6/",
-          "metric": 145,
-          "meta": {
-            "comments": 44,
-            "discussion": "https://news.ycombinator.com/item?id=50690404",
-            "by": "Curiositry"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 18,
-          "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-          "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-          "metric": 6,
-          "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=50694650",
-            "by": "umerf"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 19,
-          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-          "metric": 44,
-          "meta": {
-            "comments": 14,
-            "discussion": "https://news.ycombinator.com/item?id=50694304",
-            "by": "extasetoi12"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "Porting Old Llamasoft Games to iOS",
-          "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-          "metric": 16,
-          "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=50693631",
-            "by": "ingve"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-          "url": "https://arxiv.org/abs/2611.33896",
-          "metric": 7,
-          "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=50694426",
-            "by": "ComputedCamp995"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
-          "title": "\"This message has been on the screen for almost two hours now.\"",
-          "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-          "metric": 232,
-          "meta": {
-            "comments": 144,
-            "discussion": "https://news.ycombinator.com/item?id=50680841",
-            "by": "firloop"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 23,
-          "title": "Borland's DOS compilers, rebuilt from their own binaries",
-          "url": "https://github.com/abedegno/borland-reborn",
-          "metric": 203,
-          "meta": {
-            "comments": 78,
-            "discussion": "https://news.ycombinator.com/item?id=50687448",
-            "by": "frostbyte7"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 24,
-          "title": "The End of Robot Learning and the Last Research Agenda",
-          "url": "https://vedder.io/misc/end_of_robot_learning.html",
-          "metric": 46,
-          "meta": {
-            "comments": 26,
-            "discussion": "https://news.ycombinator.com/item?id=50692592",
+            "comments": 32,
+            "discussion": "https://news.ycombinator.com/item?id=50720734",
             "by": "gmays"
           },
           "days_on_list": 1
         },
         {
-          "rank": 25,
-          "title": "Increased Capacity Amplifies Direction",
-          "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
-          "metric": 19,
+          "rank": 4,
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "metric": 420,
           "meta": {
-            "comments": 11,
-            "discussion": "https://news.ycombinator.com/item?id=50693574",
-            "by": "OakNinja"
+            "comments": 104,
+            "discussion": "https://news.ycombinator.com/item?id=50717444",
+            "by": "burntsushi"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "metric": 861,
+          "meta": {
+            "comments": 328,
+            "discussion": "https://news.ycombinator.com/item?id=50722317",
+            "by": "United857"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+          "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+          "metric": 33,
+          "meta": {
+            "comments": 9,
+            "discussion": "https://news.ycombinator.com/item?id=50694060",
+            "by": "NaOH"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "ATProto's private data protocol is now in beta",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "metric": 216,
+          "meta": {
+            "comments": 94,
+            "discussion": "https://news.ycombinator.com/item?id=50719485",
+            "by": "pfraze"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+          "metric": 61,
+          "meta": {
+            "comments": 21,
+            "discussion": "https://news.ycombinator.com/item?id=50718594",
+            "by": "ivell"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+          "url": "https://caveman.so/news/introducing-caveling-2-mini",
+          "metric": 68,
+          "meta": {
+            "comments": 10,
+            "discussion": "https://news.ycombinator.com/item?id=50721160",
+            "by": "cobychapple"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
+          "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+          "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+          "metric": 68,
+          "meta": {
+            "comments": 15,
+            "discussion": "https://news.ycombinator.com/item?id=50720630",
+            "by": "hasheddan"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 11,
+          "title": "The cost of a story, and how it’s gone since we removed the paywall",
+          "url": "https://www.sltrib.com/annual-report-2026/",
+          "metric": 57,
+          "meta": {
+            "comments": 26,
+            "discussion": "https://news.ycombinator.com/item?id=50721097",
+            "by": "danso"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 12,
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "metric": 181,
+          "meta": {
+            "comments": 43,
+            "discussion": "https://news.ycombinator.com/item?id=50717614",
+            "by": "carlesonielfa"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 13,
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "metric": 465,
+          "meta": {
+            "comments": 261,
+            "discussion": "https://news.ycombinator.com/item?id=50716305",
+            "by": "_delirium"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "TCP/IP over the air with LinHT",
+          "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+          "metric": 112,
+          "meta": {
+            "comments": 17,
+            "discussion": "https://news.ycombinator.com/item?id=50687515",
+            "by": "otto-mate"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+          "url": "https://hugo0.com/micromorts",
+          "metric": 297,
+          "meta": {
+            "comments": 164,
+            "discussion": "https://news.ycombinator.com/item?id=50715275",
+            "by": "montenegrohugo"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "GTA 6 and the weaponization of copyright",
+          "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+          "metric": 195,
+          "meta": {
+            "comments": 155,
+            "discussion": "https://news.ycombinator.com/item?id=50720975",
+            "by": "Mubelotix"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
+          "title": "Unnatural Maths",
+          "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+          "metric": 58,
+          "meta": {
+            "comments": 24,
+            "discussion": "https://news.ycombinator.com/item?id=50720969",
+            "by": "themgt"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 18,
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "metric": 331,
+          "meta": {
+            "comments": 141,
+            "discussion": "https://news.ycombinator.com/item?id=50717029",
+            "by": "danvdb"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 19,
+          "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+          "metric": 129,
+          "meta": {
+            "comments": 34,
+            "discussion": "https://news.ycombinator.com/item?id=50695740",
+            "by": "dabinat"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 20,
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "metric": 517,
+          "meta": {
+            "comments": 160,
+            "discussion": "https://news.ycombinator.com/item?id=50717648",
+            "by": "toomuchtodo"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 21,
+          "title": "The invention of the supermarket",
+          "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+          "metric": 60,
+          "meta": {
+            "comments": 22,
+            "discussion": "https://news.ycombinator.com/item?id=50715208",
+            "by": "crescit_eundo"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 22,
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "metric": 413,
+          "meta": {
+            "comments": 159,
+            "discussion": "https://news.ycombinator.com/item?id=50713342",
+            "by": "adamci"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 23,
+          "title": "The cost of misdiagnosing a performance problem",
+          "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+          "metric": 20,
+          "meta": {
+            "comments": 1,
+            "discussion": "https://news.ycombinator.com/item?id=50690211",
+            "by": "mooreds"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 24,
+          "title": "Jovial J73 Compiler",
+          "url": "https://github.com/Zaneham/jovial-compiler",
+          "metric": 25,
+          "meta": {
+            "comments": 9,
+            "discussion": "https://news.ycombinator.com/item?id=50721114",
+            "by": "Bluestein"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 25,
+          "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+          "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+          "metric": 197,
+          "meta": {
+            "comments": 176,
+            "discussion": "https://news.ycombinator.com/item?id=50710127",
+            "by": "firesteelrain"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-          "metric": 235,
+          "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+          "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+          "metric": 95,
           "meta": {
-            "comments": 98,
-            "discussion": "https://news.ycombinator.com/item?id=50690625",
-            "by": "ryanedennis"
+            "comments": 28,
+            "discussion": "https://news.ycombinator.com/item?id=50611496",
+            "by": "cjlm"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "The Math Behind Counter-Strike Surfing",
-          "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-          "metric": 298,
+          "title": "Baggins End",
+          "url": "https://www.bagginsend.net/",
+          "metric": 91,
           "meta": {
-            "comments": 50,
-            "discussion": "https://news.ycombinator.com/item?id=50665337",
-            "by": "v3gas"
+            "comments": 41,
+            "discussion": "https://news.ycombinator.com/item?id=50713737",
+            "by": "tosh"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "An exhaustive review of design tool hover areas",
-          "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-          "metric": 186,
+          "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+          "metric": 156,
           "meta": {
-            "comments": 22,
-            "discussion": "https://news.ycombinator.com/item?id=50678242",
-            "by": "bpierre"
+            "comments": 41,
+            "discussion": "https://news.ycombinator.com/item?id=50681678",
+            "by": "thunderbong"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
-          "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
-          "metric": 105,
+          "title": "C++ needs to catch up",
+          "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+          "metric": 311,
           "meta": {
-            "comments": 68,
-            "discussion": "https://news.ycombinator.com/item?id=50693326",
-            "by": "simonebrunozzi"
+            "comments": 325,
+            "discussion": "https://news.ycombinator.com/item?id=50712143",
+            "by": "simonask"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "A Completely Useless Instruction?",
-          "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
-          "metric": 47,
+          "title": "Coalescing small writes on object storage",
+          "url": "https://s2.dev/blog/segment-packing",
+          "metric": 20,
           "meta": {
-            "comments": 2,
-            "discussion": "https://news.ycombinator.com/item?id=50670180",
-            "by": "ingve"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50679125",
+            "by": "infiniteregrets"
           },
           "days_on_list": 1
         }
-      ],
-      "stale_since": "2026-11-30T02:43:25.464Z"
+      ]
     }
   ],
-  "errors": [
-    {
-      "group": "top",
-      "error": "402 spend_cap_reached"
-    }
-  ]
+  "errors": []
 }
