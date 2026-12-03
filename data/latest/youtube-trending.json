@@ -6,8 +6,8 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-02T01:06:32.865Z",
-  "days_collected": 2,
+  "updated_at": "2026-12-03T06:09:10.700Z",
+  "days_collected": 3,
   "groups": [
     {
       "group": "music",
@@ -20,7 +20,7 @@
           "rank": 1,
           "title": "Mack Geiger - Dying In This House (Official Video)",
           "url": "https://www.youtube.com/watch?v=9A3HjZGbu38",
-          "metric": 788000,
+          "metric": 816000,
           "meta": {
             "channel": "Mack Geiger",
             "channel_url": "https://www.youtube.com/channel/UC7A7--erNREgWtzUAchP4_w",
@@ -28,13 +28,13 @@
             "published": "3 weeks ago",
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 2,
           "title": "mthu - it's like i'm not even here (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=UyNgewSEJBo",
-          "metric": 984000,
+          "metric": 1000000,
           "meta": {
             "channel": "mthu",
             "channel_url": "https://www.youtube.com/@mthuonspotify",
@@ -42,7 +42,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 3,
@@ -56,13 +56,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 4,
           "title": "Haute & Freddy - Film Noir (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=FeBhLqueQKY",
-          "metric": 616000,
+          "metric": 619000,
           "meta": {
             "channel": "Haute & Freddy",
             "channel_url": "https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw",
@@ -70,13 +70,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 5,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 746000,
+          "metric": 752000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -84,13 +84,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 6,
           "title": "ionglitch - Dr. Souse (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=Xw9KWCg_tEw",
-          "metric": 278000,
+          "metric": 283000,
           "meta": {
             "channel": "ionglitch",
             "channel_url": "https://www.youtube.com/channel/UCb1y0kj232qOIJWSfeJAE3g",
@@ -98,13 +98,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 7,
           "title": "Overgrown - Lay Cold (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=j8Xmnt8YESo",
-          "metric": 445000,
+          "metric": 450000,
           "meta": {
             "channel": "Overgrown",
             "channel_url": "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
@@ -112,27 +112,27 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 8,
           "title": "Mollie Elizabeth - Kiss The Ring (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=yUN2mnZ5KjU",
-          "metric": 1200000,
+          "metric": 1300000,
           "meta": {
             "channel": "Mollie Elizabeth",
             "channel_url": "https://www.youtube.com/channel/UCSWjqcaFgBmBUf5ZT526yGQ",
             "duration_seconds": 195,
-            "published": "1 month ago",
+            "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 9,
           "title": "Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=hpeibJYbln0",
-          "metric": 5100000,
+          "metric": 5200000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -140,7 +140,7 @@
             "published": "4 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 10,
@@ -154,7 +154,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 11,
@@ -168,7 +168,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 12,
@@ -182,7 +182,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 2
+          "days_on_list": 3
         }
       ]
     },
@@ -197,7 +197,7 @@
           "rank": 1,
           "title": "REACTING TO GTA 6 GAMEPLAY 😱",
           "url": "https://www.youtube.com/watch?v=oImytUi5y-w",
-          "metric": 299000,
+          "metric": 307000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -205,7 +205,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 2,
@@ -219,13 +219,13 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 3,
           "title": "You Only Get One First Night With GTA 6",
           "url": "https://www.youtube.com/watch?v=-xD3CEezoq4",
-          "metric": 43000,
+          "metric": 45000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -233,7 +233,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 4,
@@ -247,13 +247,13 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 5,
           "title": "Knossi wollte nur den GTA 6 Trailer schauen 😂#knossi #KnossiClips #GTA6 #GTA6Trailer #Sommerabend",
           "url": "https://www.youtube.com/watch?v=avyiibUHMQk",
-          "metric": 30000,
+          "metric": 31000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -261,13 +261,13 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 6,
           "title": "GTA 6 : C’EST PARTIIIII 🔥🔥🔥",
           "url": "https://www.youtube.com/watch?v=ohVx2wUXEP8",
-          "metric": 53000,
+          "metric": 54000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -275,13 +275,13 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 7,
           "title": "Cinna Reacts To The GTA 6 Launch Trailer",
           "url": "https://www.youtube.com/watch?v=9mlVDxNfVpo",
-          "metric": 230000,
+          "metric": 233000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -289,7 +289,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 8,
@@ -303,7 +303,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 9,
@@ -317,7 +317,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 10,
@@ -331,7 +331,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 11,
@@ -345,7 +345,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 12,
@@ -359,7 +359,7 @@
             "published": null,
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         }
       ]
     },
@@ -372,222 +372,222 @@
       "items": [
         {
           "rank": 1,
-          "title": "JPMorgan Chase CEO Jamie Dimon comments on death of billionaire investor Warren Buffett",
-          "url": "https://www.youtube.com/watch?v=Q-kyCVUlHrs",
-          "metric": 635,
+          "title": "Supreme Court hears arguments in case on assault weapon bans",
+          "url": "https://www.youtube.com/watch?v=2QvQNWyucGY",
+          "metric": 482,
           "meta": {
-            "channel": "CNBC Television",
-            "channel_url": "https://www.youtube.com/@CNBCtelevision",
-            "duration_seconds": 129,
-            "published": "20 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "Billionaire investor Warren Buffett dies at 96",
-          "url": "https://www.youtube.com/watch?v=d7jM7xUGqKw",
-          "metric": 14429,
-          "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
-            "duration_seconds": 151,
-            "published": "43 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Instant Reaction: Warren Buffett Dies at Age 96 | Bloomberg Daybreak: US Edition",
-          "url": "https://www.youtube.com/watch?v=ORp99qhBtAo",
-          "metric": 257,
-          "meta": {
-            "channel": "Bloomberg Podcasts",
-            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
-            "duration_seconds": 452,
-            "published": "15 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "Warren Buffet dies at age 96",
-          "url": "https://www.youtube.com/watch?v=g683IxDkd1I",
-          "metric": 102,
-          "meta": {
-            "channel": "KARE 11",
-            "channel_url": "https://www.youtube.com/@kare11",
-            "duration_seconds": 55,
-            "published": "11 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "Warren Buffett On Developing The Habits Of Success",
-          "url": "https://www.youtube.com/watch?v=q6ZBhrgxhec",
-          "metric": 299,
-          "meta": {
-            "channel": "Forbes",
-            "channel_url": "https://www.youtube.com/@Forbes",
-            "duration_seconds": 102,
-            "published": "18 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "Warren Buffett, Berkshire Hathaway's 'Oracle of Omaha', dies at 96",
-          "url": "https://www.youtube.com/watch?v=C3y6nu25f3g",
-          "metric": 736,
-          "meta": {
-            "channel": "NBC Montana",
-            "channel_url": "https://www.youtube.com/@NBCMontana",
-            "duration_seconds": 42,
-            "published": "33 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Warren Bueffet dies",
-          "url": "https://www.youtube.com/watch?v=tTrVA4jB4q0",
-          "metric": 3929,
-          "meta": {
-            "channel": "KTVN 2 News Nevada",
-            "channel_url": "https://www.youtube.com/@KTVN2NewsNevada",
-            "duration_seconds": 138,
-            "published": "47 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Warren Buffett, investor and former owner of The Buffalo News, dead at 96",
-          "url": "https://www.youtube.com/watch?v=MCTY3MzU4OM",
-          "metric": 356,
-          "meta": {
-            "channel": "WGRZ-TV",
-            "channel_url": "https://www.youtube.com/@WGRZTVNews",
-            "duration_seconds": 46,
+            "channel": "CBS 8 San Diego",
+            "channel_url": "https://www.youtube.com/@cbs8sandiego",
+            "duration_seconds": 160,
             "published": "31 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
-          "rank": 9,
-          "title": "Warren Buffett, the ‘Oracle of Omaha’, Dead at 96",
-          "url": "https://www.youtube.com/watch?v=rsKY3fpp9ns",
-          "metric": 555,
+          "rank": 2,
+          "title": "Neil Gorsuch Questions Whether Or Not AR-15s Are Related To Previous 'Common Use' Firearms",
+          "url": "https://www.youtube.com/watch?v=XuDv5K_A7GA",
+          "metric": 872,
           "meta": {
-            "channel": "New York Post",
-            "channel_url": "https://www.youtube.com/@nypost",
-            "duration_seconds": 89,
-            "published": "36 minutes ago",
+            "channel": "Forbes Breaking News",
+            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
+            "duration_seconds": 135,
+            "published": "39 minutes ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "Kansans and Missourians react to Supreme Court arguments on AR-15s",
+          "url": "https://www.youtube.com/watch?v=THo91fPrs4g",
+          "metric": 1522,
+          "meta": {
+            "channel": "FOX4 News Kansas City",
+            "channel_url": "https://www.youtube.com/@fox4kc",
+            "duration_seconds": 146,
+            "published": "58 minutes ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "SCOTUS justices question AR-15 ban",
+          "url": "https://www.youtube.com/watch?v=sJZ8UGnLYyQ",
+          "metric": 696,
+          "meta": {
+            "channel": "KGW News",
+            "channel_url": "https://www.youtube.com/@KGWNews8",
+            "duration_seconds": 131,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "The political divide over gun laws",
+          "url": "https://www.youtube.com/watch?v=ItMqxHSB3XA",
+          "metric": 398,
+          "meta": {
+            "channel": "11Alive",
+            "channel_url": "https://www.youtube.com/@11Alive",
+            "duration_seconds": 326,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Florida backs push to strike down assault weapons bans as US Supreme Court hears arguments",
+          "url": "https://www.youtube.com/watch?v=DLx48Av68XQ",
+          "metric": 382,
+          "meta": {
+            "channel": "Gulf Coast News",
+            "channel_url": "https://www.youtube.com/@GulfCoastNewsNow",
+            "duration_seconds": 137,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "Supreme Court appears likely to strike down bans on assault-style guns",
+          "url": "https://www.youtube.com/watch?v=XZRBlzQ0rsY",
+          "metric": 5540,
+          "meta": {
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": 248,
+            "published": "2 hours ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Case involving the Second Amendment was heard by the US Supreme Court on Wednesday",
+          "url": "https://www.youtube.com/watch?v=MX6S2nGfIBI",
+          "metric": 1144,
+          "meta": {
+            "channel": "NEWS CENTER Maine",
+            "channel_url": "https://www.youtube.com/@NEWSCENTERMaine",
+            "duration_seconds": 67,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "2ND AMENDMENT SHOWDOWN: Supreme Court weighs AR-15 bans",
+          "url": "https://www.youtube.com/watch?v=p-X4hiC4foo",
+          "metric": 3048,
+          "meta": {
+            "channel": "Fox News",
+            "channel_url": "https://www.youtube.com/@FoxNews",
+            "duration_seconds": 1444,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Howard Buffett comments on Warren Buffett's passing",
-          "url": "https://www.youtube.com/watch?v=r7hjSvErJjQ",
-          "metric": 393,
+          "title": "Could the Supreme Court SHOOT DOWN states' AR-15 RIFLE Bans?",
+          "url": "https://www.youtube.com/watch?v=ss0wmfAMI_E",
+          "metric": 2297,
           "meta": {
-            "channel": "First Alert 6",
-            "channel_url": "https://www.youtube.com/@wowt6",
-            "duration_seconds": 57,
-            "published": "35 minutes ago",
+            "channel": "KTLA 5",
+            "channel_url": "https://www.youtube.com/@ktla",
+            "duration_seconds": 467,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Warren Buffett dies at 96, Berkshire Hathaway announces",
-          "url": "https://www.youtube.com/watch?v=4EBhtEfL0RM",
-          "metric": 3,
+          "title": "Supreme Court weighs ban on assault rifles | West Coast Wrap",
+          "url": "https://www.youtube.com/watch?v=o_6sx5eYfaM",
+          "metric": 350,
           "meta": {
-            "channel": "ABC10",
-            "channel_url": "https://www.youtube.com/@ABC10",
-            "duration_seconds": 35,
-            "published": "2 minutes ago",
+            "channel": "KTVU FOX 2 San Francisco",
+            "channel_url": "https://www.youtube.com/@KTVUFox2",
+            "duration_seconds": 2639,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Warren Buffett, billionaire investor with deep D.C. roots, dies at 96",
-          "url": "https://www.youtube.com/watch?v=RSkLRkwtqxs",
-          "metric": 176,
+          "title": "Supreme Court weighs constitutionality of AR-15 bans",
+          "url": "https://www.youtube.com/watch?v=BqVaUousRgY",
+          "metric": 858,
           "meta": {
-            "channel": "WUSA9",
-            "channel_url": "https://www.youtube.com/@WUSA9news",
-            "duration_seconds": 18,
-            "published": "15 minutes ago",
+            "channel": "FOX 2 Detroit",
+            "channel_url": "https://www.youtube.com/@FOX2Detroit",
+            "duration_seconds": 245,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Storm hits Los Angeles and Southern California with flooding | CBS LA",
-          "url": "https://www.youtube.com/watch?v=PhFnqr9QtvE",
-          "metric": 404105,
+          "title": "LIVE: Dateline 24/7",
+          "url": "https://www.youtube.com/watch?v=0yGmU1Up7rY",
+          "metric": 4873,
           "meta": {
-            "channel": "CBS LA",
-            "channel_url": "https://www.youtube.com/@CBSLA",
-            "duration_seconds": 21130,
-            "published": "Streamed 7 minutes ago",
+            "channel": "Dateline NBC",
+            "channel_url": "https://www.youtube.com/@DatelineNBC",
+            "duration_seconds": null,
+            "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 14,
-          "title": "LIVE: ABC7 Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
-          "metric": 3406,
+          "title": "Bloomberg Business News Live",
+          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
+          "metric": 3250,
           "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
+            "channel": "Bloomberg Television",
+            "channel_url": "https://www.youtube.com/@markets",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 15,
-          "title": "LIVE: NBC News NOW - Dec. 1",
-          "url": "https://www.youtube.com/watch?v=HcrlHjeZl34",
-          "metric": 2836,
+          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
+          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
+          "metric": 759,
           "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 16,
-          "title": "LIVE: Rain storm slams Southern California",
-          "url": "https://www.youtube.com/watch?v=9JJWjj-vSyY",
-          "metric": 2078,
+          "title": "LIVE: NBC News NOW",
+          "url": "https://www.youtube.com/watch?v=ZYmuT63cguU",
+          "metric": 775,
           "meta": {
-            "channel": "FOX 11 Los Angeles",
-            "channel_url": "https://www.youtube.com/@Foxla",
+            "channel": "NBC News",
+            "channel_url": "https://www.youtube.com/@NBCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -596,23 +596,37 @@
         },
         {
           "rank": 17,
-          "title": "LIVE: LA River swells as powerful storm brings heavy rain — Dec. 1",
-          "url": "https://www.youtube.com/watch?v=WrYOIkU9DHw",
-          "metric": 1281,
+          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
+          "metric": 781,
           "meta": {
-            "channel": "NBCLA",
-            "channel_url": "https://www.youtube.com/@NBCLA",
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 18,
-          "title": "Mississippi Redistricting Push, Audio Released in Black Teen Police Shooting, Black HIV Crisis",
-          "url": "https://www.youtube.com/watch?v=YSXdsEgogL4",
-          "metric": 1535,
+          "title": "CNN Headlines: 24/7 Live News",
+          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
+          "metric": 1311,
+          "meta": {
+            "channel": "CNN",
+            "channel_url": "https://www.youtube.com/@CNN",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 19,
+          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
+          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
+          "metric": 273,
           "meta": {
             "channel": "Roland S. Martin",
             "channel_url": "https://www.youtube.com/@rolandsmartin",
@@ -623,27 +637,13 @@
           "days_on_list": 1
         },
         {
-          "rank": 19,
-          "title": "LIVE: Dateline 24/7",
-          "url": "https://www.youtube.com/watch?v=j3XLalYeQ0g",
-          "metric": 1789,
-          "meta": {
-            "channel": "Dateline NBC",
-            "channel_url": "https://www.youtube.com/@DatelineNBC",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 20,
-          "title": "LIVE COVERAGE: Powerful LA storm brings heavy rain, flooding and evacuations",
-          "url": "https://www.youtube.com/watch?v=H5HpBB_mYr4",
-          "metric": 1191,
+          "title": "LIVE: Capitol tree lighting, California flash flooding aftermath, Nvidia investigation & more",
+          "url": "https://www.youtube.com/watch?v=3o_duOZCHsY",
+          "metric": 314,
           "meta": {
-            "channel": "NBCLA",
-            "channel_url": "https://www.youtube.com/@NBCLA",
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -652,79 +652,37 @@
         },
         {
           "rank": 21,
-          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
-          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "metric": 1320,
+          "title": "LIVE: ABC7 Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
+          "metric": 322,
           "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
+            "channel": "ABC7",
+            "channel_url": "https://www.youtube.com/@ABC7",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 22,
-          "title": "LIVE: ABC News Live - Tuesday, December 1",
-          "url": "https://www.youtube.com/watch?v=cR9ExaBwbTQ",
-          "metric": 1180,
+          "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
+          "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
+          "metric": 204,
           "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
+            "channel": "WRAL",
+            "channel_url": "https://www.youtube.com/@WRAL5",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 23,
-          "title": "Bloomberg Business News Live",
-          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-          "metric": 1956,
-          "meta": {
-            "channel": "Bloomberg Television",
-            "channel_url": "https://www.youtube.com/@markets",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 24,
-          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
-          "metric": 1207,
-          "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 25,
-          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
-          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
-          "metric": 706,
-          "meta": {
-            "channel": "FOX Weather",
-            "channel_url": "https://www.youtube.com/@Foxweather",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 26,
           "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
           "url": "https://www.youtube.com/watch?v=c660thEPeeY",
-          "metric": 6519,
+          "metric": 3375,
           "meta": {
             "channel": "Noticias Telemundo",
             "channel_url": "https://www.youtube.com/@noticias",
@@ -732,13 +690,13 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 27,
+          "rank": 24,
           "title": "ABC13 Houston | Live Local News and Weather",
           "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
-          "metric": 463,
+          "metric": 168,
           "meta": {
             "channel": "ABC13 Houston",
             "channel_url": "https://www.youtube.com/@ABC13Houston",
@@ -746,16 +704,58 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
+        },
+        {
+          "rank": 25,
+          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
+          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
+          "metric": 285,
+          "meta": {
+            "channel": "FOX Weather",
+            "channel_url": "https://www.youtube.com/@Foxweather",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 26,
+          "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+          "url": "https://www.youtube.com/watch?v=jdHz0TWnD6E",
+          "metric": 278,
+          "meta": {
+            "channel": "CBS News",
+            "channel_url": "https://www.youtube.com/@CBSNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 27,
+          "title": "LIVE: ABC 7 New York Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
+          "metric": 258,
+          "meta": {
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 2
         },
         {
           "rank": 28,
-          "title": "CNN Headlines: 24/7 Live News",
-          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
-          "metric": 1305,
+          "title": "[Station] Inside Trump's Head 24/7",
+          "url": "https://www.youtube.com/watch?v=5oSP0HpGNUQ",
+          "metric": 273,
           "meta": {
-            "channel": "CNN",
-            "channel_url": "https://www.youtube.com/@CNN",
+            "channel": "The Daily Beast",
+            "channel_url": "https://www.youtube.com/@TheDailyBeast",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -764,26 +764,26 @@
         },
         {
           "rank": 29,
-          "title": "LIVE: ABC 7 New York Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
-          "metric": 585,
+          "title": "LIVE 24/7: News, Business, Podcasts & Entertainment | LA Times Studios",
+          "url": "https://www.youtube.com/watch?v=DU8WLIgLNR4",
+          "metric": 119,
           "meta": {
-            "channel": "Eyewitness News ABC7NY",
-            "channel_url": "https://www.youtube.com/@abc7NY",
+            "channel": "LA Times Studios",
+            "channel_url": "https://www.youtube.com/@LATimesStudios",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 30,
-          "title": "LIVE NEWS: FOX LOCAL Los Angeles 24/7 Live Stream",
-          "url": "https://www.youtube.com/watch?v=8u8pQ_uLGjo",
-          "metric": 529,
+          "title": "Fascinating Conversations",
+          "url": "https://www.youtube.com/watch?v=HcphWkA2tvg",
+          "metric": 161,
           "meta": {
-            "channel": "FOX 11 Los Angeles",
-            "channel_url": "https://www.youtube.com/@Foxla",
+            "channel": "Megyn Kelly",
+            "channel_url": "https://www.youtube.com/@MegynKelly",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -792,12 +792,12 @@
         },
         {
           "rank": 31,
-          "title": "LIVE NEWS: FAA chief testifies, Trump meets with Azerbaijan President, Dem leadership vote & more",
-          "url": "https://www.youtube.com/watch?v=kejM28TkVQU",
-          "metric": 472,
+          "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
+          "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
+          "metric": 381,
           "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
+            "channel": "Bloomberg Podcasts",
+            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -806,12 +806,12 @@
         },
         {
           "rank": 32,
-          "title": "LIVE 24/7: News, Business, Podcasts & Entertainment | LA Times Studios",
-          "url": "https://www.youtube.com/watch?v=DU8WLIgLNR4",
-          "metric": 440,
+          "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
+          "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
+          "metric": 111,
           "meta": {
-            "channel": "LA Times Studios",
-            "channel_url": "https://www.youtube.com/@LATimesStudios",
+            "channel": "News 12",
+            "channel_url": "https://www.youtube.com/@news12",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -820,26 +820,26 @@
         },
         {
           "rank": 33,
-          "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-          "url": "https://www.youtube.com/watch?v=LENEVcqOZLw",
-          "metric": 556,
+          "title": "LIVE NEWS: FOX LOCAL Los Angeles 24/7 Live Stream",
+          "url": "https://www.youtube.com/watch?v=8u8pQ_uLGjo",
+          "metric": 110,
           "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
+            "channel": "FOX 11 Los Angeles",
+            "channel_url": "https://www.youtube.com/@Foxla",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 34,
-          "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
-          "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
-          "metric": 367,
+          "title": "🚨Watch Schwab Network LIVE 🚨",
+          "url": "https://www.youtube.com/watch?v=Sj1NLE3MRI8",
+          "metric": 97,
           "meta": {
-            "channel": "WRAL",
-            "channel_url": "https://www.youtube.com/@WRAL5",
+            "channel": "Schwab Network",
+            "channel_url": "https://www.youtube.com/@SchwabNetwork",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -848,12 +848,12 @@
         },
         {
           "rank": 35,
-          "title": "EN VIVO: Poderosa tormenta en Los Ángeles trae fuertes lluvias, inundaciones y evacuaciones",
-          "url": "https://www.youtube.com/watch?v=ZLJY62--rmM",
-          "metric": 3103,
+          "title": "🔴 24/7 NYC Live Cam | Times Square, skyline, streets, more",
+          "url": "https://www.youtube.com/watch?v=VGnFLdQW39A",
+          "metric": 86,
           "meta": {
-            "channel": "Telemundo 52",
-            "channel_url": "https://www.youtube.com/@telemundo52",
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -862,12 +862,12 @@
         },
         {
           "rank": 36,
-          "title": "LIVE | Police are chasing a vehicle in the Sacramento area",
-          "url": "https://www.youtube.com/watch?v=DnSThflpWZM",
-          "metric": 689,
+          "title": "LIVE: ABC7 News",
+          "url": "https://www.youtube.com/watch?v=YUJl2vWNsWU",
+          "metric": 94,
           "meta": {
-            "channel": "KCRA 3",
-            "channel_url": "https://www.youtube.com/@KCRA",
+            "channel": "ABC7 News Bay Area",
+            "channel_url": "https://www.youtube.com/@abc7news",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -876,196 +876,196 @@
         },
         {
           "rank": 37,
-          "title": "Flash flooding forces rescues in Southern California",
-          "url": "https://www.youtube.com/watch?v=o78TyU_4UbE",
-          "metric": 1462,
+          "title": "Duffy grilled on Capitol Hill over nationwide FAA ground stop, seeks $50B overhaul",
+          "url": "https://www.youtube.com/watch?v=EXs49NUeBzk",
+          "metric": 377,
           "meta": {
-            "channel": "CBS Evening News",
-            "channel_url": "https://www.youtube.com/@CBSEveningNews",
-            "duration_seconds": 197,
-            "published": "15 minutes ago",
+            "channel": "13WHAM ABC News",
+            "channel_url": "https://www.youtube.com/@13WHAMTVNews",
+            "duration_seconds": 104,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 38,
-          "title": "Southern California sees historic flooding; state of emergency declared in LA area",
-          "url": "https://www.youtube.com/watch?v=dG36irAnA6A",
-          "metric": 997,
+          "title": "Duffy BLAMES contractor for ground stop | Faces pushback from Congress for $50 billion request",
+          "url": "https://www.youtube.com/watch?v=TxuCg5vlpHY",
+          "metric": 518,
           "meta": {
-            "channel": "KGW News",
-            "channel_url": "https://www.youtube.com/@KGWNews8",
-            "duration_seconds": 34,
-            "published": "12 minutes ago",
+            "channel": "The National Desk",
+            "channel_url": "https://www.youtube.com/@TheNationalDesk",
+            "duration_seconds": 104,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 39,
-          "title": "Catastrophic storm in Southern California triggers urgent water rescues",
-          "url": "https://www.youtube.com/watch?v=BeNggcKU0Gk",
-          "metric": 292,
+          "title": "Sean Duffy defends FAA ground stop during Senate hearing",
+          "url": "https://www.youtube.com/watch?v=YVN_jXUn8LY",
+          "metric": 543,
           "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
-            "duration_seconds": 217,
-            "published": "8 minutes ago",
+            "channel": "ABC10",
+            "channel_url": "https://www.youtube.com/@ABC10",
+            "duration_seconds": 55,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 40,
-          "title": "News Wrap: Powerful storm brings flash floods to Southern California",
-          "url": "https://www.youtube.com/watch?v=-o4HQK86XUE",
-          "metric": 787,
+          "title": "FAA system funding faces scrutiny before holiday rush",
+          "url": "https://www.youtube.com/watch?v=aR1mHZ3a1dQ",
+          "metric": 8,
           "meta": {
-            "channel": "PBS NewsHour",
-            "channel_url": "https://www.youtube.com/@PBSNewsHour",
-            "duration_seconds": 388,
-            "published": "22 minutes ago",
+            "channel": "4 News Now",
+            "channel_url": "https://www.youtube.com/@4NewsNow",
+            "duration_seconds": 57,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 41,
-          "title": "RAGING WATERS: Vehicle veers off CA freeway during historic storm",
-          "url": "https://www.youtube.com/watch?v=iyPo8y55pcE",
-          "metric": 278,
+          "title": "Transportation Secretary Duffy blames L3Harris for issue that led to ground stop",
+          "url": "https://www.youtube.com/watch?v=9siccgifCCA",
+          "metric": 2606,
           "meta": {
-            "channel": "Fox News",
-            "channel_url": "https://www.youtube.com/@FoxNews",
-            "duration_seconds": 162,
-            "published": "6 minutes ago",
+            "channel": "ABC7 News Bay Area",
+            "channel_url": "https://www.youtube.com/@abc7news",
+            "duration_seconds": 112,
+            "published": "3 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 42,
-          "title": "Cars submerged after floodwaters sweep through California",
-          "url": "https://www.youtube.com/watch?v=cfhcNi2ane4",
-          "metric": 835,
+          "title": "ADMISSION: Duffy admits equipment upgrade decision was ‘incorrect’ #politics #shorts #hearing",
+          "url": "https://www.youtube.com/watch?v=bruOC6nb1dQ",
+          "metric": 17219,
           "meta": {
-            "channel": "Atlanta News First ",
-            "channel_url": "https://www.youtube.com/@AtlantaNewsFirst",
-            "duration_seconds": 46,
-            "published": "23 minutes ago",
+            "channel": "Fox News",
+            "channel_url": "https://www.youtube.com/@FoxNews",
+            "duration_seconds": 27,
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 43,
-          "title": "California weather with Dirk & Heather: Tracking historic rain in SoCal",
-          "url": "https://www.youtube.com/watch?v=Sw9JKoCE-HU",
-          "metric": 1127,
+          "title": "Transportation Secretary Duffy testifies on Capitol Hill on Wednesday",
+          "url": "https://www.youtube.com/watch?v=nkkr5WkCGq0",
+          "metric": 332,
           "meta": {
-            "channel": "KCRA 3",
-            "channel_url": "https://www.youtube.com/@KCRA",
-            "duration_seconds": 631,
-            "published": "29 minutes ago",
+            "channel": "KGET News",
+            "channel_url": "https://www.youtube.com/@KGETNews",
+            "duration_seconds": 117,
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 44,
-          "title": "Hollywood Under Water: Historic Storm Shuts Down Studios, Premieres and More",
-          "url": "https://www.youtube.com/watch?v=1kaKVHn5pPU",
-          "metric": 2294,
+          "title": "Transportation Secretary says FAA could've done a better job during ground stop",
+          "url": "https://www.youtube.com/watch?v=JK15gPfxGGY",
+          "metric": 1846,
           "meta": {
-            "channel": "Entertainment Tonight",
-            "channel_url": "https://www.youtube.com/@EntertainmentTonight",
-            "duration_seconds": 77,
-            "published": "36 minutes ago",
+            "channel": "KTVN 2 News Nevada",
+            "channel_url": "https://www.youtube.com/@KTVN2NewsNevada",
+            "duration_seconds": 51,
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 45,
-          "title": "\"Like a scene out of a movie.\" Nearly 2 dozen cars under water as powerful storm slams SoCal",
-          "url": "https://www.youtube.com/watch?v=Yb28-J4fWiE",
-          "metric": 4170,
+          "title": "Transportation Secretary Sean Duffy testifies on Capitol Hill about FAA ground stop",
+          "url": "https://www.youtube.com/watch?v=bbSzo-Xzmmk",
+          "metric": 10289,
           "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
-            "duration_seconds": 194,
-            "published": "55 minutes ago",
+            "channel": "CBS 8 San Diego",
+            "channel_url": "https://www.youtube.com/@cbs8sandiego",
+            "duration_seconds": 58,
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 46,
-          "title": "First Alert Weather Extra: Strong storm impacting southern California",
-          "url": "https://www.youtube.com/watch?v=tg7dY_fjLNU",
-          "metric": 3778,
+          "title": "Duffy blames contractor, FAA oversight lapses for nationwide ground stop",
+          "url": "https://www.youtube.com/watch?v=I3rBp6zkvts",
+          "metric": 4810,
           "meta": {
-            "channel": "WFSB 3",
-            "channel_url": "https://www.youtube.com/@WFSB",
-            "duration_seconds": 410,
-            "published": "48 minutes ago",
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
+            "duration_seconds": 51,
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 47,
-          "title": "Animal rescues underway due to heavy rain, flooding in Camarillo",
-          "url": "https://www.youtube.com/watch?v=tPUjUsWrtJU",
-          "metric": 2172,
+          "title": "US Secretary of Transportation Sean Duffy responds to lawmakers on FAA ground stop",
+          "url": "https://www.youtube.com/watch?v=96FaRLG4Z6E",
+          "metric": 6468,
           "meta": {
-            "channel": "CBS LA",
-            "channel_url": "https://www.youtube.com/@CBSLA",
-            "duration_seconds": 829,
-            "published": "53 minutes ago",
+            "channel": "WRTV Indianapolis",
+            "channel_url": "https://www.youtube.com/@wrtv6",
+            "duration_seconds": 102,
+            "published": "5 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 48,
-          "title": "Strong Storm Rolls Through San Diego County, Baja Regions",
-          "url": "https://www.youtube.com/watch?v=m-gm3OFJt8U",
-          "metric": 4,
+          "title": "Sean Duffy teases changes to tech leadership at Transportation Department",
+          "url": "https://www.youtube.com/watch?v=qKFyjaH-Ut4",
+          "metric": 11522,
           "meta": {
-            "channel": "KPBS News ",
-            "channel_url": "https://www.youtube.com/@KPBS",
-            "duration_seconds": 46,
-            "published": "5 minutes ago",
+            "channel": "FedScoop",
+            "channel_url": "https://www.youtube.com/@FedScoop",
+            "duration_seconds": 160,
+            "published": "6 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 49,
-          "title": "Tennessee agrees to move Christa Pike out of isolation after failed execution",
-          "url": "https://www.youtube.com/watch?v=Ig2y8_u0juY",
-          "metric": 1608,
+          "title": "Aftermath of deadly attacks on Kyiv as Russia intensifies strikes on Ukrainian cities",
+          "url": "https://www.youtube.com/watch?v=nj0BTlP7F3o",
+          "metric": 2780,
           "meta": {
-            "channel": "FOX NASHVILLE",
-            "channel_url": "https://www.youtube.com/@Fox17Nashville",
-            "duration_seconds": 266,
-            "published": "28 minutes ago",
+            "channel": "Associated Press",
+            "channel_url": "https://www.youtube.com/@AssociatedPress",
+            "duration_seconds": 55,
+            "published": "3 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 50,
-          "title": "Christa Pike's attorneys say Tennessee will move her from prison infirmary after failed execution",
-          "url": "https://www.youtube.com/watch?v=ebuL8JQyafM",
-          "metric": 3119,
+          "title": "Russian drones kill 8 in Kyiv as Europe fears war may spread beyond Ukraine",
+          "url": "https://www.youtube.com/watch?v=8qUGsJbcZ5E",
+          "metric": 60571,
           "meta": {
-            "channel": "WATE 6 On Your Side",
-            "channel_url": "https://www.youtube.com/@Wate6News",
-            "duration_seconds": 57,
-            "published": "57 minutes ago",
+            "channel": "NBC News",
+            "channel_url": "https://www.youtube.com/@NBCNews",
+            "duration_seconds": 225,
+            "published": "3 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1081,168 +1081,168 @@
       "items": [
         {
           "rank": 1,
-          "title": "NFL Predictions and Picks for EVERY Week 13 Game [Chiefs at Rams] | Best Bets ✅",
-          "url": "https://www.youtube.com/watch?v=kT4XlNxRSDw",
-          "metric": 6876,
-          "meta": {
-            "channel": null,
-            "channel_url": null,
-            "duration_seconds": 3080,
-            "published": "2 hours ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "Simon Edvinsson trade latest, NHL bridge contracts",
-          "url": "https://www.youtube.com/watch?v=FdZSCgjYpPY",
-          "metric": 23,
-          "meta": {
-            "channel": "FOX 2 Detroit",
-            "channel_url": "https://www.youtube.com/@FOX2Detroit",
-            "duration_seconds": 1409,
-            "published": "20 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Tiger Woods’ Return: The Biggest Takeaways From His Hero World Challenge Presser | Golf Channel",
-          "url": "https://www.youtube.com/watch?v=EZm1a7fNAyk",
-          "metric": 5814,
-          "meta": {
-            "channel": "Golf Channel",
-            "channel_url": "https://www.youtube.com/@GolfChannel",
-            "duration_seconds": 672,
-            "published": "5 hours ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "College football playoff rankings - December 1st edition",
-          "url": "https://www.youtube.com/watch?v=6ff_7kfHQ0I",
-          "metric": 53,
-          "meta": {
-            "channel": "KCAU-TV Sioux City",
-            "channel_url": "https://www.youtube.com/@KCAUTVSiouxCity",
-            "duration_seconds": 67,
-            "published": "30 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "Panthers defeat Buccaneers 38-20, taking huge jump in chances to win division. How they did it",
-          "url": "https://www.youtube.com/watch?v=j-sYPqy_qyU",
-          "metric": 105,
-          "meta": {
-            "channel": "WCNC",
-            "channel_url": "https://www.youtube.com/@WCNC",
-            "duration_seconds": 1460,
-            "published": "1 hour ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "Pat McAfee evaluates IF Aaron Rodgers will ever play in the NFL again... | The Pat McAfee Show",
-          "url": "https://www.youtube.com/watch?v=ZZd0hVwk_RY",
-          "metric": 26331,
-          "meta": {
-            "channel": "ESPN",
-            "channel_url": "https://www.youtube.com/@espn",
-            "duration_seconds": 758,
-            "published": "4 hours ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
           "title": "Liverpool v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 11/22/2026",
           "url": "https://www.youtube.com/watch?v=WyJJGWj09To",
-          "metric": 1436808,
+          "metric": 1459660,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
             "duration_seconds": 950,
-            "published": "9 days ago",
+            "published": "10 days ago",
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 8,
+          "rank": 2,
           "title": "Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football",
           "url": "https://www.youtube.com/watch?v=0Vu0Y0GqaXk",
-          "metric": 1610041,
+          "metric": 1679341,
           "meta": {
             "channel": "FOX Sports",
             "channel_url": "https://www.youtube.com/@foxsports",
             "duration_seconds": 1368,
-            "published": "3 days ago",
+            "published": "4 days ago",
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 9,
+          "rank": 3,
           "title": "1-Star Major ft Grant Horvat & Bob Does Sports | Finale (Chaos) ",
           "url": "https://www.youtube.com/watch?v=1X4AbY5-g5o",
-          "metric": 1712186,
+          "metric": 1752987,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": 4613,
-            "published": "8 days ago",
+            "published": "9 days ago",
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 10,
+          "rank": 4,
           "title": "No. 14 Ohio State Buckeyes vs Nebraska Cornhuskers Highlights | FOX College Football",
           "url": "https://www.youtube.com/watch?v=tyRmMgMgknU",
-          "metric": 1348235,
+          "metric": 1357099,
           "meta": {
             "channel": "FOX Sports",
             "channel_url": "https://www.youtube.com/@foxsports",
             "duration_seconds": 1168,
-            "published": "10 days ago",
+            "published": "11 days ago",
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 11,
-          "title": "Manchester City vs. Napoli: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-          "url": "https://www.youtube.com/watch?v=gGs3UBkOV0Q",
-          "metric": 987431,
+          "rank": 5,
+          "title": "Newcastle United v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 11/21/2026",
+          "url": "https://www.youtube.com/watch?v=G8yraMfEpi0",
+          "metric": 708610,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 739,
+            "published": "11 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 6,
+          "title": "Sporting CP vs. Man. United: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
+          "url": "https://www.youtube.com/watch?v=rD373w7hmUk",
+          "metric": 706709,
           "meta": {
             "channel": "CBS Sports Golazo",
             "channel_url": "https://www.youtube.com/@cbssportsgolazo",
-            "duration_seconds": 525,
+            "duration_seconds": 693,
             "published": "7 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
-          "rank": 12,
-          "title": "Newcastle United v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 11/21/2026",
-          "url": "https://www.youtube.com/watch?v=G8yraMfEpi0",
-          "metric": 706329,
+          "rank": 7,
+          "title": "Kentucky Players, Coaches, and Fans Celebrate Win Over Virginia in John Paul Jones Arean",
+          "url": "https://www.youtube.com/watch?v=lgmVZwX5tpg",
+          "metric": 2069,
           "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 739,
-            "published": "10 days ago",
+            "channel": "Kentucky Sports Radio",
+            "channel_url": "https://www.youtube.com/@WatchKSR",
+            "duration_seconds": 364,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "NBA Reaction 🍿 Luka has 45-point triple-double, 76ers shut down Nuggets | SportsCenter",
+          "url": "https://www.youtube.com/watch?v=oW37-SO3oMI",
+          "metric": 3114,
+          "meta": {
+            "channel": "ESPN",
+            "channel_url": "https://www.youtube.com/@espn",
+            "duration_seconds": 841,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "Watch highlights of the Lakers’ comeback win over the Pelicans",
+          "url": "https://www.youtube.com/watch?v=ZXXeMYxhWiU",
+          "metric": 196,
+          "meta": {
+            "channel": "NBCLA",
+            "channel_url": "https://www.youtube.com/@NBCLA",
+            "duration_seconds": 120,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
+          "title": "Hawaii football adds nine players to 2027 recruiting class on early signing day",
+          "url": "https://www.youtube.com/watch?v=iRq2vuYXUQk",
+          "metric": 271,
+          "meta": {
+            "channel": "KHON2 News",
+            "channel_url": "https://www.youtube.com/@KHONNewsHawaii",
+            "duration_seconds": 145,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 11,
+          "title": "MLB lockout raises concerns for Cleveland businesses, Progressive Field workers",
+          "url": "https://www.youtube.com/watch?v=2dYYI37l9mA",
+          "metric": 51,
+          "meta": {
+            "channel": "WKYC Channel 3",
+            "channel_url": "https://www.youtube.com/@WKYCChannel3",
+            "duration_seconds": 170,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 12,
+          "title": "What Tiger Woods’ Wednesday Pro-Am Tells Us About His Hero World Challenge Return | Golf Channel",
+          "url": "https://www.youtube.com/watch?v=is06x-A07X4",
+          "metric": 103124,
+          "meta": {
+            "channel": "Golf Channel",
+            "channel_url": "https://www.youtube.com/@GolfChannel",
+            "duration_seconds": 237,
+            "published": "7 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
