@@ -4,8 +4,8 @@ What's trending across Google, YouTube, TikTok, Apple Music, GitHub, Hacker News
 
 <!-- badges:start -->
 [![Update data](https://github.com/shivanshmehendiratta/social-trends-daily/actions/workflows/update.yml/badge.svg)](https://github.com/shivanshmehendiratta/social-trends-daily/actions/workflows/update.yml)
-![Last updated](https://img.shields.io/badge/updated-2026--12--03-2a78d6)
-![Days collected](https://img.shields.io/badge/days%20collected-3-2a78d6)
+![Last updated](https://img.shields.io/badge/updated-2026--12--04-2a78d6)
+![Days collected](https://img.shields.io/badge/days%20collected-4-2a78d6)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
 [![Collected with Groundsocial](https://img.shields.io/badge/collected%20with-Groundsocial-0b0b0b)](https://groundsocial.dev/?ref=social-trends-daily)
@@ -82,7 +82,7 @@ df[df.group == "all"].groupby("title").date.nunique().sort_values(ascending=Fals
 ## Today's snapshot
 
 <!-- snapshot:start -->
-_Snapshot from 2026-12-03 (UTC). Full lists in [data/latest](data/latest)._
+_Snapshot from 2026-12-04 (UTC). Full lists in [data/latest](data/latest)._
 
 ![Top Google searches, US](charts/google-trends-us.svg)
 
@@ -90,16 +90,16 @@ _Snapshot from 2026-12-03 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | searches | days on list |
 |---:|---|---:|---:|
-| 1 | [real sociedad vs real madrid](https://trends.google.com/trends/explore?q=real%20sociedad%20vs%20real%20madrid&geo=US&date=now%201-d) | 500K | 1 |
-| 2 | [chi mcbride](https://trends.google.com/trends/explore?q=chi%20mcbride&geo=US&date=now%201-d) | 200K | 1 |
-| 3 | [find my audio twin](https://trends.google.com/trends/explore?q=find%20my%20audio%20twin&geo=US&date=now%201-d) | 200K | 1 |
-| 4 | [barcelona vs atlético](https://trends.google.com/trends/explore?q=barcelona%20vs%20atl%C3%A9tico&geo=US&date=now%201-d) | 200K | 1 |
-| 5 | [barcelona - atlético madrid](https://trends.google.com/trends/explore?q=barcelona%20-%20atl%C3%A9tico%20madrid&geo=US&date=now%201-d) | 200K | 1 |
-| 6 | [knicks vs bucks](https://trends.google.com/trends/explore?q=knicks%20vs%20bucks&geo=US&date=now%201-d) | 100K | 1 |
-| 7 | [nuggets vs 76ers](https://trends.google.com/trends/explore?q=nuggets%20vs%2076ers&geo=US&date=now%201-d) | 100K | 1 |
-| 8 | [raptors vs spurs](https://trends.google.com/trends/explore?q=raptors%20vs%20spurs&geo=US&date=now%201-d) | 100K | 1 |
-| 9 | [lakers vs pelicans](https://trends.google.com/trends/explore?q=lakers%20vs%20pelicans&geo=US&date=now%201-d) | 100K | 1 |
-| 10 | [toluca vs cruz azul](https://trends.google.com/trends/explore?q=toluca%20vs%20cruz%20azul&geo=US&date=now%201-d) | 100K | 1 |
+| 1 | [kc standings nfl](https://trends.google.com/trends/explore?q=kc%20standings%20nfl&geo=US&date=now%201-d) | 500K | 1 |
+| 2 | [monterrey - guadalajara](https://trends.google.com/trends/explore?q=monterrey%20-%20guadalajara&geo=US&date=now%201-d) | 200K | 1 |
+| 3 | [jazz vs trail blazers](https://trends.google.com/trends/explore?q=jazz%20vs%20trail%20blazers&geo=US&date=now%201-d) | 100K | 1 |
+| 4 | [wizards vs heat](https://trends.google.com/trends/explore?q=wizards%20vs%20heat&geo=US&date=now%201-d) | 100K | 1 |
+| 5 | [justin tucker](https://trends.google.com/trends/explore?q=justin%20tucker&geo=US&date=now%201-d) | 100K | 1 |
+| 6 | [dakota johnson](https://trends.google.com/trends/explore?q=dakota%20johnson&geo=US&date=now%201-d) | 100K | 1 |
+| 7 | [senator kennedy](https://trends.google.com/trends/explore?q=senator%20kennedy&geo=US&date=now%201-d) | 100K | 1 |
+| 8 | [cavaliers vs bulls](https://trends.google.com/trends/explore?q=cavaliers%20vs%20bulls&geo=US&date=now%201-d) | 100K | 1 |
+| 9 | [supreme court vaccines](https://trends.google.com/trends/explore?q=supreme%20court%20vaccines&geo=US&date=now%201-d) | 50K | 1 |
+| 10 | [ella langley tour](https://trends.google.com/trends/explore?q=ella%20langley%20tour&geo=US&date=now%201-d) | 50K | 1 |
 
 ![GitHub trending today](charts/github-trending.svg)
 
@@ -107,40 +107,40 @@ _Snapshot from 2026-12-03 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | stars today | days on list |
 |---:|---|---:|---:|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 1.6K | 3 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 973 | 3 |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 577 | 3 |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 557 | 3 |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | 232 | 3 |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 839 | 3 |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | 132 | 3 |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 157 | 3 |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 809 | 3 |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 693 | 3 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 743 | 1 |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 47 | 1 |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | 222 | 1 |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 291 | 1 |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 58 | 1 |
+| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 134 | 1 |
+| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | 102 | 1 |
+| 8 | [cursor/plugins](https://github.com/cursor/plugins) | 279 | 4 |
+| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 156 | 1 |
+| 10 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 212 | 1 |
 
 **Top videos board, US, past 7 days**
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
-| 1 | [I asked @googlegemini to compare my stats to Jayden Maiava. Tough day for my eg…](https://www.tiktok.com/@brownemax/video/7707810152484818189) | 65.1M | 2 |
-| 2 | [Some of my most-worn pieces from @alo 🤎 Their Black Friday Cyber Monday event …](https://www.tiktok.com/@izabellabuzogany/video/7711376667817626910) | 51.5M | 2 |
-| 3 | [#PayPalPartner #ad Three people, three completely different gift ideas 😂🎁 Che…](https://www.tiktok.com/@findjeremiah/video/7711797683454774558) | 36M | 1 |
-| 4 | [The perfect angle is worth solving for. FlexCam helps you find it. 📸 Comment t…](https://www.tiktok.com/@thepacman82/video/7665461191656967438) | 34.7M | 2 |
+| 1 | [I asked @googlegemini to compare my stats to Jayden Maiava. Tough day for my eg…](https://www.tiktok.com/@brownemax/video/7707810152484818189) | 76.5M | 3 |
+| 2 | [Some of my most-worn pieces from @alo 🤎 Their Black Friday Cyber Monday event …](https://www.tiktok.com/@izabellabuzogany/video/7711376667817626910) | 46.7M | 3 |
+| 3 | [One flight to get ready for College Football Saturday! See how I put Tasks in G…](https://www.tiktok.com/@katiefeeneyy/video/7710686601889746189) | 37.1M | 1 |
+| 4 | [The perfect angle is worth solving for. FlexCam helps you find it. 📸 Comment t…](https://www.tiktok.com/@thepacman82/video/7665461191656967438) | 36.4M | 3 |
 
 **Sounds used by those For You videos (US + UK), by videos then plays**
 
 | # | Title | plays of the videos using it | days on list |
 |---:|---|---:|---:|
-| 1 | [original sound - 1evese](https://www.tiktok.com/music/sound-7683996993441680158) | 87.7M | 1 |
-| 2 | [original sound - Benicio ⁶𓅓👑](https://www.tiktok.com/music/sound-7685976234618817294) | 72M | 1 |
-| 3 | [original sound - Leinard_Vance🤓](https://www.tiktok.com/music/sound-7692690751859297031) | 68.8M | 1 |
-| 4 | [original sound - reag☺️](https://www.tiktok.com/music/sound-7682596679362628366) | 37.2M | 1 |
-| 5 | [original sound - Biscuit Johnson](https://www.tiktok.com/music/sound-7696718079053187871) | 31.2M | 1 |
-| 6 | [original sound - Supersecretjohn](https://www.tiktok.com/music/sound-7701756222000745246) | 26.8M | 1 |
-| 7 | [Tick tock kid - Tony the sharkboy](https://www.tiktok.com/music/sound-6729609169894148870) | 23.2M | 1 |
-| 8 | [sonido original - Crls_vl ⟢](https://www.tiktok.com/music/sound-7269257033940732677) | 21.7M | 1 |
-| 9 | [original sound - fairiebeth 🧚🏻✨](https://www.tiktok.com/music/sound-7685863956267338510) | 18.8M | 2 |
-| 10 | [Night Wolf Sounds](https://www.tiktok.com/music/sound-7305698162303993858) | 18.7M | 1 |
+| 1 | [original sound - IShowSpeed](https://www.tiktok.com/music/sound-7702859794297654029) | 87.7M | 1 |
+| 2 | [original sound - suuuniiiiii](https://www.tiktok.com/music/sound-7698625991514262293) | 77.5M | 1 |
+| 3 | [original sound - Your pal Luwis](https://www.tiktok.com/music/sound-7696423169095191318) | 26.3M | 2 |
+| 4 | [original sound - frey ⸝⸝ ♥︎](https://www.tiktok.com/music/sound-7590410187065461506) | 25.9M | 1 |
+| 5 | [original sound - meistermatt](https://www.tiktok.com/music/sound-7695401196676320014) | 25.2M | 1 |
+| 6 | [original sound - Harry Mack](https://www.tiktok.com/music/sound-7705192569889917727) | 11.5M | 2 |
+| 7 | [original sound - NextMood](https://www.tiktok.com/music/sound-7707676714184887071) | 11.2M | 1 |
+| 8 | [original sound - niuhhhhh](https://www.tiktok.com/music/sound-7707340306844371725) | 10.3M | 1 |
+| 9 | [original sound - .](https://www.tiktok.com/music/sound-7695926879589255950) | 9.8M | 1 |
+| 10 | [original sound - Grmz](https://www.tiktok.com/music/sound-7709993786650233632) | 8.3M | 1 |
 
 ![YouTube trending music, US](charts/youtube-music-us.svg)
 
@@ -148,31 +148,31 @@ _Snapshot from 2026-12-03 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
-| 1 | [Mack Geiger - Dying In This House (Official Video)](https://www.youtube.com/watch?v=9A3HjZGbu38) | 816K | 2 |
-| 2 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 1M | 3 |
-| 3 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 2M | 3 |
-| 4 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 619K | 3 |
-| 5 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 752K | 3 |
-| 6 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 283K | 3 |
-| 7 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 450K | 3 |
-| 8 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.3M | 3 |
-| 9 | [Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)](https://www.youtube.com/watch?v=hpeibJYbln0) | 5.2M | 3 |
-| 10 | [comehelpglo - onsra (official music video)](https://www.youtube.com/watch?v=9UQGXUlMYFU) | 1.2M | 3 |
+| 1 | [Mack Geiger - Dying In This House (Official Video)](https://www.youtube.com/watch?v=9A3HjZGbu38) | 847K | 3 |
+| 2 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 1M | 4 |
+| 3 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 2M | 4 |
+| 4 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 622K | 4 |
+| 5 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 758K | 4 |
+| 6 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 288K | 4 |
+| 7 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 456K | 4 |
+| 8 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.3M | 4 |
+| 9 | [Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)](https://www.youtube.com/watch?v=hpeibJYbln0) | 5.2M | 4 |
+| 10 | [comehelpglo - onsra (official music video)](https://www.youtube.com/watch?v=9UQGXUlMYFU) | 1.3M | 4 |
 
 **United States**
 
 | # | Title | days on list |
 |---:|---|---:|
-| 1 | [All I Want for Christmas Is You - Mariah Carey](https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803) | 3 |
-| 2 | [Choosin' Texas - Ella Langley](https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150) | 3 |
-| 3 | [Underneath the Tree - Kelly Clarkson](https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445) | 3 |
-| 4 | [Jingle Bell Rock - Bobby Helms](https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132) | 3 |
-| 5 | [Janice STFU - Drake](https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596) | 3 |
-| 6 | [Last Thing You Need - Morgan Wallen](https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290) | 3 |
-| 7 | [Sleigh Ride - The Ronettes](https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282) | 3 |
-| 8 | [Been By Now - Morgan Wallen](https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860) | 3 |
-| 9 | [Rockin' Around the Christmas Tree (Single) - Brenda Lee](https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015) | 3 |
-| 10 | [BbY WOW - KAROL G, Judeline & rusowsky](https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754) | 3 |
+| 1 | [All I Want for Christmas Is You - Mariah Carey](https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803) | 4 |
+| 2 | [Choosin' Texas - Ella Langley](https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150) | 4 |
+| 3 | [Jingle Bell Rock - Bobby Helms](https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132) | 4 |
+| 4 | [Underneath the Tree - Kelly Clarkson](https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368) | 4 |
+| 5 | [Janice STFU - Drake](https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596) | 4 |
+| 6 | [Sleigh Ride - The Ronettes](https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282) | 4 |
+| 7 | [BbY WOW - KAROL G, Judeline & rusowsky](https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754) | 4 |
+| 8 | [Rockin' Around the Christmas Tree (Single) - Brenda Lee](https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015) | 4 |
+| 9 | [Last Thing You Need - Morgan Wallen](https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290) | 4 |
+| 10 | [Last Christmas (Single Version) - Wham!](https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984) | 4 |
 
 ![Hacker News front page](charts/hacker-news.svg)
 
@@ -180,54 +180,54 @@ _Snapshot from 2026-12-03 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | points | days on list |
 |---:|---|---:|---:|
-| 1 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 1.9K | 1 |
-| 2 | [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) | 629 | 1 |
-| 3 | [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) | 62 | 1 |
-| 4 | [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) | 743 | 1 |
-| 5 | [Jeff Dean's startup raises <!-- snapshot:start -->.2B Seed Round](https://www.discoveryloop.com/blog/our-seed-round/) | 28 | 1 |
-| 6 | [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) | 174 | 1 |
-| 7 | [The E-ink Computing Challenge](https://riddle.press/the-e-ink-computing-challenge/) | 97 | 1 |
-| 8 | [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) | 440 | 1 |
-| 9 | [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) | 395 | 1 |
-| 10 | [We moved 1.7 TB off pgvector to our own Rust search engine](https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector) | 11 | 1 |
+| 1 | [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) | 213 | 1 |
+| 2 | [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) | 143 | 1 |
+| 3 | [Got PQC?](https://www.gotpqc.com) | 38 | 1 |
+| 4 | [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) | 369 | 1 |
+| 5 | [Why Aren't We Working Less?](https://teodordermendzhiev.com/writing/why-arent-we-working-less/) | 109 | 1 |
+| 6 | [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) | 62 | 1 |
+| 7 | [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) | 225 | 1 |
+| 8 | [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) | 730 | 1 |
+| 9 | [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) | 953 | 1 |
+| 10 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) | 267 | 1 |
 
 **r/LocalLLaMA**
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
-| 1 | [I trained a 1.51M parameter Transformer from scratch inside Ring-0 TempleOS V5.…](https://www.reddit.com/r/LocalLLaMA/comments/1yatthf/i_trained_a_151m_parameter_transformer_from/) | 722 | 1 |
-| 2 | [AWS will let you run Claude on-prem so you don't have to trust Anthropic with y…](https://www.reddit.com/r/LocalLLaMA/comments/1yb76rp/aws_will_let_you_run_claude_onprem_so_you_dont/) | 546 | 1 |
-| 3 | [Data point: Moderna says it doesn't trust cloud and is going local](https://www.reddit.com/r/LocalLLaMA/comments/1ybd6vd/data_point_moderna_says_it_doesnt_trust_cloud_and/) | 542 | 1 |
-| 4 | [GLM 5.5 incoming?](https://www.reddit.com/r/LocalLLaMA/comments/1yb4d32/glm_55_incoming/) | 520 | 1 |
-| 5 | [Qwen3.8-27B that learns without fine-tuning](https://www.reddit.com/r/LocalLLaMA/comments/1yasyak/qwen3827b_that_learns_without_finetuning/) | 455 | 1 |
+| 1 | [Qwen/Qwen4-35B-A3B · Hugging Face](https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/) | 3.8K | 1 |
+| 2 | [Qwen4 35B A3B Uncensored](https://www.reddit.com/r/LocalLLaMA/comments/1ycdks7/qwen4_35b_a3b_uncensored/) | 1.3K | 1 |
+| 3 | [Ugh, the wait for Qwen 4.1 is killing me, where is it!?](https://www.reddit.com/r/LocalLLaMA/comments/1yccxam/ugh_the_wait_for_qwen_41_is_killing_me_where_is_it/) | 845 | 1 |
+| 4 | [Philipp Emanuel Weidmann - Wikipedia - p-e-w / Heretic](https://www.reddit.com/r/LocalLLaMA/comments/1ybygn1/philipp_emanuel_weidmann_wikipedia_pew_heretic/) | 795 | 1 |
+| 5 | [Qwen4 support merged in llama.cpp](https://www.reddit.com/r/LocalLLaMA/comments/1yc3q8w/qwen4_support_merged_in_llamacpp/) | 742 | 1 |
 
 **r/programming**
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
-| 1 | [JetBrains at 26: Our Priorities](https://www.reddit.com/r/programming/comments/1yauvec/jetbrains_at_26_our_priorities/) | 536 | 1 |
-| 2 | [Proof-Oriented Programming in Verus vs. Lean](https://www.reddit.com/r/programming/comments/1ybfvq4/prooforiented_programming_in_verus_vs_lean/) | 33 | 1 |
-| 3 | [What is a specification ? What KAOS teaches spec-driven development.](https://www.reddit.com/r/programming/comments/1ybbcoi/what_is_a_specification_what_kaos_teaches/) | 3 | 1 |
-| 4 | [Connection Refused, Timeouts and Unreachable Hosts Explained](https://www.reddit.com/r/programming/comments/1ybf8w5/connection_refused_timeouts_and_unreachable_hosts/) | 2 | 1 |
-| 5 | [Advent of Kernel Optimization](https://www.reddit.com/r/programming/comments/1yb54d3/advent_of_kernel_optimization/) | 0 | 1 |
+| 1 | [How Module Lattice Cryptography Works](https://www.reddit.com/r/programming/comments/1ybz4u3/how_module_lattice_cryptography_works/) | 110 | 1 |
+| 2 | [How a tiny HTTP response preview ended up buffering a 64 MB download](https://www.reddit.com/r/programming/comments/1yc9juc/how_a_tiny_http_response_preview_ended_up/) | 48 | 1 |
+| 3 | [Heterogeneous collections using compact handles](https://www.reddit.com/r/programming/comments/1yc6uha/heterogeneous_collections_using_compact_handles/) | 29 | 1 |
+| 4 | [A Vision for Pascal 2030 at EKON](https://www.reddit.com/r/programming/comments/1yc9yj0/a_vision_for_pascal_2030_at_ekon/) | 13 | 1 |
+| 5 | [Our Journey Migrating to AWS IMDSv2](https://www.reddit.com/r/programming/comments/1yc6geh/our_journey_migrating_to_aws_imdsv2/) | 11 | 1 |
 
 **Trending now**
 
 | # | Title | posts | days on list |
 |---:|---|---:|---:|
-| 1 | [Anthropic details AI cryptography attack](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4) | 2.3K | 2 |
-| 2 | [Bluesky Wrapped 2026](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5) | 5.2K | 1 |
-| 3 | [Nvidia corruption allegations](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f) | 6.4K | 1 |
-| 4 | [ICE plans social media monitoring](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc) | 3.5K | 2 |
-| 5 | [First day of December](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242) | 3K | 2 |
-| 6 | [Boreen daily trivia scores](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f) | 1.5K | 1 |
-| 7 | [Michael Caine dies](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d) | 4.2K | 2 |
-| 8 | [Name a quote from Star Trek](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a3a60f1afccf) | 311 | 1 |
-| 9 | [Congress energy permitting overhaul vote](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2) | 2K | 1 |
-| 10 | [Powerful storm hits Los Angeles](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c) | 2.7K | 2 |
+| 1 | [US payrolls fall in November](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d29c2d81eb2b) | 236 | 1 |
+| 2 | [Musk says many people seem like NPCs](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/01a997283543) | 1.1K | 1 |
+| 3 | [Bluesky Wrapped 2026](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5) | 9.1K | 2 |
+| 4 | [NSA urges post-quantum encryption shift](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4) | 4.5K | 1 |
+| 5 | [Incident reported at Sarov nuclear center](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f37ce8f8664f) | 472 | 1 |
+| 6 | [Carney says Canada will miss climate targets](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b464215f54db) | 689 | 1 |
+| 7 | [Bird photography](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194) | 6.8K | 1 |
+| 8 | [Warren Buffett dies at 96](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9) | 4.5K | 1 |
+| 9 | [Michael Caine dies](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d) | 4.6K | 3 |
+| 10 | [Harry Potter crew flies trans flag](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/edc38b84271c) | 798 | 1 |
 
 
-Last run: 2026-12-03T06:09:10.700Z, 8 datasets, 46 API credits.
+Last run: 2026-12-04T14:16:33.984Z, 8 datasets, 46 API credits.
 <!-- snapshot:end -->
 
 ## Notes on the sources

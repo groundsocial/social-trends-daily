@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-03T06:09:10.700Z",
-  "days_collected": 3,
+  "updated_at": "2026-12-04T14:16:33.984Z",
+  "days_collected": 4,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
-          "title": "Anthropic details AI cryptography attack",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
-          "metric": 2285,
+          "title": "US payrolls fall in November",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d29c2d81eb2b",
+          "metric": 236,
           "meta": {
             "status": "trending",
-            "category": "science-tech",
-            "started_at": "2026-11-29T15:44:21.078585+00:00",
-            "description": "Claude found a theoretical way to break post-quantum lattice math, but it would take eons."
+            "category": "business",
+            "started_at": "2026-12-04T13:34:24.751043+00:00",
+            "description": "Nonfarm employment dropped by 6,000 against forecasts of growth, with September and October revised down."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 2,
+          "title": "Musk says many people seem like NPCs",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/01a997283543",
+          "metric": 1093,
+          "meta": {
+            "status": "cooling",
+            "category": "science-tech",
+            "started_at": "2026-12-04T00:54:25.745989+00:00",
+            "description": "In a Tablet Magazine interview about AI, Elon Musk said many people have a limited \"dialogue tree.\""
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
           "title": "Bluesky Wrapped 2026",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
-          "metric": 5183,
+          "metric": 9112,
           "meta": {
             "status": "cooling",
             "category": "science-tech",
             "started_at": "2026-12-01T03:34:23.192779+00:00",
             "description": "Users share yearly stats like most-used words, conversation counts and busiest posting months."
           },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Nvidia corruption allegations",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4c1b75a716f",
-          "metric": 6426,
-          "meta": {
-            "status": "cooling",
-            "category": "business",
-            "started_at": "2026-11-24T18:37:52.591179+00:00",
-            "description": "Users discuss corruption claims around the chipmaker and CEO Jensen Huang, and possible economic fallout."
-          },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 4,
-          "title": "ICE plans social media monitoring",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
-          "metric": 3548,
+          "title": "NSA urges post-quantum encryption shift",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+          "metric": 4522,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-01T20:54:25.379397+00:00",
-            "description": "Immigration and Customs Enforcement reportedly intends to watch users' online posts in real time."
+            "category": "science-tech",
+            "started_at": "2026-11-29T15:44:21.078585+00:00",
+            "description": "After AI firms disclosed threats to current cryptography, the agency urged faster upgrades."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "First day of December",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242",
-          "metric": 3015,
+          "title": "Incident reported at Sarov nuclear center",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f37ce8f8664f",
+          "metric": 472,
           "meta": {
-            "status": "stale",
-            "category": "culture",
-            "started_at": "2026-12-01T18:04:19.904806+00:00",
-            "description": "Users open advent calendars, make holiday plans and look back on the year as the month starts."
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-04T08:04:22.715183+00:00",
+            "description": "Russia's main nuclear weapons facility, VNIIEF, reports an emergency with serious consequences during maintenance."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Boreen daily trivia scores",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
-          "metric": 1545,
+          "title": "Carney says Canada will miss climate targets",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b464215f54db",
+          "metric": 689,
           "meta": {
-            "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-11-24T08:54:19.623256+00:00",
-            "description": "Users share their mileage from puzzle 016 of the English trivia game that rewards rare answers."
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-03T15:34:30.630954+00:00",
+            "description": "Prime Minister Mark Carney's video address launches a Net-Zero Action Agenda framework instead of a full plan."
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
+          "title": "Bird photography",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+          "metric": 6780,
+          "meta": {
+            "status": "cooling",
+            "category": "culture",
+            "started_at": "2026-11-11T16:34:21.254650+00:00",
+            "description": "Users share photos of flickers, redwings, ospreys, and other birds for daily themes."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Warren Buffett dies at 96",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be100b4545f9",
+          "metric": 4455,
+          "meta": {
+            "status": "stale",
+            "category": "business",
+            "started_at": "2026-12-01T23:04:20.394416+00:00",
+            "description": "The billionaire known as the Oracle of Omaha led Berkshire Hathaway and gave billions to charity."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
           "title": "Michael Caine dies",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/100e2bcf-4b4c-4726-8b69-c39c9449359d",
-          "metric": 4153,
+          "metric": 4594,
           "meta": {
             "status": "stale",
             "category": "entertainment",
             "started_at": "2026-12-01T17:34:20.376321+00:00",
             "description": "Users remember the Oscar-winning British actor and share their favorite performances."
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
-          "rank": 8,
-          "title": "Name a quote from Star Trek",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a3a60f1afccf",
-          "metric": 311,
+          "rank": 10,
+          "title": "Harry Potter crew flies trans flag",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/edc38b84271c",
+          "metric": 798,
           "meta": {
             "status": "stale",
             "category": "entertainment",
-            "started_at": "2026-12-02T22:34:21.593032+00:00",
-            "description": "Users share favorite lines from the sci-fi franchise, from Vulcan proverbs to \"Send in a probe!\""
+            "started_at": "2026-12-03T17:24:22.607420+00:00",
+            "description": "Workers on HBO's series reportedly displayed a transgender pride flag in defiance of JK Rowling."
           },
           "days_on_list": 1
         },
         {
-          "rank": 9,
+          "rank": 11,
+          "title": "Data center ballot measures",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a56eadca42c5",
+          "metric": 11605,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-10-29T12:54:25.916698+00:00",
+            "description": "Voters weighed local data center proposals as Gina Hinojosa calls for a Texas moratorium."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 12,
+          "title": "Trump insults Collins over Huang question",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e7936acd4bdd",
+          "metric": 2383,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-03T11:54:18.953774+00:00",
+            "description": "Kaitlan Collins asked how Nvidia's Jensen Huang was cleared over chip sales, and Trump attacked her intelligence."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 13,
           "title": "Congress energy permitting overhaul vote",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da15c7389a2",
-          "metric": 2019,
+          "metric": 2475,
           "meta": {
             "status": "stale",
             "category": "politics",
             "started_at": "2026-11-30T20:04:20.579609+00:00",
             "description": "Bill would rewrite environmental laws to speed pipelines, mines and power lines; Stephen Miller cheers it."
           },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "Powerful storm hits Los Angeles",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ded6426ab70c",
-          "metric": 2678,
-          "meta": {
-            "status": "stale",
-            "category": "other",
-            "started_at": "2026-11-28T17:24:25.189564+00:00",
-            "description": "Evacuation warnings issued as the National Weather Service warns of life-threatening flooding."
-          },
           "days_on_list": 2
         },
         {
-          "rank": 11,
-          "title": "Favorite R.E.M. songs",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e16776222c79",
-          "metric": 173,
-          "meta": {
-            "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-02T21:14:27.479126+00:00",
-            "description": "Users pick standout tracks like Nightswimming, Losing My Religion and Strange Currencies."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "Actor Chi McBride dies",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711abc01ca38",
-          "metric": 880,
-          "meta": {
-            "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-02T21:44:21.749669+00:00",
-            "description": "Users remember the Pushing Daisies star's smooth voice, TV career, and witty press tour jokes."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "\"There were six of us\" Avengers meme",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3cb02f46b89d",
-          "metric": 725,
-          "meta": {
-            "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-01T23:04:20.394416+00:00",
-            "description": "Users riff on the line about the original six Avengers, pairing it with images of other groups."
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 14,
-          "title": "GTA VI's Jason and Lucia",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
-          "metric": 5852,
+          "title": "Medicare for All and universal healthcare",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/eecf5d7b03b0",
+          "metric": 2043,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-11-25T04:54:19.460472+00:00",
-            "description": "Users discuss Rockstar's lead couple, including Jason refusing to hook up when his partner is drunk."
+            "category": "politics",
+            "started_at": "2026-11-22T23:04:22.509640+00:00",
+            "description": "Users discuss single-payer plans, US health spending, and how other countries cover care."
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Trump's ties to Jensen Huang",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4473d9bf5650",
-          "metric": 386,
+          "title": "Avengers: Doomsday surprise characters reported",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+          "metric": 3139,
           "meta": {
             "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-02T15:14:22.956394+00:00",
-            "description": "Andy Borowitz satire and national security worries target the Nvidia CEO's closeness to the president."
+            "category": "entertainment",
+            "started_at": "2026-11-25T21:34:19.832588+00:00",
+            "description": "Omelete says several unannounced heroes will appear in the Marvel film, opening December 18."
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Maceo Parker dies at 83",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f64f95ec033c",
-          "metric": 898,
+          "title": "Record El Niño drives global heat",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/134024c7bac4",
+          "metric": 165,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-02T13:44:20.840946+00:00",
-            "description": "The funk saxophonist played with James Brown, Parliament-Funkadelic, and Prince."
+            "category": "science-tech",
+            "started_at": "2026-12-03T16:14:21.146060+00:00",
+            "description": "The UN weather agency calls this El Niño the strongest since 1950, with unusual winter warmth worldwide."
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Duffy's $50 billion funding request",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a5cd6a8b73a2",
-          "metric": 343,
+          "title": "Supreme Court weighs AR-15 bans",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3fcb8ae7b873",
+          "metric": 2446,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-02T15:34:18.578803+00:00",
-            "description": "Sen. Tammy Duckworth tells Transportation Secretary Sean Duffy his letter to Congress is not a plan."
+            "started_at": "2026-12-02T17:14:23.807862+00:00",
+            "description": "Sonia Sotomayor and Samuel Alito probe Connecticut's post-Sandy Hook rifle law in arguments."
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "Hegseth adviser Tami Radabaugh's Pentagon role",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/05143df99219",
-          "metric": 182,
+          "title": "Nick Fuentes kicked out of Chicago restaurant",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b7a11c889bf7",
+          "metric": 988,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-02T21:14:27.479126+00:00",
-            "description": "CNN says the former Fox News producer is effectively running the Pentagon for Hegseth."
+            "started_at": "2026-12-02T13:04:23.229499+00:00",
+            "description": "A bartender ejected the white supremacist in a confrontation that included raw ground beef."
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Labour plans wider BBC licence fee",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b1956d7f7359",
-          "metric": 154,
+          "title": "Super PAC spending in midterms",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/24db1aa76042",
+          "metric": 190,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-02T12:44:24.396457+00:00",
-            "description": "The UK government may make households with streaming services pay; Kemi Badenoch objects."
+            "started_at": "2026-12-04T03:54:19.210950+00:00",
+            "description": "Filings show MAGA Inc. spent $471 million and Elon Musk gave $486 million in the midterms."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Most painful celebrity deaths this year",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f4faa3a249f5",
-          "metric": 210,
+          "title": "2026 midterm elections",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/469e12764611",
+          "metric": 203,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-02T22:14:23.669346+00:00",
-            "description": "Users name the famous people whose passing affected them most over the past year."
+            "category": "politics",
+            "started_at": "2026-12-03T14:44:22.731766+00:00",
+            "description": "Races for Congress and state offices, including lieutenant governorships, in the 2026 midterms."
           },
           "days_on_list": 1
         }

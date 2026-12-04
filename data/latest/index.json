@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T06:09:10.700Z",
-  "date": "2026-12-03",
+  "updated_at": "2026-12-04T14:16:33.984Z",
+  "date": "2026-12-04",
   "credits_spent": 46,
   "feeds": [
     {
       "id": "google-trends",
       "title": "Google trending searches",
       "description": "The top 25 trending searches of the past 24 hours by search volume, in five countries.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "US",
@@ -43,7 +43,7 @@
       "id": "youtube-trending",
       "title": "YouTube trending videos",
       "description": "The videos on YouTube's US trending shelves for music, gaming, news and sports.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "music",
@@ -74,7 +74,7 @@
       "id": "tiktok-trending",
       "title": "TikTok trending videos and sounds",
       "description": "TikTok's top-videos board (US, past 7 days, by views) and what a new, logged-out visitor sees on the For You feed in the US and UK, with the sounds and hashtags those videos use.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "top-videos-us",
@@ -115,7 +115,7 @@
       "id": "apple-music-top-songs",
       "title": "Apple Music top songs",
       "description": "The Apple Music top 50 songs chart for the US and the UK.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "us",
@@ -136,27 +136,27 @@
       "id": "github-trending",
       "title": "GitHub trending repositories",
       "description": "GitHub's daily trending repositories: all languages, Python, TypeScript and Rust, ranked as GitHub ranks them, with stars gained today.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "all",
           "label": "All languages",
-          "items": 16
+          "items": 10
         },
         {
           "group": "python",
           "label": "Python",
-          "items": 24
+          "items": 12
         },
         {
           "group": "typescript",
           "label": "TypeScript",
-          "items": 18
+          "items": 17
         },
         {
           "group": "rust",
           "label": "Rust",
-          "items": 15
+          "items": 8
         }
       ],
       "latest": "data/latest/github-trending.json",
@@ -167,7 +167,7 @@
       "id": "hacker-news",
       "title": "Hacker News front page",
       "description": "The top 30 stories on Hacker News at collection time.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "top",
@@ -183,22 +183,22 @@
       "id": "reddit-tech",
       "title": "Top Reddit posts in tech subreddits",
       "description": "The top 10 posts of the past day in ten developer, AI and startup subreddits. Not affiliated with Reddit.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "programming",
           "label": "r/programming",
-          "items": 6
+          "items": 10
         },
         {
           "group": "webdev",
           "label": "r/webdev",
-          "items": 7
+          "items": 4
         },
         {
           "group": "MachineLearning",
           "label": "r/MachineLearning",
-          "items": 8
+          "items": 4
         },
         {
           "group": "LocalLLaMA",
@@ -218,7 +218,7 @@
         {
           "group": "datascience",
           "label": "r/datascience",
-          "items": 1
+          "items": 2
         },
         {
           "group": "technology",
@@ -228,7 +228,7 @@
         {
           "group": "startups",
           "label": "r/startups",
-          "items": 7
+          "items": 9
         },
         {
           "group": "SaaS",
@@ -244,7 +244,7 @@
       "id": "bluesky-trends",
       "title": "Bluesky trending topics",
       "description": "What is trending on Bluesky right now, with post counts.",
-      "updated_at": "2026-12-03T06:09:10.700Z",
+      "updated_at": "2026-12-04T14:16:33.984Z",
       "groups": [
         {
           "group": "now",

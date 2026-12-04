@@ -235,3 +235,82 @@ date,group,rank,title,url,metric
 2026-12-03,SaaS,8,A little appreciation for everyone building in the SaaS space 🚀,https://www.reddit.com/r/SaaS/comments/1yasq61/a_little_appreciation_for_everyone_building_in/,11
 2026-12-03,SaaS,9,I take the keyboard away from every founder I work with,https://www.reddit.com/r/SaaS/comments/1ybgj2f/i_take_the_keyboard_away_from_every_founder_i/,9
 2026-12-03,SaaS,10,Building a free online circuit simulator for hardware engineers.,https://www.reddit.com/r/SaaS/comments/1yb13dh/building_a_free_online_circuit_simulator_for/,7
+2026-12-04,programming,1,How Module Lattice Cryptography Works,https://www.reddit.com/r/programming/comments/1ybz4u3/how_module_lattice_cryptography_works/,110
+2026-12-04,programming,2,How a tiny HTTP response preview ended up buffering a 64 MB download,https://www.reddit.com/r/programming/comments/1yc9juc/how_a_tiny_http_response_preview_ended_up/,48
+2026-12-04,programming,3,Heterogeneous collections using compact handles,https://www.reddit.com/r/programming/comments/1yc6uha/heterogeneous_collections_using_compact_handles/,29
+2026-12-04,programming,4,A Vision for Pascal 2030 at EKON,https://www.reddit.com/r/programming/comments/1yc9yj0/a_vision_for_pascal_2030_at_ekon/,13
+2026-12-04,programming,5,Our Journey Migrating to AWS IMDSv2,https://www.reddit.com/r/programming/comments/1yc6geh/our_journey_migrating_to_aws_imdsv2/,11
+2026-12-04,programming,6,Entity Framework Core Query Plans in Rider: EFCore Visualizer 1.0,https://www.reddit.com/r/programming/comments/1ybwvem/entity_framework_core_query_plans_in_rider_efcore/,10
+2026-12-04,programming,7,SNIA SDC2026 - SMB3 POSIX Extensions: From Plumbing to Flowing,https://www.reddit.com/r/programming/comments/1ycbzm4/snia_sdc2026_smb3_posix_extensions_from_plumbing/,7
+2026-12-04,programming,8,blit: immediate (yet deferred) mode UI,https://www.reddit.com/r/programming/comments/1ybxqy2/blit_immediate_yet_deferred_mode_ui/,7
+2026-12-04,programming,9,Wax: A User-Friendly Syntax for WebAssembly,https://www.reddit.com/r/programming/comments/1yco7t3/wax_a_userfriendly_syntax_for_webassembly/,5
+2026-12-04,programming,10,ArkType 3.0: set-theoretic precompilation for TypeScript validation,https://www.reddit.com/r/programming/comments/1ybzrth/arktype_30_settheoretic_precompilation_for/,4
+2026-12-04,webdev,1,"Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle join NSA and CISA in pushing faster post-quantum crypto migration",https://www.reddit.com/r/webdev/comments/1ycjszt/amazon_anthropic_apple_cloudflare_google/,32
+2026-12-04,webdev,2,JS on the backend feels weird to me after years of using Spring Boot,https://www.reddit.com/r/webdev/comments/1yckt4h/js_on_the_backend_feels_weird_to_me_after_years/,20
+2026-12-04,webdev,3,What are some good podcasts/videos discussing system design/architecture in simpler terms?,https://www.reddit.com/r/webdev/comments/1yc1nxi/what_are_some_good_podcastsvideos_discussing/,14
+2026-12-04,webdev,4,What should developers consider before building a premium automotive website from scratch?,https://www.reddit.com/r/webdev/comments/1yce9k8/what_should_developers_consider_before_building_a/,0
+2026-12-04,MachineLearning,1,"Which phenomenal papers, blog articles, courses, books, dissertations have you gone through that proved pivotal for your research or engineering work in ML? [D]",https://www.reddit.com/r/MachineLearning/comments/1ycgaic/which_phenomenal_papers_blog_articles_courses/,58
+2026-12-04,MachineLearning,2,"Train the context, not the weights: optimizing only an agent's harness matched RL fine-tuning (Nemotron 3.5 Super, AutomationBench) [R]",https://www.reddit.com/r/MachineLearning/comments/1ybyb53/train_the_context_not_the_weights_optimizing_only/,36
+2026-12-04,MachineLearning,3,Are PINNs and ML surrogates actually useful in industrial engineering? What am I missing? [D],https://www.reddit.com/r/MachineLearning/comments/1ybvzwp/are_pinns_and_ml_surrogates_actually_useful_in/,9
+2026-12-04,MachineLearning,4,Recovering CLIP ViT-B/32 as a standalone CPU/CUDA program: source and benchmarks [R],https://www.reddit.com/r/MachineLearning/comments/1ycjtt4/recovering_clip_vitb32_as_a_standalone_cpucuda/,4
+2026-12-04,LocalLLaMA,1,Qwen/Qwen4-35B-A3B · Hugging Face,https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/,3755
+2026-12-04,LocalLLaMA,2,Qwen4 35B A3B Uncensored,https://www.reddit.com/r/LocalLLaMA/comments/1ycdks7/qwen4_35b_a3b_uncensored/,1250
+2026-12-04,LocalLLaMA,3,"Ugh, the wait for Qwen 4.1 is killing me, where is it!?",https://www.reddit.com/r/LocalLLaMA/comments/1yccxam/ugh_the_wait_for_qwen_41_is_killing_me_where_is_it/,845
+2026-12-04,LocalLLaMA,4,Philipp Emanuel Weidmann - Wikipedia - p-e-w / Heretic,https://www.reddit.com/r/LocalLLaMA/comments/1ybygn1/philipp_emanuel_weidmann_wikipedia_pew_heretic/,795
+2026-12-04,LocalLLaMA,5,Qwen4 support merged in llama.cpp,https://www.reddit.com/r/LocalLLaMA/comments/1yc3q8w/qwen4_support_merged_in_llamacpp/,742
+2026-12-04,LocalLLaMA,6,"That was a huge leap, Qwen4 35B exceeding GPT-6 Luna in Agentic Coding",https://www.reddit.com/r/LocalLLaMA/comments/1yck59h/that_was_a_huge_leap_qwen4_35b_exceeding_gpt6/,694
+2026-12-04,LocalLLaMA,7,Unsloth: Qwen4 35B-A3B,https://www.reddit.com/r/LocalLLaMA/comments/1yccmkq/unsloth_qwen4_35ba3b/,568
+2026-12-04,LocalLLaMA,8,"Qwen4-35B-A3B - Benchmarks, Evaluations, t/s stats, Feedback - Long thread",https://www.reddit.com/r/LocalLLaMA/comments/1ycdxl0/qwen435ba3b_benchmarks_evaluations_ts_stats/,562
+2026-12-04,LocalLLaMA,9,Jensen’s support for open source AI in Senate testimony,https://www.reddit.com/r/LocalLLaMA/comments/1ycl205/jensens_support_for_open_source_ai_in_senate/,344
+2026-12-04,LocalLLaMA,10,Qwen4-35B-A3B is pretty solid,https://www.reddit.com/r/LocalLLaMA/comments/1ycgd1o/qwen435ba3b_is_pretty_solid/,293
+2026-12-04,artificial,1,"Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",https://www.reddit.com/r/artificial/comments/1yc51d5/bill_gates_warns_congress_to_rein_in_openai/,364
+2026-12-04,artificial,2,"Google's CellGemma screened 15,000 drugs on a computer, sent 5 to the bench — 3 worked",https://www.reddit.com/r/artificial/comments/1yc17d5/googles_cellgemma_screened_15000_drugs_on_a/,269
+2026-12-04,artificial,3,"Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",https://www.reddit.com/r/artificial/comments/1yc3mcc/dev_behind_unofficial_gta_6_pc_port_allegedly/,123
+2026-12-04,artificial,4,Is Fear Becoming a Marketing Tool in the AI Industry?,https://www.reddit.com/r/artificial/comments/1yc01q7/is_fear_becoming_a_marketing_tool_in_the_ai/,20
+2026-12-04,artificial,5,"OpenEuroLLM releases Prelude 9B, a fully open 9B base model trained on ~10T tokens",https://www.reddit.com/r/artificial/comments/1ycbjuy/openeurollm_releases_prelude_9b_a_fully_open_9b/,10
+2026-12-04,artificial,6,"US agencies say AI discoveries affect some cryptography, but assess no immediate, widespread threat",https://www.reddit.com/r/artificial/comments/1ycg8ot/us_agencies_say_ai_discoveries_affect_some/,9
+2026-12-04,artificial,7,A 5-Year-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Families Sue Over Noise and Vibrations,https://www.reddit.com/r/artificial/comments/1ycl4dc/a_5yearold_cant_sleep_as_microsofts_ai_data/,8
+2026-12-04,artificial,8,DoorDash says AI-powered attack exposed user contact information,https://www.reddit.com/r/artificial/comments/1ycfy72/doordash_says_aipowered_attack_exposed_user/,6
+2026-12-04,artificial,9,Intellectual Debt After Generative AI,https://www.reddit.com/r/artificial/comments/1yc7rgo/intellectual_debt_after_generative_ai/,5
+2026-12-04,artificial,10,Non engineer trying to learn AI while battling adhd,https://www.reddit.com/r/artificial/comments/1ycn029/non_engineer_trying_to_learn_ai_while_battling/,3
+2026-12-04,ChatGPT,1,This might be the best I've seen in a week,https://www.reddit.com/r/ChatGPT/comments/1ybwyhu/this_might_be_the_best_ive_seen_in_a_week/,686
+2026-12-04,ChatGPT,2,"Bernie responds to ""but China"" - ""the Chinese leadership and people are not stupid, and they understand that losing control over this technology is not only a danger to their continued rule, it is a danger to the existence and wellbeing of the people of China""",https://www.reddit.com/r/ChatGPT/comments/1ybxpit/bernie_responds_to_but_china_the_chinese/,635
+2026-12-04,ChatGPT,3,They're literally the same person,https://www.reddit.com/r/ChatGPT/comments/1yc61r1/theyre_literally_the_same_person/,466
+2026-12-04,ChatGPT,4,Modern art,https://www.reddit.com/r/ChatGPT/comments/1yckjvw/modern_art/,431
+2026-12-04,ChatGPT,5,Chatgpt can do stereograms now,https://www.reddit.com/r/ChatGPT/comments/1ycj0fl/chatgpt_can_do_stereograms_now/,302
+2026-12-04,ChatGPT,6,"No ""Kaba Time 🌯"" now 😭",https://www.reddit.com/r/ChatGPT/comments/1yck3pl/no_kaba_time_now/,223
+2026-12-04,ChatGPT,7,Chatting dramatically improved mental health,https://www.reddit.com/r/ChatGPT/comments/1yc9pe7/chatting_dramatically_improved_mental_health/,180
+2026-12-04,ChatGPT,8,You want to play an RPG with ChatGPT?,https://www.reddit.com/r/ChatGPT/comments/1yc6jxm/you_want_to_play_an_rpg_with_chatgpt/,145
+2026-12-04,ChatGPT,9,At least a few times a week I question why I'm paying $200/mo for this,https://www.reddit.com/r/ChatGPT/comments/1yc7lpb/at_least_a_few_times_a_week_i_question_why_im/,134
+2026-12-04,ChatGPT,10,ChatGPT keeps saying I need to go to the hospital,https://www.reddit.com/r/ChatGPT/comments/1yc63h5/chatgpt_keeps_saying_i_need_to_go_to_the_hospital/,89
+2026-12-04,datascience,1,A model-checking tool that gets louder as you drag a curve away from its best fit,https://www.reddit.com/r/datascience/comments/1yc0bqs/a_modelchecking_tool_that_gets_louder_as_you_drag/,7
+2026-12-04,datascience,2,What could be explanations for this (imho obvious data-error)?,https://www.reddit.com/r/datascience/comments/1yc4uaw/what_could_be_explanations_for_this_imho_obvious/,2
+2026-12-04,technology,1,President Crashes Out Over Nvidia CEO Jensen Huang’s Disastrous Hearing,https://www.reddit.com/r/technology/comments/1yc05tg/president_crashes_out_over_nvidia_ceo_jensen/,39943
+2026-12-04,technology,2,Jensen Huang accused of having ‘sold out’ US during tense Senate hearing,https://www.reddit.com/r/technology/comments/1yc9pg0/jensen_huang_accused_of_having_sold_out_us_during/,8788
+2026-12-04,technology,3,The myth of the tech CEO ‘genius’ is dumb. Jensen Huang is just the latest proof. | We need to stop mythologizing the supposed brilliance of business executives.,https://www.reddit.com/r/technology/comments/1yclym3/the_myth_of_the_tech_ceo_genius_is_dumb_jensen/,8220
+2026-12-04,technology,4,Sen. John Kennedy In Absolute Disbelief Over Jensen Huang's Naivete: 'Do You Think Elvis Is Still Alive?',https://www.reddit.com/r/technology/comments/1yc1yel/sen_john_kennedy_in_absolute_disbelief_over/,4638
+2026-12-04,technology,5,"Jensen Huang lied to Congress and should be prosecuted, Warren says",https://www.reddit.com/r/technology/comments/1ycm0vo/jensen_huang_lied_to_congress_and_should_be/,3454
+2026-12-04,technology,6,Bitcoin crashes amid fears AI could break cryptocurrency,https://www.reddit.com/r/technology/comments/1ybxcc8/bitcoin_crashes_amid_fears_ai_could_break/,3251
+2026-12-04,technology,7,Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm — perp was recruited via Fiverr in exchange for a 20% cut of workers' income,https://www.reddit.com/r/technology/comments/1ybv9jb/canadian_mounties_raid_home_of_unwitting_occupant/,2178
+2026-12-04,technology,8,"GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million — Game Informer Vault collection built over three decades by former magazine staff, sparking anger from ex-editors who wanted it donated instead",https://www.reddit.com/r/technology/comments/1ycbuev/gamestops_14000item_ebay_auction_of_gaming/,1760
+2026-12-04,technology,9,"4,352°F plasma makes cement in 20 seconds, cuts emissions by 90%",https://www.reddit.com/r/technology/comments/1ycf55n/4352f_plasma_makes_cement_in_20_seconds_cuts/,1648
+2026-12-04,technology,10,Tesla could owe millions after judge tentatively finds it discriminated against Black workers,https://www.reddit.com/r/technology/comments/1yc4eb3/tesla_could_owe_millions_after_judge_tentatively/,1603
+2026-12-04,startups,1,"If someone sent you this, you might be an ass tier non-technical founder - I will not promote",https://www.reddit.com/r/startups/comments/1yc6akb/if_someone_sent_you_this_you_might_be_an_ass_tier/,30
+2026-12-04,startups,2,"How do you deal with the post-launch ""Oh god nobody's buying it"" feeling? I will not promote.",https://www.reddit.com/r/startups/comments/1yc7r3i/how_do_you_deal_with_the_postlaunch_oh_god/,11
+2026-12-04,startups,3,"Honestly, I've been feeling like shit lately (I will not promote)",https://www.reddit.com/r/startups/comments/1yc0obq/honestly_ive_been_feeling_like_shit_lately_i_will/,11
+2026-12-04,startups,4,what was your biggest issue when you started out? (i will not promote),https://www.reddit.com/r/startups/comments/1ycaypr/what_was_your_biggest_issue_when_you_started_out/,9
+2026-12-04,startups,5,"When did you start talking to pre-seed, seed and Series A investors? I will not promote",https://www.reddit.com/r/startups/comments/1yc9tyi/when_did_you_start_talking_to_preseed_seed_and/,6
+2026-12-04,startups,6,"I will not promote: BITS grad, months into a FAANG SDE job, thinking of quitting. How to decide?",https://www.reddit.com/r/startups/comments/1ycjaf3/i_will_not_promote_bits_grad_months_into_a_faang/,3
+2026-12-04,startups,7,Where Am I Going Wrong (In Trying To Get User Sign Ups - I will not promote),https://www.reddit.com/r/startups/comments/1yc3o6r/where_am_i_going_wrong_in_trying_to_get_user_sign/,3
+2026-12-04,startups,8,"Is $55K Angel check for 10% of founders’ exit, with a $4M forfeiture threshold, decent terms? I will not promote.",https://www.reddit.com/r/startups/comments/1ycn3s9/is_55k_angel_check_for_10_of_founders_exit_with_a/,2
+2026-12-04,startups,9,How do you find design partners fast in a traditional industry? (I will not promote),https://www.reddit.com/r/startups/comments/1ycnm40/how_do_you_find_design_partners_fast_in_a/,1
+2026-12-04,SaaS,1,Most people here are lying,https://www.reddit.com/r/SaaS/comments/1ybwg14/most_people_here_are_lying/,109
+2026-12-04,SaaS,2,"Update: I actually took your advice and pitched the Student Representative Council (SRC) to sponsor my 11k-user campus map. They called me ""selfish"" and told me to ""bring something better next time",https://www.reddit.com/r/SaaS/comments/1ybzz1z/update_i_actually_took_your_advice_and_pitched/,68
+2026-12-04,SaaS,3,How many of you actually built a product for a specific group instead of everyone?,https://www.reddit.com/r/SaaS/comments/1ycdqed/how_many_of_you_actually_built_a_product_for_a/,25
+2026-12-04,SaaS,4,This is how saas founders day starts,https://www.reddit.com/r/SaaS/comments/1yckms2/this_is_how_saas_founders_day_starts/,19
+2026-12-04,SaaS,5,Technical founders with zero audience: how did you get your first 10 users?,https://www.reddit.com/r/SaaS/comments/1ybwdlh/technical_founders_with_zero_audience_how_did_you/,18
+2026-12-04,SaaS,6,How long does it realistically take to start making money from a SaaS,https://www.reddit.com/r/SaaS/comments/1ycg28q/how_long_does_it_realistically_take_to_start/,16
+2026-12-04,SaaS,7,Curious what everyone here is building,https://www.reddit.com/r/SaaS/comments/1yby4on/curious_what_everyone_here_is_building/,16
+2026-12-04,SaaS,8,Doubting my app before launch.,https://www.reddit.com/r/SaaS/comments/1yc3ey4/doubting_my_app_before_launch/,15
+2026-12-04,SaaS,9,I built 5 free tools to help startup founders save money and get into accelerators,https://www.reddit.com/r/SaaS/comments/1yc9om9/i_built_5_free_tools_to_help_startup_founders/,12
+2026-12-04,SaaS,10,Anyone have specific advice for getting potential customers to talk to you?,https://www.reddit.com/r/SaaS/comments/1ybyjif/anyone_have_specific_advice_for_getting_potential/,10
