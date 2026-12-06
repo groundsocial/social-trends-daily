@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-05T15:10:00.652Z",
-  "days_collected": 5,
+  "updated_at": "2026-12-06T15:10:51.987Z",
+  "days_collected": 6,
   "groups": [
     {
       "group": "now",
@@ -18,263 +18,263 @@
       "items": [
         {
           "rank": 1,
-          "title": "Trump's 'November 3' election remark",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4de1e0f5736b",
-          "metric": 242,
+          "title": "Rick Scott criticizes Canadian healthcare",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/551437ad817d",
+          "metric": 126,
           "meta": {
             "status": "trending",
             "category": "politics",
-            "started_at": "2026-12-04T13:24:21.383375+00:00",
-            "description": "In a December speech, Donald Trump talked about a past vote as if it were still ahead."
+            "started_at": "2026-12-05T20:14:20.890481+00:00",
+            "description": "Republican Sen. Rick Scott says people in Canada are dying while waiting for 'free' care."
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Selling ad space in GTA",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7678edb0318c",
-          "metric": 427,
+          "title": "Russia's record troop losses in Ukraine",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0752e68b003c",
+          "metric": 594,
           "meta": {
-            "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-05T02:54:20.038494+00:00",
-            "description": "Users criticize a viral take lamenting that Rockstar doesn't sell real advertising in its games."
+            "status": "trending",
+            "category": "politics",
+            "started_at": "2026-12-05T17:54:19.436383+00:00",
+            "description": "A Western assessment says nearly 70,000 Russian soldiers were killed or badly injured in November."
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Trump names Waltz press secretary",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6c6790fd8591",
-          "metric": 931,
+          "title": "Toby Fox's wife and child",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c41cac00dd2e",
+          "metric": 1705,
           "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-05T04:24:19.538506+00:00",
-            "description": "UN Ambassador Michael Waltz will follow Karoline Leavitt as White House spokesperson, per Trump."
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-12-04T01:54:27.517264+00:00",
+            "description": "Fans learn the private Undertale creator is married with a kid after his wife posted about their cats."
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Jensen Huang's China device testimony",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0f5e7c637cc6",
-          "metric": 2112,
+          "title": "Avengers: Doomsday crossover meme",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
+          "metric": 4118,
           "meta": {
-            "status": "cooling",
-            "category": "business",
-            "started_at": "2026-12-04T13:04:23.884795+00:00",
-            "description": "Nvidia's CEO told House investigators he brought his personal phone and laptop on trips to China."
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-11-25T21:34:19.832588+00:00",
+            "description": "Users share odd real-life pairings to tease hype for Marvel's next big team-up film."
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Fans protest at Manchester United training ground",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/213be5a0b500",
-          "metric": 123,
+          "title": "NSA urges post-quantum encryption shift",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9a8d3b89eaf4",
+          "metric": 5132,
           "meta": {
-            "status": "cooling",
-            "category": "sports",
-            "started_at": "2026-12-05T12:54:20.193137+00:00",
-            "description": "About 80 hooded, masked protesters gathered outside Carrington, and police were called."
+            "status": "stale",
+            "category": "science-tech",
+            "started_at": "2026-11-29T15:44:21.078585+00:00",
+            "description": "After AI firms disclosed threats to current cryptography, the agency urged faster upgrades."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 6,
-          "title": "Avengers: Doomsday new teaser",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07",
-          "metric": 3735,
-          "meta": {
-            "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-11-25T21:34:19.832588+00:00",
-            "description": "Marvel shows fresh footage, including Magneto, ahead of the film's December 18 theatrical release."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Nvidia partner's Chinese military ties",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bd523633b0ff",
-          "metric": 127,
-          "meta": {
-            "status": "stale",
-            "category": "business",
-            "started_at": "2026-12-04T16:44:26.047649+00:00",
-            "description": "CBS News: Southeast Asian Nvidia partner is part-owned by Beijing, works with blacklisted firms."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
           "title": "Winter sunset photos",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/518ea0c5b83d",
-          "metric": 665,
+          "metric": 908,
           "meta": {
             "status": "stale",
             "category": "culture",
             "started_at": "2026-12-02T15:14:22.956394+00:00",
             "description": "Users share pictures of glowing evening skies and winter sun from Michigan, Ohio, Ukraine and Shetland."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 9,
-          "title": "Harry Potter crew flies trans flag",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/edc38b84271c",
-          "metric": 956,
+          "rank": 7,
+          "title": "Bird photography",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194",
+          "metric": 7269,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-03T17:24:22.607420+00:00",
-            "description": "Workers on HBO's series reportedly displayed a transgender pride flag in defiance of JK Rowling."
+            "category": "culture",
+            "started_at": "2026-11-11T16:34:21.254650+00:00",
+            "description": "Users share photos of flickers, redwings, ospreys, and other birds for daily themes."
           },
           "days_on_list": 2
         },
         {
+          "rank": 8,
+          "title": "GTA VI's Jason and Lucia",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00fbbcfbde85",
+          "metric": 6339,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-11-25T04:54:19.460472+00:00",
+            "description": "Users discuss Rockstar's lead couple, including Jason refusing to hook up when his partner is drunk."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 9,
+          "title": "Rockefeller Center tree lighting",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
+          "metric": 740,
+          "meta": {
+            "status": "stale",
+            "category": "culture",
+            "started_at": "2026-12-03T03:04:25.721362+00:00",
+            "description": "New York City's famous holiday tree is lit as users share their own Christmas decorating."
+          },
+          "days_on_list": 1
+        },
+        {
           "rank": 10,
-          "title": "Bluesky Wrapped 2026",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f9ecd3d7ac5",
-          "metric": 9547,
+          "title": "AI-generated games flood storefronts",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f84384b2cd5d",
+          "metric": 720,
           "meta": {
             "status": "stale",
             "category": "science-tech",
-            "started_at": "2026-12-01T03:34:23.192779+00:00",
-            "description": "Users share yearly stats like most-used words, conversation counts and busiest posting months."
+            "started_at": "2026-12-04T16:14:47.738531+00:00",
+            "description": "Users say a surge of AI-made titles on Steam and Switch led Valve to cancel the next Next Fest."
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Russia strikes Kyiv shopping center",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/11071608d1cf",
-          "metric": 4369,
+          "title": "Televised firing squad execution",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1d8e3e647589",
+          "metric": 972,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-11-30T15:44:22.482910+00:00",
-            "description": "Third straight day of drone and missile attacks hits an Obolon district mall, killing four."
+            "started_at": "2026-12-05T19:44:21.744233+00:00",
+            "description": "A US execution carried out by firing squad renews questions about capital punishment."
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Trump family crypto token crash",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917",
-          "metric": 4141,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-11-28T16:54:20.516152+00:00",
-            "description": "World Liberty Financial, tied to Donald Trump and his sons, loses value amid wider conflict-of-interest concerns."
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 13,
-          "title": "Post on working with conservatives",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c250d8af6ac6",
-          "metric": 517,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-05T06:04:19.237701+00:00",
-            "description": "Users quote a viral post saying rebuilding US institutions requires cooperation with the right."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "John Bolton court case",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f37fb31aeca4",
-          "metric": 1680,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-04T12:34:20.078841+00:00",
-            "description": "Court case involving Trump's former national security adviser John Bolton."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "Forest renamed after John Wayne",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/012d2c02a91b",
-          "metric": 592,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-05T01:34:19.193709+00:00",
-            "description": "Trump signed an order renaming San Bernardino National Forest at the Reagan Defense Forum."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
           "title": "ICE plans social media monitoring",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc",
-          "metric": 5330,
+          "metric": 6138,
           "meta": {
             "status": "cooling",
             "category": "politics",
             "started_at": "2026-12-01T20:54:25.379397+00:00",
             "description": "Immigration and Customs Enforcement reportedly intends to watch users' online posts in real time."
           },
-          "days_on_list": 3
+          "days_on_list": 4
         },
         {
-          "rank": 17,
-          "title": "ICE officer shoots man in San Antonio",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8121ca7beba7",
-          "metric": 458,
+          "rank": 13,
+          "title": "Schumer and Jeffries leadership",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9f149706e100",
+          "metric": 193,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-05T00:54:20.481122+00:00",
+            "description": "Progressive critics target Chuck Schumer and Hakeem Jeffries over their Democratic leadership posts."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "Israel's military campaign in Gaza",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7899221d307a",
+          "metric": 1011,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-03T19:44:20.881012+00:00",
+            "description": "Users discuss home demolitions, a baby's hypothermia death, and a US plan to send 500 troops."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 15,
+          "title": "Epstein files bill",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d7f243f87a79",
+          "metric": 2802,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-05T00:54:20.481122+00:00",
-            "description": "José Marcos Izaguirre is in critical condition after being shot in the torso during a pursuit."
+            "started_at": "2026-12-01T23:59:31.873753+00:00",
+            "description": "Senate vote on the Epstein files bill and Donald Trump's sign-or-veto decision."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "Trump's Washington building projects",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/afc97422d6ed",
+          "metric": 136,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-05T22:34:23.667931+00:00",
+            "description": "Users criticize Donald Trump's White House ballroom, Kennedy Center redesign, and planned arch in DC."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
+          "title": "Elon Musk's wealth and power",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/15f0084e725a",
+          "metric": 202,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-05T19:54:21.459270+00:00",
+            "description": "Users target the billionaire's SpaceX contracts, Starlink control, and trillionaire jab at Lewis Hamilton."
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "Israel's military campaign in Gaza",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7899221d307a",
-          "metric": 638,
+          "title": "Carney says Canada will miss climate targets",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b464215f54db",
+          "metric": 1241,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-03T19:44:20.881012+00:00",
-            "description": "Users discuss home demolitions, a baby's hypothermia death, and a US plan to send 500 troops."
+            "started_at": "2026-12-03T15:34:30.630954+00:00",
+            "description": "Prime Minister Mark Carney's video address launches a Net-Zero Action Agenda framework instead of a full plan."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 19,
-          "title": "Nidal Hasan Supreme Court appeal",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d3a6d2725e0e",
-          "metric": 639,
+          "title": "F-16 crash: friendly fire suspected",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0318a3c36a41",
+          "metric": 820,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-02T22:54:20.798043+00:00",
-            "description": "Supreme Court appeal over Nidal Hasan's military death sentence"
+            "started_at": "2026-12-04T23:04:23.447163+00:00",
+            "description": "Officials say another American jet may have downed the Air Force fighter near Hormuz."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "US loses 6,000 jobs in November",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f5ae2b3edfae",
-          "metric": 1206,
+          "title": "Data center ballot measures",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a56eadca42c5",
+          "metric": 12046,
           "meta": {
             "status": "stale",
-            "category": "business",
-            "started_at": "2026-12-04T15:44:27.425101+00:00",
-            "description": "Labor Department data falls far short of forecasts, with earlier months revised down by 78,000."
+            "category": "politics",
+            "started_at": "2026-10-29T12:54:25.916698+00:00",
+            "description": "Voters weighed local data center proposals as Gina Hinojosa calls for a Texas moratorium."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         }
       ]
     }

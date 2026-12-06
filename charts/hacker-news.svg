@@ -7,47 +7,47 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </style>
 <rect class="bg" width="760" height="358" rx="10"/>
 <text class="ink t" x="16" y="28">Hacker News front page</text>
-<text class="ink2" x="16" y="47">points · 2026-12-05 · github.com/shivanshmehendiratta/social-trends-daily</text>
+<text class="ink2" x="16" y="47">points · 2026-12-06 · github.com/shivanshmehendiratta/social-trends-daily</text>
 <line class="axis" x1="328" x2="328" y1="64" y2="324"/>
-<g><title>Attention Costs $100k: 538 points</title>
-<text class="ink2" x="316" y="77" text-anchor="end" dominant-baseline="middle">1. Attention Costs $100k</text>
-<path class="bar" d="M328,68 h200 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-200 z"/>
-<text class="ink" x="538" y="77" dominant-baseline="middle">538</text></g>
-<g><title>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;: 84 points</title>
-<text class="ink2" x="316" y="103" text-anchor="end" dominant-baseline="middle">2. OpenSSH: &quot;switch default key type genera…</text>
-<path class="bar" d="M328,94 h28 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-28 z"/>
-<text class="ink" x="366" y="103" dominant-baseline="middle">84</text></g>
-<g><title>Google Play Integrity locks out alternative operating systems: 471 points</title>
-<text class="ink2" x="316" y="129" text-anchor="end" dominant-baseline="middle">3. Google Play Integrity locks out alternat…</text>
-<path class="bar" d="M328,120 h175 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-175 z"/>
-<text class="ink" x="513" y="129" dominant-baseline="middle">471</text></g>
-<g><title>California to require businesses to provide customers with human support: 297 points</title>
-<text class="ink2" x="316" y="155" text-anchor="end" dominant-baseline="middle">4. California to require businesses to prov…</text>
-<path class="bar" d="M328,146 h109 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-109 z"/>
-<text class="ink" x="447" y="155" dominant-baseline="middle">297</text></g>
-<g><title>My OpenAI Dot made a discovery without me asking: 721 points</title>
-<text class="ink2" x="316" y="181" text-anchor="end" dominant-baseline="middle">5. My OpenAI Dot made a discovery without m…</text>
-<path class="bar" d="M328,172 h269 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-269 z"/>
-<text class="ink" x="607" y="181" dominant-baseline="middle">721</text></g>
-<g><title>OpenEMR Electronic Health Record Platform Under Siege: 24 points</title>
-<text class="ink2" x="316" y="207" text-anchor="end" dominant-baseline="middle">6. OpenEMR Electronic Health Record Platfor…</text>
-<path class="bar" d="M328,198 h5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-5 z"/>
-<text class="ink" x="343" y="207" dominant-baseline="middle">24</text></g>
-<g><title>Show HN: Post-quantum secure boot for the ESP32 and Pico 2: 18 points</title>
-<text class="ink2" x="316" y="233" text-anchor="end" dominant-baseline="middle">7. Show HN: Post-quantum secure boot for th…</text>
-<path class="bar" d="M328,224 h3 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-3 z"/>
-<text class="ink" x="341" y="233" dominant-baseline="middle">18</text></g>
-<g><title>Why not rewrite ESLint in Rust?: 76 points</title>
-<text class="ink2" x="316" y="259" text-anchor="end" dominant-baseline="middle">8. Why not rewrite ESLint in Rust?</text>
-<path class="bar" d="M328,250 h25 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-25 z"/>
-<text class="ink" x="363" y="259" dominant-baseline="middle">76</text></g>
-<g><title>BetterSPICE is a free, open-source SPICE circuit simulator: 180 points</title>
-<text class="ink2" x="316" y="285" text-anchor="end" dominant-baseline="middle">9. BetterSPICE is a free, open-source SPICE…</text>
-<path class="bar" d="M328,276 h64 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-64 z"/>
-<text class="ink" x="402" y="285" dominant-baseline="middle">180</text></g>
-<g><title>Did AI rediscover a cryptographic attack NSA had known since 2015?: 955 points</title>
-<text class="ink2" x="316" y="311" text-anchor="end" dominant-baseline="middle">10. Did AI rediscover a cryptographic attac…</text>
-<path class="bar" d="M328,302 h358 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-358 z"/>
-<text class="ink" x="696" y="311" dominant-baseline="middle">955</text></g>
+<g><title>Local models are good enough now: 121 points</title>
+<text class="ink2" x="316" y="77" text-anchor="end" dominant-baseline="middle">1. Local models are good enough now</text>
+<path class="bar" d="M328,68 h33 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-33 z"/>
+<text class="ink" x="371" y="77" dominant-baseline="middle">121</text></g>
+<g><title>How Hot Are Mitochondria?: 116 points</title>
+<text class="ink2" x="316" y="103" text-anchor="end" dominant-baseline="middle">2. How Hot Are Mitochondria?</text>
+<path class="bar" d="M328,94 h32 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-32 z"/>
+<text class="ink" x="370" y="103" dominant-baseline="middle">116</text></g>
+<g><title>OpenSSH adds support for composite ML-DSA 87 / ECDSA p384: 297 points</title>
+<text class="ink2" x="316" y="129" text-anchor="end" dominant-baseline="middle">3. OpenSSH adds support for composite ML-DS…</text>
+<path class="bar" d="M328,120 h88 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-88 z"/>
+<text class="ink" x="426" y="129" dominant-baseline="middle">297</text></g>
+<g><title>Joint statement from Anthropic and OpenAI on recent advances in cryptography: 1,172 points</title>
+<text class="ink2" x="316" y="155" text-anchor="end" dominant-baseline="middle">4. Joint statement from Anthropic and OpenA…</text>
+<path class="bar" d="M328,146 h358 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-358 z"/>
+<text class="ink" x="696" y="155" dominant-baseline="middle">1.2K</text></g>
+<g><title>MAI Transcribe 2.5: The new frontier of speech recognition: 319 points</title>
+<text class="ink2" x="316" y="181" text-anchor="end" dominant-baseline="middle">5. MAI Transcribe 2.5: The new frontier of …</text>
+<path class="bar" d="M328,172 h95 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-95 z"/>
+<text class="ink" x="433" y="181" dominant-baseline="middle">319</text></g>
+<g><title>Snakes can cartwheel, hilarious new slow-motion footage shows: 275 points</title>
+<text class="ink2" x="316" y="207" text-anchor="end" dominant-baseline="middle">6. Snakes can cartwheel, hilarious new slow…</text>
+<path class="bar" d="M328,198 h81 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81 z"/>
+<text class="ink" x="419" y="207" dominant-baseline="middle">275</text></g>
+<g><title>Minisign 2 Is Here: 138 points</title>
+<text class="ink2" x="316" y="233" text-anchor="end" dominant-baseline="middle">7. Minisign 2 Is Here</text>
+<path class="bar" d="M328,224 h39 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-39 z"/>
+<text class="ink" x="377" y="233" dominant-baseline="middle">138</text></g>
+<g><title>Intel confirms Hyper-Threading flaw in several CPUs: 198 points</title>
+<text class="ink2" x="316" y="259" text-anchor="end" dominant-baseline="middle">8. Intel confirms Hyper-Threading flaw in s…</text>
+<path class="bar" d="M328,250 h57 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-57 z"/>
+<text class="ink" x="395" y="259" dominant-baseline="middle">198</text></g>
+<g><title>An Antikythera Field Trip: 12 points</title>
+<text class="ink2" x="316" y="285" text-anchor="end" dominant-baseline="middle">9. An Antikythera Field Trip</text>
+<path class="bar" d="M328,276 h0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-0 z"/>
+<text class="ink" x="338" y="285" dominant-baseline="middle">12</text></g>
+<g><title>Gaia unveils two-billion-star map of our galaxy and beyond: 254 points</title>
+<text class="ink2" x="316" y="311" text-anchor="end" dominant-baseline="middle">10. Gaia unveils two-billion-star map of ou…</text>
+<path class="bar" d="M328,302 h74 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-74 z"/>
+<text class="ink" x="412" y="311" dominant-baseline="middle">254</text></g>
 <text class="ink2" x="16" y="346">Collected with the Groundsocial API (groundsocial.dev)</text>
 </svg>
