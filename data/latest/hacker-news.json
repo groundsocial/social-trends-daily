@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-06T15:10:51.987Z",
-  "days_collected": 6,
+  "updated_at": "2026-12-07T18:21:59.470Z",
+  "days_collected": 7,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "Local models are good enough now",
-          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-          "metric": 121,
+          "title": "Materia-UI: A Final Fantasy VII UI component library",
+          "url": "https://www.materia-ui.com/",
+          "metric": 520,
           "meta": {
-            "comments": 55,
-            "discussion": "https://news.ycombinator.com/item?id=50783316",
-            "by": "potluri"
+            "comments": 108,
+            "discussion": "https://news.ycombinator.com/item?id=50795676",
+            "by": "harmoni-pet"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "How Hot Are Mitochondria?",
-          "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-          "metric": 116,
+          "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+          "url": "https://arxiv.org/abs/2612.07426",
+          "metric": 77,
           "meta": {
-            "comments": 24,
-            "discussion": "https://news.ycombinator.com/item?id=50716565",
-            "by": "mleighton"
+            "comments": 26,
+            "discussion": "https://news.ycombinator.com/item?id=50797112",
+            "by": "bathory"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "metric": 297,
+          "title": "GitHub needs collective moderation primitives",
+          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "metric": 61,
           "meta": {
-            "comments": 82,
-            "discussion": "https://news.ycombinator.com/item?id=50781297",
-            "by": "weeha"
+            "comments": 11,
+            "discussion": "https://news.ycombinator.com/item?id=50797440",
+            "by": "woodruffw"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "metric": 1172,
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "metric": 428,
           "meta": {
-            "comments": 782,
-            "discussion": "https://news.ycombinator.com/item?id=50775641",
-            "by": "aghuang"
+            "comments": 118,
+            "discussion": "https://news.ycombinator.com/item?id=50793983",
+            "by": "gaybees"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "metric": 319,
+          "title": "Lawmakers Probe Data Security at ID Verification Firms",
+          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "metric": 78,
           "meta": {
-            "comments": 102,
-            "discussion": "https://news.ycombinator.com/item?id=50780836",
-            "by": "gmays"
+            "comments": 32,
+            "discussion": "https://news.ycombinator.com/item?id=50796259",
+            "by": "Bender"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-          "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-          "metric": 275,
+          "title": "Small acts of kindness matter more than you think (2023)",
+          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "metric": 38,
           "meta": {
-            "comments": 54,
-            "discussion": "https://news.ycombinator.com/item?id=50722008",
-            "by": "ColinWright"
+            "comments": 11,
+            "discussion": "https://news.ycombinator.com/item?id=50797321",
+            "by": "NaOH"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Minisign 2 Is Here",
-          "url": "https://00f.net/2026/12/04/minisign2/",
-          "metric": 138,
+          "title": "Bento: Take Software Apart",
+          "url": "https://takeitapart.app/",
+          "metric": 91,
           "meta": {
-            "comments": 15,
-            "discussion": "https://news.ycombinator.com/item?id=50781605",
-            "by": "chmaynard"
+            "comments": 46,
+            "discussion": "https://news.ycombinator.com/item?id=50796407",
+            "by": "auraham"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-          "metric": 198,
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "metric": 43,
           "meta": {
-            "comments": 100,
-            "discussion": "https://news.ycombinator.com/item?id=50781892",
-            "by": "lucamark"
+            "comments": 11,
+            "discussion": "https://news.ycombinator.com/item?id=50797510",
+            "by": "nathanfig"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "An Antikythera Field Trip",
-          "url": "https://analogue.press/p/an-antikythera-field-trip",
-          "metric": 12,
+          "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+          "url": "https://www.runconverge.com/careers/product-engineer",
+          "metric": 1,
           "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=50783448",
-            "by": "jkly"
+            "comments": null,
+            "discussion": "https://news.ycombinator.com/item?id=50797518",
+            "by": "thomashlvt"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-          "metric": 254,
+          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "metric": 385,
           "meta": {
-            "comments": 95,
-            "discussion": "https://news.ycombinator.com/item?id=50780204",
-            "by": "rexbee"
+            "comments": 128,
+            "discussion": "https://news.ycombinator.com/item?id=50793627",
+            "by": "quintussss"
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-          "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-          "metric": 92,
+          "title": "Tesla and SpaceX end talks over merger",
+          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+          "metric": 181,
           "meta": {
-            "comments": 7,
-            "discussion": "https://news.ycombinator.com/item?id=50728683",
-            "by": "tsaki"
+            "comments": 290,
+            "discussion": "https://news.ycombinator.com/item?id=50794287",
+            "by": "ViktorRay"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "LLM UI Smells and How to Avoid Them",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "metric": 108,
+          "title": "If you use Tokio, you should override the default allocator",
+          "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+          "metric": 75,
           "meta": {
-            "comments": 63,
-            "discussion": "https://news.ycombinator.com/item?id=50783703",
-            "by": "supermatt"
+            "comments": 40,
+            "discussion": "https://news.ycombinator.com/item?id=50762611",
+            "by": "rusbus"
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "The bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "metric": 424,
+          "title": "Little Snitch 7 is available",
+          "url": "https://www.obdev.at/products/littlesnitch/index.html",
+          "metric": 111,
           "meta": {
-            "comments": 138,
-            "discussion": "https://news.ycombinator.com/item?id=50779419",
-            "by": "tosh"
+            "comments": 76,
+            "discussion": "https://news.ycombinator.com/item?id=50797207",
+            "by": "gilmead"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "OpenBridge, a modern standard for industrial UIs",
-          "url": "https://www.openbridge.no",
-          "metric": 388,
+          "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+          "url": "https://news.ycombinator.com/item?id=50795410",
+          "metric": 373,
           "meta": {
-            "comments": 93,
-            "discussion": "https://news.ycombinator.com/item?id=50778049",
-            "by": "starkparker"
+            "comments": 109,
+            "discussion": "https://news.ycombinator.com/item?id=50795410",
+            "by": "jamesdwilson"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "The need for at least a third mobile OS option",
-          "url": "https://blog.ovalerio.net/archives/3359",
-          "metric": 355,
+          "title": "The Flattening of Culture Enters the A.I. Era",
+          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "metric": 117,
           "meta": {
-            "comments": 293,
-            "discussion": "https://news.ycombinator.com/item?id=50776982",
-            "by": "brazukadev"
+            "comments": 78,
+            "discussion": "https://news.ycombinator.com/item?id=50795092",
+            "by": "rubslopes"
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Variable-Length Integers in Go",
-          "url": "https://kmcd.dev/posts/variable-length-integers/",
-          "metric": 5,
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "url": "https://wasmdroid.dev/",
+          "metric": 248,
           "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=50726214",
-            "by": "ingve"
+            "comments": 50,
+            "discussion": "https://news.ycombinator.com/item?id=50792971",
+            "by": "lucamark"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-          "metric": 156,
+          "title": "So all software is free as in money now?",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "metric": 296,
           "meta": {
-            "comments": 50,
-            "discussion": "https://news.ycombinator.com/item?id=50755200",
-            "by": "froh"
+            "comments": 249,
+            "discussion": "https://news.ycombinator.com/item?id=50792816",
+            "by": "self"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
-          "metric": 269,
+          "title": "The smooth 4D Poincaré conjecture is false",
+          "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+          "metric": 121,
           "meta": {
-            "comments": 102,
-            "discussion": "https://news.ycombinator.com/item?id=50778976",
-            "by": "oleksg"
+            "comments": 87,
+            "discussion": "https://news.ycombinator.com/item?id=50794140",
+            "by": "goatley"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Handling dates and times in SQL queries with PostgreSQL",
-          "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
-          "metric": 23,
+          "title": "NamiOS: Declarative, Opinionated and Polished Linux",
+          "url": "https://namios.dev/namios",
+          "metric": 38,
           "meta": {
-            "comments": 13,
-            "discussion": "https://news.ycombinator.com/item?id=50743840",
-            "by": "metfan"
+            "comments": 26,
+            "discussion": "https://news.ycombinator.com/item?id=50796264",
+            "by": "jktyjvhubb"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Open Music Theory",
-          "url": "https://viva.pressbooks.pub/openmusictheory/",
-          "metric": 212,
+          "title": "Good Product Development Teams Have Messy Boundaries",
+          "url": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/",
+          "metric": 9,
           "meta": {
-            "comments": 66,
-            "discussion": "https://news.ycombinator.com/item?id=50780145",
-            "by": "gregsadetsky"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50745774",
+            "by": "surprisetalk"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Dexterity assessment of hospital workers: prospective comparative study",
-          "url": "https://www.bmj.com/content/387/bmj-2024-081814",
-          "metric": 9,
+          "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died",
+          "url": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+          "metric": 67,
           "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=50719589",
-            "by": "ot"
+            "comments": 7,
+            "discussion": "https://news.ycombinator.com/item?id=50797568",
+            "by": "PaulHoule"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "The Busy Beaver Frontier (2020) [pdf]",
-          "url": "https://www.scottaaronson.com/papers/bb.pdf",
-          "metric": 22,
+          "title": "Electronic hardware design rules",
+          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+          "metric": 500,
           "meta": {
-            "comments": 4,
-            "discussion": "https://news.ycombinator.com/item?id=50765632",
-            "by": "srcreigh"
+            "comments": 147,
+            "discussion": "https://news.ycombinator.com/item?id=50753954",
+            "by": "teleforce"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/",
-          "metric": 454,
+          "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+          "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+          "metric": 19,
           "meta": {
-            "comments": 152,
-            "discussion": "https://news.ycombinator.com/item?id=50774578",
-            "by": "doener"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50772399",
+            "by": "theanonymousone"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-          "url": "https://github.com/ActionRetro/nugget-linux",
-          "metric": 171,
+          "title": "When your kids cut snowflakes this December, teach them prime factorization",
+          "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+          "metric": 136,
           "meta": {
-            "comments": 45,
-            "discussion": "https://news.ycombinator.com/item?id=50779630",
-            "by": "hochmartinez"
+            "comments": 66,
+            "discussion": "https://news.ycombinator.com/item?id=50724117",
+            "by": "moultano"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "Yes, P-256 is probably cooked",
-          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-          "metric": 372,
+          "title": "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
+          "url": "https://tacitresearch.com/blog/proved-faster-machine-code/",
+          "metric": 48,
           "meta": {
-            "comments": 202,
-            "discussion": "https://news.ycombinator.com/item?id=50775795",
-            "by": "int08h"
+            "comments": 8,
+            "discussion": "https://news.ycombinator.com/item?id=50766189",
+            "by": "nathan-barry"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-          "url": "https://github.com/baidu/Unlimited-SVG/",
-          "metric": 107,
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "metric": 208,
           "meta": {
-            "comments": 11,
-            "discussion": "https://news.ycombinator.com/item?id=50717499",
-            "by": "tingletech"
+            "comments": 67,
+            "discussion": "https://news.ycombinator.com/item?id=50792109",
+            "by": "fbrusch"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "metric": 91,
+          "title": "Anonymous Lean proof of resolution of singularities",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+          "metric": 454,
           "meta": {
-            "comments": 30,
-            "discussion": "https://news.ycombinator.com/item?id=50780294",
-            "by": "tomrod"
+            "comments": 326,
+            "discussion": "https://news.ycombinator.com/item?id=50790089",
+            "by": "fireflysentinel"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-          "url": "https://dreamstation.systems/personal/dkimdebian.html",
-          "metric": 227,
+          "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+          "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+          "metric": 162,
           "meta": {
-            "comments": 37,
-            "discussion": "https://news.ycombinator.com/item?id=50776787",
-            "by": "robinpie"
+            "comments": 31,
+            "discussion": "https://news.ycombinator.com/item?id=50761432",
+            "by": "encyclopedism"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Two-Photon Mesoscope",
-          "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-          "metric": 78,
+          "title": "FreeCAD 26.3 released, moving to three releases a year",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+          "metric": 298,
           "meta": {
-            "comments": 9,
-            "discussion": "https://news.ycombinator.com/item?id=50727227",
-            "by": "tobr"
+            "comments": 191,
+            "discussion": "https://news.ycombinator.com/item?id=50790663",
+            "by": "AlenaSato"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-          "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-          "metric": 42,
+          "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+          "url": "https://github.com/nand2mario/z86_pc",
+          "metric": 51,
           "meta": {
-            "comments": 25,
-            "discussion": "https://news.ycombinator.com/item?id=50781441",
-            "by": "sucuri2"
+            "comments": 5,
+            "discussion": "https://news.ycombinator.com/item?id=50723401",
+            "by": "bananaboy"
           },
           "days_on_list": 1
         }
