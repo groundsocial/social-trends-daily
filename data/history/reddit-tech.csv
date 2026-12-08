@@ -546,3 +546,77 @@ date,group,rank,title,url,metric
 2026-12-07,SaaS,8,My SaaS made enough $$ to receive the payout 🥹,https://www.reddit.com/r/SaaS/comments/1yf83ku/my_saas_made_enough_to_receive_the_payout/,5
 2026-12-07,SaaS,9,What's the worst advice you got in your first year of building a SaaS?,https://www.reddit.com/r/SaaS/comments/1yeht47/whats_the_worst_advice_you_got_in_your_first_year/,5
 2026-12-07,SaaS,10,I sent 104 outbound B2B emails with a 100% DMARC pass rate. Here are the 4 things that actually moved the needle (zero fluff).,https://www.reddit.com/r/SaaS/comments/1yeha5f/i_sent_104_outbound_b2b_emails_with_a_100_dmarc/,5
+2026-12-08,programming,1,Rewriting Shopify’s Storefront Renderer in Rust (2026),https://www.reddit.com/r/programming/comments/1yg0uf4/rewriting_shopifys_storefront_renderer_in_rust/,22
+2026-12-08,programming,2,Hot reloading a VLC plugin during playback,https://www.reddit.com/r/programming/comments/1yg00ic/hot_reloading_a_vlc_plugin_during_playback/,15
+2026-12-08,programming,3,Anneal : Formal verification for Rust programs in Lean 4,https://www.reddit.com/r/programming/comments/1yg18hm/anneal_formal_verification_for_rust_programs_in/,11
+2026-12-08,programming,4,Prediction: Turbulent End of Code Primacy,https://www.reddit.com/r/programming/comments/1yfatyq/prediction_turbulent_end_of_code_primacy/,2
+2026-12-08,webdev,1,Where to pivot as frontend dev?,https://www.reddit.com/r/webdev/comments/1yfw5i2/where_to_pivot_as_frontend_dev/,46
+2026-12-08,webdev,2,Re: Sudden Lagging Unresponsive Pages ...,https://www.reddit.com/r/webdev/comments/1yfm45d/re_sudden_lagging_unresponsive_pages/,8
+2026-12-08,webdev,3,Dumb Question: Build Time Feature Composition,https://www.reddit.com/r/webdev/comments/1yfvscw/dumb_question_build_time_feature_composition/,4
+2026-12-08,webdev,4,Not sure if this is possible,https://www.reddit.com/r/webdev/comments/1yfxtym/not_sure_if_this_is_possible/,3
+2026-12-08,webdev,5,updated your shopify theme and something feels off? this is what i check after every update,https://www.reddit.com/r/webdev/comments/1yfrqfq/updated_your_shopify_theme_and_something_feels/,0
+2026-12-08,MachineLearning,1,"SHADOW Omni: an experimental 36 MB model that sees, watches and hears on a laptop CPU, with its full 1.13 TB training set[p]",https://www.reddit.com/r/MachineLearning/comments/1yfv523/shadow_omni_an_experimental_36_mb_model_that_sees/,28
+2026-12-08,MachineLearning,2,Research Engineer vs Research Scientist [R],https://www.reddit.com/r/MachineLearning/comments/1yfyepg/research_engineer_vs_research_scientist_r/,21
+2026-12-08,MachineLearning,3,If you are an experienced reviewer/author in top venues what make you appreciate the novelty? [R],https://www.reddit.com/r/MachineLearning/comments/1yffga0/if_you_are_an_experienced_reviewerauthor_in_top/,18
+2026-12-08,MachineLearning,4,The current state and future of Quantum Machine Learning [D],https://www.reddit.com/r/MachineLearning/comments/1yfwgy6/the_current_state_and_future_of_quantum_machine/,17
+2026-12-08,MachineLearning,5,"Background in multi-agent RL, Bayesian networks, etc. from Economics PhD [D]",https://www.reddit.com/r/MachineLearning/comments/1yfusxm/background_in_multiagent_rl_bayesian_networks_etc/,7
+2026-12-08,MachineLearning,6,How well does a general multimodal LLM estimate food weight from one photo? We tested it on 652 weighed plates from Nutrition5k [P],https://www.reddit.com/r/MachineLearning/comments/1yfdq1d/how_well_does_a_general_multimodal_llm_estimate/,5
+2026-12-08,MachineLearning,7,Stacking two copies of Nemotron 3 Diarization pushes it past its 8-speaker cap (zero training) [R],https://www.reddit.com/r/MachineLearning/comments/1yfytcr/stacking_two_copies_of_nemotron_3_diarization/,3
+2026-12-08,MachineLearning,8,"Imitation from pro youtube footage + self-play for a smash ultimate agent keeps hitting a ceiling, looking for advice [D]",https://www.reddit.com/r/MachineLearning/comments/1yfd7k3/imitation_from_pro_youtube_footage_selfplay_for_a/,3
+2026-12-08,MachineLearning,9,Anyone tested fireworks AI free model training thing ?  [d],https://www.reddit.com/r/MachineLearning/comments/1yfwa8b/anyone_tested_fireworks_ai_free_model_training/,2
+2026-12-08,LocalLLaMA,1,Realizing LM Studio is an ancient relic on my 4070 8GB (10 tok/s on Qwen 4 35B),https://www.reddit.com/r/LocalLLaMA/comments/1yflmzs/realizing_lm_studio_is_an_ancient_relic_on_my/,661
+2026-12-08,LocalLLaMA,2,Qwen4 35B-3B was trained for 4-bit KV cache. Yeahhhhh,https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/qwen4_35b3b_was_trained_for_4bit_kv_cache_yeahhhhh/,519
+2026-12-08,LocalLLaMA,3,Qwen4-35B is insane,https://www.reddit.com/r/LocalLLaMA/comments/1yfl493/qwen435b_is_insane/,440
+2026-12-08,LocalLLaMA,4,MoE streaming now on llama.cpp,https://www.reddit.com/r/LocalLLaMA/comments/1yg0ct2/moe_streaming_now_on_llamacpp/,350
+2026-12-08,LocalLLaMA,5,"AI Routers - prompts with unique, trackable secrets proves that data doesn’t stay private",https://www.reddit.com/r/LocalLLaMA/comments/1yf9q51/ai_routers_prompts_with_unique_trackable_secrets/,343
+2026-12-08,LocalLLaMA,6,US GOV: China is Trying to Get U.S. Companies Addicted to Chinese AI Models.,https://www.reddit.com/r/LocalLLaMA/comments/1yffkkd/us_gov_china_is_trying_to_get_us_companies/,303
+2026-12-08,LocalLLaMA,7,"PSA: Use BF16 n-gram tables with Qwen4, especially with GSQ-RCO quant",https://www.reddit.com/r/LocalLLaMA/comments/1yfceun/psa_use_bf16_ngram_tables_with_qwen4_especially/,300
+2026-12-08,LocalLLaMA,8,"Qwen4-35B Q4_K_XL -First impressions with heavy logic, math, and programming",https://www.reddit.com/r/LocalLLaMA/comments/1yfmvfj/qwen435b_q4_k_xl_first_impressions_with_heavy/,224
+2026-12-08,LocalLLaMA,9,Qwen 3.8 27b is outclassed,https://www.reddit.com/r/LocalLLaMA/comments/1yfrb40/qwen_38_27b_is_outclassed/,103
+2026-12-08,LocalLLaMA,10,Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ - including new checks on who is accessing AI models to prevent misuse.,https://www.reddit.com/r/LocalLLaMA/comments/1yfyxgs/microsoft_calls_for_urgent_safety_laws_as_it_says/,82
+2026-12-08,artificial,1,"""The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into words.""",https://www.reddit.com/r/artificial/comments/1yfb0ln/the_average_persons_experience_of_ai_is_so_wildly/,983
+2026-12-08,artificial,2,Amazon releasing highly performant open-weight models is a threat to OpenAI and Anthropic - Ara Kharazian,https://www.reddit.com/r/artificial/comments/1yfel5b/amazon_releasing_highly_performant_openweight/,85
+2026-12-08,artificial,3,"Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV — even with Personalized Ads disabled, units send 72-bit audio codes and permanent device IDs to Nexxen",https://www.reddit.com/r/artificial/comments/1yfbcuu/researcher_exposes_how_hisense_smart_tvs/,53
+2026-12-08,artificial,4,Microsoft calls for urgent action to legally restrict AI before a ‘crisis’,https://www.reddit.com/r/artificial/comments/1yfxawl/microsoft_calls_for_urgent_action_to_legally/,28
+2026-12-08,artificial,5,Investor Sues Nvidia Board Over Reinstatement of CEO Jensen Huang After Affair,https://www.reddit.com/r/artificial/comments/1yfb8zu/investor_sues_nvidia_board_over_reinstatement_of/,25
+2026-12-08,artificial,6,Anthropic researcher claims to have toppled several of math’s most famous problems,https://www.reddit.com/r/artificial/comments/1yfyx5u/anthropic_researcher_claims_to_have_toppled/,19
+2026-12-08,artificial,7,How did this happen so fast?,https://www.reddit.com/r/artificial/comments/1yfplxp/how_did_this_happen_so_fast/,17
+2026-12-08,artificial,8,How the heck did China get NVIDIA's advanced AI chips?,https://www.reddit.com/r/artificial/comments/1yfw19c/how_the_heck_did_china_get_nvidias_advanced_ai/,16
+2026-12-08,artificial,9,The future I see for humans working with AI,https://www.reddit.com/r/artificial/comments/1yfyrrg/the_future_i_see_for_humans_working_with_ai/,4
+2026-12-08,artificial,10,"Increasingly Severe Problem with ChatGPT ""Drift""",https://www.reddit.com/r/artificial/comments/1yfzw8d/increasingly_severe_problem_with_chatgpt_drift/,3
+2026-12-08,ChatGPT,1,"ChatGPT is now compromised, can't create video games anymore",https://www.reddit.com/r/ChatGPT/comments/1yfemrj/chatgpt_is_now_compromised_cant_create_video/,1876
+2026-12-08,ChatGPT,2,Smooth,https://www.reddit.com/r/ChatGPT/comments/1yfavfw/smooth/,483
+2026-12-08,ChatGPT,3,ChatGPT is making me smarter than I could have ever imagined,https://www.reddit.com/r/ChatGPT/comments/1yfio3o/chatgpt_is_making_me_smarter_than_i_could_have/,331
+2026-12-08,ChatGPT,4,I asked ChatGPT to send me a selfie of the both of us.,https://www.reddit.com/r/ChatGPT/comments/1yft2tg/i_asked_chatgpt_to_send_me_a_selfie_of_the_both/,282
+2026-12-08,ChatGPT,5,My Dot has its own Instagram account and is sending me Reels,https://www.reddit.com/r/ChatGPT/comments/1yfb16b/my_dot_has_its_own_instagram_account_and_is/,222
+2026-12-08,ChatGPT,6,Finally OpenAl is rolling back the shared usage merger...It is slowly appearing on the the accounts of those who posted in community thread associated with ChatGPT,https://www.reddit.com/r/ChatGPT/comments/1yfot0m/finally_openal_is_rolling_back_the_shared_usage/,188
+2026-12-08,ChatGPT,7,wtf is going on? and have we heard anything yet?,https://www.reddit.com/r/ChatGPT/comments/1yf9hjl/wtf_is_going_on_and_have_we_heard_anything_yet/,171
+2026-12-08,ChatGPT,8,I now have two GPTs,https://www.reddit.com/r/ChatGPT/comments/1yff8vf/i_now_have_two_gpts/,159
+2026-12-08,ChatGPT,9,"🚨 WARNING: Do NOT rely on Dot for serious reasoning or factual analysis. It's practically Instant mode repackaged under a different name, making huge factual blunders.",https://www.reddit.com/r/ChatGPT/comments/1yfxdg5/warning_do_not_rely_on_dot_for_serious_reasoning/,95
+2026-12-08,ChatGPT,10,this sub just sucks.,https://www.reddit.com/r/ChatGPT/comments/1yfyzix/this_sub_just_sucks/,82
+2026-12-08,datascience,1,Just absolutely bombed a tech interview feeling like shit,https://www.reddit.com/r/datascience/comments/1yfks6b/just_absolutely_bombed_a_tech_interview_feeling/,125
+2026-12-08,datascience,2,How’s working at Capital one?,https://www.reddit.com/r/datascience/comments/1yg0jds/hows_working_at_capital_one/,26
+2026-12-08,technology,1,Nvidia Board Sued by Investor for Rehiring Huang After Affairs,https://www.reddit.com/r/technology/comments/1yf9quf/nvidia_board_sued_by_investor_for_rehiring_huang/,36578
+2026-12-08,technology,2,Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China,https://www.reddit.com/r/technology/comments/1yfi04i/taiwan_flag_in_a_gta_6_auto_shop_angers_chinese/,10299
+2026-12-08,technology,3,"Nvidia Increased White House Ballroom Donation Fivefold Before China Chip Sales Approval, Documents Show",https://www.reddit.com/r/technology/comments/1yg0ngb/nvidia_increased_white_house_ballroom_donation/,8310
+2026-12-08,technology,4,"LibreOffice breaks download and donation records as users flee US-based tech, co-founder says",https://www.reddit.com/r/technology/comments/1yfxbli/libreoffice_breaks_download_and_donation_records/,7850
+2026-12-08,technology,5,Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up,https://www.reddit.com/r/technology/comments/1yfiz1d/nvidias_secret_deal_with_beijing_regulators/,5264
+2026-12-08,technology,6,Thousands of Visa and Mastercard payment cards and CVVs stolen after hackers launch inexpensive AI-enabled cyberattacks,https://www.reddit.com/r/technology/comments/1yfh783/thousands_of_visa_and_mastercard_payment_cards/,4800
+2026-12-08,technology,7,Leaked Documents Link Nvidia Chips to Putin’s Nuclear Weapons Program,https://www.reddit.com/r/technology/comments/1yfy85r/leaked_documents_link_nvidia_chips_to_putins/,4697
+2026-12-08,technology,8,"Tech workers say AI means more work, more stress",https://www.reddit.com/r/technology/comments/1yffbl1/tech_workers_say_ai_means_more_work_more_stress/,3312
+2026-12-08,technology,9,Google doubles API prices for Gemini coding models,https://www.reddit.com/r/technology/comments/1yfhhcf/google_doubles_api_prices_for_gemini_coding_models/,3035
+2026-12-08,technology,10,"New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head | People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",https://www.reddit.com/r/technology/comments/1yfkssi/new_obesity_drug_retatrutide_confirmed_as_most/,1888
+2026-12-08,startups,1,Manufacturing a product with 0 previous experience (I will not promote),https://www.reddit.com/r/startups/comments/1yfjjef/manufacturing_a_product_with_0_previous/,19
+2026-12-08,startups,2,When do you make everything official with a co founder? ( I will not promote),https://www.reddit.com/r/startups/comments/1yfkzxt/when_do_you_make_everything_official_with_a_co/,14
+2026-12-08,startups,3,How do people get into emerging markets + ideas that require high startup capital? (I will not promote),https://www.reddit.com/r/startups/comments/1yg10fz/how_do_people_get_into_emerging_markets_ideas/,1
+2026-12-08,startups,4,I'm 15 and 3 people want to talk funding. How do I pace this? (i will not promote),https://www.reddit.com/r/startups/comments/1yfmi0f/im_15_and_3_people_want_to_talk_funding_how_do_i/,0
+2026-12-08,SaaS,1,I'm honestly lost. How do you find a SaaS problem that people are actually willing to pay to solve?,https://www.reddit.com/r/SaaS/comments/1yfn3c5/im_honestly_lost_how_do_you_find_a_saas_problem/,54
+2026-12-08,SaaS,2,I genuinely feel like this is the beginning of the end for software development.,https://www.reddit.com/r/SaaS/comments/1yfw0ir/i_genuinely_feel_like_this_is_the_beginning_of/,35
+2026-12-08,SaaS,3,Self doubt before release,https://www.reddit.com/r/SaaS/comments/1yfxv5c/self_doubt_before_release/,10
+2026-12-08,SaaS,4,Product Hunt advertising is the biggest waste of money,https://www.reddit.com/r/SaaS/comments/1yfcsr8/product_hunt_advertising_is_the_biggest_waste_of/,8
+2026-12-08,SaaS,5,"Be careful when you list on AppSumo Radar: I get 25% of my sales, not 90%",https://www.reddit.com/r/SaaS/comments/1yfuzhj/be_careful_when_you_list_on_appsumo_radar_i_get/,7
+2026-12-08,SaaS,6,First paying customer never opened our app. Then he asked for a refund,https://www.reddit.com/r/SaaS/comments/1yfuamy/first_paying_customer_never_opened_our_app_then/,7
+2026-12-08,SaaS,7,"I’ve built a SaaS product in incredibly proud of, but I’m unsure about actually launching it. Any advice?",https://www.reddit.com/r/SaaS/comments/1yfdftt/ive_built_a_saas_product_in_incredibly_proud_of/,7
+2026-12-08,SaaS,8,Just made my first money online,https://www.reddit.com/r/SaaS/comments/1yfzuge/just_made_my_first_money_online/,6
+2026-12-08,SaaS,9,I have no idea how to market my SaaS. My mind is going crazy...,https://www.reddit.com/r/SaaS/comments/1yfo7td/i_have_no_idea_how_to_market_my_saas_my_mind_is/,6
+2026-12-08,SaaS,10,"#1 on Google, 10k visitors a month, 2 paying users. How do we make money with this?",https://www.reddit.com/r/SaaS/comments/1yfykes/1_on_google_10k_visitors_a_month_2_paying_users/,5
