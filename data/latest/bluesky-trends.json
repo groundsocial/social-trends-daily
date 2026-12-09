@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-08T17:36:52.235Z",
-  "days_collected": 8,
+  "updated_at": "2026-12-09T19:55:04.417Z",
+  "days_collected": 9,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
-          "title": "Trump ties troop pullout to shutdown",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e1f265b818d2",
-          "metric": 2403,
+          "title": "Rubio demands Zelenskyy gratitude",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f5362f8ec138",
+          "metric": 244,
           "meta": {
             "status": "trending",
             "category": "politics",
-            "started_at": "2026-12-07T18:34:25.941416+00:00",
-            "description": "Donald Trump warns that a Democrat-forced shutdown would end aid to Ukraine and recall troops abroad."
+            "started_at": "2026-12-09T17:44:38.360453+00:00",
+            "description": "At a year-end press conference, Marco Rubio called Volodymyr Zelenskyy's comments about the US ungrateful."
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Official Lord of the Rings smart ring",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5f6bdc8f3296",
-          "metric": 104,
+          "title": "Kash Patel visits Moscow",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65b1719a17b0",
+          "metric": 226,
           "meta": {
-            "status": "trending",
-            "category": "science-tech",
-            "started_at": "2026-12-08T15:54:21.991832+00:00",
-            "description": "Users joke that a tech gadget based on Tolkien's One Ring misses the point of the books."
+            "status": "saturating",
+            "category": "politics",
+            "started_at": "2026-12-09T17:54:33.308314+00:00",
+            "description": "The FBI director reportedly met Russian officials, including FSB chief Alexander Bortnikov."
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Twitch 2026 recap",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/aa0f446b913b",
-          "metric": 334,
+          "title": "Central banks raise interest rates",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7de5ded4166f",
+          "metric": 567,
           "meta": {
-            "status": "saturating",
-            "category": "entertainment",
-            "started_at": "2026-12-08T15:24:19.490713+00:00",
-            "description": "Users share their yearly streaming stats, including top streamers, categories and hours watched."
+            "status": "cooling",
+            "category": "business",
+            "started_at": "2026-12-09T14:54:24.712874+00:00",
+            "description": "Bank of Canada lifts its policy rate to 2.75% as the Federal Reserve is expected to follow."
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Shows to watch instead of HBO's Harry Potter",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e7ca8c43bc79",
-          "metric": 236,
+          "title": "Spaceballs: The New One trailer",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/058875b4e1db",
+          "metric": 816,
           "meta": {
-            "status": "saturating",
+            "status": "cooling",
             "category": "entertainment",
-            "started_at": "2026-12-08T14:24:19.725643+00:00",
-            "description": "Users recommend series like Avatar: The Last Airbender and One Piece over the new HBO adaptation."
+            "started_at": "2026-12-09T14:14:25.825263+00:00",
+            "description": "Amazon MGM Studios releases the first look at Mel Brooks' sequel, with Rick Moranis back."
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Frank Miller reportedly dies",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fa9ae102286e",
-          "metric": 1778,
+          "title": "Twin Peaks video game announced",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/91da00d92c3d",
+          "metric": 328,
           "meta": {
             "status": "cooling",
             "category": "entertainment",
-            "started_at": "2026-12-08T16:14:27.693298+00:00",
-            "description": "The comics creator behind Sin City, Daredevil, and Batman work has reportedly passed away."
+            "started_at": "2026-12-09T17:24:37.352345+00:00",
+            "description": "Observer Interactive's adventure game is set between seasons 2 and 3 and features the show's full cast."
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Ocasio-Cortez announces Senate run",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/533d1cc0d3d2",
-          "metric": 4181,
+          "title": "Anthropic bans Claude encryption cracking",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68a2e5ead3db",
+          "metric": 1012,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-08T13:14:20.500309+00:00",
-            "description": "Alexandria Ocasio-Cortez says she will seek a US Senate seat in 2028 instead of the presidency."
+            "category": "science-tech",
+            "started_at": "2026-12-05T18:34:18.348535+00:00",
+            "description": "New Anthropic policy forbids all users, even vetted security researchers, from cracking ciphers."
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "New York City's worst speeder identified",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7202de091483",
-          "metric": 205,
+          "title": "Shows to watch instead of HBO's Harry Potter",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e7ca8c43bc79",
+          "metric": 1779,
           "meta": {
             "status": "cooling",
-            "category": "other",
-            "started_at": "2026-12-08T13:24:18.752498+00:00",
-            "description": "An Audi A6 driver got 1,159 camera tickets since 2023, and his parents paid over $71,000 in fines."
+            "category": "entertainment",
+            "started_at": "2026-12-08T14:24:19.725643+00:00",
+            "description": "Users recommend series like Avatar: The Last Airbender and One Piece over the new HBO adaptation."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 8,
-          "title": "NASA releases Roman telescope's first images",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68f936bf3589",
-          "metric": 1558,
+          "title": "DOJ charges three in Megaspeed case",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9b70ebdfda8",
+          "metric": 5013,
           "meta": {
             "status": "cooling",
-            "category": "science-tech",
-            "started_at": "2026-12-07T20:34:21.800866+00:00",
-            "description": "The Nancy Grace Roman Space Telescope's debut pictures were unveiled in a live broadcast and press conference."
+            "category": "business",
+            "started_at": "2026-12-06T14:44:19.215432+00:00",
+            "description": "Prosecutors say a Megaspeed-linked executive diverted Nvidia AI chips to China."
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Home Christmas tree decorating",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
-          "metric": 1676,
+          "title": "Diana's revenge dress auctioned",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/087eda8e9b5f",
+          "metric": 190,
           "meta": {
             "status": "cooling",
             "category": "culture",
-            "started_at": "2026-12-03T03:04:25.721362+00:00",
-            "description": "Users share photos of their own decorated trees and holiday lights as the season gets going."
+            "started_at": "2026-12-09T16:34:50.449167+00:00",
+            "description": "Princess Diana's famous black gown fetched a $5.8 million winning bid, stunning users."
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Teen indicted in chef's death",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/35621cc2baa0",
-          "metric": 813,
+          "title": "Kodak resurrects microfilm",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/aa375c872517",
+          "metric": 907,
           "meta": {
-            "status": "stale",
-            "category": "other",
-            "started_at": "2026-12-04T22:14:19.190432+00:00",
-            "description": "A Brooklyn grand jury charged a 17-year-old in Jacky Jie Cai Liang's fatal subway beating."
+            "status": "cooling",
+            "category": "science-tech",
+            "started_at": "2026-12-09T04:24:20.975291+00:00",
+            "description": "Kodak is bringing back the film-based archive format as distrust of digital storage grows."
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Saxony-Anhalt premier vote",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/519029d3a447",
-          "metric": 1143,
+          "title": "Rubio's chemotherapy ride remark",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a6f0779ac439",
+          "metric": 158,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-08T06:14:24.120936+00:00",
-            "description": "Lawmakers vote on a premier as far-right Alternative for Germany seeks a first since the Nazi era"
+            "started_at": "2026-12-09T19:24:21.353407+00:00",
+            "description": "Marco Rubio says neighbors driving the elderly to chemo, not government buses, make America great."
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Nvidia lawyer questions Huang's judgment",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9b70ebdfda8",
-          "metric": 4040,
+          "title": "Rubio's Venezuelan oil \"piggybank\" remark",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f6ec2313d56c",
+          "metric": 170,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-06T14:44:19.215432+00:00",
-            "description": "Tim Teter told House lawmakers an affair may have colored Jensen Huang's decisions as CEO."
+            "started_at": "2026-12-09T18:14:19.729488+00:00",
+            "description": "Marco Rubio says the Trump administration wants to keep Venezuela's oil away from corrupt people."
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Universal's Harry Potter park ad",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8137c7cde4bf",
-          "metric": 2576,
+          "title": "Documents missing from Epstein files",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/88143b379c53",
+          "metric": 674,
           "meta": {
             "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-08T02:24:21.045004+00:00",
-            "description": "Users criticize a Wizarding World ad urging fans to win back queer friends who left the fandom."
+            "category": "politics",
+            "started_at": "2026-12-09T11:34:20.805871+00:00",
+            "description": "A New York Times analysis finds absent FBI interviews, a tip about Donald Trump, and Steve Bannon footage."
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "Trump arch and TikTok funds",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/57dbc5d0fff3",
-          "metric": 2949,
+          "title": "McConnell gives Senate farewell speech",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9f6ba3e6b525",
+          "metric": 565,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-06T23:24:26.585775+00:00",
-            "description": "Plan to use money from TikTok child privacy case for Donald Trump's planned triumphal arch"
+            "started_at": "2026-12-09T16:54:31.446833+00:00",
+            "description": "Mitch McConnell spoke on the floor after a tribute from John Barrasso, his first remarks in months."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Canada holds six federal byelections",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1c2554b11c65",
-          "metric": 875,
+          "title": "2028 Democratic primary field",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e741dc84c457",
+          "metric": 331,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-08T02:44:20.075615+00:00",
-            "description": "Races in Quebec, Ontario and Saskatchewan could help solidify Mark Carney's majority government."
+            "started_at": "2026-12-08T21:54:22.540454+00:00",
+            "description": "2028 Democratic primary poll results for Kamala Harris, Gavin Newsom and Pete Buttigieg."
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Avengers: Doomsday teaser",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7707f6e335ab",
-          "metric": 439,
+          "title": "Poilievre vows to stay as leader",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1c2554b11c65",
+          "metric": 1258,
           "meta": {
             "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-08T03:04:26.318369+00:00",
-            "description": "Marvel's upcoming film featuring Doctor Doom and the X-Men gets a sneak peek in theaters."
+            "category": "politics",
+            "started_at": "2026-12-08T02:44:20.075615+00:00",
+            "description": "Pierre Poilievre addresses the Brantford-Brant South byelection result and says he won't resign."
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Navy suicides during Iran war",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/374cf3968949",
-          "metric": 891,
+          "title": "Carney's climate policy retreat",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/500832b69b2c",
+          "metric": 304,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-07T19:44:30.104001+00:00",
-            "description": "Records sent to Sen. Tammy Duckworth show 14 deaths and 124 attempts across nine carrier strike groups."
+            "started_at": "2026-12-08T16:54:19.578985+00:00",
+            "description": "Canadian Prime Minister Mark Carney doubles down on fossil fuels as global temperatures spike."
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "US government plane lands in Moscow",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/62d8f3ab5443",
-          "metric": 659,
+          "title": "Andrew Tate charged in UK",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/573c711f71e6",
+          "metric": 662,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-06T18:24:21.290067+00:00",
-            "description": "A Justice Department Boeing 757 flew from Riga to Vnukovo airport with no announced visit."
+            "category": "other",
+            "started_at": "2026-12-09T15:24:23.629486+00:00",
+            "description": "The influencer faces four counts involving a 15-year-old girl, allegedly from 2012."
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Anniversary of John Lennon's death",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/aceddd9c87db",
-          "metric": 239,
+          "title": "Trump's third-country deportations",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8aa60a4dba38",
+          "metric": 687,
           "meta": {
             "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-08T11:24:20.684403+00:00",
-            "description": "Users remember the former Beatle, who was shot outside the Dakota in New York on Dec. 8, 1980."
+            "category": "politics",
+            "started_at": "2026-12-08T15:14:23.338818+00:00",
+            "description": "A study finds trauma and abuse among deported migrants as the Supreme Court agrees to review the practice."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Rick Scott criticizes Canadian healthcare",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/551437ad817d",
-          "metric": 1200,
+          "title": "Data center ballot measures",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a56eadca42c5",
+          "metric": 12849,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-05T20:14:20.890481+00:00",
-            "description": "Republican Sen. Rick Scott says people in Canada are dying while waiting for 'free' care."
+            "started_at": "2026-10-29T12:54:25.916698+00:00",
+            "description": "Voters weighed local data center proposals as Gina Hinojosa calls for a Texas moratorium."
           },
           "days_on_list": 3
         }
