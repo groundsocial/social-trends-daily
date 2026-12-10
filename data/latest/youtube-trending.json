@@ -6,8 +6,8 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-09T19:55:04.417Z",
-  "days_collected": 9,
+  "updated_at": "2026-12-10T21:55:28.328Z",
+  "days_collected": 10,
   "groups": [
     {
       "group": "music",
@@ -28,13 +28,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 2,
           "title": "Mack Geiger - Dying In This House (Official Video)",
           "url": "https://www.youtube.com/watch?v=9A3HjZGbu38",
-          "metric": 988000,
+          "metric": 1000000,
           "meta": {
             "channel": "Mack Geiger",
             "channel_url": "https://www.youtube.com/channel/UC7A7--erNREgWtzUAchP4_w",
@@ -42,7 +42,7 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 3,
@@ -56,7 +56,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 4,
@@ -70,13 +70,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 5,
           "title": "Haute & Freddy - Film Noir (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=FeBhLqueQKY",
-          "metric": 634000,
+          "metric": 637000,
           "meta": {
             "channel": "Haute & Freddy",
             "channel_url": "https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw",
@@ -84,13 +84,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 6,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 783000,
+          "metric": 788000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -98,13 +98,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 7,
           "title": "ionglitch - Dr. Souse (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=Xw9KWCg_tEw",
-          "metric": 310000,
+          "metric": 315000,
           "meta": {
             "channel": "ionglitch",
             "channel_url": "https://www.youtube.com/channel/UCb1y0kj232qOIJWSfeJAE3g",
@@ -112,13 +112,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 8,
           "title": "Overgrown - Lay Cold (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=j8Xmnt8YESo",
-          "metric": 478000,
+          "metric": 483000,
           "meta": {
             "channel": "Overgrown",
             "channel_url": "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
@@ -126,7 +126,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 9,
@@ -140,7 +140,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 10,
@@ -154,21 +154,21 @@
             "published": "4 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 11,
           "title": "comehelpglo - onsra (official music video)",
           "url": "https://www.youtube.com/watch?v=9UQGXUlMYFU",
-          "metric": 1300000,
+          "metric": 1400000,
           "meta": {
             "channel": "comehelpglo",
             "channel_url": "https://www.youtube.com/channel/UCHGhHAyC4z9kU5v_P7s9w0Q",
             "duration_seconds": 132,
-            "published": "2 months ago",
+            "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         },
         {
           "rank": 12,
@@ -182,7 +182,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 9
+          "days_on_list": 10
         }
       ]
     },
@@ -197,169 +197,169 @@
           "rank": 1,
           "title": "REACTING TO GTA 6 GAMEPLAY 😱",
           "url": "https://www.youtube.com/watch?v=oImytUi5y-w",
-          "metric": 349000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 2,
           "title": "This is why GTA VI won't melt your PS5.",
           "url": "https://www.youtube.com/watch?v=KlWZTZjTet4",
-          "metric": 2500000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 3,
           "title": "You Only Get One First Night With GTA 6",
           "url": "https://www.youtube.com/watch?v=-xD3CEezoq4",
-          "metric": 54000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 4,
           "title": "When GTA 6 is at 99% 😭",
           "url": "https://www.youtube.com/watch?v=AcGyr1kcM9I",
-          "metric": 1300000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 5,
           "title": "Knossi wollte nur den GTA 6 Trailer schauen 😂#knossi #KnossiClips #GTA6 #GTA6Trailer #Sommerabend",
           "url": "https://www.youtube.com/watch?v=avyiibUHMQk",
-          "metric": 36000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 6,
           "title": "GTA 6 : C’EST PARTIIIII 🔥🔥🔥",
           "url": "https://www.youtube.com/watch?v=ohVx2wUXEP8",
-          "metric": 58000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 7,
           "title": "Cinna Reacts To The GTA 6 Launch Trailer",
           "url": "https://www.youtube.com/watch?v=9mlVDxNfVpo",
-          "metric": 244000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 8,
           "title": "Grand Theft Auto VI will break all records",
           "url": "https://www.youtube.com/watch?v=2oyYJOoiUws",
-          "metric": 3100000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 9,
           "title": "How do we feel about GTA 6??!! | Normies react to GTA 6 Netflix's First Look",
           "url": "https://www.youtube.com/watch?v=21VOK1UgqFg",
-          "metric": 37000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 10,
           "title": "GTA 6 First Impressions and New Details!",
           "url": "https://www.youtube.com/watch?v=zl1O0O5vW3w",
-          "metric": 83000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 11,
           "title": "The $400 GTA 6 Collector’s Box Does Not Include the Game",
           "url": "https://www.youtube.com/watch?v=-W8mjx04RGY",
-          "metric": 14000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 12,
           "title": "GTA 6 New Footage Only on NETFLIX?",
           "url": "https://www.youtube.com/watch?v=l0MMPbkyvgU",
-          "metric": 34000,
+          "metric": null,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": null,
             "published": null,
-            "views_approximate": true
+            "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         }
       ]
     },
@@ -372,191 +372,177 @@
       "items": [
         {
           "rank": 1,
-          "title": "BREAKING: House passes bill to avoid government shutdown",
-          "url": "https://www.youtube.com/watch?v=yng_wSzq-tE",
-          "metric": 2194,
+          "title": "BREAKING: Netanyahu out as Israeli Prime Minster in ‘SEISMIC CHANGE’",
+          "url": "https://www.youtube.com/watch?v=H1dFF2yA3hg",
+          "metric": 9383,
           "meta": {
             "channel": "MS NOW",
             "channel_url": "https://www.youtube.com/@msnow",
-            "duration_seconds": 69,
-            "published": "17 minutes ago",
+            "duration_seconds": 255,
+            "published": "26 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Houses passes short-term funding bill with government shutdown looming",
-          "url": "https://www.youtube.com/watch?v=oVHWFyrZ4Zw",
-          "metric": 196,
+          "title": "BREAKING: Eisenkot wins vote to REPLACE Netanyahu as prime minister of Israel",
+          "url": "https://www.youtube.com/watch?v=p0gT-EQ5cIg",
+          "metric": 711,
           "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
-            "duration_seconds": 207,
-            "published": "13 minutes ago",
+            "channel": "Fox News",
+            "channel_url": "https://www.youtube.com/@FoxNews",
+            "duration_seconds": 40,
+            "published": "10 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "House GOP leaders talk short-term funding bill to avoid government shutdown",
-          "url": "https://www.youtube.com/watch?v=wUr86GPtWZM",
-          "metric": 837,
+          "title": "Gadi Eisenkot becomes Israel’s new prime minister",
+          "url": "https://www.youtube.com/watch?v=8HqN1Q2d_Qs",
+          "metric": 664,
           "meta": {
-            "channel": "News 3 Las Vegas",
-            "channel_url": "https://www.youtube.com/@News3LasVegas",
-            "duration_seconds": 1337,
-            "published": "24 minutes ago",
+            "channel": "NBC News",
+            "channel_url": "https://www.youtube.com/@NBCNews",
+            "duration_seconds": 54,
+            "published": "17 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Mike Johnson addresses government shutdown deadline",
-          "url": "https://www.youtube.com/watch?v=zzA-JgLBGYE",
-          "metric": 1010,
+          "title": "Gadi Eisenkot becomes Israel Prime Minister, unseating Netanyahu",
+          "url": "https://www.youtube.com/watch?v=5GjSiVoqRsc",
+          "metric": 930,
           "meta": {
-            "channel": "The Washington Examiner",
-            "channel_url": "https://www.youtube.com/@washingtonexaminer",
-            "duration_seconds": 123,
-            "published": "44 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "House, Senate Split on Path Forward to Fund Government",
-          "url": "https://www.youtube.com/watch?v=wQwaDSnfzK8",
-          "metric": 1075,
-          "meta": {
-            "channel": "Bloomberg Podcasts",
-            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
-            "duration_seconds": 237,
-            "published": "53 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "Lawmakers work to find common ground as another government shutdown looms",
-          "url": "https://www.youtube.com/watch?v=D3CZemrklkA",
-          "metric": 13,
-          "meta": {
-            "channel": "NEWS CENTER Maine",
-            "channel_url": "https://www.youtube.com/@NEWSCENTERMaine",
-            "duration_seconds": 122,
-            "published": "15 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Could Atlanta airport be impacted by potential government shutdown? Aviation expert explains",
-          "url": "https://www.youtube.com/watch?v=iS8mOow0xC4",
-          "metric": 6,
-          "meta": {
-            "channel": "Atlanta News First ",
-            "channel_url": "https://www.youtube.com/@AtlantaNewsFirst",
-            "duration_seconds": 536,
+            "channel": "FOX 11 Los Angeles",
+            "channel_url": "https://www.youtube.com/@Foxla",
+            "duration_seconds": 783,
             "published": "23 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
-          "rank": 8,
-          "title": "Johnson pushes ahead with House funding bill",
-          "url": "https://www.youtube.com/watch?v=pALjPSC-74s",
-          "metric": 2386,
+          "rank": 5,
+          "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+          "url": "https://www.youtube.com/watch?v=nBtMMkq5YKw",
+          "metric": 3578,
           "meta": {
-            "channel": "C-SPAN",
-            "channel_url": "https://www.youtube.com/@CSPAN",
-            "duration_seconds": 129,
-            "published": "1 hour ago",
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
+            "duration_seconds": 118,
+            "published": "40 minutes ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Gadi Eisenkot to become Israel's next prime minister, unseating Benjamin Netanyahu",
+          "url": "https://www.youtube.com/watch?v=LCT9SyMOQ44",
+          "metric": 50,
+          "meta": {
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
+            "duration_seconds": 29,
+            "published": "10 minutes ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+          "url": "https://www.youtube.com/watch?v=4Uwynfk90QE",
+          "metric": 1180,
+          "meta": {
+            "channel": "6abc Philadelphia",
+            "channel_url": "https://www.youtube.com/@6abcActionNews",
+            "duration_seconds": 31,
+            "published": "35 minutes ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Eisenkot ousts Netanyahu as Israeli prime minister",
+          "url": "https://www.youtube.com/watch?v=pRqwD0SZB_k",
+          "metric": 3766,
+          "meta": {
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": 1938,
+            "published": "43 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "BREAKING NEWS: House Adopts Continuing Resolution As Shutdown Deadline Looms",
-          "url": "https://www.youtube.com/watch?v=2UHYX0gSev4",
-          "metric": 445,
+          "title": "Gadi Eisenkot sworn in as Israeli prime minister",
+          "url": "https://www.youtube.com/watch?v=mTKkjwa3XkE",
+          "metric": 271,
           "meta": {
-            "channel": "Forbes Breaking News",
-            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
-            "duration_seconds": 110,
-            "published": "1 hour ago",
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": 155,
+            "published": "29 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "FULL: House Republicans talk plans to avoid government shutdown",
-          "url": "https://www.youtube.com/watch?v=uOQUBvC_9j8",
-          "metric": 1184,
+          "title": "Israelis celebrate as Netanyahu is ousted from power",
+          "url": "https://www.youtube.com/watch?v=4Pq2jLgxhrQ",
+          "metric": 422,
           "meta": {
-            "channel": "13WHAM ABC News",
-            "channel_url": "https://www.youtube.com/@13WHAMTVNews",
-            "duration_seconds": 1337,
-            "published": "1 hour ago",
+            "channel": "Reuters",
+            "channel_url": "https://www.youtube.com/@Reuters",
+            "duration_seconds": 22,
+            "published": "23 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Johnson defends GOP funding plan days before government shutdown deadline",
-          "url": "https://www.youtube.com/watch?v=Ssl4Y7oY5UE",
-          "metric": 236,
+          "title": "BREAKING: Gadi Eisenkot Is Israel’s New Prime Minister",
+          "url": "https://www.youtube.com/watch?v=lxDprgE7Aro",
+          "metric": 1716,
           "meta": {
-            "channel": "ABC 7 News - WJLA",
-            "channel_url": "https://www.youtube.com/@7NewsDC",
-            "duration_seconds": 1337,
-            "published": "1 hour ago",
+            "channel": null,
+            "channel_url": null,
+            "duration_seconds": 273,
+            "published": "44 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Congress to vote on competing bills as lawmakers try to avoid government shutdown",
-          "url": "https://www.youtube.com/watch?v=Zta8Gij5wT0",
-          "metric": 187,
+          "title": "Eisenkot’s government wins confidence vote, ousting Netanyahu",
+          "url": "https://www.youtube.com/watch?v=tbL0mV_OEdM",
+          "metric": 355,
           "meta": {
-            "channel": "Face the Nation",
-            "channel_url": "https://www.youtube.com/@facethenation",
-            "duration_seconds": 365,
-            "published": "1 hour ago",
+            "channel": "First Alert 6",
+            "channel_url": "https://www.youtube.com/@wowt6",
+            "duration_seconds": 47,
+            "published": "39 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting",
-          "url": "https://www.youtube.com/watch?v=bc1lWcdG8hg",
-          "metric": 26234,
-          "meta": {
-            "channel": "Associated Press",
-            "channel_url": "https://www.youtube.com/@AssociatedPress",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
           "title": "Bloomberg Business News Live",
           "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-          "metric": 20755,
+          "metric": 5300,
           "meta": {
             "channel": "Bloomberg Television",
             "channel_url": "https://www.youtube.com/@markets",
@@ -564,27 +550,13 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
-          "rank": 15,
-          "title": "LIVE: Federal Reserve Chairman Warsh speaks after Fed raised interest rates a quarter point —12/9/26",
-          "url": "https://www.youtube.com/watch?v=j6YrvfvcQQM",
-          "metric": 13369,
-          "meta": {
-            "channel": "CNBC Television",
-            "channel_url": "https://www.youtube.com/@CNBCtelevision",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "LIVE: NBC News NOW - Dec. 9",
-          "url": "https://www.youtube.com/watch?v=RP4vFAkGZTU",
-          "metric": 3006,
+          "rank": 14,
+          "title": "LIVE: NBC News NOW - Dec. 10",
+          "url": "https://www.youtube.com/watch?v=D2Dur_SJJfE",
+          "metric": 2738,
           "meta": {
             "channel": "NBC News",
             "channel_url": "https://www.youtube.com/@NBCNews",
@@ -595,13 +567,41 @@
           "days_on_list": 1
         },
         {
-          "rank": 17,
-          "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026",
-          "url": "https://www.youtube.com/watch?v=wg2i6DdUV-k",
-          "metric": 4142,
+          "rank": 15,
+          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
+          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
+          "metric": 1671,
           "meta": {
-            "channel": "Fox Business",
-            "channel_url": "https://www.youtube.com/@FoxBusiness",
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 9
+        },
+        {
+          "rank": 16,
+          "title": "LIVE: Dateline 24/7",
+          "url": "https://www.youtube.com/watch?v=G9waPLORNus",
+          "metric": 1386,
+          "meta": {
+            "channel": "Dateline NBC",
+            "channel_url": "https://www.youtube.com/@DatelineNBC",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 17,
+          "title": "LIVE: ABC News Live - Thursday, December 10",
+          "url": "https://www.youtube.com/watch?v=gvb2Skfgt70",
+          "metric": 1195,
+          "meta": {
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -610,79 +610,9 @@
         },
         {
           "rank": 18,
-          "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
-          "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
-          "metric": 3027,
-          "meta": {
-            "channel": "Bloomberg Podcasts",
-            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 19,
-          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
-          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "metric": 2221,
-          "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 20,
-          "title": "🚨Watch Schwab Network LIVE 🚨",
-          "url": "https://www.youtube.com/watch?v=Sj1NLE3MRI8",
-          "metric": 1966,
-          "meta": {
-            "channel": "Schwab Network",
-            "channel_url": "https://www.youtube.com/@SchwabNetwork",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 5
-        },
-        {
-          "rank": 21,
-          "title": "Fed Rate Hike!🚨Kevin Warsh FOMC🔴LIVE!",
-          "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw",
-          "metric": 3112,
-          "meta": {
-            "channel": "Paul Barron Network",
-            "channel_url": "https://www.youtube.com/@PaulBarronNetwork",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
-          "title": "LIVE: Dateline 24/7",
-          "url": "https://www.youtube.com/watch?v=IqU48kAnlqc",
-          "metric": 1662,
-          "meta": {
-            "channel": "Dateline NBC",
-            "channel_url": "https://www.youtube.com/@DatelineNBC",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 23,
-          "title": "LIVE:  Deadly Family Betrayal — FL v. Daniel Negrete — Day 2",
-          "url": "https://www.youtube.com/watch?v=mtB6aKdgBPM",
-          "metric": 1727,
+          "title": "LIVE:  Deadly Family Betrayal — FL v. Daniel Negrete — Day 3",
+          "url": "https://www.youtube.com/watch?v=CORfCuQFMnM",
+          "metric": 1109,
           "meta": {
             "channel": "Law&Crime Trials",
             "channel_url": "https://www.youtube.com/@lawandcrimetrials",
@@ -693,83 +623,13 @@
           "days_on_list": 1
         },
         {
-          "rank": 24,
-          "title": "LIVE: FL v. Daniel Negrete - Day 2 | Framed in the Family Trial",
-          "url": "https://www.youtube.com/watch?v=TVWkqcGuaMU",
-          "metric": 1613,
+          "rank": 19,
+          "title": "LIVE: ABC 7 New York Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
+          "metric": 770,
           "meta": {
-            "channel": "COURT TV",
-            "channel_url": "https://www.youtube.com/@CourtTV",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 25,
-          "title": "Rubio holds press conference, addresses Zelenskyy, Iran, 2028 plans",
-          "url": "https://www.youtube.com/watch?v=sNSi5qeAUZk",
-          "metric": 1574,
-          "meta": {
-            "channel": "Fox News",
-            "channel_url": "https://www.youtube.com/@FoxNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 26,
-          "title": "LIVE: ABC News Live - Wednesday, December 9",
-          "url": "https://www.youtube.com/watch?v=x3fr6D3CbFA",
-          "metric": 1409,
-          "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 27,
-          "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-          "url": "https://www.youtube.com/watch?v=L8Erxlf763M",
-          "metric": 1462,
-          "meta": {
-            "channel": "PBS NewsHour",
-            "channel_url": "https://www.youtube.com/@PBSNewsHour",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 28,
-          "title": "LIVE NEWS: SCOTUS rules on immigration crackdown, Govt. Shutdown latest, US-Iran conflict & more",
-          "url": "https://www.youtube.com/watch?v=uheLkPRtJRg",
-          "metric": 911,
-          "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 29,
-          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
-          "metric": 1040,
-          "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -777,13 +637,41 @@
           "days_on_list": 8
         },
         {
-          "rank": 30,
-          "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
-          "url": "https://www.youtube.com/watch?v=I2qz963uPL4",
-          "metric": 1250,
+          "rank": 20,
+          "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
+          "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
+          "metric": 966,
           "meta": {
-            "channel": "Yahoo Finance",
-            "channel_url": "https://www.youtube.com/@YahooFinance",
+            "channel": "Bloomberg Podcasts",
+            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 8
+        },
+        {
+          "rank": 21,
+          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
+          "metric": 1134,
+          "meta": {
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 9
+        },
+        {
+          "rank": 22,
+          "title": "Jordan Porter Murder Trial - Day 2 of Testimony",
+          "url": "https://www.youtube.com/watch?v=S5-MyKGWebA",
+          "metric": 621,
+          "meta": {
+            "channel": "CBS 17",
+            "channel_url": "https://www.youtube.com/@CBS17",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -791,10 +679,24 @@
           "days_on_list": 1
         },
         {
-          "rank": 31,
-          "title": "LIVE: Marco Rubio holds a press conference at the State Department",
-          "url": "https://www.youtube.com/watch?v=o1b-qIeZa8o",
-          "metric": 810,
+          "rank": 23,
+          "title": "🚨Watch Schwab Network LIVE 🚨",
+          "url": "https://www.youtube.com/watch?v=Sj1NLE3MRI8",
+          "metric": 610,
+          "meta": {
+            "channel": "Schwab Network",
+            "channel_url": "https://www.youtube.com/@SchwabNetwork",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 6
+        },
+        {
+          "rank": 24,
+          "title": "LIVE: Outside Nvidia CEO Jensen Huang’s closed-door House Intelligence Committee hearing",
+          "url": "https://www.youtube.com/watch?v=UAcqi3IQd40",
+          "metric": 1218,
           "meta": {
             "channel": "Associated Press",
             "channel_url": "https://www.youtube.com/@AssociatedPress",
@@ -805,52 +707,10 @@
           "days_on_list": 1
         },
         {
-          "rank": 32,
-          "title": "Secretary of State Marco Rubio Year-End Press Conference",
-          "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs",
-          "metric": 733,
-          "meta": {
-            "channel": "C-SPAN",
-            "channel_url": "https://www.youtube.com/@CSPAN",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 33,
-          "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-          "url": "https://www.youtube.com/watch?v=u3SSXSGfZLg",
-          "metric": 748,
-          "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 34,
-          "title": "LIVE: ABC7 Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
-          "metric": 517,
-          "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 35,
+          "rank": 25,
           "title": "CNN Headlines: 24/7 Live News",
           "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
-          "metric": 1314,
+          "metric": 1151,
           "meta": {
             "channel": "CNN",
             "channel_url": "https://www.youtube.com/@CNN",
@@ -858,16 +718,156 @@
             "published": null,
             "views_approximate": false
           },
+          "days_on_list": 9
+        },
+        {
+          "rank": 26,
+          "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+          "url": "https://www.youtube.com/watch?v=52AopC7KVIM",
+          "metric": 670,
+          "meta": {
+            "channel": "CBS News",
+            "channel_url": "https://www.youtube.com/@CBSNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
           "days_on_list": 8
         },
         {
-          "rank": 36,
+          "rank": 27,
+          "title": "TOP STORIES: Government shutdown deadline, Israel  Prime Minister election, Luigi Mangione in court",
+          "url": "https://www.youtube.com/watch?v=8CvIes-mqlI",
+          "metric": 594,
+          "meta": {
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 28,
           "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
           "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
-          "metric": 542,
+          "metric": 492,
           "meta": {
             "channel": "FOX Weather",
             "channel_url": "https://www.youtube.com/@Foxweather",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 9
+        },
+        {
+          "rank": 29,
+          "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
+          "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
+          "metric": 454,
+          "meta": {
+            "channel": "WRAL",
+            "channel_url": "https://www.youtube.com/@WRAL5",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 8
+        },
+        {
+          "rank": 30,
+          "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
+          "url": "https://www.youtube.com/watch?v=c660thEPeeY",
+          "metric": 4984,
+          "meta": {
+            "channel": "Noticias Telemundo",
+            "channel_url": "https://www.youtube.com/@noticias",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 8
+        },
+        {
+          "rank": 31,
+          "title": "LIVE: ABC7 Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
+          "metric": 394,
+          "meta": {
+            "channel": "ABC7",
+            "channel_url": "https://www.youtube.com/@ABC7",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 9
+        },
+        {
+          "rank": 32,
+          "title": "Local 10 News South Florida, Miami, Fort Lauderdale and the Keys",
+          "url": "https://www.youtube.com/watch?v=7PnRg9f5D4c",
+          "metric": 532,
+          "meta": {
+            "channel": "WPLG Local 10",
+            "channel_url": "https://www.youtube.com/@WPLGLocal10",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 33,
+          "title": "LIVE: 6abc Philadelphia",
+          "url": "https://www.youtube.com/watch?v=sNi1KbGCJ3o",
+          "metric": 351,
+          "meta": {
+            "channel": "6abc Philadelphia",
+            "channel_url": "https://www.youtube.com/@6abcActionNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 34,
+          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
+          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
+          "metric": 350,
+          "meta": {
+            "channel": "Roland S. Martin",
+            "channel_url": "https://www.youtube.com/@rolandsmartin",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 35,
+          "title": "WATCH LIVE: Senate considers House-passed funding bill to avert shutdown",
+          "url": "https://www.youtube.com/watch?v=EJNDfAGB2qo",
+          "metric": 292,
+          "meta": {
+            "channel": "PBS NewsHour",
+            "channel_url": "https://www.youtube.com/@PBSNewsHour",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 36,
+          "title": "ABC13 Houston | Live Local News and Weather",
+          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
+          "metric": 276,
+          "meta": {
+            "channel": "ABC13 Houston",
+            "channel_url": "https://www.youtube.com/@ABC13Houston",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -876,97 +876,97 @@
         },
         {
           "rank": 37,
-          "title": "Supreme Court appears ready to give Trump more leeway on deportations",
-          "url": "https://www.youtube.com/watch?v=y4UxSIhSiI4",
-          "metric": 2620,
+          "title": "Senate to vote on spending Washington, DC",
+          "url": "https://www.youtube.com/watch?v=KQivaG0GwCU",
+          "metric": 112,
           "meta": {
-            "channel": "Scripps News",
-            "channel_url": "https://www.youtube.com/@scrippsnews",
-            "duration_seconds": 279,
-            "published": "24 minutes ago",
+            "channel": "11Alive",
+            "channel_url": "https://www.youtube.com/@11Alive",
+            "duration_seconds": 37,
+            "published": "19 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 38,
-          "title": "'Can You Answer Justice Kagan's Question?': KBJ And Kagan Grill DOJ Official On Deportation Notices",
-          "url": "https://www.youtube.com/watch?v=GN9KgNQiQfg",
-          "metric": 220,
+          "title": "Potential shutdown raises concerns about airport staffing during holiday travel",
+          "url": "https://www.youtube.com/watch?v=7dXRizzo-3I",
+          "metric": 155,
           "meta": {
-            "channel": "Forbes Breaking News",
-            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
-            "duration_seconds": 178,
-            "published": "25 minutes ago",
+            "channel": "WUSA9",
+            "channel_url": "https://www.youtube.com/@WUSA9news",
+            "duration_seconds": 93,
+            "published": "21 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 39,
-          "title": "Supreme Court wrestles with one of Trump’s top election security priorities",
-          "url": "https://www.youtube.com/watch?v=XB6_alFnXL4",
-          "metric": 15,
+          "title": "Status check: Senate weighs funding bill as shutdown deadline nears",
+          "url": "https://www.youtube.com/watch?v=969S41ReYmg",
+          "metric": 597,
           "meta": {
-            "channel": "WKYC Channel 3",
-            "channel_url": "https://www.youtube.com/@WKYCChannel3",
-            "duration_seconds": 115,
-            "published": "18 minutes ago",
+            "channel": "KOCO 5 News",
+            "channel_url": "https://www.youtube.com/@KOCO",
+            "duration_seconds": 57,
+            "published": "38 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 40,
-          "title": "U.S. deportation policy goes before Supreme Court",
-          "url": "https://www.youtube.com/watch?v=WSK6pDY9QBU",
-          "metric": 277,
+          "title": "Federal officials are working on a government funding bill to prevent a shutdown",
+          "url": "https://www.youtube.com/watch?v=xM-xtOLn-MY",
+          "metric": 422,
           "meta": {
-            "channel": "WVUE FOX 8 New Orleans",
-            "channel_url": "https://www.youtube.com/@FOX8NOLA",
-            "duration_seconds": 27,
-            "published": "39 minutes ago",
+            "channel": "WFAA",
+            "channel_url": "https://www.youtube.com/@Wfaa8",
+            "duration_seconds": 89,
+            "published": "46 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 41,
-          "title": "Justices question Trump administration on third-country deportations",
-          "url": "https://www.youtube.com/watch?v=1qDJBMSJ9HQ",
-          "metric": 1057,
+          "title": "Kevin Cramer Provides Updates About Congress' Funding Battle As Potential Government Shutdown Looms",
+          "url": "https://www.youtube.com/watch?v=IZkxmrXckII",
+          "metric": 112,
           "meta": {
-            "channel": "USA TODAY",
-            "channel_url": "https://www.youtube.com/@USATODAY",
-            "duration_seconds": 107,
-            "published": "54 minutes ago",
+            "channel": "Forbes Breaking News",
+            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
+            "duration_seconds": 365,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 42,
-          "title": "Trump Administration Defends Sending Migrants To Third Countries To SCOTUS",
-          "url": "https://www.youtube.com/watch?v=mnRcglo2ic8",
-          "metric": 570,
+          "title": "Will Congress reach a deal to avoid another government shutdown?",
+          "url": "https://www.youtube.com/watch?v=JuaPnbf-lQY",
+          "metric": 702,
           "meta": {
-            "channel": "Newsweek",
-            "channel_url": "https://www.youtube.com/@Newsweek",
-            "duration_seconds": 72,
-            "published": "54 minutes ago",
+            "channel": "WMAR-2 News",
+            "channel_url": "https://www.youtube.com/@WMAR2news",
+            "duration_seconds": 124,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 43,
-          "title": "Supreme Court weighs case on Trump's third-country deportations",
-          "url": "https://www.youtube.com/watch?v=49IzJoap9r8",
-          "metric": 2122,
+          "title": "How a government shutdown could affect Atlanta airport holiday travel",
+          "url": "https://www.youtube.com/watch?v=oA-aXDGpOII",
+          "metric": 524,
           "meta": {
-            "channel": "Face the Nation",
-            "channel_url": "https://www.youtube.com/@facethenation",
-            "duration_seconds": 375,
+            "channel": "WSB-TV",
+            "channel_url": "https://www.youtube.com/@wsbtv",
+            "duration_seconds": 155,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -974,13 +974,13 @@
         },
         {
           "rank": 44,
-          "title": "Supreme Court hears arguments on 3rd country deportations",
-          "url": "https://www.youtube.com/watch?v=opiv3oYEysE",
-          "metric": 395,
+          "title": "Showdown over potential government shutdown as Senate debates short-term spending bill",
+          "url": "https://www.youtube.com/watch?v=Ne8xvzuFnLo",
+          "metric": 952,
           "meta": {
-            "channel": "CBS Chicago",
-            "channel_url": "https://www.youtube.com/@CBSChicago",
-            "duration_seconds": 33,
+            "channel": "KREM 2 News",
+            "channel_url": "https://www.youtube.com/@KREM2NewsSpokane",
+            "duration_seconds": 100,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -988,13 +988,13 @@
         },
         {
           "rank": 45,
-          "title": "Supreme Court weighs Trump deportations",
-          "url": "https://www.youtube.com/watch?v=GADXwOhnjzY",
-          "metric": 224,
+          "title": "Lawmakers scramble to pass funding bill to avoid government shutdown",
+          "url": "https://www.youtube.com/watch?v=4JCAZXs64fU",
+          "metric": 962,
           "meta": {
-            "channel": "KSDK News",
-            "channel_url": "https://www.youtube.com/@KSDK",
-            "duration_seconds": 26,
+            "channel": "First Coast News",
+            "channel_url": "https://www.youtube.com/@FirstCoastNews",
+            "duration_seconds": 106,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -1002,13 +1002,13 @@
         },
         {
           "rank": 46,
-          "title": "Supreme Court weighs policy that deports migrants to third-party countries",
-          "url": "https://www.youtube.com/watch?v=c07DG1uEkSM",
-          "metric": 1537,
+          "title": "Government shutdown: Latest on Congress negotiations and next steps",
+          "url": "https://www.youtube.com/watch?v=wRedDfb0fQE",
+          "metric": 3283,
           "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
-            "duration_seconds": 156,
+            "channel": "KMTV 3 News Now",
+            "channel_url": "https://www.youtube.com/@KMTVAction3News",
+            "duration_seconds": 124,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -1016,27 +1016,27 @@
         },
         {
           "rank": 47,
-          "title": "Supreme Court to hear arguments over 3rd-country deportations",
-          "url": "https://www.youtube.com/watch?v=YK3U8OfcMIw",
-          "metric": 773,
+          "title": "Thune fumes at House Republicans as Senate tees up Friday government funding vote",
+          "url": "https://www.youtube.com/watch?v=WF44_se2B_4",
+          "metric": 4882,
           "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
-            "duration_seconds": 175,
-            "published": "1 hour ago",
+            "channel": "The Washington Examiner",
+            "channel_url": "https://www.youtube.com/@washingtonexaminer",
+            "duration_seconds": 85,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 48,
-          "title": "TRUMP LOSS? Justices appear SKEPTICAL of third-country deportations",
-          "url": "https://www.youtube.com/watch?v=FL6IUJQ59k8",
-          "metric": 10615,
+          "title": "Deadline approaching ahead of potential U.S. government shutdown",
+          "url": "https://www.youtube.com/watch?v=Z0yScpgAZBQ",
+          "metric": 4398,
           "meta": {
-            "channel": "MS NOW",
-            "channel_url": "https://www.youtube.com/@msnow",
-            "duration_seconds": 529,
+            "channel": "9NEWS",
+            "channel_url": "https://www.youtube.com/@9news",
+            "duration_seconds": 294,
             "published": "2 hours ago",
             "views_approximate": false
           },
@@ -1044,28 +1044,28 @@
         },
         {
           "rank": 49,
-          "title": "Mourners weep during slain MN police chief's final radio call",
-          "url": "https://www.youtube.com/watch?v=bS5u-xqPJno",
-          "metric": 162,
+          "title": "FBI director names Trump an honorary special agent",
+          "url": "https://www.youtube.com/watch?v=pTk1H8OpzMg",
+          "metric": 603,
           "meta": {
-            "channel": "FOX 9 Minneapolis-St. Paul",
-            "channel_url": "https://www.youtube.com/@fox9",
-            "duration_seconds": 185,
-            "published": "17 minutes ago",
+            "channel": "WVLT News",
+            "channel_url": "https://www.youtube.com/@WVLTTV",
+            "duration_seconds": 57,
+            "published": "25 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 50,
-          "title": "Mount Olivet Lutheran Church Rev. Lose speaks at the funeral for slain Elko New Market police chief",
-          "url": "https://www.youtube.com/watch?v=9QmP_uRrzXk",
-          "metric": 93,
+          "title": "Trump Made Honorary FBI Special Agent",
+          "url": "https://www.youtube.com/watch?v=nn69lqd_akE",
+          "metric": 56,
           "meta": {
-            "channel": "KSTP 5 Eyewitness News",
-            "channel_url": "https://www.youtube.com/@KSTPTV",
-            "duration_seconds": 68,
-            "published": "32 minutes ago",
+            "channel": "Forbes Breaking News",
+            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
+            "duration_seconds": 151,
+            "published": "5 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -1081,168 +1081,168 @@
       "items": [
         {
           "rank": 1,
-          "title": "Arsenal v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
-          "url": "https://www.youtube.com/watch?v=Qvuo_RJERZw",
-          "metric": 1639311,
+          "title": "Dan Patrick Reacts To The Latest News On The ESPN Booth",
+          "url": "https://www.youtube.com/watch?v=c7QZ8iqBc0g",
+          "metric": 75219,
           "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 1046,
-            "published": "10 days ago",
+            "channel": "Dan Patrick Show",
+            "channel_url": "https://www.youtube.com/@TheDanPatrickShow",
+            "duration_seconds": 614,
+            "published": "5 hours ago",
             "views_approximate": false
           },
-          "days_on_list": 4
+          "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football",
-          "url": "https://www.youtube.com/watch?v=0Vu0Y0GqaXk",
-          "metric": 1867063,
-          "meta": {
-            "channel": "FOX Sports",
-            "channel_url": "https://www.youtube.com/@foxsports",
-            "duration_seconds": 1368,
-            "published": "10 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 3,
-          "title": "Newcastle United v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
-          "url": "https://www.youtube.com/watch?v=dZm9Uptb7R8",
-          "metric": 836129,
-          "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 566,
-            "published": "6 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 4,
-          "title": "No. 14 UCLA Bruins vs No. 11 Indiana Hoosiers Highlights | Final Big Ten Championship",
-          "url": "https://www.youtube.com/watch?v=0JIEgafn_p4",
-          "metric": 1048133,
-          "meta": {
-            "channel": "FOX Sports",
-            "channel_url": "https://www.youtube.com/@foxsports",
-            "duration_seconds": 959,
-            "published": "3 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "Sporting CP vs. Man. United: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-          "url": "https://www.youtube.com/watch?v=rD373w7hmUk",
-          "metric": 715811,
-          "meta": {
-            "channel": "CBS Sports Golazo",
-            "channel_url": "https://www.youtube.com/@cbssportsgolazo",
-            "duration_seconds": 693,
-            "published": "13 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 6,
-          "title": "1-Star Major ft Grant Horvat & Bob Does Sports | Finale (Chaos) ",
-          "url": "https://www.youtube.com/watch?v=1X4AbY5-g5o",
-          "metric": 1841515,
+          "title": "NFL playoff picture: The fight for the #1 seed & final NFC wild card spots",
+          "url": "https://www.youtube.com/watch?v=Y7JuBD4GtaA",
+          "metric": 15960,
           "meta": {
             "channel": null,
             "channel_url": null,
-            "duration_seconds": 4613,
-            "published": "2 weeks ago",
-            "views_approximate": false
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 7,
-          "title": "ESPN’s Josh Pate: Kalen DeBoer Could Still Leave Alabama for Michigan | The Rich Eisen Show",
-          "url": "https://www.youtube.com/watch?v=0YKlqv6vDV0",
-          "metric": 1136,
-          "meta": {
-            "channel": "The Rich Eisen Show",
-            "channel_url": "https://www.youtube.com/@RichEisenShow",
-            "duration_seconds": 418,
-            "published": "25 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "2026 CFP 1st Round Picks & Predictions: Indiana vs BYU, Iowa vs Tennessee & MORE",
-          "url": "https://www.youtube.com/watch?v=qqLfeQSprOI",
-          "metric": 1774,
-          "meta": {
-            "channel": "CBS Sports College Football",
-            "channel_url": "https://www.youtube.com/@CBSSportsCFB",
             "duration_seconds": 1018,
-            "published": "55 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "How Much Faith Should Patriots Fans Have in Backup QB Tommy DeVito Right Now? | The Rich Eisen Show",
-          "url": "https://www.youtube.com/watch?v=A9FdL2do-BM",
-          "metric": 1569,
-          "meta": {
-            "channel": "The Rich Eisen Show",
-            "channel_url": "https://www.youtube.com/@RichEisenShow",
-            "duration_seconds": 378,
-            "published": "55 minutes ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "Charles Johnson previews Brandon Moreno showdown, reflects on busy 2026 | UFC 335",
-          "url": "https://www.youtube.com/watch?v=f92sNoSTAPs",
-          "metric": 2129,
-          "meta": {
-            "channel": "MMA Junkie",
-            "channel_url": "https://www.youtube.com/@MMAJunkieOfficial",
-            "duration_seconds": 958,
-            "published": "15 hours ago",
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
-          "title": "Michigan Alum Rich Eisen Weighs In on the Possibility of UM Hiring Wake Forest HC Jake Dickert",
-          "url": "https://www.youtube.com/watch?v=rqKH_SbVDtQ",
-          "metric": 9920,
-          "meta": {
-            "channel": "The Rich Eisen Show",
-            "channel_url": "https://www.youtube.com/@RichEisenShow",
-            "duration_seconds": 498,
             "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
-          "rank": 12,
-          "title": "Minnesota Vikings opponent preview: Can Patriots win without Drake Maye?",
-          "url": "https://www.youtube.com/watch?v=Zb6-Hb8lysc",
-          "metric": 998,
+          "rank": 3,
+          "title": "Josh Allen admits he 'hasn't been himself' + Are you buying 'stellar vibes' in Pittsburgh? | Big Day",
+          "url": "https://www.youtube.com/watch?v=uSqOzNcJnME",
+          "metric": 646,
           "meta": {
-            "channel": "Star Tribune",
-            "channel_url": "https://www.youtube.com/@StarTribune",
-            "duration_seconds": 1342,
-            "published": "7 hours ago",
+            "channel": "ESPN",
+            "channel_url": "https://www.youtube.com/@espn",
+            "duration_seconds": 824,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "Patriots vs Vikings Game Preview With Lawrence Guy",
+          "url": "https://www.youtube.com/watch?v=Lkf8oIlG-do",
+          "metric": 42,
+          "meta": {
+            "channel": "NESN",
+            "channel_url": "https://www.youtube.com/@NESN",
+            "duration_seconds": 1256,
+            "published": "21 minutes ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "Amon-Ra St. Brown reflects on what Walter Payton Man of the Year nomination means to him",
+          "url": "https://www.youtube.com/watch?v=vruAxV7moJw",
+          "metric": 45,
+          "meta": {
+            "channel": "MLive",
+            "channel_url": "https://www.youtube.com/@mlive",
+            "duration_seconds": 54,
+            "published": "1 hour ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Spurs are back in NBA Cup Championship, plus 1-on-1 with UTSA's new head football coach Zach Kittley",
+          "url": "https://www.youtube.com/watch?v=xz1gZy7YdF8",
+          "metric": 640,
+          "meta": {
+            "channel": "KSAT 12",
+            "channel_url": "https://www.youtube.com/@KSATnews",
+            "duration_seconds": 963,
+            "published": "17 hours ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "Arsenal v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "url": "https://www.youtube.com/watch?v=Qvuo_RJERZw",
+          "metric": 1651565,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 1046,
+            "published": "11 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 8,
+          "title": "Michigan Wolverines vs No. 21 Ohio State Buckeyes Highlights | FOX College Football",
+          "url": "https://www.youtube.com/watch?v=0Vu0Y0GqaXk",
+          "metric": 1883965,
+          "meta": {
+            "channel": "FOX Sports",
+            "channel_url": "https://www.youtube.com/@foxsports",
+            "duration_seconds": 1368,
+            "published": "12 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 9
+        },
+        {
+          "rank": 9,
+          "title": "Newcastle United v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
+          "url": "https://www.youtube.com/watch?v=dZm9Uptb7R8",
+          "metric": 837749,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 566,
+            "published": "7 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 10,
+          "title": "No. 14 UCLA Bruins vs No. 11 Indiana Hoosiers Highlights | Final Big Ten Championship",
+          "url": "https://www.youtube.com/watch?v=0JIEgafn_p4",
+          "metric": 1070247,
+          "meta": {
+            "channel": "FOX Sports",
+            "channel_url": "https://www.youtube.com/@foxsports",
+            "duration_seconds": 959,
+            "published": "4 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 11,
+          "title": "Sporting CP vs. Man. United: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
+          "url": "https://www.youtube.com/watch?v=rD373w7hmUk",
+          "metric": 716984,
+          "meta": {
+            "channel": "CBS Sports Golazo",
+            "channel_url": "https://www.youtube.com/@cbssportsgolazo",
+            "duration_seconds": 693,
+            "published": "2 weeks ago",
+            "views_approximate": false
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 12,
+          "title": "Everton v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "url": "https://www.youtube.com/watch?v=0tNQcp_AkEQ",
+          "metric": 613113,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 696,
+            "published": "11 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
