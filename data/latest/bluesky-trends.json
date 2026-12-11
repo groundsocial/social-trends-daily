@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-10T21:55:28.328Z",
-  "days_collected": 10,
+  "updated_at": "2026-12-11T22:48:43.945Z",
+  "days_collected": 11,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
-          "title": "Don McLean dies at 81",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b1a7d46a7792",
-          "metric": 471,
+          "title": "Shooting reported at Milwaukee mosque",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1f03f9fcc6fa",
+          "metric": 825,
           "meta": {
             "status": "trending",
-            "category": "entertainment",
-            "started_at": "2026-12-10T21:24:20.344711+00:00",
-            "description": "The singer-songwriter, known for the 1971 hit \"American Pie\" and \"Vincent,\" has passed away."
+            "category": "politics",
+            "started_at": "2026-12-11T20:14:22.008355+00:00",
+            "description": "An armed security guard reportedly stopped a livestreaming gunman before he could enter the building."
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Game Awards reveals and rumors",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/87021b3c3acd",
-          "metric": 1335,
+          "title": "ICE detention and family deportations",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/604cdda49d6e",
+          "metric": 1370,
           "meta": {
             "status": "trending",
-            "category": "entertainment",
-            "started_at": "2026-12-07T15:14:19.289863+00:00",
-            "description": "Geoff Keighley confirms a Persona 30th anniversary orchestra show amid Final Fantasy XVII rumors"
+            "category": "politics",
+            "started_at": "2026-12-10T22:44:23.338984+00:00",
+            "description": "Users share reports of detained children, separated families and detainee deaths in immigration custody."
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "ICE detention and enforcement",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/aa4f6dc8e333",
-          "metric": 721,
+          "title": "Make a band edible",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ae6627d529e3",
+          "metric": 1833,
           "meta": {
-            "status": "trending",
-            "category": "politics",
-            "started_at": "2026-12-09T22:24:24.200310+00:00",
-            "description": "Users discuss hunger strikes, private contractors, jail arrests and local police ties to federal immigration agents."
+            "status": "saturating",
+            "category": "entertainment",
+            "started_at": "2026-12-11T05:44:19.784725+00:00",
+            "description": "Users turn music group names into food puns, like Led Zeppole and The Rolling Scones."
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Dow falls below 50,000",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/dbb7c0a7ce79",
-          "metric": 394,
+          "title": "Punch the monkey dies",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2756b6c5e1b4",
+          "metric": 1417,
           "meta": {
-            "status": "saturating",
-            "category": "business",
-            "started_at": "2026-12-10T17:44:24.719744+00:00",
-            "description": "The S&P 500 and Nasdaq also drop more than 2% amid AI and interest rate concerns."
+            "status": "cooling",
+            "category": "other",
+            "started_at": "2026-12-11T09:54:19.829261+00:00",
+            "description": "The viral baby snow monkey known for hugging a stuffed orangutan died at a zoo near Tokyo."
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Israeli government formation",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/43e155ffb555",
-          "metric": 3804,
+          "title": "US measles cases surge",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1a14f3400967",
+          "metric": 533,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-05T20:54:20.547240+00:00",
-            "description": "Users weigh what a Gadi Eisenkot-led government could mean for Gaza and settlements."
+            "category": "science-tech",
+            "started_at": "2026-12-09T16:15:04.690312+00:00",
+            "description": "More than 6,900 cases this year, the highest since 1991, renew calls for MMR vaccination."
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Kelsey Grammer's second job advice",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f861cd2457da",
-          "metric": 941,
+          "title": "Jensen Huang testifies before Congress",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9b70ebdfda8",
+          "metric": 7592,
           "meta": {
             "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-10T17:24:24.761337+00:00",
-            "description": "The Frasier star said Americans struggling financially should take another job or move."
+            "category": "business",
+            "started_at": "2026-12-06T14:44:19.215432+00:00",
+            "description": "Nvidia's Jensen Huang addressed chips diverted to China in a closed House hearing."
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Nvidia cuts Jensen Huang's pay to $1",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9b70ebdfda8",
-          "metric": 6565,
-          "meta": {
-            "status": "cooling",
-            "category": "business",
-            "started_at": "2026-12-06T14:44:19.215432+00:00",
-            "description": "Nvidia's delayed filing also warns of possible export fines and investor lawsuits."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Brookline may have caught wrong owl",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8d24d2858648",
-          "metric": 444,
-          "meta": {
-            "status": "cooling",
-            "category": "other",
-            "started_at": "2026-12-10T18:14:21.808551+00:00",
-            "description": "Swooping attacks continue after a captured owl, raising talk of a mate or second owl still out there."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
           "title": "Home Christmas tree decorating",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
-          "metric": 2824,
+          "metric": 3302,
           "meta": {
             "status": "cooling",
             "category": "culture",
             "started_at": "2026-12-03T03:04:25.721362+00:00",
             "description": "Users share photos of their own decorated trees and holiday lights as the season gets going."
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
-          "rank": 10,
-          "title": "TIME names Dario Amodei Person of the Year",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16fc289dcad3",
-          "metric": 1375,
+          "rank": 8,
+          "title": "2027 Women's World Cup draw",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fdbf8683048f",
+          "metric": 186,
           "meta": {
-            "status": "cooling",
-            "category": "science-tech",
-            "started_at": "2026-12-10T13:14:19.718851+00:00",
-            "description": "The Anthropic CEO follows 2025's \"Architects of AI\" honor, and users joke about past picks."
+            "status": "stale",
+            "category": "sports",
+            "started_at": "2026-12-11T15:54:24.496114+00:00",
+            "description": "Netflix airs the group draw from Rio de Janeiro, with boxing promos drawing complaints from viewers."
           },
           "days_on_list": 1
         },
         {
+          "rank": 9,
+          "title": "NASA releases Roman telescope's first images",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68f936bf3589",
+          "metric": 2178,
+          "meta": {
+            "status": "stale",
+            "category": "science-tech",
+            "started_at": "2026-12-07T20:34:21.800866+00:00",
+            "description": "The Nancy Grace Roman Space Telescope's debut pictures were unveiled in a live broadcast and press conference."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 10,
+          "title": "Universal's Harry Potter park ad",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8137c7cde4bf",
+          "metric": 3457,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-12-08T02:24:21.045004+00:00",
+            "description": "Users criticize a Wizarding World ad urging fans to win back queer friends who left the fandom."
+          },
+          "days_on_list": 2
+        },
+        {
           "rank": 11,
-          "title": "Kash Patel names Trump FBI agent",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ff788a9ed02c",
-          "metric": 2267,
+          "title": "Mark Kelly Pentagon discipline case",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/467f96aa3fab",
+          "metric": 668,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-10T15:24:20.179635+00:00",
-            "description": "Donald Trump told FBI National Academy graduates \"Now I'm one of you\" after the honorary title."
+            "started_at": "2026-12-11T15:34:27.804987+00:00",
+            "description": "Appeals case on Pete Hegseth's bid to discipline the senator over his illegal-orders video."
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Trump's genetics remarks at Quantico",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7340f3f97bcb",
-          "metric": 661,
+          "title": "Putin agrees to holiday ceasefire",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fb1171a1d1e4",
+          "metric": 500,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-10T17:04:24.358855+00:00",
-            "description": "In a Virginia speech, Donald Trump said some people are \"born genetically mixed up,\" drawing racism charges."
+            "started_at": "2026-12-11T17:14:26.420935+00:00",
+            "description": "Trump says Putin agreed to truces over New Year and Orthodox Christmas, plus a prisoner swap."
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Avengers: Doomsday spoiler plea",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7707f6e335ab",
-          "metric": 1776,
+          "title": "Rubio may leave Trump administration",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0c99e9484408",
+          "metric": 696,
           "meta": {
-            "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-08T03:04:26.318369+00:00",
-            "description": "The Russo Brothers ask fans to keep the Marvel film's secrets to themselves after its release."
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-11T03:34:24.559993+00:00",
+            "description": "ABC News reports Secretary of State Marco Rubio may exit in early 2027 to run for president."
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "Michigan pursues Wake Forest coach",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5b071a30ac74",
-          "metric": 252,
+          "title": "Democrats outline next Congress agenda",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ddc7098ee99c",
+          "metric": 545,
           "meta": {
-            "status": "cooling",
-            "category": "sports",
-            "started_at": "2026-12-10T19:04:24.842134+00:00",
-            "description": "Users criticize college football's coaching hire timing as Michigan courts Wake's coach before a bowl game."
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-10T04:44:19.694120+00:00",
+            "description": "Chuck Schumer lists priorities including tariff repeal, tax fairness, food aid, and immigration reform."
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Kash Patel's visit to Russia",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65b1719a17b0",
-          "metric": 2035,
+          "title": "Mike Johnson's phone number heard on hot mic",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d3fdb038cb2",
+          "metric": 458,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-09T17:54:33.308314+00:00",
-            "description": "Attorney General Todd Blanche says the FBI director's Russia trip was about cybersecurity talks."
+            "started_at": "2026-12-09T23:34:22.888600+00:00",
+            "description": "The House Speaker gave out his personal cell number during the Capitol Hanukkah menorah lighting."
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
+          "title": "Israel prime minister vote",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/43e155ffb555",
+          "metric": 5699,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-05T20:54:20.547240+00:00",
+            "description": "Israeli parliament vote on Gadi Eisenkot as prime minister to succeed Benjamin Netanyahu"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
           "title": "Rick Scott criticizes Canadian healthcare",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/551437ad817d",
-          "metric": 2200,
+          "metric": 2761,
           "meta": {
             "status": "stale",
             "category": "politics",
             "started_at": "2026-12-05T20:14:20.890481+00:00",
             "description": "Republican Sen. Rick Scott says people in Canada are dying while waiting for 'free' care."
           },
-          "days_on_list": 4
-        },
-        {
-          "rank": 17,
-          "title": "Unseasonably warm December weather",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c9634d91195a",
-          "metric": 1883,
-          "meta": {
-            "status": "stale",
-            "category": "science-tech",
-            "started_at": "2026-12-05T19:24:27.241341+00:00",
-            "description": "Temperatures in the 70s and 80s across Georgia and Florida raise users' climate change worries."
-          },
-          "days_on_list": 2
+          "days_on_list": 5
         },
         {
           "rank": 18,
-          "title": "Mamdani holds \"Tax the Rich\" rally",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/288c23f7c22b",
-          "metric": 824,
+          "title": "Federal hemp ban takes effect",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cdeb6d5e45b2",
+          "metric": 532,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-04T00:14:20.745642+00:00",
-            "description": "New York City Mayor Zohran Mamdani calls for higher taxes on wealthy residents and corporations."
+            "started_at": "2026-12-10T16:54:22.259210+00:00",
+            "description": "A law closing the hemp loophole threatens the THC products industry, as workers report health risks."
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Russia's record troop losses in Ukraine",
+          "title": "Data center ballot measures",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a56eadca42c5",
+          "metric": 13732,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-10-29T12:54:25.916698+00:00",
+            "description": "Voters weighed local data center proposals as Gina Hinojosa calls for a Texas moratorium."
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 20,
+          "title": "Russian strikes hit Zaporizhzhia buses",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0752e68b003c",
-          "metric": 2825,
+          "metric": 3684,
           "meta": {
             "status": "stale",
             "category": "politics",
             "started_at": "2026-12-05T17:54:19.436383+00:00",
-            "description": "A Western assessment says nearly 70,000 Russian soldiers were killed or badly injured in November."
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 20,
-          "title": "Israel's treatment of Palestinians",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5be02bdad3f4",
-          "metric": 1107,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-08T09:34:20.100192+00:00",
-            "description": "Users discuss Gaza flooding, West Bank settler violence, and genocide accusations against Israel."
+            "description": "Ukrainian officials say at least 25 were killed; Zelensky called the attack \"absolutely insane.\""
           },
           "days_on_list": 1
         }

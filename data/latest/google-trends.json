@@ -6,8 +6,8 @@
   "endpoint": "googletrends.trending.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-10T21:55:28.328Z",
-  "days_collected": 10,
+  "updated_at": "2026-12-11T22:48:43.945Z",
+  "days_collected": 11,
   "groups": [
     {
       "group": "US",
@@ -18,448 +18,454 @@
       "items": [
         {
           "rank": 1,
-          "title": "netanyahu",
-          "url": "https://trends.google.com/trends/explore?q=netanyahu&geo=US&date=now%201-d",
-          "metric": 100000,
+          "title": "minnesota vikings vs new england patriots",
+          "url": "https://trends.google.com/trends/explore?q=minnesota%20vikings%20vs%20new%20england%20patriots&geo=US&date=now%201-d",
+          "metric": 1000000,
           "meta": {
-            "increase_percentage": 800,
-            "started_at": "2026-12-09T23:50:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T01:30:00.000Z",
             "active": true,
             "related": [
-              "gadi eisenkot",
-              "benjamin netanyahu",
-              "eisenkot",
-              "netanyahu news",
-              "israel"
+              "vikings",
+              "patriots",
+              "patriots nfl standings",
+              "patriots game",
+              "vikings nfl standings"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "milan vs sunderland",
-          "url": "https://trends.google.com/trends/explore?q=milan%20vs%20sunderland&geo=US&date=now%201-d",
-          "metric": 50000,
+          "title": "punch the monkey",
+          "url": "https://trends.google.com/trends/explore?q=punch%20the%20monkey&geo=US&date=now%201-d",
+          "metric": 500000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
+            "started_at": "2026-12-11T08:50:00.000Z",
             "active": true,
             "related": [
-              "europa league",
-              "milan - sunderland afc",
-              "ac milan",
-              "uefa europa league",
-              "sunderland"
+              "punch the monkey dead",
+              "did punch the monkey die",
+              "punch monkey",
+              "punch",
+              "what happened to punch the monkey"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "kelsey grammer",
-          "url": "https://trends.google.com/trends/explore?q=kelsey%20grammer&geo=US&date=now%201-d",
-          "metric": 50000,
+          "title": "cruz azul vs guadalajara",
+          "url": "https://trends.google.com/trends/explore?q=cruz%20azul%20vs%20guadalajara&geo=US&date=now%201-d",
+          "metric": 500000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T01:50:00.000Z",
-            "active": true,
+            "started_at": "2026-12-10T23:20:00.000Z",
+            "active": false,
             "related": [
-              "kelsey grammer financial advice americans",
-              "kelsey grammer doomsday",
-              "kelsey grammer advice struggling citizens",
-              "jobs",
-              "buzzfeed"
+              "cruz azul - guadalajara",
+              "club de fútbol cruz azul contra chivas",
+              "chivas",
+              "cruz azul vs chivas de guadalajara",
+              "chivas vs"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "aba",
-          "url": "https://trends.google.com/trends/explore?q=aba&geo=US&date=now%201-d",
-          "metric": 50000,
+          "title": "zaire wade",
+          "url": "https://trends.google.com/trends/explore?q=zaire%20wade&geo=US&date=now%201-d",
+          "metric": 200000,
           "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-09T22:10:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-10T22:50:00.000Z",
             "active": true,
             "related": [
-              "american bar association",
-              "aba accreditation",
-              "american bar association accreditation revoked",
-              "trump american bar association",
-              "aba accredited law schools"
+              "dwyane wade",
+              "dwayne wade",
+              "dwayne wade son",
+              "dwyane wade kids",
+              "zaya wade"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "dune 3",
-          "url": "https://trends.google.com/trends/explore?q=dune%203&geo=US&date=now%201-d",
-          "metric": 50000,
+          "title": "game of the year 2026",
+          "url": "https://trends.google.com/trends/explore?q=game%20of%20the%20year%202026&geo=US&date=now%201-d",
+          "metric": 200000,
           "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-09T22:50:00.000Z",
-            "active": false,
+            "increase_percentage": 800,
+            "started_at": "2026-12-10T23:10:00.000Z",
+            "active": true,
             "related": [
-              "dune part 3",
-              "rotten tomatoes",
-              "dune 3 rotten tomatoes",
-              "dune 3 reviews",
-              "when does dune 3 come out"
+              "game awards announcements",
+              "who won game of the year 2026",
+              "michael mcdonald",
+              "game awards 2026 games",
+              "game of the year"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "pitt basketball",
-          "url": "https://trends.google.com/trends/explore?q=pitt%20basketball&geo=US&date=now%201-d",
-          "metric": 50000,
+          "title": "nuggets vs warriors",
+          "url": "https://trends.google.com/trends/explore?q=nuggets%20vs%20warriors&geo=US&date=now%201-d",
+          "metric": 200000,
           "meta": {
-            "increase_percentage": 900,
-            "started_at": "2026-12-09T22:50:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:00:00.000Z",
             "active": false,
             "related": [
-              "wvu basketball",
-              "west virginia vs pittsburgh",
-              "wvu vs pitt basketball",
-              "pittsburgh basketball",
-              "pitt vs wvu basketball"
+              "cavaliers vs heat",
+              "rockets vs clippers",
+              "thunder vs suns",
+              "trail blazers vs mavericks",
+              "pacers vs wizards"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "don mclean",
-          "url": "https://trends.google.com/trends/explore?q=don%20mclean&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "milwaukee",
+          "url": "https://trends.google.com/trends/explore?q=milwaukee&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T21:10:00.000Z",
+            "started_at": "2026-12-11T20:10:00.000Z",
             "active": true,
             "related": [
-              "don mclean american pie",
-              "don mclean death",
-              "american pie don mclean",
-              "don mclean dead"
+              "milwaukee shooting",
+              "milwaukee shooting today",
+              "milwaukee mosque shooting",
+              "milwaukee islamic center",
+              "milwaukee mosque"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "jonbenet ramsey",
-          "url": "https://trends.google.com/trends/explore?q=jonbenet%20ramsey&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "tyson fury",
+          "url": "https://trends.google.com/trends/explore?q=tyson%20fury&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
-            "increase_percentage": 400,
-            "started_at": "2026-12-10T08:40:00.000Z",
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T02:20:00.000Z",
             "active": true,
             "related": [
-              "who killed jonbenet ramsey",
-              "patsy ramsey",
-              "jonbenet ramsey netflix",
-              "melissa mccarthy",
-              "six-part espionage series netflix"
+              "anthony joshua vs tyson fury time",
+              "fury vs joshua time",
+              "joshua vs fury",
+              "anthony joshua vs tyson fury",
+              "martin bakole"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "game awards 2026 time",
-          "url": "https://trends.google.com/trends/explore?q=game%20awards%202026%20time&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "jazz vs lakers",
+          "url": "https://trends.google.com/trends/explore?q=jazz%20vs%20lakers&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-10T01:00:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:00:00.000Z",
             "active": true,
             "related": [
-              "what time is the game awards",
-              "game awards time",
-              "when is the game awards 2026",
-              "when are the game awards",
-              "video game awards 2026"
+              "utah jazz vs lakers",
+              "keyonte george",
+              "lakers vs jazz",
+              "lakers",
+              "jazz - lakers"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "dario amodei",
-          "url": "https://trends.google.com/trends/explore?q=dario%20amodei&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "lady gaga",
+          "url": "https://trends.google.com/trends/explore?q=lady%20gaga&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
-            "increase_percentage": 800,
-            "started_at": "2026-12-10T12:40:00.000Z",
+            "increase_percentage": 400,
+            "started_at": "2026-12-11T01:20:00.000Z",
             "active": true,
             "related": [
-              "time person of the year 2026",
-              "time person of the year",
-              "anthropic",
-              "times person of the year 2026",
-              "time"
+              "witcher 4",
+              "lady gaga witcher 4",
+              "the witcher 4",
+              "travis fimmel",
+              "witcher 4 release date"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "greg dickerson",
-          "url": "https://trends.google.com/trends/explore?q=greg%20dickerson&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "trey murphy",
+          "url": "https://trends.google.com/trends/explore?q=trey%20murphy&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-09T22:20:00.000Z",
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T04:50:00.000Z",
             "active": true,
             "related": [
-              "greg dickerson boston"
+              "michael porter jr",
+              "pelicans vs nets",
+              "jordan poole",
+              "mpj",
+              "nets"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "taylor swift new hairstyle",
-          "url": "https://trends.google.com/trends/explore?q=taylor%20swift%20new%20hairstyle&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "knicks vs hornets",
+          "url": "https://trends.google.com/trends/explore?q=knicks%20vs%20hornets&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
-            "increase_percentage": 700,
-            "started_at": "2026-12-10T17:50:00.000Z",
-            "active": true,
+            "increase_percentage": 1000,
+            "started_at": "2026-12-10T23:00:00.000Z",
+            "active": false,
             "related": [
-              "taylor swift bib dress",
-              "taylor swift prada bib dress",
-              "taylor swift 2026 holiday dinner",
-              "taylor swift sparks widespread pregnancy speculation following recent los angeles appearances in loose and structured outfits."
+              "knicks vs charlotte hornets",
+              "charlotte hornets",
+              "ny knicks",
+              "hornets",
+              "knicks score"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "kotor remake",
-          "url": "https://trends.google.com/trends/explore?q=kotor%20remake&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "pistons vs 76ers",
+          "url": "https://trends.google.com/trends/explore?q=pistons%20vs%2076ers&geo=US&date=now%201-d",
+          "metric": 100000,
           "meta": {
-            "increase_percentage": 400,
-            "started_at": "2026-12-10T07:00:00.000Z",
-            "active": true,
+            "increase_percentage": 1000,
+            "started_at": "2026-12-10T23:10:00.000Z",
+            "active": false,
             "related": [
-              "knights of the old republic remake",
-              "star wars old republic remake trailer",
-              "kotor",
-              "star wars kotor remake trailer",
-              "kotor remake release date"
+              "76ers vs pistons"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "werwulf",
-          "url": "https://trends.google.com/trends/explore?q=werwulf&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "gent",
+          "url": "https://trends.google.com/trends/explore?q=gent&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 200,
-            "started_at": "2026-12-10T03:00:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T05:10:00.000Z",
             "active": true,
-            "related": [
-              "aaron taylor johnson",
-              "robert eggers",
-              "robert eggers werwulf"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "survivor 51",
-          "url": "https://trends.google.com/trends/explore?q=survivor%2051&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "jelly roll weight gain",
+          "url": "https://trends.google.com/trends/explore?q=jelly%20roll%20weight%20gain&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 300,
-            "started_at": "2026-12-10T02:30:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T06:50:00.000Z",
             "active": true,
             "related": [
-              "mike survivor 51",
-              "who got voted off survivor tonight",
-              "who was voted off survivor tonight",
-              "who went home on survivor tonight",
-              "devin survivor 51"
+              "jelly roll"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "dickert",
-          "url": "https://trends.google.com/trends/explore?q=dickert&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "big walk",
+          "url": "https://trends.google.com/trends/explore?q=big%20walk&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 400,
-            "started_at": "2026-12-09T23:10:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:20:00.000Z",
             "active": true,
             "related": [
-              "jack dickert",
-              "wake forest coach",
-              "jake dickert wife",
-              "michigan football coach",
-              "dickert wake forest"
+              "big walk game",
+              "bds boycott",
+              "the big walk",
+              "big walk game awards",
+              "big walk xbox"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "jd runnels",
-          "url": "https://trends.google.com/trends/explore?q=jd%20runnels&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "injustice 3",
+          "url": "https://trends.google.com/trends/explore?q=injustice%203&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 200,
-            "started_at": "2026-12-09T23:20:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T03:20:00.000Z",
             "active": true,
             "related": [
-              "j.d. runnels",
-              "jd runnels arrested",
-              "st"
+              "injustice",
+              "injustice 3 pre order",
+              "injustice 3 roster",
+              "injustice 3 release date",
+              "injustice 3 preorder"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "ticketmaster",
-          "url": "https://trends.google.com/trends/explore?q=ticketmaster&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "manni l perez",
+          "url": "https://trends.google.com/trends/explore?q=manni%20l%20perez&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 50,
-            "started_at": "2026-12-10T14:40:00.000Z",
+            "increase_percentage": 800,
+            "started_at": "2026-12-11T01:10:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "manni perez",
+              "manni l. perez",
+              "lucia voice actor",
+              "lucia actress"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "boomer esiason",
-          "url": "https://trends.google.com/trends/explore?q=boomer%20esiason&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "bioshock memento mori",
+          "url": "https://trends.google.com/trends/explore?q=bioshock%20memento%20mori&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 300,
-            "started_at": "2026-12-09T22:30:00.000Z",
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T01:10:00.000Z",
             "active": true,
             "related": [
-              "kayvon thibodeaux",
-              "art stapleton"
+              "bioshock remake",
+              "bioshock 4",
+              "new bioshock game",
+              "new bioshock",
+              "bioshock momento mori"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "why is the market down today",
-          "url": "https://trends.google.com/trends/explore?q=why%20is%20the%20market%20down%20today&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "simpsons hit and run",
+          "url": "https://trends.google.com/trends/explore?q=simpsons%20hit%20and%20run&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-10T15:40:00.000Z",
+            "increase_percentage": 600,
+            "started_at": "2026-12-10T23:10:00.000Z",
             "active": true,
             "related": [
-              "why is the stock market down today",
-              "cpi",
-              "spx",
-              "cpi report",
-              "s&p500"
+              "simpsons hit and run remake",
+              "the simpsons hit and run",
+              "the simpsons hit and run remake",
+              "the simpsons hit & run",
+              "simpsons hit and run remaster"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "europa league standings",
-          "url": "https://trends.google.com/trends/explore?q=europa%20league%20standings&geo=US&date=now%201-d",
-          "metric": 20000,
-          "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-10T18:40:00.000Z",
-            "active": true,
-            "related": [
-              "h. beer-sheva vs juventus",
-              "h. beer sheva - juventus",
-              "uel",
-              "hapoel be'er sheva f.c. vs juventus fc standings",
-              "hapoel be'er sheva f.c. vs juventus fc"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
-          "title": "servicio de ciudadanía e inmigración de los estados unidos",
-          "url": "https://trends.google.com/trends/explore?q=servicio%20de%20ciudadan%C3%ADa%20e%20inmigraci%C3%B3n%20de%20los%20estados%20unidos&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "tracker",
+          "url": "https://trends.google.com/trends/explore?q=tracker&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-09T23:00:00.000Z",
-            "active": false,
+            "started_at": "2026-12-11T11:10:00.000Z",
+            "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
-          "rank": 23,
-          "title": "state unemployment systems ai attacks",
-          "url": "https://trends.google.com/trends/explore?q=state%20unemployment%20systems%20ai%20attacks&geo=US&date=now%201-d",
-          "metric": 20000,
+          "rank": 22,
+          "title": "meredith baxter",
+          "url": "https://trends.google.com/trends/explore?q=meredith%20baxter&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 800,
-            "started_at": "2026-12-10T04:40:00.000Z",
-            "active": false,
+            "increase_percentage": 400,
+            "started_at": "2026-12-11T02:20:00.000Z",
+            "active": true,
             "related": [
-              "ai cyberattacks state unemployment",
-              "state unemployment cyberattacks",
-              "unemployment"
+              "nbc 100",
+              "family ties",
+              "family ties cast",
+              "justine bateman",
+              "family ties cast nbc100 celebration"
             ]
           },
           "days_on_list": 1
         },
         {
-          "rank": 24,
-          "title": "mi state vs maryland",
-          "url": "https://trends.google.com/trends/explore?q=mi%20state%20vs%20maryland&geo=US&date=now%201-d",
-          "metric": 20000,
+          "rank": 23,
+          "title": "timberwolves vs kings",
+          "url": "https://trends.google.com/trends/explore?q=timberwolves%20vs%20kings&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T01:40:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:30:00.000Z",
             "active": false,
             "related": [
-              "michigan state basketball",
-              "maryland basketball",
-              "msu basketball",
-              "michigan state vs maryland prediction",
-              "michigan state vs maryland"
+              "timberwolves vs sacramento kings",
+              "mn timberwolves",
+              "sacramento kings",
+              "darius acuff jr.",
+              "minnesota timberwolves"
+            ]
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 24,
+          "title": "cruz azul",
+          "url": "https://trends.google.com/trends/explore?q=cruz%20azul&geo=US&date=now%201-d",
+          "metric": 50000,
+          "meta": {
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:10:00.000Z",
+            "active": false,
+            "related": [
+              "where to watch cruz azul vs chivas de guadalajara",
+              "chivas game",
+              "chivas game today",
+              "cruz azul vs chivas de guadalajara lineups",
+              "chivas score"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "byu basketball",
-          "url": "https://trends.google.com/trends/explore?q=byu%20basketball&geo=US&date=now%201-d",
-          "metric": 20000,
+          "title": "warriors",
+          "url": "https://trends.google.com/trends/explore?q=warriors&geo=US&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 700,
-            "started_at": "2026-12-10T01:10:00.000Z",
+            "increase_percentage": 600,
+            "started_at": "2026-12-11T04:50:00.000Z",
             "active": false,
             "related": [
-              "utah state basketball",
-              "utah state vs byu",
-              "utah basketball",
-              "usu basketball",
-              "mason falslev"
+              "warriors game",
+              "nuggets - warriors",
+              "gsw",
+              "golden state warriors",
+              "brandin podziemski"
             ]
           },
           "days_on_list": 1
@@ -475,444 +481,415 @@
       "items": [
         {
           "rank": 1,
-          "title": "eamonn holmes",
-          "url": "https://trends.google.com/trends/explore?q=eamonn%20holmes&geo=GB&date=now%201-d",
-          "metric": 1000000,
+          "title": "tyson fury",
+          "url": "https://trends.google.com/trends/explore?q=tyson%20fury&geo=GB&date=now%201-d",
+          "metric": 200000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T15:20:00.000Z",
+            "increase_percentage": 200,
+            "started_at": "2026-12-11T09:30:00.000Z",
             "active": true,
             "related": [
-              "eamon holmes",
-              "eamonn holmes breaking news today",
-              "ruth langsford",
-              "tv presenter eamonn holmes passes",
-              "eamonn holmes girlfriend"
+              "tyson fury vs anthony joshua",
+              "fury vs joshua",
+              "boxing tonight",
+              "what time is the fight tonight",
+              "aj vs fury"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "milan vs sunderland",
-          "url": "https://trends.google.com/trends/explore?q=milan%20vs%20sunderland&geo=GB&date=now%201-d",
+          "title": "punch the monkey",
+          "url": "https://trends.google.com/trends/explore?q=punch%20the%20monkey&geo=GB&date=now%201-d",
           "metric": 100000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
+            "started_at": "2026-12-11T09:10:00.000Z",
             "active": true,
             "related": [
-              "europa league",
-              "ac milan vs sunderland a.f.c.",
-              "sunderland",
-              "ac milan",
-              "sunderland afc"
+              "punch monkeys",
+              "punch monkey",
+              "punch",
+              "did punch the monkey die",
+              "punch the monkey dead"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "driving",
-          "url": "https://trends.google.com/trends/explore?q=driving&geo=GB&date=now%201-d",
+          "title": "weather tomorrow",
+          "url": "https://trends.google.com/trends/explore?q=weather%20tomorrow&geo=GB&date=now%201-d",
           "metric": 100000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T12:20:00.000Z",
-            "active": true,
-            "related": []
+            "increase_percentage": 50,
+            "started_at": "2026-12-11T20:50:00.000Z",
+            "active": false,
+            "related": [
+              "uk christmas snow predictions",
+              "christmas weather forecast"
+            ]
           },
-          "days_on_list": 1
+          "days_on_list": 3
         },
         {
           "rank": 4,
-          "title": "omonoia vs celtic",
-          "url": "https://trends.google.com/trends/explore?q=omonoia%20vs%20celtic&geo=GB&date=now%201-d",
-          "metric": 100000,
+          "title": "gumtree",
+          "url": "https://trends.google.com/trends/explore?q=gumtree&geo=GB&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
+            "started_at": "2026-12-11T16:00:00.000Z",
             "active": true,
             "related": [
-              "ac omonia vs celtic f.c. standings",
-              "ac omonia vs celtic f.c.",
-              "uefa europa league",
-              "celtic",
-              "celtic fc"
+              "gum tree",
+              "gumtree hacked",
+              "gumtree cyber attack"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "eritrea",
-          "url": "https://trends.google.com/trends/explore?q=eritrea&geo=GB&date=now%201-d",
+          "title": "darts tonight",
+          "url": "https://trends.google.com/trends/explore?q=darts%20tonight&geo=GB&date=now%201-d",
           "metric": 50000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T10:40:00.000Z",
+            "increase_percentage": 600,
+            "started_at": "2026-12-11T07:20:00.000Z",
             "active": true,
             "related": [
-              "eritrean",
-              "eritreans uk",
-              "eritreans",
-              "eritrea country",
-              "uk blocks eritrean travel visas"
+              "luke littler",
+              "darts",
+              "darts scores",
+              "darts world championship 2027",
+              "world darts championship 2026"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "bbc news",
-          "url": "https://trends.google.com/trends/explore?q=bbc%20news&geo=GB&date=now%201-d",
-          "metric": 50000,
+          "title": "bolton vs wrexham",
+          "url": "https://trends.google.com/trends/explore?q=bolton%20vs%20wrexham&geo=GB&date=now%201-d",
+          "metric": 20000,
           "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-10T15:50:00.000Z",
-            "active": false,
-            "related": []
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T19:10:00.000Z",
+            "active": true,
+            "related": [
+              "bolton wanderers f.c. vs wrexham a.f.c. standings",
+              "bolton wanderers",
+              "wrexham",
+              "bolton fc",
+              "wrexham afc"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "smoky bacon crisps banned",
-          "url": "https://trends.google.com/trends/explore?q=smoky%20bacon%20crisps%20banned&geo=GB&date=now%201-d",
+          "title": "netflix",
+          "url": "https://trends.google.com/trends/explore?q=netflix&geo=GB&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:10:00.000Z",
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T17:10:00.000Z",
             "active": true,
-            "related": [
-              "bacon crisps",
-              "smoky bacon crisps"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "brighton vs monaco",
-          "url": "https://trends.google.com/trends/explore?q=brighton%20vs%20monaco&geo=GB&date=now%201-d",
+          "title": "vitality stadium",
+          "url": "https://trends.google.com/trends/explore?q=vitality%20stadium&geo=GB&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
+            "started_at": "2026-12-11T08:00:00.000Z",
             "active": true,
-            "related": [
-              "brighton & hove albion f.c. vs as monaco fc",
-              "brighton fc",
-              "brighton v monaco",
-              "brighton and hove albion",
-              "brighton score"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "bournemouth vs viktoria plzeň",
-          "url": "https://trends.google.com/trends/explore?q=bournemouth%20vs%20viktoria%20plze%C5%88&geo=GB&date=now%201-d",
+          "title": "game awards 2026 games",
+          "url": "https://trends.google.com/trends/explore?q=game%20awards%202026%20games&geo=GB&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
+            "increase_percentage": 500,
+            "started_at": "2026-12-11T04:30:00.000Z",
             "active": true,
             "related": [
-              "afc bournemouth vs viktoria plzeň",
-              "bournemouth",
-              "plzen fc",
-              "afcb"
+              "michael mcdonald",
+              "video game",
+              "game of the year 2026",
+              "game awards announcements",
+              "who won game of the year 2026"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "jagiellonia białystok vs palace",
-          "url": "https://trends.google.com/trends/explore?q=jagiellonia%20bia%C5%82ystok%20vs%20palace&geo=GB&date=now%201-d",
+          "title": "eamonn holmes died ruth langsford",
+          "url": "https://trends.google.com/trends/explore?q=eamonn%20holmes%20died%20ruth%20langsford&geo=GB&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
-            "active": true,
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T13:30:00.000Z",
+            "active": false,
             "related": [
-              "jagiellonia białystok vs crystal palace f.c. standings",
-              "jagiellonia białystok vs crystal palace f.c.",
-              "europa league games",
-              "jagiellonia bialystok",
-              "ousmane sow"
+              "eamonn holmes' girlfriend",
+              "eamonn holmes death ruth langsford",
+              "funeral",
+              "ruth langsford eamonn holmes death",
+              "gloria hunniford"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "jonbenet ramsey",
-          "url": "https://trends.google.com/trends/explore?q=jonbenet%20ramsey&geo=GB&date=now%201-d",
+          "title": "nationwide",
+          "url": "https://trends.google.com/trends/explore?q=nationwide&geo=GB&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T08:40:00.000Z",
-            "active": true,
+            "increase_percentage": 600,
+            "started_at": "2026-12-11T11:40:00.000Z",
+            "active": false,
             "related": [
-              "who killed jonbenet ramsey",
-              "melissa mccarthy",
-              "patsy ramsey",
-              "clive owen",
-              "jonbenet"
+              "nationwide 2027 home value projections"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "leicester city vs sheffield wednesday",
-          "url": "https://trends.google.com/trends/explore?q=leicester%20city%20vs%20sheffield%20wednesday&geo=GB&date=now%201-d",
-          "metric": 20000,
+          "title": "cameron diaz",
+          "url": "https://trends.google.com/trends/explore?q=cameron%20diaz&geo=GB&date=now%201-d",
+          "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
+            "increase_percentage": 400,
+            "started_at": "2026-12-11T08:20:00.000Z",
             "active": true,
             "related": [
-              "leicester city",
-              "lcfc",
-              "sheffield wednesday",
-              "swfc",
-              "barry bannan"
+              "bad day 2026",
+              "bad day cast"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "hearts vs borac",
-          "url": "https://trends.google.com/trends/explore?q=hearts%20vs%20borac&geo=GB&date=now%201-d",
-          "metric": 20000,
+          "title": "everton vs arsenal",
+          "url": "https://trends.google.com/trends/explore?q=everton%20vs%20arsenal&geo=GB&date=now%201-d",
+          "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
+            "started_at": "2026-12-11T18:10:00.000Z",
             "active": true,
             "related": [
-              "conference league",
-              "hearts fc",
-              "hearts",
-              "borac banja luka"
+              "everton f.c. women vs arsenal w.f.c. standings",
+              "arsenal women",
+              "taylor hinds",
+              "women's super league"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "netanyahu",
-          "url": "https://trends.google.com/trends/explore?q=netanyahu&geo=GB&date=now%201-d",
-          "metric": 20000,
+          "title": "stade français vs northampton",
+          "url": "https://trends.google.com/trends/explore?q=stade%20fran%C3%A7ais%20vs%20northampton&geo=GB&date=now%201-d",
+          "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T17:10:00.000Z",
+            "started_at": "2026-12-11T19:10:00.000Z",
             "active": true,
             "related": [
-              "gadi eisenkot",
-              "benjamin netanyahu",
-              "eisenkot",
-              "israel",
-              "israeli elections netanyahu"
+              "glasgow warriors vs pau",
+              "northampton saints",
+              "glasgow warriors",
+              "stade français vs northampton saints",
+              "henry pollock"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "gchq christmas puzzle 2026",
-          "url": "https://trends.google.com/trends/explore?q=gchq%20christmas%20puzzle%202026&geo=GB&date=now%201-d",
-          "metric": 20000,
+          "title": "manni l perez",
+          "url": "https://trends.google.com/trends/explore?q=manni%20l%20perez&geo=GB&date=now%201-d",
+          "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T06:30:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T01:00:00.000Z",
             "active": true,
             "related": [
-              "gchq",
-              "gchq christmas puzzles",
-              "christmas puzzles gchq",
-              "gchq christmas puzzle",
-              "gchq christmas card"
+              "manni l. perez"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "dune part 3",
-          "url": "https://trends.google.com/trends/explore?q=dune%20part%203&geo=GB&date=now%201-d",
-          "metric": 20000,
-          "meta": {
-            "increase_percentage": 200,
-            "started_at": "2026-12-09T22:00:00.000Z",
-            "active": true,
-            "related": [
-              "film",
-              "dune 3",
-              "dune part 3 review",
-              "dune 3 reviews",
-              "dune 3 release date"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 17,
-          "title": "ella langley tickets",
-          "url": "https://trends.google.com/trends/explore?q=ella%20langley%20tickets&geo=GB&date=now%201-d",
-          "metric": 20000,
-          "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T07:40:00.000Z",
-            "active": false,
-            "related": [
-              "ella langley",
-              "ticketmaster uk",
-              "ella langley tour",
-              "ella langley uk tour",
-              "ella langley general sale"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 18,
-          "title": "kelsey grammer",
-          "url": "https://trends.google.com/trends/explore?q=kelsey%20grammer&geo=GB&date=now%201-d",
+          "title": "brits advised keep cash home",
+          "url": "https://trends.google.com/trends/explore?q=brits%20advised%20keep%20cash%20home&geo=GB&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T08:30:00.000Z",
-            "active": true,
-            "related": [
-              "jobs"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 19,
-          "title": "haaland deal after man city verdict",
-          "url": "https://trends.google.com/trends/explore?q=haaland%20deal%20after%20man%20city%20verdict&geo=GB&date=now%201-d",
-          "metric": 10000,
-          "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T14:00:00.000Z",
+            "started_at": "2026-12-11T14:10:00.000Z",
             "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
-          "rank": 20,
-          "title": "putin",
-          "url": "https://trends.google.com/trends/explore?q=putin&geo=GB&date=now%201-d",
+          "rank": 17,
+          "title": "big walk",
+          "url": "https://trends.google.com/trends/explore?q=big%20walk&geo=GB&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 700,
-            "started_at": "2026-12-10T13:20:00.000Z",
+            "increase_percentage": 800,
+            "started_at": "2026-12-11T02:20:00.000Z",
             "active": true,
             "related": [
-              "vladimir putin",
-              "sky news uk",
-              "russian ukraine war",
-              "skynews"
+              "big walk game awards speech",
+              "big walk game",
+              "big walk game awards",
+              "xbox"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 18,
+          "title": "bioshock",
+          "url": "https://trends.google.com/trends/explore?q=bioshock&geo=GB&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 600,
+            "started_at": "2026-12-11T00:10:00.000Z",
+            "active": true,
+            "related": [
+              "bioshock memento mori",
+              "bioshock 4",
+              "bioshock remake"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 19,
+          "title": "lady gaga",
+          "url": "https://trends.google.com/trends/explore?q=lady%20gaga&geo=GB&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 300,
+            "started_at": "2026-12-11T01:20:00.000Z",
+            "active": true,
+            "related": [
+              "witcher 4",
+              "the witcher 4",
+              "lady gaga witcher 4",
+              "travis fimmel",
+              "matthew lewis"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 20,
+          "title": "morrisons supermarket car park changes",
+          "url": "https://trends.google.com/trends/explore?q=morrisons%20supermarket%20car%20park%20changes&geo=GB&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T01:20:00.000Z",
+            "active": true,
+            "related": [
+              "asda tesco morrisons parking changes"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "what time is the tyson fury anthony joshua fight",
-          "url": "https://trends.google.com/trends/explore?q=what%20time%20is%20the%20tyson%20fury%20anthony%20joshua%20fight&geo=GB&date=now%201-d",
+          "title": "uk retaliation falklands argentina",
+          "url": "https://trends.google.com/trends/explore?q=uk%20retaliation%20falklands%20argentina&geo=GB&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 100,
-            "started_at": "2026-12-10T15:30:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T12:50:00.000Z",
             "active": true,
-            "related": [
-              "what time is the aj fury fight",
-              "fury joshua fight time",
-              "fury vs joshua date and time",
-              "what time is the anthony joshua and tyson fury fight",
-              "when is the fury joshua fight"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "neil jones",
-          "url": "https://trends.google.com/trends/explore?q=neil%20jones&geo=GB&date=now%201-d",
+          "title": "court",
+          "url": "https://trends.google.com/trends/explore?q=court&geo=GB&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 400,
-            "started_at": "2026-12-10T09:40:00.000Z",
+            "increase_percentage": 500,
+            "started_at": "2026-12-11T07:00:00.000Z",
             "active": true,
             "related": [
-              "neil jones strictly come dancing",
-              "neil jones strictly",
-              "neil jones strictly exit",
-              "neil jones leaving strictly",
-              "why is neil jones leaving strictly come dancing and what are his next plans"
+              "rugby union league concussion litigation",
+              "rugby concussion litigation",
+              "rugby concussion lawsuits dismissed",
+              "rugby player"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "bangladesh vs south africa",
-          "url": "https://trends.google.com/trends/explore?q=bangladesh%20vs%20south%20africa&geo=GB&date=now%201-d",
+          "title": "simpsons hit and run remaster",
+          "url": "https://trends.google.com/trends/explore?q=simpsons%20hit%20and%20run%20remaster&geo=GB&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:10:00.000Z",
-            "active": false,
+            "increase_percentage": 300,
+            "started_at": "2026-12-11T03:00:00.000Z",
+            "active": true,
             "related": [
-              "ban vs sa",
-              "tanzid hasan",
-              "sa vs ban",
-              "cricinfo",
-              "bangladesh national cricket team vs south africa national cricket team match scorecard"
+              "the simpsons hit and run",
+              "simpsons hit and run remake",
+              "the simpsons hit and run game awards",
+              "simpson hit and run",
+              "hit and run"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "jessica cunningham",
-          "url": "https://trends.google.com/trends/explore?q=jessica%20cunningham&geo=GB&date=now%201-d",
+          "title": "ticketmaster",
+          "url": "https://trends.google.com/trends/explore?q=ticketmaster&geo=GB&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T03:20:00.000Z",
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T09:20:00.000Z",
             "active": false,
-            "related": [
-              "belief coding",
-              "jessica cunningham apprentice",
-              "jessica cunningham belief coding"
-            ]
+            "related": []
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 25,
-          "title": "ian robertson rugby",
-          "url": "https://trends.google.com/trends/explore?q=ian%20robertson%20rugby&geo=GB&date=now%201-d",
-          "metric": 10000,
+          "title": "henry viii portrait rediscovered x",
+          "url": "https://trends.google.com/trends/explore?q=henry%20viii%20portrait%20rediscovered%20x&geo=GB&date=now%201-d",
+          "metric": 5000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T08:30:00.000Z",
-            "active": false,
-            "related": [
-              "sports commentator",
-              "ian robertson",
-              "ian robertson rugby tribute"
-            ]
+            "started_at": "2026-12-11T15:50:00.000Z",
+            "active": true,
+            "related": []
           },
           "days_on_list": 1
         }
@@ -927,426 +904,402 @@
       "items": [
         {
           "rank": 1,
-          "title": "khan sir",
-          "url": "https://trends.google.com/trends/explore?q=khan%20sir&geo=IN&date=now%201-d",
-          "metric": 100000,
+          "title": "कल का मौसम",
+          "url": "https://trends.google.com/trends/explore?q=%E0%A4%95%E0%A4%B2%20%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A5%8C%E0%A4%B8%E0%A4%AE&geo=IN&date=now%201-d",
+          "metric": 1000000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T07:00:00.000Z",
-            "active": true,
+            "increase_percentage": 50,
+            "started_at": "2026-12-11T15:10:00.000Z",
+            "active": false,
             "related": [
-              "khan sir accident",
-              "khan sir news",
-              "khan sir accident news",
-              "khan sir road accident",
-              "khan sir ko kya hua hai"
+              "weather delhi",
+              "delhi weather",
+              "मौसम",
+              "weather noida",
+              "noida weather"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "australia national cricket team vs new zealand national cricket team",
-          "url": "https://trends.google.com/trends/explore?q=australia%20national%20cricket%20team%20vs%20new%20zealand%20national%20cricket%20team&geo=IN&date=now%201-d",
-          "metric": 100000,
+          "title": "punch monkey",
+          "url": "https://trends.google.com/trends/explore?q=punch%20monkey&geo=IN&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T09:30:00.000Z",
+            "started_at": "2026-12-11T09:30:00.000Z",
             "active": true,
             "related": [
-              "australia new zealand cricket",
-              "aus vs nz live",
-              "australia national cricket team",
-              "cricket australia",
-              "nz vs aus test"
+              "punch",
+              "punch monkeys",
+              "japan baby monkey punch",
+              "punch the monkey",
+              "viral baby monkey punch passes"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "tanzid hasan",
-          "url": "https://trends.google.com/trends/explore?q=tanzid%20hasan&geo=IN&date=now%201-d",
-          "metric": 100000,
+          "title": "ibps rrb po prelims result date 2026",
+          "url": "https://trends.google.com/trends/explore?q=ibps%20rrb%20po%20prelims%20result%20date%202026&geo=IN&date=now%201-d",
+          "metric": 50000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:00:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T14:20:00.000Z",
             "active": true,
             "related": [
-              "jordan hermann",
-              "bjorn fortuin",
-              "bangladesh national cricket team vs south africa national cricket team",
-              "dewald brevis",
-              "bangladesh vs south africa"
+              "ibps rrb po prelims result 2026",
+              "rrb po result",
+              "rrb po result 2026",
+              "rrb po prelims result",
+              "rrb po prelims result date 2026"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "nepal vs uae",
-          "url": "https://trends.google.com/trends/explore?q=nepal%20vs%20uae&geo=IN&date=now%201-d",
-          "metric": 100000,
+          "title": "குடும்ப அட்டை",
+          "url": "https://trends.google.com/trends/explore?q=%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%20%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88&geo=IN&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T02:30:00.000Z",
-            "active": true,
-            "related": [
-              "nep vs uae",
-              "nepal national cricket team vs united arab emirates national cricket team match scorecard",
-              "नेपाल क्रिकेट टीम बनाम संयुक्त अरब अमीरात क्रिकेट टीम के मैच का स्कोरकार्ड"
-            ]
+            "started_at": "2026-12-11T04:40:00.000Z",
+            "active": false,
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "kerala blasters vs sc delhi standings",
-          "url": "https://trends.google.com/trends/explore?q=kerala%20blasters%20vs%20sc%20delhi%20standings&geo=IN&date=now%201-d",
-          "metric": 100000,
-          "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T11:40:00.000Z",
-            "active": true,
-            "related": [
-              "kerala blasters vs sc delhi",
-              "kerala blasters",
-              "kbfc",
-              "kerala blasters fc",
-              "lamgoulen hangshing"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "chennaiyin fc vs churchill brothers standings",
-          "url": "https://trends.google.com/trends/explore?q=chennaiyin%20fc%20vs%20churchill%20brothers%20standings&geo=IN&date=now%201-d",
+          "title": "pakistan vs west indies",
+          "url": "https://trends.google.com/trends/explore?q=pakistan%20vs%20west%20indies&geo=IN&date=now%201-d",
           "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T15:50:00.000Z",
-            "active": true,
+            "started_at": "2026-12-10T22:50:00.000Z",
+            "active": false,
             "related": [
-              "chennaiyin vs churchill brothers",
-              "chennaiyin fc vs churchill brothers",
-              "isl",
-              "chennaiyin fc",
-              "ramon tanque"
+              "pakistan women's national cricket team vs west indies women",
+              "pakw vs wi-w",
+              "fatima sana",
+              "pakistan women's national cricket team vs west indies women match scorecard",
+              "umme hani"
             ]
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 6,
+          "title": "रोहित शर्मा",
+          "url": "https://trends.google.com/trends/explore?q=%E0%A4%B0%E0%A5%8B%E0%A4%B9%E0%A4%BF%E0%A4%A4%20%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BE&geo=IN&date=now%201-d",
+          "metric": 20000,
+          "meta": {
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:20:00.000Z",
+            "active": true,
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "gold silver prices december 10",
-          "url": "https://trends.google.com/trends/explore?q=gold%20silver%20prices%20december%2010&geo=IN&date=now%201-d",
-          "metric": 50000,
+          "title": "कर्मचारी भविष्य निधि संगठन",
+          "url": "https://trends.google.com/trends/explore?q=%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%20%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF%20%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A0%E0%A4%A8&geo=IN&date=now%201-d",
+          "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T04:20:00.000Z",
+            "increase_percentage": 600,
+            "started_at": "2026-12-11T00:10:00.000Z",
             "active": true,
-            "related": [
-              "today gold rate",
-              "gold rate today bangalore",
-              "december 10 gold price india",
-              "gold prices december 10 2026",
-              "gold rate today 22k"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "new zealand vs bangladesh",
-          "url": "https://trends.google.com/trends/explore?q=new%20zealand%20vs%20bangladesh&geo=IN&date=now%201-d",
-          "metric": 50000,
+          "title": "cm kamal yojana",
+          "url": "https://trends.google.com/trends/explore?q=cm%20kamal%20yojana&geo=IN&date=now%201-d",
+          "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T02:40:00.000Z",
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T07:30:00.000Z",
             "active": true,
             "related": [
-              "new zealand women's national cricket team vs bangladesh women's national cricket team match scorecard",
-              "amelia kerr",
-              "izzy sharp",
-              "न्यूजीलैंड महिला बनाम बांग्लादेश महिला"
+              "cm kamal yojna",
+              "cm kamal yojana up",
+              "kamal yojana",
+              "योजना",
+              "cm kamal yojana apply online"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "ధర",
-          "url": "https://trends.google.com/trends/explore?q=%E0%B0%A7%E0%B0%B0&geo=IN&date=now%201-d",
-          "metric": 50000,
+          "title": "gta vi game awards",
+          "url": "https://trends.google.com/trends/explore?q=gta%20vi%20game%20awards&geo=IN&date=now%201-d",
+          "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T06:40:00.000Z",
-            "active": false,
-            "related": []
+            "increase_percentage": 500,
+            "started_at": "2026-12-11T08:20:00.000Z",
+            "active": true,
+            "related": [
+              "game awards winners",
+              "game awards 2026",
+              "game awards",
+              "goty 2026",
+              "game of the year"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "love and war",
-          "url": "https://trends.google.com/trends/explore?q=love%20and%20war&geo=IN&date=now%201-d",
+          "title": "voyager 1",
+          "url": "https://trends.google.com/trends/explore?q=voyager%201&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 900,
-            "started_at": "2026-12-10T07:20:00.000Z",
+            "increase_percentage": 800,
+            "started_at": "2026-12-11T06:10:00.000Z",
             "active": true,
             "related": [
-              "sanjay leela bhansali",
-              "love and war trailer",
-              "ranbir kapoor vicky kaushal alia bhatt",
-              "ranbir kapoor movie trailer",
-              "love and war release date"
+              "nasa voyager 1"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "नामीबिया क्रिकेट टीम",
-          "url": "https://trends.google.com/trends/explore?q=%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A5%80%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%9F%20%E0%A4%9F%E0%A5%80%E0%A4%AE&geo=IN&date=now%201-d",
+          "title": "dar e nijaat episode 38",
+          "url": "https://trends.google.com/trends/explore?q=dar%20e%20nijaat%20episode%2038&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T10:30:00.000Z",
+            "started_at": "2026-12-11T15:20:00.000Z",
             "active": true,
             "related": [
-              "नामीबिया बनाम कुवैत"
+              "dar e nijaat",
+              "dar e nijaat today episode",
+              "pakistani drama dar e nijaat episode 38",
+              "dar e nijaat ep 38",
+              "dare nijaat drama episode 38"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "खान सर",
-          "url": "https://trends.google.com/trends/explore?q=%E0%A4%96%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A4%B0&geo=IN&date=now%201-d",
+          "title": "bbl",
+          "url": "https://trends.google.com/trends/explore?q=bbl&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 900,
-            "started_at": "2026-12-10T07:40:00.000Z",
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T00:30:00.000Z",
             "active": true,
             "related": [
-              "बीबीसी हिन्दी",
-              "आरा के पास कार दुर्घटनाग्रस्त होने के बाद उन्हें पटना रेफर किया गया है",
-              "दुर्घटना",
-              "khan sir news today"
+              "big bash league",
+              "ashton turner",
+              "bbl 2026"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "laljit singh bhullar",
-          "url": "https://trends.google.com/trends/explore?q=laljit%20singh%20bhullar&geo=IN&date=now%201-d",
-          "metric": 20000,
-          "meta": {
-            "increase_percentage": 700,
-            "started_at": "2026-12-10T04:20:00.000Z",
-            "active": true,
-            "related": [
-              "laljit bhullar",
-              "minister laljit singh bhullar",
-              "lal jit bhullar"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "ban vs sa",
-          "url": "https://trends.google.com/trends/explore?q=ban%20vs%20sa&geo=IN&date=now%201-d",
+          "title": "बैंक के नोट",
+          "url": "https://trends.google.com/trends/explore?q=%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95%20%E0%A4%95%E0%A5%87%20%E0%A4%A8%E0%A5%8B%E0%A4%9F&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:20:00.000Z",
+            "started_at": "2026-12-11T09:20:00.000Z",
             "active": false,
-            "related": []
+            "related": [
+              "आरबीआई ने सोशल मीडिया पर वायरल वीडियो को फर्जी बताते हुए कहा कि ऐसी कोई घोषणा नहीं हुई है"
+            ]
           },
           "days_on_list": 2
         },
         {
+          "rank": 14,
+          "title": "movie roles",
+          "url": "https://trends.google.com/trends/explore?q=movie%20roles&geo=IN&date=now%201-d",
+          "metric": 20000,
+          "meta": {
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T12:40:00.000Z",
+            "active": false,
+            "related": []
+          },
+          "days_on_list": 1
+        },
+        {
           "rank": 15,
-          "title": "sinethemba qeshile",
-          "url": "https://trends.google.com/trends/explore?q=sinethemba%20qeshile&geo=IN&date=now%201-d",
+          "title": "glenn phillips",
+          "url": "https://trends.google.com/trends/explore?q=glenn%20phillips&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T17:50:00.000Z",
+            "started_at": "2026-12-11T08:40:00.000Z",
             "active": false,
             "related": [
-              "sa vs ban",
-              "parvez hossain emon"
+              "henry nicholls",
+              "ऑस्ट्रेलिया राष्ट्रीय क्रिकेट टीम बनाम न्यूज़ीलैंड क्रिकेट टीम",
+              "pat cummins catch",
+              "australia national cricket team"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "పాము",
-          "url": "https://trends.google.com/trends/explore?q=%E0%B0%AA%E0%B0%BE%E0%B0%AE%E0%B1%81&geo=IN&date=now%201-d",
+          "title": "santy sharma iphone meme",
+          "url": "https://trends.google.com/trends/explore?q=santy%20sharma%20iphone%20meme&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T06:20:00.000Z",
+            "started_at": "2026-12-11T05:50:00.000Z",
             "active": false,
-            "related": []
+            "related": [
+              "santy sharma meme news",
+              "santy sharma meme"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "दक्षिण अफ़्रीका महिलाएं बनाम भारतीय महिला",
-          "url": "https://trends.google.com/trends/explore?q=%E0%A4%A6%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A3%20%E0%A4%85%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%8F%E0%A4%82%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE&geo=IN&date=now%201-d",
+          "title": "epfo",
+          "url": "https://trends.google.com/trends/explore?q=epfo&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 800,
-            "started_at": "2026-12-10T08:00:00.000Z",
+            "increase_percentage": 50,
+            "started_at": "2026-12-11T11:00:00.000Z",
             "active": false,
             "related": [
-              "south africa women's national cricket team vs india women's national cricket team timeline",
-              "sa w vs ind w",
-              "india women's national cricket team",
-              "india south africa women cricket match",
-              "india women vs south africa women"
+              "epfo non-compliance portal launch",
+              "pf"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "liverpool f.c. vs fc porto standings",
-          "url": "https://trends.google.com/trends/explore?q=liverpool%20f.c.%20vs%20fc%20porto%20standings&geo=IN&date=now%201-d",
+          "title": "weather today",
+          "url": "https://trends.google.com/trends/explore?q=weather%20today&geo=IN&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-09T22:10:00.000Z",
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T01:00:00.000Z",
             "active": false,
-            "related": [
-              "liverpool f.c. vs fc porto",
-              "liverpool fc"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "h. beer-sheva vs juventus",
-          "url": "https://trends.google.com/trends/explore?q=h.%20beer-sheva%20vs%20juventus&geo=IN&date=now%201-d",
+          "title": "നിമിഷ പ്രിയ",
+          "url": "https://trends.google.com/trends/explore?q=%E0%B4%A8%E0%B4%BF%E0%B4%AE%E0%B4%BF%E0%B4%B7%20%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%BF%E0%B4%AF&geo=IN&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
-            "active": true,
-            "related": [
-              "hapoel be'er sheva f.c. vs juventus fc standings",
-              "uefa europa league",
-              "jeff ekhator"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "మాల్దీవులు",
-          "url": "https://trends.google.com/trends/explore?q=%E0%B0%AE%E0%B0%BE%E0%B0%B2%E0%B1%8D%E0%B0%A6%E0%B1%80%E0%B0%B5%E0%B1%81%E0%B0%B2%E0%B1%81&geo=IN&date=now%201-d",
-          "metric": 10000,
-          "meta": {
-            "increase_percentage": 600,
-            "started_at": "2026-12-10T09:40:00.000Z",
+            "started_at": "2026-12-11T11:00:00.000Z",
             "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
-          "rank": 21,
-          "title": "sindarov",
-          "url": "https://trends.google.com/trends/explore?q=sindarov&geo=IN&date=now%201-d",
+          "rank": 20,
+          "title": "बेंजामिन नेतन्याहू",
+          "url": "https://trends.google.com/trends/explore?q=%E0%A4%AC%E0%A5%87%E0%A4%82%E0%A4%9C%E0%A4%BE%E0%A4%AE%E0%A4%BF%E0%A4%A8%20%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B9%E0%A5%82&geo=IN&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 800,
-            "started_at": "2026-12-10T19:20:00.000Z",
+            "increase_percentage": 500,
+            "started_at": "2026-12-11T03:30:00.000Z",
             "active": true,
             "related": [
-              "world chess championship gukesh sindarov",
-              "gukesh",
-              "javokhir sindarov",
-              "gukesh vs sindarov",
-              "fide world championship"
+              "इज़राइल"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 21,
+          "title": "upsc epfo apfc exam admit card",
+          "url": "https://trends.google.com/trends/explore?q=upsc%20epfo%20apfc%20exam%20admit%20card&geo=IN&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 600,
+            "started_at": "2026-12-11T08:20:00.000Z",
+            "active": true,
+            "related": [
+              "epfo apfc admit card",
+              "upsc epfo admit card"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "karim janat",
-          "url": "https://trends.google.com/trends/explore?q=karim%20janat&geo=IN&date=now%201-d",
+          "title": "israel prime minister",
+          "url": "https://trends.google.com/trends/explore?q=israel%20prime%20minister&geo=IN&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T15:40:00.000Z",
-            "active": false,
+            "increase_percentage": 75,
+            "started_at": "2026-12-11T01:10:00.000Z",
+            "active": true,
             "related": [
-              "gulf giants vs dubai capitals standings",
-              "gulf giants vs dubai capitals match scorecard",
-              "gg vs dc",
-              "marcus stoinis",
-              "dc vs gg"
+              "israel pm",
+              "israeli prime minister netanyahu",
+              "benjamin netanyahu",
+              "eisenkot",
+              "benjamin netanyahu gadi eisenkot"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "epic games mystery games",
-          "url": "https://trends.google.com/trends/explore?q=epic%20games%20mystery%20games&geo=IN&date=now%201-d",
+          "title": "सारा तेंडुलकर",
+          "url": "https://trends.google.com/trends/explore?q=%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%BE%20%E0%A4%A4%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%81%E0%A4%B2%E0%A4%95%E0%A4%B0&geo=IN&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T17:20:00.000Z",
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T03:40:00.000Z",
             "active": false,
-            "related": [
-              "epicgames",
-              "epic games free games christmas 2026",
-              "skull and bones deluxe edition",
-              "epic game",
-              "epic games mystery game 2026"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "admit card",
-          "url": "https://trends.google.com/trends/explore?q=admit%20card&geo=IN&date=now%201-d",
+          "title": "ವಿಜಯಲಕ್ಷ್ಮಿ",
+          "url": "https://trends.google.com/trends/explore?q=%E0%B2%B5%E0%B2%BF%E0%B2%9C%E0%B2%AF%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B2%BF&geo=IN&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T11:30:00.000Z",
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T03:30:00.000Z",
             "active": false,
             "related": [
-              "ctet official website admit card",
-              "ctet admit card 2026 link login",
-              "download ctet admit card 2026"
+              "ವಿಜಯಲಕ್ಷ್ಮಿ ದರ್ಶನ್"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "भाई",
-          "url": "https://trends.google.com/trends/explore?q=%E0%A4%AD%E0%A4%BE%E0%A4%88&geo=IN&date=now%201-d",
+          "title": "ದರ",
+          "url": "https://trends.google.com/trends/explore?q=%E0%B2%A6%E0%B2%B0&geo=IN&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 400,
-            "started_at": "2026-12-10T03:10:00.000Z",
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T10:40:00.000Z",
             "active": false,
-            "related": []
+            "related": [
+              "ಚಿನ್ನ"
+            ]
           },
           "days_on_list": 1
         }
@@ -1361,191 +1314,205 @@
       "items": [
         {
           "rank": 1,
-          "title": "wetter morgen",
-          "url": "https://trends.google.com/trends/explore?q=wetter%20morgen&geo=DE&date=now%201-d",
+          "title": "hsv – schalke",
+          "url": "https://trends.google.com/trends/explore?q=hsv%20%E2%80%93%20schalke&geo=DE&date=now%201-d",
           "metric": 200000,
           "meta": {
-            "increase_percentage": 50,
-            "started_at": "2026-12-10T19:50:00.000Z",
-            "active": true,
-            "related": [
-              "wetter"
-            ]
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 2,
-          "title": "leverkusen – beşiktaş",
-          "url": "https://trends.google.com/trends/explore?q=leverkusen%20%E2%80%93%20be%C5%9Fikta%C5%9F&geo=DE&date=now%201-d",
-          "metric": 100000,
-          "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
+            "started_at": "2026-12-11T18:40:00.000Z",
             "active": true,
             "related": [
-              "leverkusen besiktas",
-              "besiktas leverkusen",
-              "besiktas",
-              "leverkusen - beşiktaş",
-              "uefa"
+              "hsv schalke",
+              "hsv",
+              "schalke",
+              "hsv heute",
+              "schalke hamburg"
             ]
           },
           "days_on_list": 1
         },
         {
+          "rank": 2,
+          "title": "wetter",
+          "url": "https://trends.google.com/trends/explore?q=wetter&geo=DE&date=now%201-d",
+          "metric": 200000,
+          "meta": {
+            "increase_percentage": 100,
+            "started_at": "2026-12-11T05:20:00.000Z",
+            "active": false,
+            "related": []
+          },
+          "days_on_list": 2
+        },
+        {
           "rank": 3,
-          "title": "freiburg – panathinaikos",
-          "url": "https://trends.google.com/trends/explore?q=freiburg%20%E2%80%93%20panathinaikos&geo=DE&date=now%201-d",
-          "metric": 100000,
+          "title": "unfall uslar lilly",
+          "url": "https://trends.google.com/trends/explore?q=unfall%20uslar%20lilly&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
+            "started_at": "2026-12-11T00:10:00.000Z",
             "active": true,
             "related": [
-              "conference league",
-              "europa conference league",
-              "sc freiburg heute",
-              "euro league",
-              "freiburg spiel heute"
+              "lilly und lilly"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "europa league",
-          "url": "https://trends.google.com/trends/explore?q=europa%20league&geo=DE&date=now%201-d",
+          "title": "wintersport",
+          "url": "https://trends.google.com/trends/explore?q=wintersport&geo=DE&date=now%201-d",
           "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T18:30:00.000Z",
+            "started_at": "2026-12-11T10:10:00.000Z",
             "active": true,
             "related": [
-              "europa league spiele",
-              "bayer leverkusen",
-              "leverkusen",
-              "leverkusen vs. beşiktaş",
-              "europa league heute"
+              "ski alpin",
+              "abfahrt damen heute"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "ingrid landmark tandrevold",
-          "url": "https://trends.google.com/trends/explore?q=ingrid%20landmark%20tandrevold&geo=DE&date=now%201-d",
-          "metric": 20000,
+          "title": "1. fc magdeburg – fcn",
+          "url": "https://trends.google.com/trends/explore?q=1.%20fc%20magdeburg%20%E2%80%93%20fcn&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T17:10:00.000Z",
+            "started_at": "2026-12-11T16:40:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "fcm",
+              "fcm heute",
+              "fc magdeburg",
+              "1. fc magdeburg",
+              "1. fc magdeburg vs. fcn"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "fakt ist",
-          "url": "https://trends.google.com/trends/explore?q=fakt%20ist&geo=DE&date=now%201-d",
-          "metric": 20000,
+          "title": "sport 1",
+          "url": "https://trends.google.com/trends/explore?q=sport%201&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T13:30:00.000Z",
+            "started_at": "2026-12-11T16:40:00.000Z",
             "active": true,
             "related": [
-              "fakt ist!"
+              "darts wm spielplan",
+              "sport1 live",
+              "max hopp",
+              "darts heute",
+              "sport 1 live"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "anderlecht – hoffenheim",
-          "url": "https://trends.google.com/trends/explore?q=anderlecht%20%E2%80%93%20hoffenheim&geo=DE&date=now%201-d",
-          "metric": 20000,
+          "title": "braunschweig",
+          "url": "https://trends.google.com/trends/explore?q=braunschweig&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
+            "started_at": "2026-12-11T10:20:00.000Z",
             "active": true,
             "related": [
-              "hoffenheim",
-              "fisnik asllani",
-              "tsg hoffenheim",
-              "anderlecht",
-              "tsg 1899 hoffenheim"
+              "t online",
+              "ndr"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "malediven zyklon kaani",
-          "url": "https://trends.google.com/trends/explore?q=malediven%20zyklon%20kaani&geo=DE&date=now%201-d",
-          "metric": 20000,
+          "title": "affenbaby punch tot",
+          "url": "https://trends.google.com/trends/explore?q=affenbaby%20punch%20tot&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T18:20:00.000Z",
+            "started_at": "2026-12-11T13:20:00.000Z",
             "active": true,
             "related": [
-              "zyklon",
-              "zyklon malediven aktuell",
-              "malediven zyklon",
-              "malediven wetter"
+              "punch affe",
+              "affe punch",
+              "affen",
+              "punch affe gestorben",
+              "affenbaby punch"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "haushaltssperre sachsen-anhalt",
-          "url": "https://trends.google.com/trends/explore?q=haushaltssperre%20sachsen-anhalt&geo=DE&date=now%201-d",
-          "metric": 20000,
+          "title": "arminia – fck",
+          "url": "https://trends.google.com/trends/explore?q=arminia%20%E2%80%93%20fck&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T13:20:00.000Z",
+            "started_at": "2026-12-11T16:40:00.000Z",
             "active": true,
             "related": [
-              "haushaltssperre",
-              "afd sachsen anhalt haushaltssperre"
+              "arminia bielefeld",
+              "arminia bielefeld heute",
+              "arminia vs. fck",
+              "arminia",
+              "marlon ritter"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "knallkörper",
-          "url": "https://trends.google.com/trends/explore?q=knallk%C3%B6rper&geo=DE&date=now%201-d",
-          "metric": 20000,
+          "title": "erste hilfe",
+          "url": "https://trends.google.com/trends/explore?q=erste%20hilfe&geo=DE&date=now%201-d",
+          "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T08:10:00.000Z",
+            "started_at": "2026-12-11T09:10:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "bundestag pflegereform",
+              "pflegereform",
+              "pflegereform 2027 aktueller stand",
+              "pflegeversicherung",
+              "pflege"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "sarah thonig",
-          "url": "https://trends.google.com/trends/explore?q=sarah%20thonig&geo=DE&date=now%201-d",
+          "title": "neues symbol bei whatsapp",
+          "url": "https://trends.google.com/trends/explore?q=neues%20symbol%20bei%20whatsapp&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T12:40:00.000Z",
+            "started_at": "2026-12-11T17:20:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "neues symbol bei whatsapp muse",
+              "muse whatsapp entfernen",
+              "whatsapp muse symbol entfernen",
+              "whatsapp neues symbol unter ki",
+              "whatsapp muse entfernen"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "alexandria",
-          "url": "https://trends.google.com/trends/explore?q=alexandria&geo=DE&date=now%201-d",
+          "title": "urteil",
+          "url": "https://trends.google.com/trends/explore?q=urteil&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T07:40:00.000Z",
+            "started_at": "2026-12-11T12:50:00.000Z",
             "active": true,
             "related": []
           },
@@ -1553,12 +1520,12 @@
         },
         {
           "rank": 13,
-          "title": "plötzlicher herztod",
-          "url": "https://trends.google.com/trends/explore?q=pl%C3%B6tzlicher%20herztod&geo=DE&date=now%201-d",
+          "title": "kevin de bruyne",
+          "url": "https://trends.google.com/trends/explore?q=kevin%20de%20bruyne&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T12:20:00.000Z",
+            "started_at": "2026-12-11T16:20:00.000Z",
             "active": true,
             "related": []
           },
@@ -1566,12 +1533,12 @@
         },
         {
           "rank": 14,
-          "title": "kaliningrad",
-          "url": "https://trends.google.com/trends/explore?q=kaliningrad&geo=DE&date=now%201-d",
+          "title": "ronja forcher",
+          "url": "https://trends.google.com/trends/explore?q=ronja%20forcher&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T12:30:00.000Z",
+            "started_at": "2026-12-11T16:10:00.000Z",
             "active": true,
             "related": []
           },
@@ -1579,178 +1546,153 @@
         },
         {
           "rank": 15,
-          "title": "verfassungsschutz sachsen-anhalt",
-          "url": "https://trends.google.com/trends/explore?q=verfassungsschutz%20sachsen-anhalt&geo=DE&date=now%201-d",
+          "title": "staatssekretär",
+          "url": "https://trends.google.com/trends/explore?q=staatssekret%C3%A4r&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-09T22:30:00.000Z",
+            "started_at": "2026-12-11T17:20:00.000Z",
+            "active": true,
+            "related": [
+              "flora höner zu altenschildesche",
+              "flora höner zu altenschildesche afd"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "toilettenpapier",
+          "url": "https://trends.google.com/trends/explore?q=toilettenpapier&geo=DE&date=now%201-d",
+          "metric": 20000,
+          "meta": {
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T12:00:00.000Z",
             "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
-          "rank": 16,
-          "title": "bovenschulte",
-          "url": "https://trends.google.com/trends/explore?q=bovenschulte&geo=DE&date=now%201-d",
-          "metric": 20000,
-          "meta": {
-            "increase_percentage": 700,
-            "started_at": "2026-12-10T19:20:00.000Z",
-            "active": true,
-            "related": [
-              "lars klingbeil",
-              "andreas bovenschulte",
-              "klingbeil",
-              "bürgermeister"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 17,
-          "title": "russland ukraine krieg",
-          "url": "https://trends.google.com/trends/explore?q=russland%20ukraine%20krieg&geo=DE&date=now%201-d",
+          "title": "jürgen drews",
+          "url": "https://trends.google.com/trends/explore?q=j%C3%BCrgen%20drews&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T20:40:00.000Z",
+            "started_at": "2026-12-11T13:30:00.000Z",
             "active": true,
-            "related": [
-              "wladimir putin",
-              "putin",
-              "russen"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "trabzonspor",
-          "url": "https://trends.google.com/trends/explore?q=trabzonspor&geo=DE&date=now%201-d",
+          "title": "rita moreno",
+          "url": "https://trends.google.com/trends/explore?q=rita%20moreno&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T18:30:00.000Z",
-            "active": false,
-            "related": [
-              "trabzonspor – jablonec",
-              "konferans ligi",
-              "trabzonspor - jablonec",
-              "trabzonspor - jablonec puan durumları",
-              "trabzonspor jablonec hangi kanalda"
-            ]
+            "started_at": "2026-12-11T09:20:00.000Z",
+            "active": true,
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "einspeisevergütung",
-          "url": "https://trends.google.com/trends/explore?q=einspeiseverg%C3%BCtung&geo=DE&date=now%201-d",
+          "title": "offenburg",
+          "url": "https://trends.google.com/trends/explore?q=offenburg&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T14:50:00.000Z",
-            "active": false,
+            "started_at": "2026-12-11T12:40:00.000Z",
+            "active": true,
             "related": [
-              "katherina reiche",
-              "eeg",
-              "erneuerbare-energien-gesetz",
-              "energiepolitik",
-              "eeg-reform"
+              "offenburg griesheim"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "sachsen-anhalt",
-          "url": "https://trends.google.com/trends/explore?q=sachsen-anhalt&geo=DE&date=now%201-d",
+          "title": "colton herta",
+          "url": "https://trends.google.com/trends/explore?q=colton%20herta&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T03:50:00.000Z",
-            "active": false,
-            "related": [
-              "landtagspräsident sachsen anhalt",
-              "maybrit illner",
-              "politbarometer",
-              "illner heute gäste",
-              "peter kurth cdu"
-            ]
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T11:40:00.000Z",
+            "active": true,
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "rentenalter",
-          "url": "https://trends.google.com/trends/explore?q=rentenalter&geo=DE&date=now%201-d",
+          "title": "fc bayern – 1. fcn",
+          "url": "https://trends.google.com/trends/explore?q=fc%20bayern%20%E2%80%93%201.%20fcn&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T14:50:00.000Z",
-            "active": false,
-            "related": [
-              "gesetzliche rentenversicherung"
-            ]
+            "started_at": "2026-12-11T16:40:00.000Z",
+            "active": true,
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "aktenzeichen x y",
-          "url": "https://trends.google.com/trends/explore?q=aktenzeichen%20x%20y&geo=DE&date=now%201-d",
+          "title": "dieter nuhr",
+          "url": "https://trends.google.com/trends/explore?q=dieter%20nuhr&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 300,
-            "started_at": "2026-12-10T03:40:00.000Z",
-            "active": false,
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T11:10:00.000Z",
+            "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "sparkasse",
-          "url": "https://trends.google.com/trends/explore?q=sparkasse&geo=DE&date=now%201-d",
+          "title": "hacker",
+          "url": "https://trends.google.com/trends/explore?q=hacker&geo=DE&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T10:00:00.000Z",
-            "active": false,
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T09:40:00.000Z",
+            "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "fahndung",
-          "url": "https://trends.google.com/trends/explore?q=fahndung&geo=DE&date=now%201-d",
-          "metric": 10000,
+          "title": "viktoria köln – düsseldorf",
+          "url": "https://trends.google.com/trends/explore?q=viktoria%20k%C3%B6ln%20%E2%80%93%20d%C3%BCsseldorf&geo=DE&date=now%201-d",
+          "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T15:50:00.000Z",
+            "started_at": "2026-12-11T17:10:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "viktoria köln",
+              "fortuna düsseldorf"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "eisenkot",
-          "url": "https://trends.google.com/trends/explore?q=eisenkot&geo=DE&date=now%201-d",
-          "metric": 10000,
+          "title": "witten",
+          "url": "https://trends.google.com/trends/explore?q=witten&geo=DE&date=now%201-d",
+          "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
+            "started_at": "2026-12-11T09:30:00.000Z",
             "active": true,
             "related": [
-              "netanjahu",
-              "gadi eisenkot",
-              "israel",
-              "gadi eizenkot",
-              "eisenkot regierung"
+              "fahrer"
             ]
           },
           "days_on_list": 1
@@ -1766,390 +1708,396 @@
       "items": [
         {
           "rank": 1,
-          "title": "exército convoca reservistas",
-          "url": "https://trends.google.com/trends/explore?q=ex%C3%A9rcito%20convoca%20reservistas&geo=BR&date=now%201-d",
+          "title": "a praça é nossa",
+          "url": "https://trends.google.com/trends/explore?q=a%20pra%C3%A7a%20%C3%A9%20nossa&geo=BR&date=now%201-d",
           "metric": 50000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T01:10:00.000Z",
+            "started_at": "2026-12-11T16:10:00.000Z",
             "active": true,
             "related": [
-              "exército",
-              "exercito brasileiro",
-              "exercito brasileiro convoca reservistas"
+              "carlos alberto de nóbrega",
+              "fim da praça é nossa",
+              "carlos alberto",
+              "carlos alberto sbt",
+              "a praça é nossa vai acabar"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "polícia rodoviária federal",
-          "url": "https://trends.google.com/trends/explore?q=pol%C3%ADcia%20rodovi%C3%A1ria%20federal&geo=BR&date=now%201-d",
+          "title": "justa causa",
+          "url": "https://trends.google.com/trends/explore?q=justa%20causa&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T09:20:00.000Z",
+            "started_at": "2026-12-11T15:30:00.000Z",
+            "active": true,
+            "related": [
+              "fraude"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "coxinha",
+          "url": "https://trends.google.com/trends/explore?q=coxinha&geo=BR&date=now%201-d",
+          "metric": 20000,
+          "meta": {
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T10:50:00.000Z",
             "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
-          "rank": 3,
-          "title": "bournemouth x plzen",
-          "url": "https://trends.google.com/trends/explore?q=bournemouth%20x%20plzen&geo=BR&date=now%201-d",
-          "metric": 20000,
-          "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
-            "active": true,
-            "related": [
-              "afc bournemouth"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 4,
-          "title": "milan x sunderland",
-          "url": "https://trends.google.com/trends/explore?q=milan%20x%20sunderland&geo=BR&date=now%201-d",
+          "title": "ponte da amizade",
+          "url": "https://trends.google.com/trends/explore?q=ponte%20da%20amizade&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
+            "started_at": "2026-12-11T12:20:00.000Z",
             "active": true,
-            "related": [
-              "milan",
-              "milan x",
-              "jogos de liga europa"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "hapoel beer sheva x juventus",
-          "url": "https://trends.google.com/trends/explore?q=hapoel%20beer%20sheva%20x%20juventus&geo=BR&date=now%201-d",
+          "title": "macaco",
+          "url": "https://trends.google.com/trends/explore?q=macaco&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
+            "started_at": "2026-12-11T11:30:00.000Z",
             "active": true,
             "related": [
-              "classificações de hapoel beer sheva x juventus"
+              "punch",
+              "macaco punch",
+              "punch macaco",
+              "zoologico macaco punch",
+              "punch morreu"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "pix",
-          "url": "https://trends.google.com/trends/explore?q=pix&geo=BR&date=now%201-d",
+          "title": "big walk",
+          "url": "https://trends.google.com/trends/explore?q=big%20walk&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T18:10:00.000Z",
+            "started_at": "2026-12-10T23:40:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "big walk game",
+              "free palestine"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "mariana rios",
-          "url": "https://trends.google.com/trends/explore?q=mariana%20rios&geo=BR&date=now%201-d",
+          "title": "joaquín papa",
+          "url": "https://trends.google.com/trends/explore?q=joaqu%C3%ADn%20papa&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T11:10:00.000Z",
+            "increase_percentage": 800,
+            "started_at": "2026-12-11T09:50:00.000Z",
             "active": true,
             "related": [
-              "casamento"
+              "joaquin papa flamengo",
+              "joaquim papa treinador",
+              "papa",
+              "tecnico do flamengo",
+              "novo tecnico flamengo"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "emenda constitucional",
-          "url": "https://trends.google.com/trends/explore?q=emenda%20constitucional&geo=BR&date=now%201-d",
+          "title": "copa do mundo feminina",
+          "url": "https://trends.google.com/trends/explore?q=copa%20do%20mundo%20feminina&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T03:50:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T16:20:00.000Z",
             "active": true,
             "related": [
-              "camilo santana",
-              "escala 5x2",
-              "pec ajuste fiscal escala 6x1",
-              "descanso extra não será remunerado",
-              "pec escala 6x1"
+              "sorteio da copa do mundo feminina 2027",
+              "grupos copa do mundo feminina 2027",
+              "copa do mundo feminina 2027",
+              "sorteio copa do mundo feminina 2027",
+              "marina sena"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "instabilidade caixa tem",
-          "url": "https://trends.google.com/trends/explore?q=instabilidade%20caixa%20tem&geo=BR&date=now%201-d",
+          "title": "danil golubenko",
+          "url": "https://trends.google.com/trends/explore?q=danil%20golubenko&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 400,
-            "started_at": "2026-12-10T12:40:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T20:40:00.000Z",
             "active": true,
             "related": [
-              "caixa tem fora do ar",
-              "caixa tem",
-              "aplicativo caixa tem está com problema",
-              "bolsa família dezembro 2026 antecipado",
-              "caixa tem está com problema hoje"
+              "furia x spirit",
+              "furia",
+              "furia cs2",
+              "furia cs",
+              "major"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "lotofacil 3850",
-          "url": "https://trends.google.com/trends/explore?q=lotofacil%203850&geo=BR&date=now%201-d",
+          "title": "warriors x nuggets",
+          "url": "https://trends.google.com/trends/explore?q=warriors%20x%20nuggets&geo=BR&date=now%201-d",
           "metric": 20000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T00:00:00.000Z",
-            "active": true,
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T02:00:00.000Z",
+            "active": false,
             "related": [
-              "lotofácil 3850",
-              "resultado da lotofácil concurso 3850",
-              "resultado lotofacil 3850",
-              "resultado da lotofácil 3850",
-              "resultado lotofácil 3850"
+              "golden state warriors x denver nuggets",
+              "gui santos"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "brighton x mônaco",
-          "url": "https://trends.google.com/trends/explore?q=brighton%20x%20m%C3%B4naco&geo=BR&date=now%201-d",
-          "metric": 10000,
+          "title": "kick",
+          "url": "https://trends.google.com/trends/explore?q=kick&geo=BR&date=now%201-d",
+          "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:00:00.000Z",
-            "active": true,
+            "increase_percentage": 400,
+            "started_at": "2026-12-11T12:00:00.000Z",
+            "active": false,
             "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "europa league",
-          "url": "https://trends.google.com/trends/explore?q=europa%20league&geo=BR&date=now%201-d",
-          "metric": 10000,
+          "title": "jogo do ano",
+          "url": "https://trends.google.com/trends/explore?q=jogo%20do%20ano&geo=BR&date=now%201-d",
+          "metric": 20000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T17:50:00.000Z",
-            "active": true,
+            "increase_percentage": 400,
+            "started_at": "2026-12-11T00:50:00.000Z",
+            "active": false,
             "related": [
-              "leverkusen x besiktas"
+              "quem ganhou o goty de 2026",
+              "the game awards 2026 vencedores",
+              "jogo do ano 2026",
+              "the game awards 2026 jogos",
+              "game awards 2026 vencedores"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "liga europa",
-          "url": "https://trends.google.com/trends/explore?q=liga%20europa&geo=BR&date=now%201-d",
+          "title": "pix mei",
+          "url": "https://trends.google.com/trends/explore?q=pix%20mei&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T18:00:00.000Z",
+            "started_at": "2026-12-11T09:50:00.000Z",
             "active": true,
-            "related": []
+            "related": [
+              "pix mei 2027"
+            ]
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "liga conferência",
-          "url": "https://trends.google.com/trends/explore?q=liga%20confer%C3%AAncia&geo=BR&date=now%201-d",
+          "title": "elche x sevilla",
+          "url": "https://trends.google.com/trends/explore?q=elche%20x%20sevilla&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T18:10:00.000Z",
+            "started_at": "2026-12-11T19:10:00.000Z",
             "active": true,
             "related": [
-              "conference league",
-              "riga x atalanta"
+              "elche x",
+              "estatísticas de elche x sevilla"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "primeiro comando da capital",
-          "url": "https://trends.google.com/trends/explore?q=primeiro%20comando%20da%20capital&geo=BR&date=now%201-d",
+          "title": "paulinho boca de cantor",
+          "url": "https://trends.google.com/trends/explore?q=paulinho%20boca%20de%20cantor&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T12:20:00.000Z",
+            "started_at": "2026-12-11T14:50:00.000Z",
             "active": true,
-            "related": [
-              "dinheiro"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "casa",
-          "url": "https://trends.google.com/trends/explore?q=casa&geo=BR&date=now%201-d",
+          "title": "charles do bronx",
+          "url": "https://trends.google.com/trends/explore?q=charles%20do%20bronx&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 200,
-            "started_at": "2026-12-10T14:10:00.000Z",
+            "increase_percentage": 300,
+            "started_at": "2026-12-11T02:40:00.000Z",
             "active": true,
             "related": [
-              "sargento"
+              "luta charles do bronx",
+              "charles do bronx x diego lopes",
+              "luta do charles do bronx",
+              "luta do charles",
+              "que horas vai ser a luta do charles do bronx"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "olympique x celta de vigo",
-          "url": "https://trends.google.com/trends/explore?q=olympique%20x%20celta%20de%20vigo&geo=BR&date=now%201-d",
+          "title": "rogério flausino",
+          "url": "https://trends.google.com/trends/explore?q=rog%C3%A9rio%20flausino&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:50:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-10T22:50:00.000Z",
             "active": true,
-            "related": [
-              "classificações de olympique de marseille x celta de vigo",
-              "olympique de marseille x celta de vigo"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "the game awards",
-          "url": "https://trends.google.com/trends/explore?q=the%20game%20awards&geo=BR&date=now%201-d",
+          "title": "idoso",
+          "url": "https://trends.google.com/trends/explore?q=idoso&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
-            "increase_percentage": 200,
-            "started_at": "2026-12-10T00:00:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T15:40:00.000Z",
             "active": true,
-            "related": [
-              "game awards",
-              "game awards 2026",
-              "tga 2026",
-              "tga horario"
-            ]
+            "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "hans peter stihl",
-          "url": "https://trends.google.com/trends/explore?q=hans%20peter%20stihl&geo=BR&date=now%201-d",
+          "title": "al kholood x al-hilal",
+          "url": "https://trends.google.com/trends/explore?q=al%20kholood%20x%20al-hilal&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T00:50:00.000Z",
-            "active": false,
+            "started_at": "2026-12-11T14:00:00.000Z",
+            "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "aeronave",
-          "url": "https://trends.google.com/trends/explore?q=aeronave&geo=BR&date=now%201-d",
+          "title": "xuxa",
+          "url": "https://trends.google.com/trends/explore?q=xuxa&geo=BR&date=now%201-d",
           "metric": 10000,
           "meta": {
             "increase_percentage": 1000,
-            "started_at": "2026-12-10T16:40:00.000Z",
-            "active": false,
-            "related": [
-              "mayday mayday",
-              "decolagem",
-              "aeroporto internacional de viracopos"
-            ]
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 21,
-          "title": "classificações de liverpool x futebol clube do porto",
-          "url": "https://trends.google.com/trends/explore?q=classifica%C3%A7%C3%B5es%20de%20liverpool%20x%20futebol%20clube%20do%20porto&geo=BR&date=now%201-d",
-          "metric": 10000,
-          "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-09T22:00:00.000Z",
-            "active": false,
-            "related": [
-              "liverpool x futebol clube do porto",
-              "borja sainz"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
-          "title": "real sociedad x torreense",
-          "url": "https://trends.google.com/trends/explore?q=real%20sociedad%20x%20torreense&geo=BR&date=now%201-d",
-          "metric": 5000,
-          "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
-            "active": true,
-            "related": [
-              "real sociedad",
-              "real sociedad x"
-            ]
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 23,
-          "title": "lyon x union",
-          "url": "https://trends.google.com/trends/explore?q=lyon%20x%20union&geo=BR&date=now%201-d",
-          "metric": 5000,
-          "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
+            "started_at": "2026-12-11T12:30:00.000Z",
             "active": true,
             "related": []
           },
           "days_on_list": 1
         },
         {
-          "rank": 24,
-          "title": "benfica x ofi",
-          "url": "https://trends.google.com/trends/explore?q=benfica%20x%20ofi&geo=BR&date=now%201-d",
-          "metric": 5000,
+          "rank": 21,
+          "title": "the witcher 4",
+          "url": "https://trends.google.com/trends/explore?q=the%20witcher%204&geo=BR&date=now%201-d",
+          "metric": 10000,
           "meta": {
-            "increase_percentage": 1000,
-            "started_at": "2026-12-10T19:10:00.000Z",
+            "increase_percentage": 900,
+            "started_at": "2026-12-11T00:50:00.000Z",
             "active": true,
             "related": [
-              "benfica",
-              "benfica x"
+              "lady gaga the witcher 4",
+              "lady gaga the witcher",
+              "lady gaga witcher 4"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 22,
+          "title": "lady gaga",
+          "url": "https://trends.google.com/trends/explore?q=lady%20gaga&geo=BR&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T01:10:00.000Z",
+            "active": true,
+            "related": [
+              "the witcher",
+              "travis fimmel",
+              "the witcher 4 lady gaga",
+              "matthew lewis"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 23,
+          "title": "al-ittihad x al-ahli saudi",
+          "url": "https://trends.google.com/trends/explore?q=al-ittihad%20x%20al-ahli%20saudi&geo=BR&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 1000,
+            "started_at": "2026-12-11T16:40:00.000Z",
+            "active": true,
+            "related": [
+              "classificações de al-ittihad x al-ahli",
+              "al-ittihad x al-ahli",
+              "al ahli"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 24,
+          "title": "bioshock",
+          "url": "https://trends.google.com/trends/explore?q=bioshock&geo=BR&date=now%201-d",
+          "metric": 10000,
+          "meta": {
+            "increase_percentage": 800,
+            "started_at": "2026-12-11T01:10:00.000Z",
+            "active": true,
+            "related": [
+              "bioshock 4"
             ]
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "gás do povo",
-          "url": "https://trends.google.com/trends/explore?q=g%C3%A1s%20do%20povo&geo=BR&date=now%201-d",
-          "metric": 5000,
+          "title": "carlos vinícius",
+          "url": "https://trends.google.com/trends/explore?q=carlos%20vin%C3%ADcius&geo=BR&date=now%201-d",
+          "metric": 10000,
           "meta": {
-            "increase_percentage": 500,
-            "started_at": "2026-12-10T10:50:00.000Z",
+            "increase_percentage": 700,
+            "started_at": "2026-12-11T15:00:00.000Z",
             "active": true,
-            "related": [
-              "gás"
-            ]
+            "related": []
           },
           "days_on_list": 1
         }

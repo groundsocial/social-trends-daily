@@ -767,3 +767,75 @@ date,group,rank,title,url,metric
 2026-12-10,SaaS,8,how to grow a saas without distribution?,https://www.reddit.com/r/SaaS/comments/1yh7l8h/how_to_grow_a_saas_without_distribution/,11
 2026-12-10,SaaS,9,"If your SaaS pricing page only says ""Book a demo"", I just assume it's way too expensive and close the tab",https://www.reddit.com/r/SaaS/comments/1yhpisc/if_your_saas_pricing_page_only_says_book_a_demo_i/,10
 2026-12-10,SaaS,10,What was the hardest part of launching your first SaaS product?,https://www.reddit.com/r/SaaS/comments/1yh3au1/what_was_the_hardest_part_of_launching_your_first/,10
+2026-12-11,programming,1,A Statement from Cryptography Researchers,https://www.reddit.com/r/programming/comments/1yigme9/a_statement_from_cryptography_researchers/,279
+2026-12-11,programming,2,A 10x faster Hebrew Date algorithm,https://www.reddit.com/r/programming/comments/1yi7ijp/a_10x_faster_hebrew_date_algorithm/,77
+2026-12-11,programming,3,The x86-64 levels do not match the hardware,https://www.reddit.com/r/programming/comments/1yigdnm/the_x8664_levels_do_not_match_the_hardware/,69
+2026-12-11,programming,4,How Redis Stays Fast with a Single-Threaded Event Loop,https://www.reddit.com/r/programming/comments/1yiad8r/how_redis_stays_fast_with_a_singlethreaded_event/,68
+2026-12-11,programming,5,Memory Allocation Strategies - Virtual Memory (Part 7),https://www.reddit.com/r/programming/comments/1yido7k/memory_allocation_strategies_virtual_memory_part_7/,14
+2026-12-11,webdev,1,AI Look and Feel,https://www.reddit.com/r/webdev/comments/1yi3b4q/ai_look_and_feel/,60
+2026-12-11,webdev,2,Nobody appreciates software anymore,https://www.reddit.com/r/webdev/comments/1yijn0u/nobody_appreciates_software_anymore/,52
+2026-12-11,webdev,3,The cover of a web design magazine from 2000. New tech like… Flash 4! JavaScript! WAP!,https://www.reddit.com/r/webdev/comments/1yimci6/the_cover_of_a_web_design_magazine_from_2000_new/,50
+2026-12-11,webdev,4,For the Badge is shutting down,https://www.reddit.com/r/webdev/comments/1yiew1m/for_the_badge_is_shutting_down/,50
+2026-12-11,webdev,5,Chrome's new Android bottom toolbar creates a triple navigation bar in mobile web apps. How are we supposed to adapt?,https://www.reddit.com/r/webdev/comments/1yia00b/chromes_new_android_bottom_toolbar_creates_a/,16
+2026-12-11,webdev,6,"[Showoff Saturday] built M3Ex, an open-source Material 3 Expressive web component library (64 components as of right now)",https://www.reddit.com/r/webdev/comments/1yinxuj/showoff_saturday_built_m3ex_an_opensource/,2
+2026-12-11,webdev,7,What is the safest domain name availability lookup provider as of 2026?,https://www.reddit.com/r/webdev/comments/1yinwko/what_is_the_safest_domain_name_availability/,2
+2026-12-11,webdev,8,For agency folks.. Are you seeing an uptick in what seems like fake collab/work requests?,https://www.reddit.com/r/webdev/comments/1yiibnc/for_agency_folks_are_you_seeing_an_uptick_in_what/,2
+2026-12-11,webdev,9,3d heroes,https://www.reddit.com/r/webdev/comments/1yi2uuv/3d_heroes/,2
+2026-12-11,webdev,10,How anyone figured out how to override Samsung browser dark mode?,https://www.reddit.com/r/webdev/comments/1yik443/how_anyone_figured_out_how_to_override_samsung/,1
+2026-12-11,MachineLearning,1,is Weight Space Programming actually useful in practice?[D],https://www.reddit.com/r/MachineLearning/comments/1yhzheb/is_weight_space_programming_actually_useful_in/,30
+2026-12-11,MachineLearning,2,I fine-tuned my from-scratch 210M text-to-image model to 512 px on 8× RTX 5090. 80% of the gain in detail came in the first 3% of the run [P],https://www.reddit.com/r/MachineLearning/comments/1yicvym/i_finetuned_my_fromscratch_210m_texttoimage_model/,15
+2026-12-11,MachineLearning,3,Residual Assembly: Turing-complete weight space programming language inside Qwen [R],https://www.reddit.com/r/MachineLearning/comments/1yiem98/residual_assembly_turingcomplete_weight_space/,5
+2026-12-11,MachineLearning,4,"PhD applications: follow-up email etiquette with professors, and how to handle grades hurt by a family loss or illness in the SOP? [D]",https://www.reddit.com/r/MachineLearning/comments/1yiaevy/phd_applications_followup_email_etiquette_with/,2
+2026-12-11,LocalLLaMA,1,🧲 Save it.,https://www.reddit.com/r/LocalLLaMA/comments/1yi9qw5/save_it/,1443
+2026-12-11,LocalLLaMA,2,David Tan update on Qwen 4,https://www.reddit.com/r/LocalLLaMA/comments/1yhypa5/david_tan_update_on_qwen_4/,815
+2026-12-11,LocalLLaMA,3,guide: running Qwen4-35B-A3B at up to 195 tok/s generation and 2300 tok/s prefill on a single RTX 3060 (12gb vram + 16gb ram),https://www.reddit.com/r/LocalLLaMA/comments/1yi5so0/guide_running_qwen435ba3b_at_up_to_195_toks/,392
+2026-12-11,LocalLLaMA,4,Pending legislation - download while you can,https://www.reddit.com/r/LocalLLaMA/comments/1yichxu/pending_legislation_download_while_you_can/,391
+2026-12-11,LocalLLaMA,5,"Gemma-4-31B-Persona-Voice + open-cascade: open-source humanlike speech-to-speech, fully local alternative to GPT-Live (callers picked it 17 to 9 in blind calls)",https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/,358
+2026-12-11,LocalLLaMA,6,Pi enshittification begins,https://www.reddit.com/r/LocalLLaMA/comments/1yi2kql/pi_enshittification_begins/,255
+2026-12-11,LocalLLaMA,7,"Qwen4-35B-A3B-Unbound v1.3 is out: no more empty answers on low effort (21% -> 0%), refusals down to 0.2%, better adversarial RP (RP-Bench R4 4.19), cleaner Russian, built on your v1.2 feedback",https://www.reddit.com/r/LocalLLaMA/comments/1yic15z/qwen435ba3bunbound_v13_is_out_no_more_empty/,242
+2026-12-11,LocalLLaMA,8,"UkisAI Swift Qwen 4 35BA3B / -54% thinking tokens, 2.5x faster / beats Base on Terminal-Bench 2.1 (+7pp), LiveCodeBench (+7pp), AIME 2026, and DeepSWE v1.1 (Apache 2.0)",https://www.reddit.com/r/LocalLLaMA/comments/1yik39x/ukisai_swift_qwen_4_35ba3b_54_thinking_tokens_25x/,209
+2026-12-11,LocalLLaMA,9,Looking for people to join me in an open source initiative. Basically bittorrent but catering to open weights.,https://www.reddit.com/r/LocalLLaMA/comments/1yhz7hc/looking_for_people_to_join_me_in_an_open_source/,148
+2026-12-11,LocalLLaMA,10,OpenFace — The Permanent Archive for Open-Source AI,https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/,111
+2026-12-11,artificial,1,"Carnegie Mellon math professor and former IMO coach Po Shen Loh: “I anticipate that real soon AI and robots are gonna be better than people at every single task: intellectual, creative, artistic, physical, with one exception. Caring that humanity still exists.""",https://www.reddit.com/r/artificial/comments/1yi672a/carnegie_mellon_math_professor_and_former_imo/,201
+2026-12-11,artificial,2,"Solitaire was free from Windows 3.0 to Windows 7, now it shows mattress ads on Windows 11 and wants $19.99 a year to go ad-free on one PC, and some paying players say ads came back",https://www.reddit.com/r/artificial/comments/1yihs3r/solitaire_was_free_from_windows_30_to_windows_7/,67
+2026-12-11,artificial,3,Democrat Governor of Virginia is proposing near total control over AI at the state government level and seeks jail time for circumventing AI censorship.,https://www.reddit.com/r/artificial/comments/1yil5oj/democrat_governor_of_virginia_is_proposing_near/,43
+2026-12-11,artificial,4,The Global Wave of Cyberattacks Has Become a Tsunami. Who or What Is Really Behind It?,https://www.reddit.com/r/artificial/comments/1yhwx87/the_global_wave_of_cyberattacks_has_become_a/,21
+2026-12-11,artificial,5,Marco Rubio Corrects Reporter for Saying ‘AI’—Then Says It Himself - Newsweek,https://www.reddit.com/r/artificial/comments/1yihfeb/marco_rubio_corrects_reporter_for_saying_aithen/,19
+2026-12-11,artificial,6,AI assistant told a tenant her rent extension was approved: who should carry that error?,https://www.reddit.com/r/artificial/comments/1yihxad/ai_assistant_told_a_tenant_her_rent_extension_was/,11
+2026-12-11,artificial,7,DeepMind's AlphaFold Kinome maps 150M kinase signaling predictions across six species,https://www.reddit.com/r/artificial/comments/1yi4uv6/deepminds_alphafold_kinome_maps_150m_kinase/,8
+2026-12-11,artificial,8,Open-Weight Models Are Now Dominating OpenRouter,https://www.reddit.com/r/artificial/comments/1yijgb0/openweight_models_are_now_dominating_openrouter/,7
+2026-12-11,artificial,9,I turned my hometown into a 3D game using voice-driven development and my 10-year-old Echo Dot,https://www.reddit.com/r/artificial/comments/1yi7to3/i_turned_my_hometown_into_a_3d_game_using/,7
+2026-12-11,artificial,10,Anthropic says ‘catastrophic’ AI risks have grown since last assessment,https://www.reddit.com/r/artificial/comments/1yihjgy/anthropic_says_catastrophic_ai_risks_have_grown/,5
+2026-12-11,ChatGPT,1,I hid it but he is still there HELP!!!,https://www.reddit.com/r/ChatGPT/comments/1yhy0jg/i_hid_it_but_he_is_still_there_help/,1246
+2026-12-11,ChatGPT,2,Remember that little house you stare at during an eye exam? What if you could actually go inside it?,https://www.reddit.com/r/ChatGPT/comments/1yhx2nw/remember_that_little_house_you_stare_at_during_an/,1079
+2026-12-11,ChatGPT,3,Almost Almost,https://www.reddit.com/r/ChatGPT/comments/1yifr7c/almost_almost/,662
+2026-12-11,ChatGPT,4,My favourite use of ChatGPT right now,https://www.reddit.com/r/ChatGPT/comments/1yi36wz/my_favourite_use_of_chatgpt_right_now/,448
+2026-12-11,ChatGPT,5,GPT 6.3 ASTRA Release,https://www.reddit.com/r/ChatGPT/comments/1yilaol/gpt_63_astra_release/,154
+2026-12-11,ChatGPT,6,Astra 6.3 rolling out,https://www.reddit.com/r/ChatGPT/comments/1yijrd8/astra_63_rolling_out/,138
+2026-12-11,ChatGPT,7,I made Korean Folk Horror images,https://www.reddit.com/r/ChatGPT/comments/1yibyoi/i_made_korean_folk_horror_images/,93
+2026-12-11,ChatGPT,8,Why AI will never replace us...,https://www.reddit.com/r/ChatGPT/comments/1yigpzq/why_ai_will_never_replace_us/,83
+2026-12-11,ChatGPT,9,Anyone else frustrated with the way Chatgpt answers lately?,https://www.reddit.com/r/ChatGPT/comments/1yhyzrs/anyone_else_frustrated_with_the_way_chatgpt/,72
+2026-12-11,ChatGPT,10,"Is it just me, or has ChatGPT become extremely stupid and incompetent for you too?",https://www.reddit.com/r/ChatGPT/comments/1yhvw5h/is_it_just_me_or_has_chatgpt_become_extremely/,58
+2026-12-11,technology,1,‘Big Walk’ Designer Tells Gamers to Boycott XBOX During Game Awards Speech,https://www.reddit.com/r/technology/comments/1yi3qs0/big_walk_designer_tells_gamers_to_boycott_xbox/,12960
+2026-12-11,technology,2,Critical Windows vulnerability is under mass exploitation by a hacker free-for-all | Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it,https://www.reddit.com/r/technology/comments/1yi2mkz/critical_windows_vulnerability_is_under_mass/,8402
+2026-12-11,technology,3,Hackers post Harry and Meghan’s passports online,https://www.reddit.com/r/technology/comments/1yiap3y/hackers_post_harry_and_meghans_passports_online/,6260
+2026-12-11,technology,4,Republican and Democrat lawmakers accuse Skydance mega shareholder and owner Larry Ellison of corporate fraud and mismanagement,https://www.reddit.com/r/technology/comments/1yiegy5/republican_and_democrat_lawmakers_accuse_skydance/,3378
+2026-12-11,technology,5,Eight US banks leaked Social Security numbers to Reddit and X: Report,https://www.reddit.com/r/technology/comments/1yicddg/eight_us_banks_leaked_social_security_numbers_to/,3128
+2026-12-11,technology,6,Half of ‘London has fallen’ content on social media originates from the US,https://www.reddit.com/r/technology/comments/1yi06dp/half_of_london_has_fallen_content_on_social_media/,2929
+2026-12-11,technology,7,AI attack discovered after unemployment claims for dead people spike,https://www.reddit.com/r/technology/comments/1yhyhuv/ai_attack_discovered_after_unemployment_claims/,2389
+2026-12-11,technology,8,Pour one out for TensorFlow as Google stops working on its groundbreaking ML library. PyTorch is victorious,https://www.reddit.com/r/technology/comments/1yhxysn/pour_one_out_for_tensorflow_as_google_stops/,2224
+2026-12-11,technology,9,Microsoft rushes out an emergency IIS patch for a zero-day under active attack,https://www.reddit.com/r/technology/comments/1yi1bim/microsoft_rushes_out_an_emergency_iis_patch_for_a/,2160
+2026-12-11,technology,10,"GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",https://www.reddit.com/r/technology/comments/1yifs5e/github_confirms_hackers_stole_4300_internal_repos/,2129
+2026-12-11,startups,1,Is < 0.1% ownership too small for a key role as employee 4 at a startup (I will not promote),https://www.reddit.com/r/startups/comments/1yi1i45/is_01_ownership_too_small_for_a_key_role_as/,157
+2026-12-11,startups,2,"[I will not promote] Solo technical founder with 6,000+ users from zero marketing. How do you find a marketing co-founder?",https://www.reddit.com/r/startups/comments/1yifb01/i_will_not_promote_solo_technical_founder_with/,11
+2026-12-11,startups,3,"Attorneys who will review (not redraft) docs you prepared yourself, for a fixed fee? (I will not promote)",https://www.reddit.com/r/startups/comments/1yi1joy/attorneys_who_will_review_not_redraft_docs_you/,0
+2026-12-11,SaaS,1,"After 10 years of failure, I finally reached $100 in MRR 🥹🥹 🙏🙏. Here is what the journey looked like",https://www.reddit.com/r/SaaS/comments/1yhy1sy/after_10_years_of_failure_i_finally_reached_100/,99
+2026-12-11,SaaS,2,"30 days of pure cold email ($0) vs hitting the same leads on email + linkedin + X ($1,960)",https://www.reddit.com/r/SaaS/comments/1yij154/30_days_of_pure_cold_email_0_vs_hitting_the_same/,26
+2026-12-11,SaaS,3,"I am so bad at distribution, and marketing, I feel miserable",https://www.reddit.com/r/SaaS/comments/1yigmfh/i_am_so_bad_at_distribution_and_marketing_i_feel/,19
+2026-12-11,SaaS,4,Does it make sense to build in SaaS anymore?,https://www.reddit.com/r/SaaS/comments/1yi2dec/does_it_make_sense_to_build_in_saas_anymore/,17
+2026-12-11,SaaS,5,"When building is nearly free, what actually decides whether a SaaS survives?",https://www.reddit.com/r/SaaS/comments/1yi5nzf/when_building_is_nearly_free_what_actually/,15
+2026-12-11,SaaS,6,How do successful SaaS founders come up with genuinely innovative ideas?,https://www.reddit.com/r/SaaS/comments/1yhwilf/how_do_successful_saas_founders_come_up_with/,14
+2026-12-11,SaaS,7,Steady user growth but almost no paid conversions. What would you check first?,https://www.reddit.com/r/SaaS/comments/1yieapb/steady_user_growth_but_almost_no_paid_conversions/,10
+2026-12-11,SaaS,8,"wasting hours manually copying updates everywhere, what free social media scheduler do you use?",https://www.reddit.com/r/SaaS/comments/1yicyrz/wasting_hours_manually_copying_updates_everywhere/,10
+2026-12-11,SaaS,9,The feature people liked most in my app is something I left out,https://www.reddit.com/r/SaaS/comments/1yibsds/the_feature_people_liked_most_in_my_app_is/,10
+2026-12-11,SaaS,10,I need your advice!,https://www.reddit.com/r/SaaS/comments/1yi81u4/i_need_your_advice/,10
