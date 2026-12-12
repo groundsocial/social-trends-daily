@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-11T22:48:43.945Z",
-  "days_collected": 11,
+  "updated_at": "2026-12-12T21:30:15.640Z",
+  "days_collected": 12,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "metric": 857,
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "metric": 362,
           "meta": {
-            "comments": 488,
-            "discussion": "https://news.ycombinator.com/item?id=50857431",
-            "by": "sfkgtbor"
+            "comments": 358,
+            "discussion": "https://news.ycombinator.com/item?id=50867875",
+            "by": "asdfologist"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-          "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-          "metric": 379,
+          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "url": "https://github.com/McFredward/TableTop-Beamer",
+          "metric": 186,
           "meta": {
-            "comments": 180,
-            "discussion": "https://news.ycombinator.com/item?id=50856761",
-            "by": "g-b-r"
+            "comments": 37,
+            "discussion": "https://news.ycombinator.com/item?id=50867196",
+            "by": "coconutrandom"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Portable Markdown – A PDF Alternative",
-          "url": "https://portablemarkdown.com",
-          "metric": 56,
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "metric": 187,
           "meta": {
-            "comments": 17,
-            "discussion": "https://news.ycombinator.com/item?id=50859578",
-            "by": "tilt"
+            "comments": 35,
+            "discussion": "https://news.ycombinator.com/item?id=50867581",
+            "by": "throwaway887228"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "metric": 54,
+          "title": "Is your son giving his computer an allowance?",
+          "url": "https://dennis.text-incubation.com/",
+          "metric": 31,
           "meta": {
-            "comments": 14,
-            "discussion": "https://news.ycombinator.com/item?id=50859326",
-            "by": "waximabbax"
+            "comments": 9,
+            "discussion": "https://news.ycombinator.com/item?id=50869132",
+            "by": "krrishd"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Jank is being renamed to ClojureNative",
-          "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-          "metric": 209,
+          "title": "A Brain Tumor Patient's Journey",
+          "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+          "metric": 23,
           "meta": {
-            "comments": 40,
-            "discussion": "https://news.ycombinator.com/item?id=50857365",
-            "by": "sourdecor"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50842627",
+            "by": "sebg"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Crush v1.0.0",
-          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-          "metric": 146,
+          "title": "Critical security update in Home Assistant 2026.12.2",
+          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+          "metric": 78,
           "meta": {
-            "comments": 95,
-            "discussion": "https://news.ycombinator.com/item?id=50856699",
-            "by": "andreynering"
+            "comments": 94,
+            "discussion": "https://news.ycombinator.com/item?id=50867211",
+            "by": "coryalthoff"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "OpenFace – A permanent archive for open-source AI models",
-          "url": "https://openface.co/",
-          "metric": 819,
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "metric": 39,
           "meta": {
-            "comments": 164,
-            "discussion": "https://news.ycombinator.com/item?id=50850418",
-            "by": "RachelF"
+            "comments": 17,
+            "discussion": "https://news.ycombinator.com/item?id=50861722",
+            "by": "ninjascotsman"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "metric": 151,
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "metric": 643,
           "meta": {
-            "comments": 35,
-            "discussion": "https://news.ycombinator.com/item?id=50855968",
-            "by": "mrkn1"
+            "comments": 186,
+            "discussion": "https://news.ycombinator.com/item?id=50863065",
+            "by": "LatentFox"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Lean is cool, but have you heard of Dafny?",
-          "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-          "metric": 123,
+          "title": "Ask HN: What are your favorite niche books?",
+          "url": "https://news.ycombinator.com/item?id=50865757",
+          "metric": 119,
           "meta": {
-            "comments": 42,
-            "discussion": "https://news.ycombinator.com/item?id=50856392",
-            "by": "gavinray"
+            "comments": 154,
+            "discussion": "https://news.ycombinator.com/item?id=50865757",
+            "by": "Rocka24"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-          "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-          "metric": 42,
+          "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+          "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+          "metric": 41,
           "meta": {
-            "comments": 3,
-            "discussion": "https://news.ycombinator.com/item?id=50858350",
-            "by": "ishikawa"
+            "comments": 15,
+            "discussion": "https://news.ycombinator.com/item?id=50863119",
+            "by": "hzqtc"
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "IBM banning communications about HashiCorp incident",
-          "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-          "metric": 192,
+          "title": "Sony's Camera BootROM Backdoor",
+          "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+          "metric": 10,
           "meta": {
-            "comments": 53,
-            "discussion": "https://news.ycombinator.com/item?id=50858627",
-            "by": "rdl"
+            "comments": 17,
+            "discussion": "https://news.ycombinator.com/item?id=50855927",
+            "by": "wondersky"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "A Kind Thing More People Should Do",
-          "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-          "metric": 16,
+          "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+          "url": "https://news.ycombinator.com/item?id=50859956",
+          "metric": 64,
           "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=50859459",
-            "by": "lioeters"
+            "comments": 70,
+            "discussion": "https://news.ycombinator.com/item?id=50859956",
+            "by": "memjay"
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "A Statement from Cryptography Researchers",
-          "url": "https://cryptography-letter.ai",
-          "metric": 292,
+          "title": "Show HN: Building a peer to peer \"internet\"",
+          "url": "https://github.com/plainprince/pwb",
+          "metric": 182,
           "meta": {
-            "comments": 75,
-            "discussion": "https://news.ycombinator.com/item?id=50852427",
-            "by": "johnwards"
+            "comments": 108,
+            "discussion": "https://news.ycombinator.com/item?id=50864434",
+            "by": "plainprince"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-          "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-          "metric": 64,
+          "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+          "url": "https://github.com/dadanobel/ptolemy",
+          "metric": 78,
           "meta": {
-            "comments": 15,
-            "discussion": "https://news.ycombinator.com/item?id=50856949",
-            "by": "thebeardisred"
+            "comments": 24,
+            "discussion": "https://news.ycombinator.com/item?id=50866006",
+            "by": "ranger_danger"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Understanding your code matters more then ever",
-          "url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code",
-          "metric": 14,
+          "title": "How Diplomats See the World",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "metric": 573,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=50838973",
-            "by": "infomiho"
+            "comments": 146,
+            "discussion": "https://news.ycombinator.com/item?id=50861500",
+            "by": "jdjxicndkso"
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "metric": 1716,
+          "title": "Where we live, and where we don't",
+          "url": "https://wherewelive.bogachev.fr/",
+          "metric": 129,
           "meta": {
-            "comments": 842,
-            "discussion": "https://news.ycombinator.com/item?id=50852005",
-            "by": "theorchid"
+            "comments": 53,
+            "discussion": "https://news.ycombinator.com/item?id=50866224",
+            "by": "jonbaer"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "DeepSeek weighs $250B IPO, filing by February",
-          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-          "metric": 442,
+          "title": "Stop the STOP CSAM Act",
+          "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+          "metric": 819,
           "meta": {
-            "comments": 433,
-            "discussion": "https://news.ycombinator.com/item?id=50836838",
-            "by": "ftchd"
+            "comments": 259,
+            "discussion": "https://news.ycombinator.com/item?id=50854703",
+            "by": "matthewdgreen"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-          "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-          "metric": 63,
+          "title": "Notes on the TRACE Act",
+          "url": "https://neilmacintyre.com/posts/trace-act/",
+          "metric": 327,
           "meta": {
-            "comments": 42,
-            "discussion": "https://news.ycombinator.com/item?id=50856305",
-            "by": "ibobev"
+            "comments": 138,
+            "discussion": "https://news.ycombinator.com/item?id=50862859",
+            "by": "neil_macintyre"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
-          "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-          "metric": 73,
+          "title": "Show HN: No Slop UI",
+          "url": "https://no-slop-ui.dev/",
+          "metric": 37,
           "meta": {
-            "comments": 6,
-            "discussion": "https://news.ycombinator.com/item?id=50852616",
-            "by": "acossta"
+            "comments": 16,
+            "discussion": "https://news.ycombinator.com/item?id=50865101",
+            "by": "LeoStehlik"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Detecting unreported random number generation in scientific papers",
-          "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-          "metric": 11,
+          "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+          "url": "https://github.com/tuct/alpstuga-esphome",
+          "metric": 13,
           "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=50859662",
-            "by": "RachelF"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=50868134",
+            "by": "tuct"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Compromising Global Passport, Visa and Immigration Systems",
-          "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-          "metric": 443,
+          "title": "Deconstructing Creativity [pdf]",
+          "url": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
+          "metric": 6,
           "meta": {
-            "comments": 160,
-            "discussion": "https://news.ycombinator.com/item?id=50850084",
-            "by": "matteason"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50869011",
+            "by": "jruohonen"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "Drones that land on live power lines and recharge from the magnetic field",
-          "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-          "metric": 71,
+          "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+          "url": "https://github.com/victorcarrico/oiapeda",
+          "metric": 15,
           "meta": {
-            "comments": 33,
-            "discussion": "https://news.ycombinator.com/item?id=50854365",
-            "by": "bookofjoe"
+            "comments": 8,
+            "discussion": "https://news.ycombinator.com/item?id=50868442",
+            "by": "vcarrico"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "What insurance claims say about Waymo safety",
-          "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-          "metric": 164,
+          "title": "QEMU is wasting your time",
+          "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+          "metric": 89,
           "meta": {
-            "comments": 151,
-            "discussion": "https://news.ycombinator.com/item?id=50857341",
-            "by": "Animats"
+            "comments": 36,
+            "discussion": "https://news.ycombinator.com/item?id=50867684",
+            "by": "ingve"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-          "url": "https://github.com/arnaudsm/Relecture",
-          "metric": 12,
+          "title": "Interoperable Context",
+          "url": "https://interoperable-context.org/en/letter",
+          "metric": 9,
           "meta": {
-            "comments": 2,
-            "discussion": "https://news.ycombinator.com/item?id=50807740",
-            "by": "goldenarm"
+            "comments": 5,
+            "discussion": "https://news.ycombinator.com/item?id=50806711",
+            "by": "trueduke"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "The Oscillating Pendulum Is Bamboozling",
-          "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
-          "metric": 55,
+          "title": "Railway Websites: host static sites for free",
+          "url": "https://blog.railway.com/p/railway-websites",
+          "metric": 44,
           "meta": {
-            "comments": 5,
-            "discussion": "https://news.ycombinator.com/item?id=50823760",
-            "by": "crescit_eundo"
+            "comments": 10,
+            "discussion": "https://news.ycombinator.com/item?id=50861338",
+            "by": "4d66ba06"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-          "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-          "metric": 50,
+          "title": "Apple Store subscription trial sign-ups",
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+          "metric": 456,
           "meta": {
-            "comments": 2,
-            "discussion": "https://news.ycombinator.com/item?id=50854826",
-            "by": "rbanffy"
+            "comments": 267,
+            "discussion": "https://news.ycombinator.com/item?id=50864336",
+            "by": "DeepLogin"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "Decoding FAT12's 1.5-byte table entries by hand",
-          "url": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries",
-          "metric": 21,
+          "title": "Show HN: I built a Simulink alternative that runs in the browser",
+          "url": "https://modeloop.app/",
+          "metric": 27,
           "meta": {
-            "comments": 4,
-            "discussion": "https://news.ycombinator.com/item?id=50852409",
-            "by": "BjoernGoetz"
+            "comments": 9,
+            "discussion": "https://news.ycombinator.com/item?id=50805363",
+            "by": "lucamark"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
-          "url": "https://circuitplan.com/",
-          "metric": 74,
+          "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+          "url": "https://github.com/Azzurriii/egron",
+          "metric": 76,
           "meta": {
-            "comments": 22,
-            "discussion": "https://news.ycombinator.com/item?id=50818495",
-            "by": "Aryon111"
+            "comments": 25,
+            "discussion": "https://news.ycombinator.com/item?id=50865651",
+            "by": "azzurriii"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "The Ups and Downs of Robot Sounds",
-          "url": "https://spectrum.ieee.org/robot-sounds",
-          "metric": 9,
+          "title": "Which UK city leaves you with the most money after rent?",
+          "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+          "metric": 68,
           "meta": {
-            "comments": 5,
-            "discussion": "https://news.ycombinator.com/item?id=50795063",
-            "by": "SamuraiLion"
+            "comments": 79,
+            "discussion": "https://news.ycombinator.com/item?id=50865159",
+            "by": "ieie3366"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "Is your son an open source AI hacker?",
-          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-          "metric": 1073,
+          "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+          "metric": 14,
           "meta": {
-            "comments": 186,
-            "discussion": "https://news.ycombinator.com/item?id=50848787",
-            "by": "lxe"
+            "comments": 3,
+            "discussion": "https://news.ycombinator.com/item?id=50843385",
+            "by": "helsinkiandrew"
           },
           "days_on_list": 1
         }
