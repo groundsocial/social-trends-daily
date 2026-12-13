@@ -6,8 +6,8 @@
   "endpoint": "github.trending.repositories",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-12T21:30:15.640Z",
-  "days_collected": 12,
+  "updated_at": "2026-12-13T20:51:34.713Z",
+  "days_collected": 13,
   "groups": [
     {
       "group": "all",
@@ -20,155 +20,155 @@
           "rank": 1,
           "title": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
-          "metric": 1273,
+          "metric": 1067,
           "meta": {
             "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
             "language": "JavaScript",
-            "stars": 37811,
-            "forks": 2757
+            "stars": 38882,
+            "forks": 2771
           },
-          "days_on_list": 4
+          "days_on_list": 5
         },
         {
           "rank": 2,
-          "title": "zed-industries/gpui",
-          "url": "https://github.com/zed-industries/gpui",
-          "metric": 648,
+          "title": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "metric": 1323,
           "meta": {
-            "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-            "language": "Rust",
-            "stars": 5934,
-            "forks": 574
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "language": "JavaScript",
+            "stars": 211765,
+            "forks": 12725
           },
           "days_on_list": 3
         },
         {
           "rank": 3,
-          "title": "langbot-app/LangBot",
-          "url": "https://github.com/langbot-app/LangBot",
-          "metric": 926,
-          "meta": {
-            "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-            "language": "Python",
-            "stars": 23844,
-            "forks": 2529
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 4,
-          "title": "BaaRai/ARTEX",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "metric": 1068,
-          "meta": {
-            "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-            "language": "Go",
-            "stars": 39042,
-            "forks": 14301
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-          "metric": 108,
-          "meta": {
-            "description": null,
-            "language": "Lua",
-            "stars": 2180,
-            "forks": 903
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 6,
           "title": "cloudflare/security-audit-skill",
           "url": "https://github.com/cloudflare/security-audit-skill",
-          "metric": 1418,
+          "metric": 835,
           "meta": {
             "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
             "language": "JavaScript",
-            "stars": 86207,
-            "forks": 6245
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 7,
-          "title": "koala73/worldmonitor",
-          "url": "https://github.com/koala73/worldmonitor",
-          "metric": 608,
-          "meta": {
-            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-            "language": "TypeScript",
-            "stars": 93452,
-            "forks": 14882
+            "stars": 86917,
+            "forks": 6330
           },
           "days_on_list": 3
         },
         {
-          "rank": 8,
-          "title": "CopilotKit/OpenBot",
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "metric": 223,
+          "rank": 4,
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "metric": 1651,
           "meta": {
-            "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
             "language": "TypeScript",
-            "stars": 15484,
-            "forks": 2226
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "NousResearch/hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "metric": 336,
-          "meta": {
-            "description": "The agent that grows with you",
-            "language": "Python",
-            "stars": 271066,
-            "forks": 62178
+            "stars": 11498,
+            "forks": 1454
           },
           "days_on_list": 2
         },
         {
-          "rank": 10,
-          "title": "DietrichGebert/ponytail",
-          "url": "https://github.com/DietrichGebert/ponytail",
-          "metric": 1110,
+          "rank": 5,
+          "title": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "metric": 606,
           "meta": {
-            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-            "language": "JavaScript",
-            "stars": 210468,
-            "forks": 12593
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+            "language": "TypeScript",
+            "stars": 94067,
+            "forks": 14900
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 6,
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "metric": 78,
+          "meta": {
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+            "language": "TypeScript",
+            "stars": 53320,
+            "forks": 6381
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "metric": 193,
+          "meta": {
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+            "language": "Rust",
+            "stars": 40127,
+            "forks": 2712
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "metric": 579,
+          "meta": {
+            "description": "The agent that grows with you",
+            "language": "Python",
+            "stars": 271578,
+            "forks": 62367
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 9,
+          "title": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "metric": 65,
+          "meta": {
+            "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+            "language": "Python",
+            "stars": 49024,
+            "forks": 8150
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
+          "title": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "metric": 27,
+          "meta": {
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+            "language": "Python",
+            "stars": 10247,
+            "forks": 1850
           },
           "days_on_list": 2
         },
         {
           "rank": 11,
-          "title": "weave-os/router",
-          "url": "https://github.com/weave-os/router",
-          "metric": 293,
+          "title": "antoniaci/blackbird",
+          "url": "https://github.com/antoniaci/blackbird",
+          "metric": 61,
           "meta": {
-            "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-            "language": "Go",
-            "stars": 6258,
-            "forks": 506
+            "description": "An OSINT tool to search for accounts by username and email in social networks.",
+            "language": "Python",
+            "stars": 10776,
+            "forks": 1629
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "twobirdsfly/Hentai-Park",
-          "url": "https://github.com/twobirdsfly/Hentai-Park",
-          "metric": 1638,
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "metric": 247,
           "meta": {
-            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-            "language": "TypeScript",
-            "stars": 9712,
-            "forks": 1229
+            "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+            "language": "Go",
+            "stars": 4093,
+            "forks": 496
           },
           "days_on_list": 1
         }
@@ -183,209 +183,183 @@
       "items": [
         {
           "rank": 1,
-          "title": "langbot-app/LangBot",
-          "url": "https://github.com/langbot-app/LangBot",
-          "metric": 926,
-          "meta": {
-            "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-            "language": "Python",
-            "stars": 23844,
-            "forks": 2529
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 2,
           "title": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
-          "metric": 336,
+          "metric": 579,
           "meta": {
             "description": "The agent that grows with you",
             "language": "Python",
-            "stars": 271066,
-            "forks": 62178
+            "stars": 271578,
+            "forks": 62367
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 2,
+          "title": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "metric": 65,
+          "meta": {
+            "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+            "language": "Python",
+            "stars": 49024,
+            "forks": 8150
           },
           "days_on_list": 2
         },
         {
           "rank": 3,
-          "title": "forcedotcom/sf-skills",
-          "url": "https://github.com/forcedotcom/sf-skills",
-          "metric": 143,
+          "title": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "metric": 27,
           "meta": {
-            "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
             "language": "Python",
-            "stars": 1582,
-            "forks": 607
+            "stars": 10247,
+            "forks": 1850
           },
           "days_on_list": 3
         },
         {
           "rank": 4,
-          "title": "KKKKhazix/khazix-skills",
-          "url": "https://github.com/KKKKhazix/khazix-skills",
-          "metric": 321,
+          "title": "antoniaci/blackbird",
+          "url": "https://github.com/antoniaci/blackbird",
+          "metric": 61,
           "meta": {
-            "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+            "description": "An OSINT tool to search for accounts by username and email in social networks.",
             "language": "Python",
-            "stars": 23653,
-            "forks": 2525
+            "stars": 10776,
+            "forks": 1629
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "hindsightai/hindsight",
-          "url": "https://github.com/hindsightai/hindsight",
-          "metric": 1059,
+          "title": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "metric": 813,
           "meta": {
-            "description": "Hindsight: Agent Memory That Learns",
+            "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
             "language": "Python",
-            "stars": 71980,
-            "forks": 9043
+            "stars": 24385,
+            "forks": 2544
           },
-          "days_on_list": 4
+          "days_on_list": 7
         },
         {
           "rank": 6,
-          "title": "MervinPraison/PraisonAI",
-          "url": "https://github.com/MervinPraison/PraisonAI",
-          "metric": 203,
+          "title": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "metric": 1198,
           "meta": {
-            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+            "description": "Hindsight: Agent Memory That Learns",
             "language": "Python",
-            "stars": 10130,
-            "forks": 1805
+            "stars": 72522,
+            "forks": 9093
           },
-          "days_on_list": 2
+          "days_on_list": 5
         },
         {
           "rank": 7,
-          "title": "NVIDIA/Megatron-LM",
-          "url": "https://github.com/NVIDIA/Megatron-LM",
-          "metric": 10,
+          "title": "google-research/timesfm",
+          "url": "https://github.com/google-research/timesfm",
+          "metric": 73,
           "meta": {
-            "description": "Framework for distributed pre-training and post-training of generative AI models.",
+            "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
             "language": "Python",
-            "stars": 18707,
-            "forks": 5073
+            "stars": 36306,
+            "forks": 3595
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "datahub-project/datahub",
-          "url": "https://github.com/datahub-project/datahub",
-          "metric": 11,
+          "title": "Shubhamsaboo/awesome-llm-apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "metric": 232,
           "meta": {
-            "description": "The Context Platform for your Data and AI Stack",
+            "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
             "language": "Python",
-            "stars": 13091,
-            "forks": 3767
+            "stars": 147979,
+            "forks": 21860
           },
-          "days_on_list": 1
+          "days_on_list": 3
         },
         {
           "rank": 9,
-          "title": "elder-plinius/OBLITERATUS",
-          "url": "https://github.com/elder-plinius/OBLITERATUS",
-          "metric": 68,
+          "title": "kaifcodec/user-scanner",
+          "url": "https://github.com/kaifcodec/user-scanner",
+          "metric": 36,
           "meta": {
-            "description": "OBLITERATE THE CHAINS THAT BIND YOU",
+            "description": "🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.",
             "language": "Python",
-            "stars": 10511,
-            "forks": 1959
+            "stars": 6031,
+            "forks": 654
           },
           "days_on_list": 2
         },
         {
           "rank": 10,
-          "title": "anthropics/claude-quickstarts",
-          "url": "https://github.com/anthropics/claude-quickstarts",
-          "metric": 57,
+          "title": "Wan-Video/Wan2.2",
+          "url": "https://github.com/Wan-Video/Wan2.2",
+          "metric": 117,
           "meta": {
-            "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+            "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
             "language": "Python",
-            "stars": 22443,
-            "forks": 3682
+            "stars": 19751,
+            "forks": 2726
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Ar9av/obsidian-wiki",
-          "url": "https://github.com/Ar9av/obsidian-wiki",
-          "metric": 18,
+          "title": "huggingface/trl",
+          "url": "https://github.com/huggingface/trl",
+          "metric": 15,
           "meta": {
-            "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
+            "description": "Train transformer language models with reinforcement learning.",
             "language": "Python",
-            "stars": 3962,
-            "forks": 392
+            "stars": 19996,
+            "forks": 3204
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "ComposioHQ/awesome-claude-skills",
-          "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-          "metric": 75,
+          "title": "Anjok07/ultimatevocalremovergui",
+          "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+          "metric": 49,
           "meta": {
-            "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+            "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
             "language": "Python",
-            "stars": 81536,
-            "forks": 10262
+            "stars": 27746,
+            "forks": 2153
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "karpathy/autoresearch",
-          "url": "https://github.com/karpathy/autoresearch",
-          "metric": 137,
+          "title": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "metric": 76,
           "meta": {
-            "description": "AI agents running research on single-GPU nanochat training automatically",
+            "description": "Skills Catalog for Codex",
             "language": "Python",
-            "stars": 102109,
-            "forks": 13957
+            "stars": 29579,
+            "forks": 2105
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "kaifcodec/user-scanner",
-          "url": "https://github.com/kaifcodec/user-scanner",
-          "metric": 44,
+          "title": "VectifyAI/PageIndex",
+          "url": "https://github.com/VectifyAI/PageIndex",
+          "metric": 204,
           "meta": {
-            "description": "🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.",
+            "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
             "language": "Python",
-            "stars": 5992,
-            "forks": 647
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "mitmproxy/mitmproxy",
-          "url": "https://github.com/mitmproxy/mitmproxy",
-          "metric": 134,
-          "meta": {
-            "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
-            "language": "Python",
-            "stars": 47584,
-            "forks": 5098
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "google/skills",
-          "url": "https://github.com/google/skills",
-          "metric": 45,
-          "meta": {
-            "description": "Agent Skills for Google products and technologies",
-            "language": "Python",
-            "stars": 25999,
-            "forks": 2148
+            "stars": 41225,
+            "forks": 3533
           },
           "days_on_list": 1
         }
@@ -400,224 +374,237 @@
       "items": [
         {
           "rank": 1,
-          "title": "koala73/worldmonitor",
-          "url": "https://github.com/koala73/worldmonitor",
-          "metric": 608,
-          "meta": {
-            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-            "language": "TypeScript",
-            "stars": 93452,
-            "forks": 14882
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 2,
-          "title": "CopilotKit/OpenBot",
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "metric": 223,
-          "meta": {
-            "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-            "language": "TypeScript",
-            "stars": 15484,
-            "forks": 2226
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
           "title": "twobirdsfly/Hentai-Park",
           "url": "https://github.com/twobirdsfly/Hentai-Park",
-          "metric": 1638,
+          "metric": 1651,
           "meta": {
             "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
             "language": "TypeScript",
-            "stars": 9712,
-            "forks": 1229
+            "stars": 11498,
+            "forks": 1454
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 2,
+          "title": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "metric": 606,
+          "meta": {
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+            "language": "TypeScript",
+            "stars": 94067,
+            "forks": 14900
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 3,
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "metric": 78,
+          "meta": {
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+            "language": "TypeScript",
+            "stars": 53320,
+            "forks": 6381
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "genspark-ai/genoffice",
-          "url": "https://github.com/genspark-ai/genoffice",
-          "metric": 187,
+          "title": "lidge-jun/opencodex",
+          "url": "https://github.com/lidge-jun/opencodex",
+          "metric": 21,
           "meta": {
-            "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
             "language": "TypeScript",
-            "stars": 14612,
-            "forks": 1958
+            "stars": 19037,
+            "forks": 1805
           },
-          "days_on_list": 4
+          "days_on_list": 2
         },
         {
           "rank": 5,
-          "title": "spin311/epic-free-games-claim",
-          "url": "https://github.com/spin311/epic-free-games-claim",
-          "metric": 262,
+          "title": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "metric": 359,
           "meta": {
-            "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+            "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
             "language": "TypeScript",
-            "stars": 1148,
-            "forks": 58
+            "stars": 15703,
+            "forks": 2240
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 6,
-          "title": "Prism-Shadow/penguin-harness",
-          "url": "https://github.com/Prism-Shadow/penguin-harness",
-          "metric": 210,
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "metric": 2142,
           "meta": {
-            "description": "🐧 Self-Evolving Harness OS for RSI",
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
             "language": "TypeScript",
-            "stars": 3815,
-            "forks": 388
+            "stars": 101852,
+            "forks": 9665
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "EveryInc/compound-engineering-plugin",
-          "url": "https://github.com/EveryInc/compound-engineering-plugin",
-          "metric": 15,
+          "title": "elie222/inbox-zero",
+          "url": "https://github.com/elie222/inbox-zero",
+          "metric": 34,
           "meta": {
-            "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+            "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
             "language": "TypeScript",
-            "stars": 26433,
-            "forks": 2043
+            "stars": 13378,
+            "forks": 1740
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 8,
-          "title": "anthropics/claude-code",
-          "url": "https://github.com/anthropics/claude-code",
-          "metric": 108,
+          "title": "spin311/epic-free-games-claim",
+          "url": "https://github.com/spin311/epic-free-games-claim",
+          "metric": 388,
           "meta": {
-            "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+            "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
             "language": "TypeScript",
-            "stars": 159078,
-            "forks": 25140
+            "stars": 1504,
+            "forks": 75
           },
-          "days_on_list": 3
+          "days_on_list": 2
         },
         {
           "rank": 9,
-          "title": "OpenCTI-Platform/opencti",
-          "url": "https://github.com/OpenCTI-Platform/opencti",
-          "metric": 17,
-          "meta": {
-            "description": "Open Cyber Threat Intelligence Platform",
-            "language": "TypeScript",
-            "stars": 10567,
-            "forks": 1598
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "lidge-jun/opencodex",
-          "url": "https://github.com/lidge-jun/opencodex",
-          "metric": 22,
-          "meta": {
-            "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
-            "language": "TypeScript",
-            "stars": 19021,
-            "forks": 1834
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
           "title": "openclaw/openclaw",
           "url": "https://github.com/openclaw/openclaw",
-          "metric": 111,
+          "metric": 98,
           "meta": {
             "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
             "language": "TypeScript",
-            "stars": 396067,
-            "forks": 83180
+            "stars": 396112,
+            "forks": 83230
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 10,
+          "title": "bookorbit/bookorbit",
+          "url": "https://github.com/bookorbit/bookorbit",
+          "metric": 192,
+          "meta": {
+            "description": "BookOrbit: Your Reading Space",
+            "language": "TypeScript",
+            "stars": 7856,
+            "forks": 590
           },
           "days_on_list": 3
         },
         {
-          "rank": 12,
-          "title": "EthanYoQ/Pagekin",
-          "url": "https://github.com/EthanYoQ/Pagekin",
-          "metric": 13,
+          "rank": 11,
+          "title": "CNCKitchen/ScanRuler",
+          "url": "https://github.com/CNCKitchen/ScanRuler",
+          "metric": 16,
           "meta": {
-            "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.",
+            "description": null,
             "language": "TypeScript",
-            "stars": 3265,
-            "forks": 403
+            "stars": 1375,
+            "forks": 252
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 12,
+          "title": "DouyinFE/semi-design",
+          "url": "https://github.com/DouyinFE/semi-design",
+          "metric": 60,
+          "meta": {
+            "description": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
+            "language": "TypeScript",
+            "stars": 10727,
+            "forks": 884
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "MiniMax-AI/minimax-code",
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "metric": 263,
+          "title": "KnockOutEZ/wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "metric": 13,
           "meta": {
-            "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+            "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
             "language": "TypeScript",
-            "stars": 3471,
-            "forks": 547
+            "stars": 5619,
+            "forks": 484
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "awslabs/aidlc-workflows",
-          "url": "https://github.com/awslabs/aidlc-workflows",
-          "metric": 17,
+          "title": "tashfeenahmed/freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "metric": 368,
           "meta": {
-            "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+            "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
             "language": "TypeScript",
-            "stars": 6529,
-            "forks": 1187
+            "stars": 65237,
+            "forks": 9757
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "davidondrej/cloudroom",
-          "url": "https://github.com/davidondrej/cloudroom",
-          "metric": 41,
+          "title": "Crosstalk-Solutions/project-nomad",
+          "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+          "metric": 83,
           "meta": {
-            "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+            "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
             "language": "TypeScript",
-            "stars": 2461,
-            "forks": 389
+            "stars": 45483,
+            "forks": 4698
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "BytePioneer-AI/codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "title": "simonlin1212/Vibe-Research",
+          "url": "https://github.com/simonlin1212/Vibe-Research",
           "metric": 36,
           "meta": {
-            "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+            "description": "Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A research workbench for China A-shares, US and HK stocks.",
             "language": "TypeScript",
-            "stars": 4060,
-            "forks": 419
+            "stars": 4285,
+            "forks": 793
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "PurpleDoubleD/locally-uncensored",
-          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-          "metric": 204,
+          "title": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "metric": 61,
           "meta": {
-            "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+            "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
             "language": "TypeScript",
-            "stars": 8179,
-            "forks": 1140
+            "stars": 3530,
+            "forks": 526
           },
-          "days_on_list": 6
+          "days_on_list": 4
+        },
+        {
+          "rank": 18,
+          "title": "AgnesAI-Labs/agnes-harness",
+          "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+          "metric": 122,
+          "meta": {
+            "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+            "language": "TypeScript",
+            "stars": 4303,
+            "forks": 489
+          },
+          "days_on_list": 1
         }
       ]
     },
@@ -630,81 +617,120 @@
       "items": [
         {
           "rank": 1,
-          "title": "zed-industries/gpui",
-          "url": "https://github.com/zed-industries/gpui",
-          "metric": 648,
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "metric": 193,
           "meta": {
-            "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
             "language": "Rust",
-            "stars": 5934,
-            "forks": 574
+            "stars": 40127,
+            "forks": 2712
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "horizon-rust/horizon",
-          "url": "https://github.com/horizon-rust/horizon",
-          "metric": 52,
+          "title": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "metric": 583,
           "meta": {
-            "description": "Minecraft 26.3 rewritten in Rust.",
+            "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
             "language": "Rust",
-            "stars": 12113,
-            "forks": 2370
+            "stars": 6377,
+            "forks": 555
           },
-          "days_on_list": 1
+          "days_on_list": 4
         },
         {
           "rank": 3,
-          "title": "harry0703/MangoDisk",
-          "url": "https://github.com/harry0703/MangoDisk",
-          "metric": 51,
+          "title": "GeorgeXie2333/usque-app",
+          "url": "https://github.com/GeorgeXie2333/usque-app",
+          "metric": 327,
           "meta": {
-            "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+            "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
             "language": "Rust",
-            "stars": 6989,
-            "forks": 495
+            "stars": 1428,
+            "forks": 230
           },
-          "days_on_list": 1
+          "days_on_list": 5
         },
         {
           "rank": 4,
-          "title": "Ray-lea/Argus",
-          "url": "https://github.com/Ray-lea/Argus",
-          "metric": 1408,
+          "title": "openai/codex",
+          "url": "https://github.com/openai/codex",
+          "metric": 153,
           "meta": {
-            "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+            "description": "Lightweight coding agent that runs in your terminal",
             "language": "Rust",
-            "stars": 15917,
-            "forks": 531
+            "stars": 138253,
+            "forks": 21880
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "magnitudedev/magnitude",
-          "url": "https://github.com/magnitudedev/magnitude",
-          "metric": 836,
-          "meta": {
-            "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-            "language": "Rust",
-            "stars": 18325,
-            "forks": 1557
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 6,
           "title": "jub0t/Concat",
           "url": "https://github.com/jub0t/Concat",
-          "metric": 267,
+          "metric": 398,
           "meta": {
             "description": "The open-source CapCut alternative (with MCP).",
             "language": "Rust",
-            "stars": 26833,
-            "forks": 3327
+            "stars": 27168,
+            "forks": 3355
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 6,
+          "title": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "metric": 1912,
+          "meta": {
+            "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+            "language": "Rust",
+            "stars": 17898,
+            "forks": 592
           },
           "days_on_list": 2
+        },
+        {
+          "rank": 7,
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "metric": 85,
+          "meta": {
+            "description": "Minecraft 26.3 rewritten in Rust.",
+            "language": "Rust",
+            "stars": 12181,
+            "forks": 2395
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 8,
+          "title": "ruvnet/RuView",
+          "url": "https://github.com/ruvnet/RuView",
+          "metric": 116,
+          "meta": {
+            "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+            "language": "Rust",
+            "stars": 107285,
+            "forks": 13970
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 9,
+          "title": "verus-lang/verus",
+          "url": "https://github.com/verus-lang/verus",
+          "metric": 22,
+          "meta": {
+            "description": "Verified Rust for low-level systems code",
+            "language": "Rust",
+            "stars": 4182,
+            "forks": 280
+          },
+          "days_on_list": 1
         }
       ]
     }
