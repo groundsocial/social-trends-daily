@@ -984,3 +984,83 @@ date,group,rank,title,url,metric
 2026-12-13,SaaS,8,Retention as a main KPI?,https://www.reddit.com/r/SaaS/comments/1yjk238/retention_as_a_main_kpi/,6
 2026-12-13,SaaS,9,"What SaaS tools do you use every day that genuinely save you time? I'm curious to know which SaaS products people here actually find useful. There are so many tools available nowadays, but I'd love to hear about the ones that make a real difference to your daily workflow. What's your favourite, a",https://www.reddit.com/r/SaaS/comments/1yjvcyt/what_saas_tools_do_you_use_every_day_that/,5
 2026-12-13,SaaS,10,What do VC firms offer beyond capital? Is funding really enough without meaningful support?,https://www.reddit.com/r/SaaS/comments/1yjupqz/what_do_vc_firms_offer_beyond_capital_is_funding/,5
+2026-12-15,programming,1,Optimizing pattern scanner with SIMD and some compiler shenanigans 147ms -> 6ms,https://www.reddit.com/r/programming/comments/1ykbheb/optimizing_pattern_scanner_with_simd_and_some/,143
+2026-12-15,programming,2,Free Pascal v3.2.4 is released,https://www.reddit.com/r/programming/comments/1ykozru/free_pascal_v324_is_released/,122
+2026-12-15,programming,3,OnlySpans: The advanced C# I used to make TinyFFR fast,https://www.reddit.com/r/programming/comments/1ykwwoq/onlyspans_the_advanced_c_i_used_to_make_tinyffr/,10
+2026-12-15,programming,4,Should You Formally Verify Your Code? Tests vs. Lean Proofs,https://www.reddit.com/r/programming/comments/1ykwmhd/should_you_formally_verify_your_code_tests_vs/,6
+2026-12-15,programming,5,Two Undocumented DiskANN Tricks That Fixed My Vector Search Accuracy,https://www.reddit.com/r/programming/comments/1ykozoe/two_undocumented_diskann_tricks_that_fixed_my/,4
+2026-12-15,programming,6,Understanding the limits of Python function inspection,https://www.reddit.com/r/programming/comments/1ykmwm9/understanding_the_limits_of_python_function/,1
+2026-12-15,programming,7,Grizzly 5.0.4 released!,https://www.reddit.com/r/programming/comments/1ykwtm5/grizzly_504_released/,0
+2026-12-15,programming,8,SOLID Principles in Java 21 (Ep 1): Why Clean Code Rots & The 5-Letter Fix,https://www.reddit.com/r/programming/comments/1ykpdz5/solid_principles_in_java_21_ep_1_why_clean_code/,0
+2026-12-15,programming,9,"viltrum is in vlib: a zero-allocation web framework with its own HTTP/1.1, HTTP/2, HTTP/3 and TLS 1.3 engine",https://www.reddit.com/r/programming/comments/1yknxuu/viltrum_is_in_vlib_a_zeroallocation_web_framework/,0
+2026-12-15,webdev,1,Is the fireship channel getting paid to post fake benchmarks?,https://www.reddit.com/r/webdev/comments/1ykzaip/is_the_fireship_channel_getting_paid_to_post_fake/,75
+2026-12-15,webdev,2,How do you guys deal with the anxiety of having internet facing servers?,https://www.reddit.com/r/webdev/comments/1ykisx2/how_do_you_guys_deal_with_the_anxiety_of_having/,65
+2026-12-15,webdev,3,Frontend developers in the age of AI,https://www.reddit.com/r/webdev/comments/1ykc7hm/frontend_developers_in_the_age_of_ai/,31
+2026-12-15,webdev,4,Favorite cheap name registrar?,https://www.reddit.com/r/webdev/comments/1ykl5am/favorite_cheap_name_registrar/,11
+2026-12-15,webdev,5,How To Localize a Website,https://www.reddit.com/r/webdev/comments/1ykye66/how_to_localize_a_website/,2
+2026-12-15,webdev,6,For fun: Stack for marketing website deployed on the cheapest shared hosting LAMP server,https://www.reddit.com/r/webdev/comments/1ykvlio/for_fun_stack_for_marketing_website_deployed_on/,2
+2026-12-15,webdev,7,"If you use coding agents, how much of a priority is staying up to date on brand spanking new web APIs?",https://www.reddit.com/r/webdev/comments/1ykwdbo/if_you_use_coding_agents_how_much_of_a_priority/,0
+2026-12-15,webdev,8,Developing my first web app - How to process payments from one user to another?,https://www.reddit.com/r/webdev/comments/1yktq50/developing_my_first_web_app_how_to_process/,0
+2026-12-15,webdev,9,The Mythosical creature that is breaking the Internet,https://www.reddit.com/r/webdev/comments/1ykm2gt/the_mythosical_creature_that_is_breaking_the/,0
+2026-12-15,MachineLearning,1,Examples of Accepted AI-Slop Papers [R],https://www.reddit.com/r/MachineLearning/comments/1ykt2xj/examples_of_accepted_aislop_papers_r/,34
+2026-12-15,MachineLearning,2,Nervous about ICLR Decisions [D],https://www.reddit.com/r/MachineLearning/comments/1ykh5zu/nervous_about_iclr_decisions_d/,9
+2026-12-15,MachineLearning,3,"Qwen3.5-2B at 520 tok/s in a browser tab: speculative decoding with DeltaNet state rollback, outputs bit-identical to greedy [P]",https://www.reddit.com/r/MachineLearning/comments/1yktld0/qwen352b_at_520_toks_in_a_browser_tab_speculative/,4
+2026-12-15,MachineLearning,4,ShuffleSnap: a visualization tool for snapping large point clouds to a grid [P],https://www.reddit.com/r/MachineLearning/comments/1yl0i6q/shufflesnap_a_visualization_tool_for_snapping/,3
+2026-12-15,MachineLearning,5,Is there a reproducibility crisis in recommender systems (or machine learning in general)? Are there any benchmarks for RecSys? [R],https://www.reddit.com/r/MachineLearning/comments/1ykvu44/is_there_a_reproducibility_crisis_in_recommender/,3
+2026-12-15,MachineLearning,6,"ACT (Action Chunking with Transformers) explained on one zoomable board, with token counts traced end to end [P]",https://www.reddit.com/r/MachineLearning/comments/1ykbl0t/act_action_chunking_with_transformers_explained/,2
+2026-12-15,MachineLearning,7,OlympicBench: Can Agents Win Olympic Events? [R],https://www.reddit.com/r/MachineLearning/comments/1ykrwb5/olympicbench_can_agents_win_olympic_events_r/,0
+2026-12-15,LocalLLaMA,1,DeepSeek-V4.1-Flash-1214 have been released.,https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/,2123
+2026-12-15,LocalLLaMA,2,DeepSeek V4.1 Flash 1214 Uncensored,https://www.reddit.com/r/LocalLLaMA/comments/1ykn43c/deepseek_v41_flash_1214_uncensored/,756
+2026-12-15,LocalLLaMA,3,Deepseek Boeing Bench,https://www.reddit.com/r/LocalLLaMA/comments/1ykqs6h/deepseek_boeing_bench/,722
+2026-12-15,LocalLLaMA,4,guys - please check your ssd wear,https://www.reddit.com/r/LocalLLaMA/comments/1ykvws2/guys_please_check_your_ssd_wear/,569
+2026-12-15,LocalLLaMA,5,"Qwen4-35B-A3B running on a 2020 OnePlus Nord at 12 tok/s, CPU only",https://www.reddit.com/r/LocalLLaMA/comments/1ykgrob/qwen435ba3b_running_on_a_2020_oneplus_nord_at_12/,542
+2026-12-15,LocalLLaMA,6,My cheap DeepSeek box,https://www.reddit.com/r/LocalLLaMA/comments/1ykpncg/my_cheap_deepseek_box/,362
+2026-12-15,LocalLLaMA,7,OpenAi is actively sabotaging ML code for local inference.,https://www.reddit.com/r/LocalLLaMA/comments/1yl0nu6/openai_is_actively_sabotaging_ml_code_for_local/,358
+2026-12-15,LocalLLaMA,8,DeepSeek V4.1 Flash 1214 is out and I just found out their AI agents were cheating during training,https://www.reddit.com/r/LocalLLaMA/comments/1yko8qo/deepseek_v41_flash_1214_is_out_and_i_just_found/,261
+2026-12-15,LocalLLaMA,9,Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC — RTX 3080 and Radeon RX 6800 XT train an AI model 20% faster by skipping system RAM using VRAMShare,https://www.reddit.com/r/LocalLLaMA/comments/1yklfnc/devs_opensource_program_lets_nvidia_and_amd_gpus/,260
+2026-12-15,LocalLLaMA,10,DeepSeek V4.1 Flash 1214 vs Qwen4-35B-A3B on 50 one-shot Three.js prompts,https://www.reddit.com/r/LocalLLaMA/comments/1yksldr/deepseek_v41_flash_1214_vs_qwen435ba3b_on_50/,219
+2026-12-15,artificial,1,"Trump administration approved shipment of nearly 900,000 AI chips to China",https://www.reddit.com/r/artificial/comments/1yklrpj/trump_administration_approved_shipment_of_nearly/,976
+2026-12-15,artificial,2,OpenAI demonstrates real-time AI computer use with its new Skydive feature,https://www.reddit.com/r/artificial/comments/1ykxf6o/openai_demonstrates_realtime_ai_computer_use_with/,58
+2026-12-15,artificial,3,Expert spots 'alien' math used to crack world's most famous problem,https://www.reddit.com/r/artificial/comments/1yklvfg/expert_spots_alien_math_used_to_crack_worlds_most/,21
+2026-12-15,artificial,4,What if next-token prediction turns out to be one of the most profound discoveries in the history of intelligence?,https://www.reddit.com/r/artificial/comments/1ykiog2/what_if_nexttoken_prediction_turns_out_to_be_one/,15
+2026-12-15,artificial,5,"AI is not the next internet. It is a headcount compressor sitting inside the internet, and the ""more jobs"" narrative is an illusion",https://www.reddit.com/r/artificial/comments/1ykh4wl/ai_is_not_the_next_internet_it_is_a_headcount/,11
+2026-12-15,artificial,6,I built nod because passing sudo and tokens to my coding agent kept pulling me out of my flow,https://www.reddit.com/r/artificial/comments/1ykrnnw/i_built_nod_because_passing_sudo_and_tokens_to_my/,9
+2026-12-15,artificial,7,Good News: Is International Cooperation on AI Finally Gaining Traction?,https://www.reddit.com/r/artificial/comments/1yks2nh/good_news_is_international_cooperation_on_ai/,8
+2026-12-15,artificial,8,What is your opinion on AI companies open-sourcing their models and technology when they go bankrupt?,https://www.reddit.com/r/artificial/comments/1ykm0oq/what_is_your_opinion_on_ai_companies_opensourcing/,8
+2026-12-15,artificial,9,DeepMind's AlphaFold Kinome adds 154.7M kinase predictions to the AlphaFold Database — but the model itself stays closed until peer review,https://www.reddit.com/r/artificial/comments/1ykh6z0/deepminds_alphafold_kinome_adds_1547m_kinase/,5
+2026-12-15,artificial,10,"Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ""much lower"" than 10%, but warns AI is still unpredictable — claims rival tech leaders treat safety like a simple bug to fix and calls for regulatory ""speed limit""",https://www.reddit.com/r/artificial/comments/1ykz1j1/anthropic_ceo_dario_amodei_says_the_risk_of_human/,4
+2026-12-15,ChatGPT,1,"I convinced ChatGPT I had nuclear weapons, which lead to me getting banned.",https://www.reddit.com/r/ChatGPT/comments/1ykc448/i_convinced_chatgpt_i_had_nuclear_weapons_which/,2616
+2026-12-15,ChatGPT,2,GPT-6.3 Astra ran Blender on my MacBook and made a Game of Thrones intro for Hyderabad,https://www.reddit.com/r/ChatGPT/comments/1ykeeo2/gpt63_astra_ran_blender_on_my_macbook_and_made_a/,2471
+2026-12-15,ChatGPT,3,Astra 6.3 tells a joke about itself,https://www.reddit.com/r/ChatGPT/comments/1ykojlk/astra_63_tells_a_joke_about_itself/,1588
+2026-12-15,ChatGPT,4,"that’s right, it goes in the LLM hole",https://www.reddit.com/r/ChatGPT/comments/1ykezcx/thats_right_it_goes_in_the_llm_hole/,466
+2026-12-15,ChatGPT,5,My experience modelling a 3D character with Codex 6.3 Astra,https://www.reddit.com/r/ChatGPT/comments/1ykoxjl/my_experience_modelling_a_3d_character_with_codex/,264
+2026-12-15,ChatGPT,6,I made this with Astra 6.3,https://www.reddit.com/r/ChatGPT/comments/1yklaey/i_made_this_with_astra_63/,200
+2026-12-15,ChatGPT,7,Guessing the image from a scrambled puzzle,https://www.reddit.com/r/ChatGPT/comments/1ykqgkq/guessing_the_image_from_a_scrambled_puzzle/,184
+2026-12-15,ChatGPT,8,Astra 6.3 used 25 videos and made 261 cuts,https://www.reddit.com/r/ChatGPT/comments/1ykr4d9/astra_63_used_25_videos_and_made_261_cuts/,113
+2026-12-15,ChatGPT,9,GPT-6.3 Astra one-shotted a BattleBots game,https://www.reddit.com/r/ChatGPT/comments/1ykf10l/gpt63_astra_oneshotted_a_battlebots_game/,109
+2026-12-15,ChatGPT,10,AI Parody: Spinal Tap explains AI model names,https://www.reddit.com/r/ChatGPT/comments/1ykjkzm/ai_parody_spinal_tap_explains_ai_model_names/,106
+2026-12-15,technology,1,Xbox suspended players for unlocking a GTA VI achievement containing profanity,https://www.reddit.com/r/technology/comments/1ykndpm/xbox_suspended_players_for_unlocking_a_gta_vi/,16276
+2026-12-15,technology,2,"Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee | “There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",https://www.reddit.com/r/technology/comments/1ykq7iv/jensen_huangs_classified_testimony_enrages/,6283
+2026-12-15,technology,3,Anthropic boss says 'we don't know how' AI models work,https://www.reddit.com/r/technology/comments/1ykjq0a/anthropic_boss_says_we_dont_know_how_ai_models/,5482
+2026-12-15,technology,4,NATO Cyber Chief Urges Governments and Citizens to Go Offline,https://www.reddit.com/r/technology/comments/1ykh84p/nato_cyber_chief_urges_governments_and_citizens/,4384
+2026-12-15,technology,5,Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours,https://www.reddit.com/r/technology/comments/1ykee1w/hackers_exploit_nemesiis_flaw_via_artex_to_access/,4171
+2026-12-15,technology,6,Flock cameras are still recording months after Illinois city banned police from using them,https://www.reddit.com/r/technology/comments/1yklmx5/flock_cameras_are_still_recording_months_after/,3616
+2026-12-15,technology,7,AI chatbots are leading hikers up mountains they can't get back down,https://www.reddit.com/r/technology/comments/1ykuhvk/ai_chatbots_are_leading_hikers_up_mountains_they/,1557
+2026-12-15,technology,8,Majority of Americans Have Negative Views About AI in Arts and Entertainment,https://www.reddit.com/r/technology/comments/1ykex5x/majority_of_americans_have_negative_views_about/,1278
+2026-12-15,technology,9,‘Devastating’ Ad Campaign Puts AI Chatbots’ Advice to Kids Into Parents’ Mouths,https://www.reddit.com/r/technology/comments/1ykpqa7/devastating_ad_campaign_puts_ai_chatbots_advice/,1066
+2026-12-15,technology,10,Millions of Australians have had their most sensitive personal data stolen in a cyber attack wave that just grew significantly larger overnight.,https://www.reddit.com/r/technology/comments/1ykn6nf/millions_of_australians_have_had_their_most/,956
+2026-12-15,startups,1,Co-founder-level engineer offered 15% with forced sale on leaving and a 3-year cliff. Is this normal? (I will not promote),https://www.reddit.com/r/startups/comments/1ykhbht/cofounderlevel_engineer_offered_15_with_forced/,31
+2026-12-15,startups,2,10 years. No success. I will not promote,https://www.reddit.com/r/startups/comments/1yky9lc/10_years_no_success_i_will_not_promote/,5
+2026-12-15,startups,3,"Beware of YCombinator ""Requests for Startups"" page, i will not promote",https://www.reddit.com/r/startups/comments/1yl16nw/beware_of_ycombinator_requests_for_startups_page/,2
+2026-12-15,startups,4,"Help - young and at $8k MRR - don’t know how to scale, I will not promote",https://www.reddit.com/r/startups/comments/1ykynlu/help_young_and_at_8k_mrr_dont_know_how_to_scale_i/,2
+2026-12-15,startups,5,AI native service metrics (I will not promote).,https://www.reddit.com/r/startups/comments/1ykkoeb/ai_native_service_metrics_i_will_not_promote/,1
+2026-12-15,SaaS,1,The hard truth about competing with the big companies as a solo founder,https://www.reddit.com/r/SaaS/comments/1ykkv9l/the_hard_truth_about_competing_with_the_big/,43
+2026-12-15,SaaS,2,Another group of SaaS killed.,https://www.reddit.com/r/SaaS/comments/1ykv38p/another_group_of_saas_killed/,16
+2026-12-15,SaaS,3,"No-card trial: lots of sign-ups, very few paying. What actually fixed this for you?",https://www.reddit.com/r/SaaS/comments/1ykm7an/nocard_trial_lots_of_signups_very_few_paying_what/,11
+2026-12-15,SaaS,4,Looking for Lovable alternatives now that our internal app has real users,https://www.reddit.com/r/SaaS/comments/1ykhrr2/looking_for_lovable_alternatives_now_that_our/,11
+2026-12-15,SaaS,5,Is involuntary churn always involuntary?,https://www.reddit.com/r/SaaS/comments/1ykf6yf/is_involuntary_churn_always_involuntary/,10
+2026-12-15,SaaS,6,How did you start?,https://www.reddit.com/r/SaaS/comments/1ykax1f/how_did_you_start/,10
+2026-12-15,SaaS,7,"SaaS founders: would you trust an SEO guarantee like ""30% more organic traffic in 90 days""?",https://www.reddit.com/r/SaaS/comments/1ykgul0/saas_founders_would_you_trust_an_seo_guarantee/,8
+2026-12-15,SaaS,8,does it make sense to do HRM SaaS?,https://www.reddit.com/r/SaaS/comments/1ykgbp1/does_it_make_sense_to_do_hrm_saas/,7
+2026-12-15,SaaS,9,"I removed my free trial. Paying customers went up, not down.",https://www.reddit.com/r/SaaS/comments/1ykmo9d/i_removed_my_free_trial_paying_customers_went_up/,6
+2026-12-15,SaaS,10,Have customers started asking who's liable when your AI features get it wrong?,https://www.reddit.com/r/SaaS/comments/1ykloih/have_customers_started_asking_whos_liable_when/,6
