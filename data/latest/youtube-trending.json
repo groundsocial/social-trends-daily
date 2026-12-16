@@ -6,7 +6,7 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-16T01:52:08.387Z",
+  "updated_at": "2026-12-16T16:39:56.999Z",
   "days_collected": 15,
   "groups": [
     {
@@ -76,7 +76,7 @@
           "rank": 5,
           "title": "Haute & Freddy - Film Noir (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=FeBhLqueQKY",
-          "metric": 648000,
+          "metric": 649000,
           "meta": {
             "channel": "Haute & Freddy",
             "channel_url": "https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw",
@@ -90,7 +90,7 @@
           "rank": 6,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 807000,
+          "metric": 809000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -104,7 +104,7 @@
           "rank": 7,
           "title": "ionglitch - Dr. Souse (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=Xw9KWCg_tEw",
-          "metric": 336000,
+          "metric": 338000,
           "meta": {
             "channel": "ionglitch",
             "channel_url": "https://www.youtube.com/channel/UCb1y0kj232qOIJWSfeJAE3g",
@@ -118,7 +118,7 @@
           "rank": 8,
           "title": "Overgrown - Lay Cold (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=j8Xmnt8YESo",
-          "metric": 503000,
+          "metric": 505000,
           "meta": {
             "channel": "Overgrown",
             "channel_url": "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
@@ -160,7 +160,7 @@
           "rank": 11,
           "title": "comehelpglo - onsra (official music video)",
           "url": "https://www.youtube.com/watch?v=9UQGXUlMYFU",
-          "metric": 1400000,
+          "metric": 1500000,
           "meta": {
             "channel": "comehelpglo",
             "channel_url": "https://www.youtube.com/channel/UCHGhHAyC4z9kU5v_P7s9w0Q",
@@ -361,7 +361,8 @@
           },
           "days_on_list": 14
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "news",
@@ -1070,7 +1071,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "sports",
@@ -1247,8 +1249,22 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "gaming",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "news",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "sports",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }

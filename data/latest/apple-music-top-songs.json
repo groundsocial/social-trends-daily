@@ -776,7 +776,8 @@
           },
           "days_on_list": 4
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "gb",
@@ -1505,8 +1506,18 @@
           },
           "days_on_list": 6
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "gb",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }

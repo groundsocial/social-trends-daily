@@ -90,20 +90,20 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | searches | days on list |
 |---:|---|---:|---:|
-| 1 | [doomsday](https://trends.google.com/trends/explore?q=doomsday&geo=US&date=now%201-d) | 500K | 1 |
-| 2 | [bucky irving](https://trends.google.com/trends/explore?q=bucky%20irving&geo=US&date=now%201-d) | 200K | 1 |
-| 3 | [real zaragoza - barcelona](https://trends.google.com/trends/explore?q=real%20zaragoza%20-%20barcelona&geo=US&date=now%201-d) | 200K | 1 |
-| 4 | [real zaragoza vs barcelona](https://trends.google.com/trends/explore?q=real%20zaragoza%20vs%20barcelona&geo=US&date=now%201-d) | 200K | 1 |
-| 5 | [weather](https://trends.google.com/trends/explore?q=weather&geo=US&date=now%201-d) | 200K | 3 |
-| 6 | [spurs vs cavaliers](https://trends.google.com/trends/explore?q=spurs%20vs%20cavaliers&geo=US&date=now%201-d) | 100K | 1 |
-| 7 | [bread recall aluminum contamination](https://trends.google.com/trends/explore?q=bread%20recall%20aluminum%20contamination&geo=US&date=now%201-d) | 100K | 1 |
+| 1 | [spurs vs cavaliers](https://trends.google.com/trends/explore?q=spurs%20vs%20cavaliers&geo=US&date=now%201-d) | 200K | 1 |
+| 2 | [real zaragoza vs barcelona](https://trends.google.com/trends/explore?q=real%20zaragoza%20vs%20barcelona&geo=US&date=now%201-d) | 200K | 1 |
+| 3 | [snow weather forecast](https://trends.google.com/trends/explore?q=snow%20weather%20forecast&geo=US&date=now%201-d) | 200K | 1 |
+| 4 | [eamonn holmes](https://trends.google.com/trends/explore?q=eamonn%20holmes&geo=US&date=now%201-d) | 100K | 1 |
+| 5 | [alex pretti](https://trends.google.com/trends/explore?q=alex%20pretti&geo=US&date=now%201-d) | 100K | 1 |
+| 6 | [bread recall aluminum contamination](https://trends.google.com/trends/explore?q=bread%20recall%20aluminum%20contamination&geo=US&date=now%201-d) | 100K | 1 |
+| 7 | [nuggets vs trail blazers](https://trends.google.com/trends/explore?q=nuggets%20vs%20trail%20blazers&geo=US&date=now%201-d) | 100K | 1 |
 | 8 | [man city vs bradford city](https://trends.google.com/trends/explore?q=man%20city%20vs%20bradford%20city&geo=US&date=now%201-d) | 100K | 1 |
-| 9 | [alex pretti](https://trends.google.com/trends/explore?q=alex%20pretti&geo=US&date=now%201-d) | 100K | 1 |
-| 10 | [who won the voice](https://trends.google.com/trends/explore?q=who%20won%20the%20voice&geo=US&date=now%201-d) | 100K | 1 |
+| 9 | [esquire](https://trends.google.com/trends/explore?q=esquire&geo=US&date=now%201-d) | 50K | 1 |
+| 10 | [tamara statement](https://trends.google.com/trends/explore?q=tamara%20statement&geo=US&date=now%201-d) | 50K | 1 |
 
 ![GitHub trending today](charts/github-trending.svg)
 
-**All languages**
+**All languages** (stale: last fetch failed)
 
 | # | Title | stars today | days on list |
 |---:|---|---:|---:|
@@ -118,7 +118,7 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | 953 | 3 |
 | 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 621 | 1 |
 
-**Top videos board, US, past 7 days**
+**Top videos board, US, past 7 days** (stale: last fetch failed)
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
@@ -126,21 +126,6 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 2 | [#Ad Proud of where I am and excited for what's next with Wegovy®. #WegovyPartner](https://www.tiktok.com/@djkhaled/video/7707300670386261262) | 31.8M | 2 |
 | 3 | [The perfect angle is worth solving for. FlexCam helps you find it. 📸 Comment t…](https://www.tiktok.com/@thepacman82/video/7665461191656967438) | 27.5M | 13 |
 | 4 | [Yesterday, I spent the day cooking over 100 Thanksgiving meals for NYC’s delive…](https://www.tiktok.com/@eitan/video/7712879569245588766) | 25.2M | 5 |
-
-**Sounds used by those For You videos (US + UK), by videos then plays**
-
-| # | Title | plays of the videos using it | days on list |
-|---:|---|---:|---:|
-| 1 | [som original - ⚡️](https://www.tiktok.com/music/sound-7698883118372326164) | 200.6M | 2 |
-| 2 | [original sound - Bloom Wellness](https://www.tiktok.com/music/sound-7528151767163456269) | 97.7M | 3 |
-| 3 | [original sound - Natalie Reynolds](https://www.tiktok.com/music/sound-7718089570809547534) | 35M | 1 |
-| 4 | [original sound - ARI 🎱🐆🍒](https://www.tiktok.com/music/sound-7306346745955453727) | 25.2M | 4 |
-| 5 | [original sound - malo](https://www.tiktok.com/music/sound-7704147783497812768) | 25.1M | 2 |
-| 6 | [original sound - lyricloo](https://www.tiktok.com/music/sound-7480517843638651670) | 24.1M | 1 |
-| 7 | [Nigth - igor g](https://www.tiktok.com/music/sound-7392258120754513936) | 22.8M | 1 |
-| 8 | [original sound - hyunn ☆★](https://www.tiktok.com/music/sound-7677234221257165569) | 17.9M | 1 |
-| 9 | [original sound - mnds](https://www.tiktok.com/music/sound-7711335038180477726) | 16.5M | 4 |
-| 10 | [sonido original - lucas.790](https://www.tiktok.com/music/sound-7691294861143673622) | 15.3M | 2 |
 
 ![YouTube trending music, US](charts/youtube-music-us.svg)
 
@@ -152,14 +137,14 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 2 | [Mack Geiger - Dying In This House (Official Video)](https://www.youtube.com/watch?v=9A3HjZGbu38) | 1.1M | 14 |
 | 3 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 1.6M | 15 |
 | 4 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 2.4M | 15 |
-| 5 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 648K | 15 |
-| 6 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 807K | 15 |
-| 7 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 336K | 15 |
-| 8 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 503K | 15 |
+| 5 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 649K | 15 |
+| 6 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 809K | 15 |
+| 7 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 338K | 15 |
+| 8 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 505K | 15 |
 | 9 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.3M | 15 |
 | 10 | [Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)](https://www.youtube.com/watch?v=hpeibJYbln0) | 5.6M | 15 |
 
-**United States**
+**United States** (stale: last fetch failed)
 
 | # | Title | days on list |
 |---:|---|---:|
@@ -176,7 +161,7 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 
 ![Hacker News front page](charts/hacker-news.svg)
 
-**Top stories**
+**Top stories** (stale: last fetch failed)
 
 | # | Title | points | days on list |
 |---:|---|---:|---:|
@@ -191,7 +176,7 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 9 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | 327 | 1 |
 | 10 | [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) | 529 | 1 |
 
-**r/LocalLLaMA**
+**r/LocalLLaMA** (stale: last fetch failed)
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
@@ -201,7 +186,7 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 4 | [DeepSeek V4.1 Flash 1214 ranks higher than Grok 4.7 and Amazon Ergo on Artifici…](https://www.reddit.com/r/LocalLLaMA/comments/1ylo3cm/deepseek_v41_flash_1214_ranks_higher_than_grok_47/) | 380 | 1 |
 | 5 | [Strata is a nightmare, do not use it!](https://www.reddit.com/r/LocalLLaMA/comments/1yl4k5l/strata_is_a_nightmare_do_not_use_it/) | 368 | 1 |
 
-**r/programming**
+**r/programming** (stale: last fetch failed)
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
@@ -211,7 +196,7 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 4 | [An Abbreviated History of Value Types and Operator Overloading in JavaScript](https://www.reddit.com/r/programming/comments/1yltr1t/an_abbreviated_history_of_value_types_and/) | 2 | 1 |
 | 5 | [A slightly crazy way to report errors from a desktop app while keeping privacy …](https://www.reddit.com/r/programming/comments/1yl7bh5/a_slightly_crazy_way_to_report_errors_from_a/) | 0 | 1 |
 
-**Trending now**
+**Trending now** (stale: last fetch failed)
 
 | # | Title | posts | days on list |
 |---:|---|---:|---:|
@@ -227,7 +212,7 @@ _Snapshot from 2026-12-16 (UTC). Full lists in [data/latest](data/latest)._
 | 10 | [Dow falls below 50,000](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/dbb7c0a7ce79) | 2K | 2 |
 
 
-Last run: 2026-12-16T01:52:08.387Z, 8 datasets, 46 API credits.
+Last run: 2026-12-16T16:39:56.999Z, 8 datasets, 14 API credits.
 <!-- snapshot:end -->50B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/) | 288 | 1 |
 | 6 | [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html) | 121 | 1 |
 | 7 | [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure) | 1 | 1 |

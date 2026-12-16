@@ -276,8 +276,14 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "now",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }

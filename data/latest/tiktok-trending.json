@@ -6,8 +6,8 @@
   "endpoint": "tiktok.videos.popular, tiktok.trending.feed, tiktok.hashtags.popular",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-16T01:52:08.387Z",
-  "days_collected": 14,
+  "updated_at": "2026-12-16T16:39:56.999Z",
+  "days_collected": 13,
   "groups": [
     {
       "group": "top-videos-us",
@@ -68,7 +68,8 @@
           },
           "days_on_list": 5
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "foryou-us",
@@ -400,7 +401,8 @@
           },
           "days_on_list": 2
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "foryou-gb",
@@ -1036,7 +1038,8 @@
           },
           "days_on_list": 14
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "hashtags-us",
@@ -1075,7 +1078,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "hashtags-gb",
@@ -1114,519 +1118,36 @@
           },
           "days_on_list": 2
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "sounds",
       "label": "Sounds used by those For You videos (US + UK), by videos then plays",
       "metric_label": "plays of the videos using it",
-      "items": [
-        {
-          "rank": 1,
-          "title": "som original - ⚡️",
-          "url": "https://www.tiktok.com/music/sound-7698883118372326164",
-          "metric": 200600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7698883118372326164"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 2,
-          "title": "original sound - Bloom Wellness",
-          "url": "https://www.tiktok.com/music/sound-7528151767163456269",
-          "metric": 97700000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7528151767163456269"
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 3,
-          "title": "original sound - Natalie Reynolds",
-          "url": "https://www.tiktok.com/music/sound-7718089570809547534",
-          "metric": 35000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7718089570809547534"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "original sound - ARI 🎱🐆🍒",
-          "url": "https://www.tiktok.com/music/sound-7306346745955453727",
-          "metric": 25200000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7306346745955453727"
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 5,
-          "title": "original sound - malo",
-          "url": "https://www.tiktok.com/music/sound-7704147783497812768",
-          "metric": 25100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7704147783497812768"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 6,
-          "title": "original sound - lyricloo",
-          "url": "https://www.tiktok.com/music/sound-7480517843638651670",
-          "metric": 24100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7480517843638651670"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Nigth - igor g",
-          "url": "https://www.tiktok.com/music/sound-7392258120754513936",
-          "metric": 22800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7392258120754513936"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "original sound - hyunn ☆★",
-          "url": "https://www.tiktok.com/music/sound-7677234221257165569",
-          "metric": 17900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7677234221257165569"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "original sound - mnds",
-          "url": "https://www.tiktok.com/music/sound-7711335038180477726",
-          "metric": 16500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7711335038180477726"
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 10,
-          "title": "sonido original - lucas.790",
-          "url": "https://www.tiktok.com/music/sound-7691294861143673622",
-          "metric": 15300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7691294861143673622"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 11,
-          "title": "Fuk Yo Style -Prod Trendyy.v2 - RahDaGod",
-          "url": "https://www.tiktok.com/music/sound-7634597253592254465",
-          "metric": 13100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7634597253592254465"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "original sound - Mitch",
-          "url": "https://www.tiktok.com/music/sound-7710498700782553886",
-          "metric": 9400000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7710498700782553886"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "original sound - cruiseyᛪ༙",
-          "url": "https://www.tiktok.com/music/sound-7703291905653541663",
-          "metric": 7200000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7703291905653541663"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "original sound - TEESACADEMY",
-          "url": "https://www.tiktok.com/music/sound-7709942661759290144",
-          "metric": 6300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7709942661759290144"
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 15,
-          "title": "original sound - ShweSinYokeHlwar( Official )",
-          "url": "https://www.tiktok.com/music/sound-7674235884883708673",
-          "metric": 6000000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7674235884883708673"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "оригінальний аудіозапис - realman",
-          "url": "https://www.tiktok.com/music/sound-7715406933695482642",
-          "metric": 5900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7715406933695482642"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 17,
-          "title": "original sound - 🧍🏾‍♀️🧍🏾‍♀️",
-          "url": "https://www.tiktok.com/music/sound-7316247872453004074",
-          "metric": 5100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7316247872453004074"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 18,
-          "title": "Originalton - timeout55",
-          "url": "https://www.tiktok.com/music/sound-7715244742988073761",
-          "metric": 5100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7715244742988073761"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 19,
-          "title": "original sound - Daily Talks",
-          "url": "https://www.tiktok.com/music/sound-7719247029158857494",
-          "metric": 4900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7719247029158857494"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "original sound - Rileybancroft03",
-          "url": "https://www.tiktok.com/music/sound-7716995341916097302",
-          "metric": 4600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7716995341916097302"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "original sound - steveglover69",
-          "url": "https://www.tiktok.com/music/sound-7689738532898638606",
-          "metric": 4300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7689738532898638606"
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 22,
-          "title": "som original - Mikah~🇧🇷",
-          "url": "https://www.tiktok.com/music/sound-7685795873049807624",
-          "metric": 3700000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7685795873049807624"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 23,
-          "title": "original sound - Fleurela Deville",
-          "url": "https://www.tiktok.com/music/sound-7719240883832376097",
-          "metric": 3500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7719240883832376097"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 24,
-          "title": "original sound - ☆Patricia Pearls☆",
-          "url": "https://www.tiktok.com/music/sound-7718932306395810573",
-          "metric": 2900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7718932306395810573"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 25,
-          "title": "original sound - hmy2023",
-          "url": "https://www.tiktok.com/music/sound-7719099488110906142",
-          "metric": 2900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7719099488110906142"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 26,
-          "title": "original sound - What Would You Do?",
-          "url": "https://www.tiktok.com/music/sound-7717633526669118230",
-          "metric": 2600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7717633526669118230"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 27,
-          "title": "som original - edUu",
-          "url": "https://www.tiktok.com/music/sound-7389388406750923526",
-          "metric": 2300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7389388406750923526"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 28,
-          "title": "you - d2s1",
-          "url": "https://www.tiktok.com/music/sound-7417511725395741441",
-          "metric": 1900000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7417511725395741441"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 29,
-          "title": "original sound - Make slop post link",
-          "url": "https://www.tiktok.com/music/sound-7650642057513470733",
-          "metric": 1800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7650642057513470733"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 30,
-          "title": "original sound - xxtristanxo",
-          "url": "https://www.tiktok.com/music/sound-7357130469143595822",
-          "metric": 1800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7357130469143595822"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 31,
-          "title": "original sound - nisoooo1989",
-          "url": "https://www.tiktok.com/music/sound-7718558454029257494",
-          "metric": 1800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7718558454029257494"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 32,
-          "title": "from time jerseyclub prodzbee",
-          "url": "https://www.tiktok.com/music/sound-7595275922597612310",
-          "metric": 1700000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7595275922597612310"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 33,
-          "title": "TIKI TIKI SUPERSLOWED_BEST PART - SSLNNX4 音楽",
-          "url": "https://www.tiktok.com/music/sound-7604580066240629526",
-          "metric": 1300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7604580066240629526"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 34,
-          "title": "som original - flaviastricker",
-          "url": "https://www.tiktok.com/music/sound-7719172772655729416",
-          "metric": 1300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7719172772655729416"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 35,
-          "title": "snowfall - Øneheart & reidenshi",
-          "url": "https://www.tiktok.com/music/sound-7043672073613936641",
-          "metric": 1100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7043672073613936641"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 36,
-          "title": "original sound - asmrnayely",
-          "url": "https://www.tiktok.com/music/sound-7689703019746773791",
-          "metric": 1100000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7689703019746773791"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 37,
-          "title": "original sound - Kevin Creekman",
-          "url": "https://www.tiktok.com/music/sound-7706998959869004558",
-          "metric": 710300,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7706998959869004558"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 38,
-          "title": "original sound - averyandon",
-          "url": "https://www.tiktok.com/music/sound-6992009810359323398",
-          "metric": 642500,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "6992009810359323398"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 39,
-          "title": "sonido original - Braulio Rod",
-          "url": "https://www.tiktok.com/music/sound-7663701669729651457",
-          "metric": 491600,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7663701669729651457"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 40,
-          "title": "original sound - 🌼dancer🌼",
-          "url": "https://www.tiktok.com/music/sound-7717929361986669342",
-          "metric": 395900,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7717929361986669342"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 41,
-          "title": "original sound - andrewtamagno",
-          "url": "https://www.tiktok.com/music/sound-7692146715503102734",
-          "metric": 259900,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7692146715503102734"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 42,
-          "title": "original sound - nosduh - .",
-          "url": "https://www.tiktok.com/music/sound-7467668376643537696",
-          "metric": 7428,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7467668376643537696"
-          },
-          "days_on_list": 1
-        }
-      ]
+      "items": []
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "top-videos-us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "foryou-us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "foryou-gb",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "hashtags-us",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "hashtags-gb",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }

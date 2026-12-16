@@ -159,7 +159,8 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "python",
@@ -363,7 +364,8 @@
           },
           "days_on_list": 3
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "typescript",
@@ -554,7 +556,8 @@
           },
           "days_on_list": 5
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     },
     {
       "group": "rust",
@@ -680,8 +683,26 @@
           },
           "days_on_list": 1
         }
-      ]
+      ],
+      "stale_since": "2026-12-16T01:52:08.387Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "group": "all",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "python",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "typescript",
+      "error": "402 spend_cap_reached"
+    },
+    {
+      "group": "rust",
+      "error": "402 spend_cap_reached"
+    }
+  ]
 }
