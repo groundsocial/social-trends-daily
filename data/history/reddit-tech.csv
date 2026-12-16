@@ -1064,3 +1064,75 @@ date,group,rank,title,url,metric
 2026-12-15,SaaS,8,does it make sense to do HRM SaaS?,https://www.reddit.com/r/SaaS/comments/1ykgbp1/does_it_make_sense_to_do_hrm_saas/,7
 2026-12-15,SaaS,9,"I removed my free trial. Paying customers went up, not down.",https://www.reddit.com/r/SaaS/comments/1ykmo9d/i_removed_my_free_trial_paying_customers_went_up/,6
 2026-12-15,SaaS,10,Have customers started asking who's liable when your AI features get it wrong?,https://www.reddit.com/r/SaaS/comments/1ykloih/have_customers_started_asking_whos_liable_when/,6
+2026-12-16,programming,1,How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%,https://www.reddit.com/r/programming/comments/1ylujlu/how_a_13byte_addition_to_our_logs_increased_the/,39
+2026-12-16,programming,2,Disjoint-additive functions,https://www.reddit.com/r/programming/comments/1ylqplq/disjointadditive_functions/,25
+2026-12-16,programming,3,Early days of debugging and testing: from the 1940s to the present,https://www.reddit.com/r/programming/comments/1ylu6pj/early_days_of_debugging_and_testing_from_the/,6
+2026-12-16,programming,4,An Abbreviated History of Value Types and Operator Overloading in JavaScript,https://www.reddit.com/r/programming/comments/1yltr1t/an_abbreviated_history_of_value_types_and/,2
+2026-12-16,programming,5,A slightly crazy way to report errors from a desktop app while keeping privacy high,https://www.reddit.com/r/programming/comments/1yl7bh5/a_slightly_crazy_way_to_report_errors_from_a/,0
+2026-12-16,programming,6,We put all of Langfuse’sinfrastructure in one TypeScript file,https://www.reddit.com/r/programming/comments/1ylhsgo/we_put_all_of_langfusesinfrastructure_in_one/,0
+2026-12-16,programming,7,NAK (nak://): Rebuilding the web from the wire up,https://www.reddit.com/r/programming/comments/1ylh0kp/nak_nak_rebuilding_the_web_from_the_wire_up/,0
+2026-12-16,webdev,1,My clients started using claude code,https://www.reddit.com/r/webdev/comments/1ylg0j3/my_clients_started_using_claude_code/,207
+2026-12-16,webdev,2,Exploring and coding in frameworks with LLM assistance,https://www.reddit.com/r/webdev/comments/1ylfouv/exploring_and_coding_in_frameworks_with_llm/,1
+2026-12-16,webdev,3,"We organized the State of PHP survey, here are our insights",https://www.reddit.com/r/webdev/comments/1ylb2dd/we_organized_the_state_of_php_survey_here_are_our/,0
+2026-12-16,MachineLearning,1,"For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-income countries. [D]",https://www.reddit.com/r/MachineLearning/comments/1ylooe5/for_icml2027_will_charge_20_per_submission_all/,69
+2026-12-16,MachineLearning,2,450+ pages of Hugging Face secrets on how to train an LLM [R],https://www.reddit.com/r/MachineLearning/comments/1yll63c/450_pages_of_hugging_face_secrets_on_how_to_train/,16
+2026-12-16,MachineLearning,3,WWW (TheWebConf) 2027 Reviews Discussion [D],https://www.reddit.com/r/MachineLearning/comments/1yljq65/www_thewebconf_2027_reviews_discussion_d/,9
+2026-12-16,MachineLearning,4,Way faster lossless compression with LLMs [P],https://www.reddit.com/r/MachineLearning/comments/1yliyzv/way_faster_lossless_compression_with_llms_p/,7
+2026-12-16,MachineLearning,5,"Conditional OCR Gating & BPE-Safe PII Anonymization on 500,000 PDFs [P]",https://www.reddit.com/r/MachineLearning/comments/1yltqn5/conditional_ocr_gating_bpesafe_pii_anonymization/,1
+2026-12-16,MachineLearning,6,Kepler: open source (Apache 2.0) evaluation and data quality tool for robot policies [P],https://www.reddit.com/r/MachineLearning/comments/1ylly4g/kepler_open_source_apache_20_evaluation_and_data/,1
+2026-12-16,MachineLearning,7,Training a 1 MB LightGBM model with hindsight labels for nginx log triage  [P],https://www.reddit.com/r/MachineLearning/comments/1ylilt9/training_a_1_mb_lightgbm_model_with_hindsight/,1
+2026-12-16,MachineLearning,8,"[Rose optimizer v2.0.1] 🌹 Low VRAM, easy to use, great results, Apache 2.0 [P]",https://www.reddit.com/r/MachineLearning/comments/1yls8na/rose_optimizer_v201_low_vram_easy_to_use_great/,0
+2026-12-16,MachineLearning,9,"Browser-only, zero-server .ipynb viewer & diff tool with visual plot diffs (slider + pixel) [P]",https://www.reddit.com/r/MachineLearning/comments/1ylgo1d/browseronly_zeroserver_ipynb_viewer_diff_tool/,0
+2026-12-16,LocalLLaMA,1,"Guys, for the Love of God, Stop Advertising Running Deepseek-v4.1-Flash with 12 or 16GB Cards! You Know that's a Pile of BS!",https://www.reddit.com/r/LocalLLaMA/comments/1ylirh7/guys_for_the_love_of_god_stop_advertising_running/,1340
+2026-12-16,LocalLLaMA,2,Uncensored DeepSeek V4.1 Flash 1214 on 12GB VRAM,https://www.reddit.com/r/LocalLLaMA/comments/1yl7m4d/uncensored_deepseek_v41_flash_1214_on_12gb_vram/,501
+2026-12-16,LocalLLaMA,3,"Engram tables can transfer across models, and doing so can cut local LLM training costs 15x for engrams",https://www.reddit.com/r/LocalLLaMA/comments/1ylj5qa/engram_tables_can_transfer_across_models_and/,386
+2026-12-16,LocalLLaMA,4,DeepSeek V4.1 Flash 1214 ranks higher than Grok 4.7 and Amazon Ergo on ArtificialAnalysis,https://www.reddit.com/r/LocalLLaMA/comments/1ylo3cm/deepseek_v41_flash_1214_ranks_higher_than_grok_47/,380
+2026-12-16,LocalLLaMA,5,"Strata is a nightmare, do not use it!",https://www.reddit.com/r/LocalLLaMA/comments/1yl4k5l/strata_is_a_nightmare_do_not_use_it/,368
+2026-12-16,LocalLLaMA,6,nvidia/Qwen4-35B-NVFP4 · Hugging Face,https://www.reddit.com/r/LocalLLaMA/comments/1yljrqm/nvidiaqwen435bnvfp4_hugging_face/,325
+2026-12-16,LocalLLaMA,7,DDR5 is more valuable than gold,https://www.reddit.com/r/LocalLLaMA/comments/1yl80od/ddr5_is_more_valuable_than_gold/,311
+2026-12-16,LocalLLaMA,8,Why is AA so dumb? This is just extreme incompetence,https://www.reddit.com/r/LocalLLaMA/comments/1yluxs5/why_is_aa_so_dumb_this_is_just_extreme/,280
+2026-12-16,LocalLLaMA,9,5090 for MSRP delivered by amazon [SCAM],https://www.reddit.com/r/LocalLLaMA/comments/1ylob9j/5090_for_msrp_delivered_by_amazon_scam/,212
+2026-12-16,LocalLLaMA,10,"Closed Labs Are Getting Desperate, and It Shows!",https://www.reddit.com/r/LocalLLaMA/comments/1ylr91i/closed_labs_are_getting_desperate_and_it_shows/,209
+2026-12-16,artificial,1,Hugging Face CEO: 'Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!',https://www.reddit.com/r/artificial/comments/1ylo56o/hugging_face_ceo_dario_said_jensen_and_zuck_dont/,94
+2026-12-16,artificial,2,Am I the only one who thinks Skydive is cool but would never give it access to my whole computer?,https://www.reddit.com/r/artificial/comments/1yljaqj/am_i_the_only_one_who_thinks_skydive_is_cool_but/,57
+2026-12-16,artificial,3,81 US agencies hit by AI hack exploiting Microsoft vulnerability - what we know - ZDNET,https://www.reddit.com/r/artificial/comments/1ylra1t/81_us_agencies_hit_by_ai_hack_exploiting/,33
+2026-12-16,artificial,4,I'm getting extremely tired of the fake AI gameplay videos.,https://www.reddit.com/r/artificial/comments/1yl6sq1/im_getting_extremely_tired_of_the_fake_ai/,26
+2026-12-16,artificial,5,Two AI personalities have sold out a physical concert in Hollywood,https://www.reddit.com/r/artificial/comments/1ylfu55/two_ai_personalities_have_sold_out_a_physical/,18
+2026-12-16,artificial,6,RTINGS discovers TV firmware designed to recognize its review test patterns | VideoCardz.com,https://www.reddit.com/r/artificial/comments/1yltboe/rtings_discovers_tv_firmware_designed_to/,13
+2026-12-16,artificial,7,Machines can think but they can't think for us,https://www.reddit.com/r/artificial/comments/1yl7epo/machines_can_think_but_they_cant_think_for_us/,12
+2026-12-16,artificial,8,"Keeps getting ""ChatGPT hit a snag — Something went wrong."" Anyone know how to fix this?",https://www.reddit.com/r/artificial/comments/1ylgo5m/keeps_getting_chatgpt_hit_a_snag_something_went/,7
+2026-12-16,artificial,9,"A detailed check prompt made the AI look at less. ""Double-check it"" found a $15k hole that wasn't on the list.",https://www.reddit.com/r/artificial/comments/1ylj0m4/a_detailed_check_prompt_made_the_ai_look_at_less/,6
+2026-12-16,artificial,10,IBM's Programmatic Inference compiles requests into self-verifying programs - Granite 4.1 3B with it beats direct 8B on instruction following (42.1 vs 41.0),https://www.reddit.com/r/artificial/comments/1yluqnz/ibms_programmatic_inference_compiles_requests/,5
+2026-12-16,ChatGPT,1,ChatGPT thought the call had ended. And started to talk about me.,https://www.reddit.com/r/ChatGPT/comments/1yl52ii/chatgpt_thought_the_call_had_ended_and_started_to/,7562
+2026-12-16,ChatGPT,2,"OpenAI merged Chat and Work usage limits, worst change of all time.",https://www.reddit.com/r/ChatGPT/comments/1yley88/openai_merged_chat_and_work_usage_limits_worst/,365
+2026-12-16,ChatGPT,3,ChatGPT Plus has become unusable. Goodbye.,https://www.reddit.com/r/ChatGPT/comments/1yls2ce/chatgpt_plus_has_become_unusable_goodbye/,308
+2026-12-16,ChatGPT,4,"So they removed the ""Chat"" usage and moved everyone to Codex/Work usage only",https://www.reddit.com/r/ChatGPT/comments/1ylo559/so_they_removed_the_chat_usage_and_moved_everyone/,213
+2026-12-16,ChatGPT,5,OpenAI has effectively slashed Plus limits by a factor of 25. The $20 plan in 2026 feels worse than the free tier in 2025.,https://www.reddit.com/r/ChatGPT/comments/1yluaio/openai_has_effectively_slashed_plus_limits_by_a/,197
+2026-12-16,ChatGPT,6,"I'm on Plus and.. One single message on High thinking effort sharing an image costs 20% of 5-hour usage, and 3% weekly. This merge sucks.",https://www.reddit.com/r/ChatGPT/comments/1ylq9cz/im_on_plus_and_one_single_message_on_high/,155
+2026-12-16,ChatGPT,7,Cancelling My Subscription After The Update,https://www.reddit.com/r/ChatGPT/comments/1yltada/cancelling_my_subscription_after_the_update/,135
+2026-12-16,ChatGPT,8,I thought ChatGPT offered unlimited Luna chats. But I have seemed to hit the limit?,https://www.reddit.com/r/ChatGPT/comments/1ylb7yz/i_thought_chatgpt_offered_unlimited_luna_chats/,131
+2026-12-16,ChatGPT,9,"Update landed, and I fucking hate it.",https://www.reddit.com/r/ChatGPT/comments/1ylshyz/update_landed_and_i_fucking_hate_it/,117
+2026-12-16,ChatGPT,10,OpenAI merging work and chat is absolutely abyssmal,https://www.reddit.com/r/ChatGPT/comments/1ylj61t/openai_merging_work_and_chat_is_absolutely/,112
+2026-12-16,technology,1,‘This Is Theft’: Court Documents Reveal Meta’s Scheme to Scan and Destroy Millions of Books to Train AI,https://www.reddit.com/r/technology/comments/1yldfms/this_is_theft_court_documents_reveal_metas_scheme/,18246
+2026-12-16,technology,2,"TIME’s CEO Reportedly Invested in Anthropic Before Naming Amodei “Person of the Year”, Author Received Grant",https://www.reddit.com/r/technology/comments/1yl4yby/times_ceo_reportedly_invested_in_anthropic_before/,15499
+2026-12-16,technology,3,YouTube forced to pay back millions to Premium users after raising prices without permission,https://www.reddit.com/r/technology/comments/1ylrxpv/youtube_forced_to_pay_back_millions_to_premium/,14602
+2026-12-16,technology,4,Congress approves bill to lift 53-year ban on supersonic flights over US land,https://www.reddit.com/r/technology/comments/1ylff9o/congress_approves_bill_to_lift_53year_ban_on/,6990
+2026-12-16,technology,5,"Wikipedia owner says hardware costs have tripled in one year, pushing $13 million — AI bots and scrapers are putting a big strain on its servers",https://www.reddit.com/r/technology/comments/1yl7gz6/wikipedia_owner_says_hardware_costs_have_tripled/,6107
+2026-12-16,technology,6,RTINGS discovers TV firmware designed to recognize its review test patterns,https://www.reddit.com/r/technology/comments/1yle1bi/rtings_discovers_tv_firmware_designed_to/,4539
+2026-12-16,technology,7,Epic Games boss sparks criticism by claiming AI could make a game like GTA 6 in months,https://www.reddit.com/r/technology/comments/1yle7bt/epic_games_boss_sparks_criticism_by_claiming_ai/,4476
+2026-12-16,technology,8,New York becomes second US city to ban personalized pricing,https://www.reddit.com/r/technology/comments/1yl8x75/new_york_becomes_second_us_city_to_ban/,3880
+2026-12-16,technology,9,Meta Ran Ads That Contained AI-Generated Child Sexual Abuse Imagery,https://www.reddit.com/r/technology/comments/1yli5yg/meta_ran_ads_that_contained_aigenerated_child/,3369
+2026-12-16,technology,10,81 US agencies hit by AI hack exploiting Microsoft vulnerability,https://www.reddit.com/r/technology/comments/1yllq0q/81_us_agencies_hit_by_ai_hack_exploiting/,3171
+2026-12-16,startups,1,Tips on how to maintain momentum after a great lead? (I will not promote),https://www.reddit.com/r/startups/comments/1ylfv0r/tips_on_how_to_maintain_momentum_after_a_great/,13
+2026-12-16,startups,2,8+ years of startup experience. What should I do next? (I will not promote),https://www.reddit.com/r/startups/comments/1yljyf8/8_years_of_startup_experience_what_should_i_do/,12
+2026-12-16,startups,3,How do you validate a business that requires expensive physical equipment before getting your first customer? (I will not promote),https://www.reddit.com/r/startups/comments/1yllytk/how_do_you_validate_a_business_that_requires/,2
+2026-12-16,SaaS,1,Unpopular opinion: just ship a MVP and don't polish is terrible advice.,https://www.reddit.com/r/SaaS/comments/1yldtdr/unpopular_opinion_just_ship_a_mvp_and_dont_polish/,73
+2026-12-16,SaaS,2,My app got almost no signups for 3 weeks. Then ChatGPT started sending people.,https://www.reddit.com/r/SaaS/comments/1ylef8p/my_app_got_almost_no_signups_for_3_weeks_then/,21
+2026-12-16,SaaS,3,"Built ~50 features, 0 users. What I'm changing",https://www.reddit.com/r/SaaS/comments/1ylakyw/built_50_features_0_users_what_im_changing/,19
+2026-12-16,SaaS,4,"Solo founders, how do you deal with feeling lost and lonely?",https://www.reddit.com/r/SaaS/comments/1ylrgs7/solo_founders_how_do_you_deal_with_feeling_lost/,17
+2026-12-16,SaaS,5,Finally seeing real growth on my solo iOS app after 2 years,https://www.reddit.com/r/SaaS/comments/1ylga5m/finally_seeing_real_growth_on_my_solo_ios_app/,9
+2026-12-16,SaaS,6,Strategy to Sell a HRMS,https://www.reddit.com/r/SaaS/comments/1yl8qvv/strategy_to_sell_a_hrms/,9
+2026-12-16,SaaS,7,you made a new sale! you made a new sale! you made a new sale! okay i'm listening,https://www.reddit.com/r/SaaS/comments/1yl72va/you_made_a_new_sale_you_made_a_new_sale_you_made/,8
+2026-12-16,SaaS,8,Ahrefs wants my startup's name. Help me pick a new one.,https://www.reddit.com/r/SaaS/comments/1ylcdhe/ahrefs_wants_my_startups_name_help_me_pick_a_new/,7
+2026-12-16,SaaS,9,does your PWA actually make revenue?,https://www.reddit.com/r/SaaS/comments/1yl7cwx/does_your_pwa_actually_make_revenue/,7
+2026-12-16,SaaS,10,"SOC2 compliance, and any other compliance requirements. How realistic is it?",https://www.reddit.com/r/SaaS/comments/1yljig8/soc2_compliance_and_any_other_compliance/,6
