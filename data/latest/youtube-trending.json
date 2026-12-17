@@ -6,8 +6,8 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-16T16:39:56.999Z",
-  "days_collected": 15,
+  "updated_at": "2026-12-17T12:18:48.005Z",
+  "days_collected": 16,
   "groups": [
     {
       "group": "music",
@@ -28,7 +28,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 7
+          "days_on_list": 8
         },
         {
           "rank": 2,
@@ -42,7 +42,7 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 14
+          "days_on_list": 15
         },
         {
           "rank": 3,
@@ -53,10 +53,10 @@
             "channel": "mthu",
             "channel_url": "https://www.youtube.com/@mthuonspotify",
             "duration_seconds": 100,
-            "published": "3 months ago",
+            "published": "4 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 4,
@@ -67,16 +67,16 @@
             "channel": "Say Now",
             "channel_url": "https://www.youtube.com/channel/UCrigz9aEMzT3JwTOeIvCb-A",
             "duration_seconds": 203,
-            "published": "1 month ago",
+            "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 5,
           "title": "Haute & Freddy - Film Noir (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=FeBhLqueQKY",
-          "metric": 649000,
+          "metric": 650000,
           "meta": {
             "channel": "Haute & Freddy",
             "channel_url": "https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw",
@@ -84,13 +84,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 6,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 809000,
+          "metric": 812000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -98,13 +98,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 7,
           "title": "ionglitch - Dr. Souse (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=Xw9KWCg_tEw",
-          "metric": 338000,
+          "metric": 341000,
           "meta": {
             "channel": "ionglitch",
             "channel_url": "https://www.youtube.com/channel/UCb1y0kj232qOIJWSfeJAE3g",
@@ -112,13 +112,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 8,
           "title": "Overgrown - Lay Cold (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=j8Xmnt8YESo",
-          "metric": 505000,
+          "metric": 509000,
           "meta": {
             "channel": "Overgrown",
             "channel_url": "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
@@ -126,7 +126,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 9,
@@ -140,7 +140,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 10,
@@ -154,7 +154,7 @@
             "published": "5 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 11,
@@ -168,7 +168,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 12,
@@ -182,7 +182,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         }
       ]
     },
@@ -197,7 +197,7 @@
           "rank": 1,
           "title": "REACTING TO GTA 6 GAMEPLAY 😱",
           "url": "https://www.youtube.com/watch?v=oImytUi5y-w",
-          "metric": 382000,
+          "metric": 388000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -225,7 +225,7 @@
           "rank": 3,
           "title": "You Only Get One First Night With GTA 6",
           "url": "https://www.youtube.com/watch?v=-xD3CEezoq4",
-          "metric": 64000,
+          "metric": 65000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -253,7 +253,7 @@
           "rank": 5,
           "title": "Knossi wollte nur den GTA 6 Trailer schauen 😂#knossi #KnossiClips #GTA6 #GTA6Trailer #Sommerabend",
           "url": "https://www.youtube.com/watch?v=avyiibUHMQk",
-          "metric": 40000,
+          "metric": 41000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -267,7 +267,7 @@
           "rank": 6,
           "title": "GTA 6 : C’EST PARTIIIII 🔥🔥🔥",
           "url": "https://www.youtube.com/watch?v=ohVx2wUXEP8",
-          "metric": 61000,
+          "metric": 62000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -281,7 +281,7 @@
           "rank": 7,
           "title": "Cinna Reacts To The GTA 6 Launch Trailer",
           "url": "https://www.youtube.com/watch?v=9mlVDxNfVpo",
-          "metric": 254000,
+          "metric": 256000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -309,7 +309,7 @@
           "rank": 9,
           "title": "How do we feel about GTA 6??!! | Normies react to GTA 6 Netflix's First Look",
           "url": "https://www.youtube.com/watch?v=21VOK1UgqFg",
-          "metric": 38000,
+          "metric": 39000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -361,8 +361,7 @@
           },
           "days_on_list": 14
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     },
     {
       "group": "news",
@@ -373,205 +372,191 @@
       "items": [
         {
           "rank": 1,
-          "title": "Border Patrol Agent Who Shot Alex Pretti Charged With Murder",
-          "url": "https://www.youtube.com/watch?v=_OPhYCerd14",
-          "metric": 996,
+          "title": "'Really Sickening And Disheartening': GOP's Burchett Rips Trump Epstein Veto, Will Vote To Override",
+          "url": "https://www.youtube.com/watch?v=GiMErS0J1ro",
+          "metric": 682,
           "meta": {
             "channel": "Forbes Breaking News",
             "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
-            "duration_seconds": 163,
-            "published": "23 minutes ago",
+            "duration_seconds": 53,
+            "published": "16 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
-          "url": "https://www.youtube.com/watch?v=QghtOHPjSIQ",
-          "metric": 264,
+          "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling",
+          "url": "https://www.youtube.com/watch?v=FDjcfZJieDY",
+          "metric": 862,
           "meta": {
-            "channel": "KSBW Action News 8",
-            "channel_url": "https://www.youtube.com/@KSBW",
-            "duration_seconds": 30,
-            "published": "24 minutes ago",
+            "channel": "Bloomberg Television",
+            "channel_url": "https://www.youtube.com/@markets",
+            "duration_seconds": 3030,
+            "published": "27 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Witness who recorded killing of Alex Pretti calls murder charge against federal agent ‘justice’",
-          "url": "https://www.youtube.com/watch?v=-EGtCyRawl0",
-          "metric": 38,
+          "title": "OVERNIGHT: Trump VETOES bipartisan bill to release Epstein files",
+          "url": "https://www.youtube.com/watch?v=_e8AiWUGMXI",
+          "metric": 4507,
           "meta": {
-            "channel": "MPR News",
-            "channel_url": "https://www.youtube.com/@MPR_News",
-            "duration_seconds": 94,
-            "published": "14 minutes ago",
+            "channel": "Fox News",
+            "channel_url": "https://www.youtube.com/@FoxNews",
+            "duration_seconds": 40,
+            "published": "33 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "ICE officer charged in Alex Pretti's death",
-          "url": "https://www.youtube.com/watch?v=XQVe7EaoHAs",
-          "metric": 1764,
+          "title": " 'HEARTBREAKING': Epstein survivor discusses Trump's 'STUNNING' veto ",
+          "url": "https://www.youtube.com/watch?v=EDQTrTFWa3o",
+          "metric": 13856,
           "meta": {
-            "channel": "Ozarks First",
-            "channel_url": "https://www.youtube.com/@Ozarks-First",
-            "duration_seconds": 116,
-            "published": "42 minutes ago",
+            "channel": "MS NOW",
+            "channel_url": "https://www.youtube.com/@msnow",
+            "duration_seconds": 540,
+            "published": "45 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Immigration agent charged with murder of Minnesota nurse Alex Pretti",
-          "url": "https://www.youtube.com/watch?v=-x9R2Z7trxg",
-          "metric": 151,
+          "title": "Override vote scheduled after Trump vetoes new Epstein files bill",
+          "url": "https://www.youtube.com/watch?v=Qv84fR0T7FI",
+          "metric": 959,
           "meta": {
-            "channel": "NBCLA",
-            "channel_url": "https://www.youtube.com/@NBCLA",
-            "duration_seconds": 191,
-            "published": "31 minutes ago",
+            "channel": "CBS Chicago",
+            "channel_url": "https://www.youtube.com/@CBSChicago",
+            "duration_seconds": 43,
+            "published": "27 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Daily News Wrap: ICE agent charged for Alex Pretti death",
-          "url": "https://www.youtube.com/watch?v=_UOUrL40J64",
-          "metric": 67,
+          "title": "Congress set to challenge Trump over veto of Epstein records bill",
+          "url": "https://www.youtube.com/watch?v=bwA2IE09kV0",
+          "metric": 377,
           "meta": {
-            "channel": "WTAJ News",
-            "channel_url": "https://www.youtube.com/@wtajnews",
-            "duration_seconds": 66,
-            "published": "26 minutes ago",
+            "channel": "Scripps News",
+            "channel_url": "https://www.youtube.com/@scrippsnews",
+            "duration_seconds": 103,
+            "published": "21 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "'UNFORTUNATE': Ex-acting ICE director discusses agent's murder charge in Minnesota nurse's killing",
-          "url": "https://www.youtube.com/watch?v=E1nr2cb9aIU",
-          "metric": 6509,
+          "title": "House expected to override Trump's Epstein bill veto",
+          "url": "https://www.youtube.com/watch?v=LzRa77zokQA",
+          "metric": 30,
           "meta": {
-            "channel": "Fox News",
-            "channel_url": "https://www.youtube.com/@FoxNews",
-            "duration_seconds": 671,
-            "published": "1 hour ago",
+            "channel": "WUSA9",
+            "channel_url": "https://www.youtube.com/@WUSA9news",
+            "duration_seconds": 22,
+            "published": "8 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Attorney explains how Alex Pretti murder case could move to federal court",
-          "url": "https://www.youtube.com/watch?v=cD7a1E7-pzU",
-          "metric": 1382,
+          "title": "Trump vetoes bill that allows victims to access Epstein files minutes before midnight deadline",
+          "url": "https://www.youtube.com/watch?v=d-Z4eew23T0",
+          "metric": 103,
           "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
-            "duration_seconds": 135,
-            "published": "57 minutes ago",
+            "channel": "CBS Detroit",
+            "channel_url": "https://www.youtube.com/@CBSDetroit",
+            "duration_seconds": 23,
+            "published": "20 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Minneapolis mayor SPEAKS OUT on murder charges for Pretti killer",
-          "url": "https://www.youtube.com/watch?v=E3NFcs8qxbU",
-          "metric": 1169,
+          "title": "Trump vetoes bill to make more Epstein files public",
+          "url": "https://www.youtube.com/watch?v=ifc02YtB784",
+          "metric": 70,
           "meta": {
-            "channel": "MS NOW",
-            "channel_url": "https://www.youtube.com/@msnow",
-            "duration_seconds": 71,
-            "published": "57 minutes ago",
+            "channel": "WFAA",
+            "channel_url": "https://www.youtube.com/@Wfaa8",
+            "duration_seconds": 30,
+            "published": "21 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Federal Agent Charged in the Fatal Shooting of Alex Pretti",
-          "url": "https://www.youtube.com/watch?v=Rt_7sebh3E8",
-          "metric": 74,
+          "title": "President Trump vetoes Epstein files bill",
+          "url": "https://www.youtube.com/watch?v=qnn4BFIVAZo",
+          "metric": 491,
           "meta": {
-            "channel": "News Channel 3-12",
-            "channel_url": "https://www.youtube.com/@NewsChannel312",
-            "duration_seconds": 115,
-            "published": "47 minutes ago",
+            "channel": "WBIR Channel 10",
+            "channel_url": "https://www.youtube.com/@WBIR10",
+            "duration_seconds": 28,
+            "published": "35 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
-          "url": "https://www.youtube.com/watch?v=Tkd76AfamDo",
-          "metric": 550,
+          "title": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency",
+          "url": "https://www.youtube.com/watch?v=L-AhJ8cQa3I",
+          "metric": 865,
           "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
-            "duration_seconds": 164,
-            "published": "1 hour ago",
+            "channel": "WAVY TV 10",
+            "channel_url": "https://www.youtube.com/@wavy",
+            "duration_seconds": 138,
+            "published": "48 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Agent charged with murder of Alex Pretti",
-          "url": "https://www.youtube.com/watch?v=tyUyT6gh2Oo",
-          "metric": 1242,
+          "title": "BREAKING: Trump vetoes second Epstein Transparency Act; faces bipartisan outrage | Sunrise",
+          "url": "https://www.youtube.com/watch?v=4-pvkxor5U8",
+          "metric": 972,
           "meta": {
-            "channel": "CBS Evening News",
-            "channel_url": "https://www.youtube.com/@CBSEveningNews",
-            "duration_seconds": 158,
-            "published": "1 hour ago",
+            "channel": "The Hill",
+            "channel_url": "https://www.youtube.com/@thehill",
+            "duration_seconds": 110,
+            "published": "52 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "This Is How Putin and Xi Will Dupe Idiot Trump | Inside Trump's Head",
-          "url": "https://www.youtube.com/watch?v=Gy8HpPPBkUE",
-          "metric": 8469,
+          "title": "Bloomberg Business News Live",
+          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
+          "metric": 9290,
           "meta": {
-            "channel": "The Daily Beast",
-            "channel_url": "https://www.youtube.com/@TheDailyBeast",
-            "duration_seconds": 3613,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "LIVE: NBC News NOW - Dec. 15",
-          "url": "https://www.youtube.com/watch?v=WIADwJfzc90",
-          "metric": 2465,
-          "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
+            "channel": "Bloomberg Television",
+            "channel_url": "https://www.youtube.com/@markets",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 14
         },
         {
-          "rank": 15,
+          "rank": 14,
           "title": "LIVE: Dateline 24/7",
-          "url": "https://www.youtube.com/watch?v=bKXXJPHs56Q",
-          "metric": 2303,
+          "url": "https://www.youtube.com/watch?v=z445xrXi5x4",
+          "metric": 3147,
           "meta": {
             "channel": "Dateline NBC",
             "channel_url": "https://www.youtube.com/@DatelineNBC",
@@ -582,83 +567,13 @@
           "days_on_list": 12
         },
         {
-          "rank": 16,
-          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
-          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "metric": 1078,
+          "rank": 15,
+          "title": "LIVE: NBC News NOW - Dec. 17",
+          "url": "https://www.youtube.com/watch?v=xjkCRAqEJ0Y",
+          "metric": 3511,
           "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 17,
-          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
-          "metric": 1041,
-          "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 18,
-          "title": "LIVE: ABC7 Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
-          "metric": 673,
-          "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 19,
-          "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
-          "url": "https://www.youtube.com/watch?v=c660thEPeeY",
-          "metric": 6803,
-          "meta": {
-            "channel": "Noticias Telemundo",
-            "channel_url": "https://www.youtube.com/@noticias",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 13
-        },
-        {
-          "rank": 20,
-          "title": "Bloomberg Business News Live",
-          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-          "metric": 1705,
-          "meta": {
-            "channel": "Bloomberg Television",
-            "channel_url": "https://www.youtube.com/@markets",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 21,
-          "title": "LIVE: ABC News Live - Tuesday, December 15",
-          "url": "https://www.youtube.com/watch?v=KhggLQqQ5tg",
-          "metric": 670,
-          "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
+            "channel": "NBC News",
+            "channel_url": "https://www.youtube.com/@NBCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -666,38 +581,10 @@
           "days_on_list": 1
         },
         {
-          "rank": 22,
-          "title": "CNN Headlines: 24/7 Live News",
-          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
-          "metric": 1152,
-          "meta": {
-            "channel": "CNN",
-            "channel_url": "https://www.youtube.com/@CNN",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 23,
-          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
-          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
-          "metric": 480,
-          "meta": {
-            "channel": "FOX Weather",
-            "channel_url": "https://www.youtube.com/@Foxweather",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 24,
+          "rank": 16,
           "title": "LIVE: ABC 7 New York Eyewitness News",
           "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
-          "metric": 299,
+          "metric": 1982,
           "meta": {
             "channel": "Eyewitness News ABC7NY",
             "channel_url": "https://www.youtube.com/@abc7NY",
@@ -708,38 +595,24 @@
           "days_on_list": 13
         },
         {
-          "rank": 25,
-          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
-          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
-          "metric": 302,
+          "rank": 17,
+          "title": "LIVE: ABC News Live - Thursday, December 17",
+          "url": "https://www.youtube.com/watch?v=36Ml58t81Lw",
+          "metric": 1571,
           "meta": {
-            "channel": "Roland S. Martin",
-            "channel_url": "https://www.youtube.com/@rolandsmartin",
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 7
+          "days_on_list": 1
         },
         {
-          "rank": 26,
-          "title": "ABC13 Houston | Live Local News and Weather",
-          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
-          "metric": 333,
-          "meta": {
-            "channel": "ABC13 Houston",
-            "channel_url": "https://www.youtube.com/@ABC13Houston",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 13
-        },
-        {
-          "rank": 27,
+          "rank": 18,
           "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
           "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
-          "metric": 293,
+          "metric": 1266,
           "meta": {
             "channel": "WRAL",
             "channel_url": "https://www.youtube.com/@WRAL5",
@@ -750,55 +623,41 @@
           "days_on_list": 13
         },
         {
-          "rank": 28,
-          "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-          "url": "https://www.youtube.com/watch?v=Zy8um6RRITs",
-          "metric": 400,
+          "rank": 19,
+          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
+          "metric": 1268,
           "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 11
+          "days_on_list": 14
         },
         {
-          "rank": 29,
-          "title": "LIVE: Trump holds press conference, G20 final day, Alex Pretti shooting, Severe weather, top stories",
-          "url": "https://www.youtube.com/watch?v=erhqQ_V8v60",
-          "metric": 343,
+          "rank": 20,
+          "title": "Local 10 News South Florida, Miami, Fort Lauderdale and the Keys",
+          "url": "https://www.youtube.com/watch?v=fPQYv3QD4_I",
+          "metric": 1550,
           "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
+            "channel": "WPLG Local 10",
+            "channel_url": "https://www.youtube.com/@WPLGLocal10",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 9
         },
         {
-          "rank": 30,
-          "title": "Live Update Of Winter Weather Advisory Posted For Tonight",
-          "url": "https://www.youtube.com/watch?v=xqiTyo8OhzM",
-          "metric": 234,
+          "rank": 21,
+          "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
+          "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
+          "metric": 1584,
           "meta": {
-            "channel": "WDRB+WAVE",
-            "channel_url": "https://www.youtube.com/@WDRBWAVE",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 31,
-          "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
-          "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
-          "metric": 267,
-          "meta": {
-            "channel": "News 12",
-            "channel_url": "https://www.youtube.com/@news12",
+            "channel": "Bloomberg Podcasts",
+            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -806,24 +665,38 @@
           "days_on_list": 10
         },
         {
-          "rank": 32,
-          "title": "Internet Continues CRASHING OUT Over Tucker Christmas Party",
-          "url": "https://www.youtube.com/watch?v=2vhn6lbEIJ0",
-          "metric": 464,
+          "rank": 22,
+          "title": "ABC13 Houston | Live Local News and Weather",
+          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
+          "metric": 1264,
           "meta": {
-            "channel": "The Young Turks",
-            "channel_url": "https://www.youtube.com/@TheYoungTurks",
-            "duration_seconds": 1239,
+            "channel": "ABC13 Houston",
+            "channel_url": "https://www.youtube.com/@ABC13Houston",
+            "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 13
         },
         {
-          "rank": 33,
-          "title": "LIVE UPDATES on west suburban shooting investigation",
+          "rank": 23,
+          "title": "LIVE: 6abc Philadelphia",
+          "url": "https://www.youtube.com/watch?v=sNi1KbGCJ3o",
+          "metric": 205,
+          "meta": {
+            "channel": "6abc Philadelphia",
+            "channel_url": "https://www.youtube.com/@6abcActionNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 24,
+          "title": "LIVE UPDATES: Chicago weather | AccuWeather Alert for more snow moving through area overnight",
           "url": "https://www.youtube.com/watch?v=sj2cWegO1OU",
-          "metric": 167,
+          "metric": 696,
           "meta": {
             "channel": "ABC 7 Chicago",
             "channel_url": "https://www.youtube.com/@ABC7Chicago",
@@ -834,13 +707,139 @@
           "days_on_list": 1
         },
         {
-          "rank": 34,
-          "title": "The Truth About Charlie Kirk, Scientology, and John Mappin",
-          "url": "https://www.youtube.com/watch?v=LX-sg903Gvo",
-          "metric": 181,
+          "rank": 25,
+          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
+          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
+          "metric": 1015,
           "meta": {
-            "channel": "Paramount Tactical",
-            "channel_url": "https://www.youtube.com/@paramounttactical",
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 14
+        },
+        {
+          "rank": 26,
+          "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
+          "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
+          "metric": 788,
+          "meta": {
+            "channel": "News 12",
+            "channel_url": "https://www.youtube.com/@news12",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 10
+        },
+        {
+          "rank": 27,
+          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
+          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
+          "metric": 630,
+          "meta": {
+            "channel": "FOX Weather",
+            "channel_url": "https://www.youtube.com/@Foxweather",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 14
+        },
+        {
+          "rank": 28,
+          "title": "LIVE NEWS: FOX LOCAL Tampa Bay 24/7 Live Stream",
+          "url": "https://www.youtube.com/watch?v=OY1dcr-zr6Q",
+          "metric": 488,
+          "meta": {
+            "channel": "FOX 13 Tampa Bay",
+            "channel_url": "https://www.youtube.com/@fox13tampa",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 29,
+          "title": "CNN Headlines: 24/7 Live News",
+          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
+          "metric": 1777,
+          "meta": {
+            "channel": "CNN",
+            "channel_url": "https://www.youtube.com/@CNN",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 14
+        },
+        {
+          "rank": 30,
+          "title": "LIVE NEWS: FOX LOCAL Atlanta 24/7 Live Stream",
+          "url": "https://www.youtube.com/watch?v=egVaFAi74cI",
+          "metric": 443,
+          "meta": {
+            "channel": "FOX 5 Atlanta",
+            "channel_url": "https://www.youtube.com/@fox5atlanta",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 31,
+          "title": "LIVE: ABC11 Raleigh-Durham",
+          "url": "https://www.youtube.com/watch?v=ueregi3uBNQ",
+          "metric": 429,
+          "meta": {
+            "channel": "ABC11",
+            "channel_url": "https://www.youtube.com/@ABC11WTVD",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 32,
+          "title": "WINK News Live",
+          "url": "https://www.youtube.com/watch?v=mk9vPn0bEfM",
+          "metric": 397,
+          "meta": {
+            "channel": "WINK News",
+            "channel_url": "https://www.youtube.com/@WINKNewsTV",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 33,
+          "title": "LIVE NEWS: FOX LOCAL NY 24/7 Live Stream",
+          "url": "https://www.youtube.com/watch?v=ADXWeM9wsDw",
+          "metric": 467,
+          "meta": {
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 34,
+          "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
+          "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8",
+          "metric": 522,
+          "meta": {
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -849,139 +848,139 @@
         },
         {
           "rank": 35,
-          "title": "LIVE: ABC7 News",
-          "url": "https://www.youtube.com/watch?v=YUJl2vWNsWU",
-          "metric": 149,
+          "title": "LIVE NEWS: FOX LOCAL DC 24/7 Live Stream | FOX 5 DC",
+          "url": "https://www.youtube.com/watch?v=CpYKIeqU1qc",
+          "metric": 333,
           "meta": {
-            "channel": "ABC7 News Bay Area",
-            "channel_url": "https://www.youtube.com/@abc7news",
+            "channel": "FOX 5 Washington DC",
+            "channel_url": "https://www.youtube.com/@fox5dc",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 5
+          "days_on_list": 1
         },
         {
           "rank": 36,
-          "title": "LIVE: ABC30 Central CA",
-          "url": "https://www.youtube.com/watch?v=OWa4603KGkQ",
-          "metric": 155,
+          "title": "News 9 | 24/7 Streaming",
+          "url": "https://www.youtube.com/watch?v=44nvRDCFob0",
+          "metric": 373,
           "meta": {
-            "channel": "ABC30 Action News",
-            "channel_url": "https://www.youtube.com/@ABC30ActionNews",
+            "channel": "Oklahoma's Own",
+            "channel_url": "https://www.youtube.com/@OklahomasOwn",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 37,
-          "title": "Trump snaps over question about corruption",
-          "url": "https://www.youtube.com/watch?v=-OpIzA4yLkg",
-          "metric": 752,
+          "title": "Commerce secretary to face questions over alleged Nvidia AI chip smuggling into China",
+          "url": "https://www.youtube.com/watch?v=NI9NNWZS7Bc",
+          "metric": 180,
           "meta": {
-            "channel": "WKYC Channel 3",
-            "channel_url": "https://www.youtube.com/@WKYCChannel3",
-            "duration_seconds": 92,
-            "published": "25 minutes ago",
+            "channel": "CBS19",
+            "channel_url": "https://www.youtube.com/@CBS19",
+            "duration_seconds": 108,
+            "published": "21 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 38,
-          "title": "Trump snaps over question about corruption",
-          "url": "https://www.youtube.com/watch?v=06v7r76JNsY",
-          "metric": 24152,
+          "title": "Commerce secretary questioned on how China received advanced AI chips illegally",
+          "url": "https://www.youtube.com/watch?v=YhCclIE5IOU",
+          "metric": 90,
           "meta": {
-            "channel": "CNN",
-            "channel_url": "https://www.youtube.com/@CNN",
-            "duration_seconds": 91,
-            "published": "1 hour ago",
+            "channel": "KCENNews",
+            "channel_url": "https://www.youtube.com/@KCENNews",
+            "duration_seconds": 138,
+            "published": "13 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 39,
-          "title": "Trump wraps up G20, touts ‘Doral Declaration’ and extension of Russia-Ukraine ceasefire",
-          "url": "https://www.youtube.com/watch?v=ZeRkzTCS5gM",
-          "metric": 390,
+          "title": "Commerce secretary to testify on Capitol Hill amid Nvidia scandal",
+          "url": "https://www.youtube.com/watch?v=zfsovFoJC1s",
+          "metric": 136,
           "meta": {
-            "channel": "The Washington Examiner",
-            "channel_url": "https://www.youtube.com/@washingtonexaminer",
-            "duration_seconds": 273,
-            "published": "46 minutes ago",
+            "channel": "CBS Detroit",
+            "channel_url": "https://www.youtube.com/@CBSDetroit",
+            "duration_seconds": 146,
+            "published": "23 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 40,
-          "title": "Special Report: Trump touts his successes in closing speech at G20 summit in Florida",
-          "url": "https://www.youtube.com/watch?v=QzStbUIzTko",
-          "metric": 4683,
+          "title": "Lutnick faces questions about how restricted Nvidia chips allegedly ended up in China",
+          "url": "https://www.youtube.com/watch?v=Ah6_fxs_XK4",
+          "metric": 773,
           "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
-            "duration_seconds": 4364,
-            "published": "1 hour ago",
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": 106,
+            "published": "36 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 41,
-          "title": "BREAKING: President Trump Hosts Chinese President Xi For Dinner In Palm Beach After G20 Summit",
-          "url": "https://www.youtube.com/watch?v=P84Ta1AdOqc",
-          "metric": 7017,
+          "title": "Lutnick's High Stakes Nvidia Testimony, Trump Vetoes Epstein Bill | Bloomberg Daybreak: US Edition",
+          "url": "https://www.youtube.com/watch?v=uBeY5hc7o2Q",
+          "metric": 30,
           "meta": {
-            "channel": "Forbes Breaking News",
-            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
-            "duration_seconds": 168,
-            "published": "1 hour ago",
+            "channel": "Bloomberg Podcasts",
+            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
+            "duration_seconds": 1257,
+            "published": "8 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 42,
-          "title": "Trump, Xi having dinner in Florida",
-          "url": "https://www.youtube.com/watch?v=TihBqf8bYiM",
-          "metric": 1683,
+          "title": "Commerce Sec. Lutnick questioned over Nvidia",
+          "url": "https://www.youtube.com/watch?v=0PBdZWmAW7k",
+          "metric": 128,
           "meta": {
-            "channel": "CBS Evening News",
-            "channel_url": "https://www.youtube.com/@CBSEveningNews",
-            "duration_seconds": 151,
-            "published": "1 hour ago",
+            "channel": "KARE 11",
+            "channel_url": "https://www.youtube.com/@kare11",
+            "duration_seconds": 32,
+            "published": "31 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 43,
-          "title": "Trump to meet with Chinese president as G20 summit wraps up",
-          "url": "https://www.youtube.com/watch?v=5vyy1cwBS38",
-          "metric": 1275,
+          "title": "Lutnick to face Senate GRILLING over Nvidia chips, export restrictions",
+          "url": "https://www.youtube.com/watch?v=KVspa8b8jzg",
+          "metric": 1115,
           "meta": {
-            "channel": "KREM 2 News",
-            "channel_url": "https://www.youtube.com/@KREM2NewsSpokane",
-            "duration_seconds": 116,
-            "published": "1 hour ago",
+            "channel": "Fox News",
+            "channel_url": "https://www.youtube.com/@FoxNews",
+            "duration_seconds": 266,
+            "published": "48 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 44,
-          "title": "What to expect as Trump dines with China's Xi Jinping after G20",
-          "url": "https://www.youtube.com/watch?v=0j-KKnSXbvk",
-          "metric": 1274,
+          "title": "'In the HOT SEAT': Lutnick faces HOSTILE Senate hearing on Nvidia chips",
+          "url": "https://www.youtube.com/watch?v=Xqgm3ebLNvM",
+          "metric": 6883,
           "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
-            "duration_seconds": 423,
+            "channel": "MS NOW",
+            "channel_url": "https://www.youtube.com/@msnow",
+            "duration_seconds": 625,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -989,13 +988,13 @@
         },
         {
           "rank": 45,
-          "title": "G20 delegates might be leaving South Florida, ending Doral road closures",
-          "url": "https://www.youtube.com/watch?v=kFOmnm-gv5w",
-          "metric": 269,
+          "title": "What to expect from Commerce Secretary Howard Lutnick’s Senate Banking Committee hearing",
+          "url": "https://www.youtube.com/watch?v=RnAFb0eDm-A",
+          "metric": 2089,
           "meta": {
-            "channel": "CBS Miami",
-            "channel_url": "https://www.youtube.com/@CBSMiami",
-            "duration_seconds": 160,
+            "channel": "POLITICO",
+            "channel_url": "https://www.youtube.com/@POLITICO",
+            "duration_seconds": 1131,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -1003,76 +1002,75 @@
         },
         {
           "rank": 46,
-          "title": "Last day of the G20 summit",
-          "url": "https://www.youtube.com/watch?v=XKwS3TK6LIE",
-          "metric": 680,
+          "title": "GOP races to pass bills before January, Lutnick to testify on Capitol Hill - The Hill | NEWSNATION",
+          "url": "https://www.youtube.com/watch?v=DXZFJoNh_Eg",
+          "metric": 977,
           "meta": {
-            "channel": "KTVN 2 News Nevada",
-            "channel_url": "https://www.youtube.com/@KTVN2NewsNevada",
-            "duration_seconds": 107,
-            "published": "1 hour ago",
+            "channel": "The Hill",
+            "channel_url": "https://www.youtube.com/@thehill",
+            "duration_seconds": 2489,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 47,
-          "title": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-          "url": "https://www.youtube.com/watch?v=Cl-zIZ5HVY0",
-          "metric": 1964,
+          "title": "Lutnick set to face Senate GRILLING over Nvidia chip exports",
+          "url": "https://www.youtube.com/watch?v=uIv5hkREifE",
+          "metric": 2835,
           "meta": {
-            "channel": "Bloomberg Television",
-            "channel_url": "https://www.youtube.com/@markets",
-            "duration_seconds": 372,
-            "published": "1 hour ago",
+            "channel": "Fox Business",
+            "channel_url": "https://www.youtube.com/@FoxBusiness",
+            "duration_seconds": 483,
+            "published": "3 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 48,
-          "title": "President Donald Trump news conference at G20 summit in Florida",
-          "url": "https://www.youtube.com/watch?v=X5KTKkM7Ogg",
-          "metric": 2360,
+          "title": "Lutnick Strikes Combative Tone Ahead of Chips Hearing",
+          "url": "https://www.youtube.com/watch?v=KOBKInwgriw",
+          "metric": 18959,
           "meta": {
-            "channel": "WRTV Indianapolis",
-            "channel_url": "https://www.youtube.com/@wrtv6",
-            "duration_seconds": 4166,
-            "published": "1 hour ago",
+            "channel": "Bloomberg Television",
+            "channel_url": "https://www.youtube.com/@markets",
+            "duration_seconds": 5593,
+            "published": "6 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 49,
-          "title": "Supreme Court declines to intervene in lawsuit over Washington state's trans student athlete rules",
-          "url": "https://www.youtube.com/watch?v=Js9EClVFwfI",
-          "metric": 1016,
+          "title": "Protesters celebrate Philippine VP Sara Duterte's conviction",
+          "url": "https://www.youtube.com/watch?v=VjWrFD7CDO4",
+          "metric": 151,
           "meta": {
-            "channel": "KGW News",
-            "channel_url": "https://www.youtube.com/@KGWNews8",
-            "duration_seconds": 37,
-            "published": "1 hour ago",
+            "channel": "Reuters",
+            "channel_url": "https://www.youtube.com/@Reuters",
+            "duration_seconds": 24,
+            "published": "14 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 50,
-          "title": "The Anti-Trans Legislation You Need to Know About Right Now",
-          "url": "https://www.youtube.com/watch?v=LSooo35zTVY",
-          "metric": 414,
+          "title": "Philippine Vice President Sara Duterte faces a cliff-hanger vote on impeachment",
+          "url": "https://www.youtube.com/watch?v=6qsjWNBy2qE",
+          "metric": 6056,
           "meta": {
-            "channel": "Free Speech TV",
-            "channel_url": "https://www.youtube.com/@freespeechtv",
-            "duration_seconds": 280,
-            "published": "4 days ago",
+            "channel": "Associated Press",
+            "channel_url": "https://www.youtube.com/@AssociatedPress",
+            "duration_seconds": 74,
+            "published": "5 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     },
     {
       "group": "sports",
@@ -1085,186 +1083,172 @@
           "rank": 1,
           "title": "Manchester City v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
           "url": "https://www.youtube.com/watch?v=XD68umVcSxU",
-          "metric": 1566901,
+          "metric": 1644464,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
             "duration_seconds": 787,
-            "published": "3 days ago",
+            "published": "4 days ago",
             "views_approximate": false
           },
           "days_on_list": 3
         },
         {
           "rank": 2,
-          "title": "Chelsea v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
-          "url": "https://www.youtube.com/watch?v=uaApj-2ubIs",
-          "metric": 1363055,
-          "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 813,
-            "published": "10 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 3,
           "title": "No. 14 UCLA Bruins vs No. 11 Indiana Hoosiers Highlights | Final Big Ten Championship",
           "url": "https://www.youtube.com/watch?v=0JIEgafn_p4",
-          "metric": 1138568,
+          "metric": 1148211,
           "meta": {
             "channel": "FOX Sports",
             "channel_url": "https://www.youtube.com/@foxsports",
             "duration_seconds": 959,
-            "published": "9 days ago",
+            "published": "11 days ago",
             "views_approximate": false
           },
           "days_on_list": 7
         },
         {
-          "rank": 4,
-          "title": "How ex-Raptors forward Jontay Porter bet on his games, what happened when he was caught | 60 Minutes",
-          "url": "https://www.youtube.com/watch?v=0RslSpHL0vc",
-          "metric": 1188251,
+          "rank": 3,
+          "title": "Deontay Wilder vs. Martin Bakole FULL Highlights | Netflix",
+          "url": "https://www.youtube.com/watch?v=d_JIPhIXIi0",
+          "metric": 4518130,
           "meta": {
-            "channel": "60 Minutes",
-            "channel_url": "https://www.youtube.com/@60minutes",
-            "duration_seconds": 1593,
-            "published": "8 days ago",
+            "channel": null,
+            "channel_url": null,
+            "duration_seconds": 175,
+            "published": "5 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "Tottenham Hotspur v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 12/6/2026",
+          "url": "https://www.youtube.com/watch?v=PTyeUoG4fNA",
+          "metric": 752360,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 636,
+            "published": "10 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Arsenal v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
-          "url": "https://www.youtube.com/watch?v=Qvuo_RJERZw",
-          "metric": 1739891,
-          "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 1046,
-            "published": "2 weeks ago",
-            "views_approximate": false
-          },
-          "days_on_list": 10
-        },
-        {
-          "rank": 6,
           "title": "Brentford v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
           "url": "https://www.youtube.com/watch?v=ZYsWhZm_eRI",
-          "metric": 569825,
+          "metric": 571344,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
             "duration_seconds": 624,
-            "published": "10 days ago",
+            "published": "11 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Georgia vs Texas LIVE | NCAAF Live Scoreboard & Play-by-Play",
+          "url": "https://www.youtube.com/watch?v=3Z8fM-5T3o8",
+          "metric": 559679,
+          "meta": {
+            "channel": "Sports Lounge",
+            "channel_url": "https://www.youtube.com/@Sportslounge7",
+            "duration_seconds": 15435,
+            "published": "Streamed 11 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "NFL Predictions and Picks for EVERY Week 15 Game [49ers at Chargers] | Best Bets ✅",
-          "url": "https://www.youtube.com/watch?v=bJg_St_MUJ8",
-          "metric": 8697,
+          "title": "NFL Week 15 Storylines: Shedeur Sanders success, Potential Super Bowl matchup & more",
+          "url": "https://www.youtube.com/watch?v=y9OgRvW6QB4",
+          "metric": 10161,
           "meta": {
-            "channel": "CBS Sports",
-            "channel_url": "https://www.youtube.com/@CBSSports",
-            "duration_seconds": 3255,
-            "published": "2 hours ago",
+            "channel": null,
+            "channel_url": null,
+            "duration_seconds": 4263,
+            "published": "16 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Thomas Castellanos ruled ineligible; CFP first-round previews | Rushing the Field (FULL)",
-          "url": "https://www.youtube.com/watch?v=1TIb3mzGUqc",
-          "metric": 36,
+          "title": "South Alabama vs. Fresno State College Football Highlights | San Juan Bowl Condensed Game",
+          "url": "https://www.youtube.com/watch?v=mnYwSg2moSI",
+          "metric": 54275,
           "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 3005,
-            "published": "21 minutes ago",
+            "channel": null,
+            "channel_url": null,
+            "duration_seconds": 1231,
+            "published": "7 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Jaguars dominate Steelers in a rainy Monday Night Football matchup",
-          "url": "https://www.youtube.com/watch?v=NrYojnQNwBg",
-          "metric": 711,
+          "title": "Rory McIlroy INSANE Shot with Putter from 150yds | 2026 Optum Golf Channel Games | Golf Channel",
+          "url": "https://www.youtube.com/watch?v=suaF-TTiuWE",
+          "metric": 104594,
           "meta": {
-            "channel": "WTAE-TV Pittsburgh",
-            "channel_url": "https://www.youtube.com/@WTAE",
-            "duration_seconds": 66,
-            "published": "3 hours ago",
+            "channel": "Golf Channel",
+            "channel_url": "https://www.youtube.com/@GolfChannel",
+            "duration_seconds": 100,
+            "published": "5 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "49ers vs. Chargers TNF Predictions: Can Herbert Stop 12-1 San Francisco?",
-          "url": "https://www.youtube.com/watch?v=s2JNyujWQ78",
-          "metric": 20,
+          "title": "Watch highlights of the Celtics’ seventh straight win",
+          "url": "https://www.youtube.com/watch?v=BjShpgiHI5Q",
+          "metric": 364,
           "meta": {
-            "channel": "Pro Football Network",
-            "channel_url": "https://www.youtube.com/@PFN365",
-            "duration_seconds": 216,
-            "published": "4 hours ago",
+            "channel": "NBC10 Boston",
+            "channel_url": "https://www.youtube.com/@NBC10Boston",
+            "duration_seconds": 117,
+            "published": "7 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Texans Claim Christian Barmore Off Waivers; Patriots Lose A Starter for Nothing",
-          "url": "https://www.youtube.com/watch?v=loW_anDgHvY",
-          "metric": 633,
+          "title": "Watch highlights of the Lakers’ win over the Timberwolves as Luka makes history",
+          "url": "https://www.youtube.com/watch?v=dO8YUQeCJx0",
+          "metric": 284,
           "meta": {
-            "channel": "NESN",
-            "channel_url": "https://www.youtube.com/@NESN",
-            "duration_seconds": 1088,
-            "published": "3 hours ago",
+            "channel": "NBCLA",
+            "channel_url": "https://www.youtube.com/@NBCLA",
+            "duration_seconds": 119,
+            "published": "4 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "'He's doing the boring very well' - Dan O on Shedeur Sanders leading Browns' offense 🔥 | NFL Live",
-          "url": "https://www.youtube.com/watch?v=qQnx2IL2J_g",
-          "metric": 25280,
+          "title": "Andi Jackson leaves Nebraska volleyball for Supernovas",
+          "url": "https://www.youtube.com/watch?v=d3ZpU-4J3nM",
+          "metric": 460,
           "meta": {
-            "channel": "ESPN",
-            "channel_url": "https://www.youtube.com/@espn",
-            "duration_seconds": 806,
-            "published": "4 hours ago",
+            "channel": "KMTV 3 News Now",
+            "channel_url": "https://www.youtube.com/@KMTVAction3News",
+            "duration_seconds": 32,
+            "published": "17 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     }
   ],
-  "errors": [
-    {
-      "group": "gaming",
-      "error": "402 spend_cap_reached"
-    },
-    {
-      "group": "news",
-      "error": "402 spend_cap_reached"
-    },
-    {
-      "group": "sports",
-      "error": "402 spend_cap_reached"
-    }
-  ]
+  "errors": []
 }

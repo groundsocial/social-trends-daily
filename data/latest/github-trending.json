@@ -6,8 +6,8 @@
   "endpoint": "github.trending.repositories",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-16T01:52:08.387Z",
-  "days_collected": 15,
+  "updated_at": "2026-12-17T12:18:48.005Z",
+  "days_collected": 16,
   "groups": [
     {
       "group": "all",
@@ -18,149 +18,148 @@
       "items": [
         {
           "rank": 1,
-          "title": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "metric": 1685,
-          "meta": {
-            "description": "Autonomous Hacking Agent for Red Team",
-            "language": "Python",
-            "stars": 16160,
-            "forks": 2882
-          },
-          "days_on_list": 5
-        },
-        {
-          "rank": 2,
-          "title": "heygen-com/hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "metric": 3193,
-          "meta": {
-            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-            "language": "TypeScript",
-            "stars": 106833,
-            "forks": 10090
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 3,
-          "title": "NousResearch/hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "metric": 672,
-          "meta": {
-            "description": "The agent that grows with you",
-            "language": "Python",
-            "stars": 273053,
-            "forks": 62568
-          },
-          "days_on_list": 5
-        },
-        {
-          "rank": 4,
-          "title": "horizon-rust/horizon",
-          "url": "https://github.com/horizon-rust/horizon",
-          "metric": 1216,
-          "meta": {
-            "description": "Minecraft 26.3 rewritten in Rust.",
-            "language": "Rust",
-            "stars": 14036,
-            "forks": 2556
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 5,
-          "title": "twobirdsfly/Hentai-Park",
-          "url": "https://github.com/twobirdsfly/Hentai-Park",
-          "metric": 2654,
-          "meta": {
-            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-            "language": "TypeScript",
-            "stars": 17381,
-            "forks": 2026
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 6,
-          "title": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "metric": 588,
-          "meta": {
-            "description": "An agentic skills framework & software development methodology that works.",
-            "language": "Shell",
-            "stars": 338555,
-            "forks": 30208
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 7,
-          "title": "mksglu/context-mode",
-          "url": "https://github.com/mksglu/context-mode",
-          "metric": 968,
-          "meta": {
-            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-            "language": "JavaScript",
-            "stars": 41219,
-            "forks": 2728
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 8,
-          "title": "shiyu-coder/Kronos",
-          "url": "https://github.com/shiyu-coder/Kronos",
-          "metric": 76,
-          "meta": {
-            "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-            "language": "Python",
-            "stars": 49465,
-            "forks": 8278
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 9,
-          "title": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "metric": 953,
-          "meta": {
-            "description": "Skills for Real Engineers. Straight from my .agents directory.",
-            "language": "Shell",
-            "stars": 348360,
-            "forks": 29590
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 10,
-          "title": "danieldaeschle/rusty-teams",
-          "url": "https://github.com/danieldaeschle/rusty-teams",
-          "metric": 621,
-          "meta": {
-            "description": "A fast, native Microsoft Teams chat client.",
-            "language": "Rust",
-            "stars": 1903,
-            "forks": 218
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
           "title": "openai/plugins",
           "url": "https://github.com/openai/plugins",
-          "metric": 106,
+          "metric": 1238,
           "meta": {
             "description": "OpenAI Plugins",
             "language": "JavaScript",
-            "stars": 9234,
-            "forks": 1195
+            "stars": 10717,
+            "forks": 1303
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 2,
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "metric": 1341,
+          "meta": {
+            "description": "Skills for Real Engineers. Straight from my .agents directory.",
+            "language": "Shell",
+            "stars": 350288,
+            "forks": 29709
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 3,
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "metric": 1270,
+          "meta": {
+            "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+            "language": "HTML",
+            "stars": 71940,
+            "forks": 7071
           },
           "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "metric": 242,
+          "meta": {
+            "description": "Skills for the Gemini API, SDK and model/agent interactions",
+            "language": "Python",
+            "stars": 5645,
+            "forks": 626
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "metric": 669,
+          "meta": {
+            "description": "A fast, native Microsoft Teams chat client.",
+            "language": "Rust",
+            "stars": 2889,
+            "forks": 309
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 6,
+          "title": "gofiber/fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "metric": 388,
+          "meta": {
+            "description": "⚡️ Express inspired web framework written in Go",
+            "language": "Go",
+            "stars": 40845,
+            "forks": 2245
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "metric": 359,
+          "meta": {
+            "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+            "language": "Python",
+            "stars": 64940,
+            "forks": 11555
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "metric": 366,
+          "meta": {
+            "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+            "language": "Go",
+            "stars": 40674,
+            "forks": 1076
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "metric": 388,
+          "meta": {
+            "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+            "language": "C#",
+            "stars": 2045,
+            "forks": 146
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "metric": 1432,
+          "meta": {
+            "description": "Autonomous Hacking Agent for Red Team",
+            "language": "Python",
+            "stars": 18595,
+            "forks": 3186
+          },
+          "days_on_list": 6
+        },
+        {
+          "rank": 11,
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "metric": 576,
+          "meta": {
+            "description": "An agentic skills framework & software development methodology that works.",
+            "language": "Shell",
+            "stars": 339460,
+            "forks": 30229
+          },
+          "days_on_list": 5
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     },
     {
       "group": "python",
@@ -171,201 +170,122 @@
       "items": [
         {
           "rank": 1,
-          "title": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "metric": 1685,
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "metric": 242,
           "meta": {
-            "description": "Autonomous Hacking Agent for Red Team",
+            "description": "Skills for the Gemini API, SDK and model/agent interactions",
             "language": "Python",
-            "stars": 16160,
-            "forks": 2882
+            "stars": 5645,
+            "forks": 626
           },
-          "days_on_list": 7
+          "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "NousResearch/hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "metric": 672,
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "metric": 359,
           "meta": {
-            "description": "The agent that grows with you",
+            "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
             "language": "Python",
-            "stars": 273053,
-            "forks": 62568
+            "stars": 64940,
+            "forks": 11555
           },
-          "days_on_list": 5
+          "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "shiyu-coder/Kronos",
-          "url": "https://github.com/shiyu-coder/Kronos",
-          "metric": 76,
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "metric": 1432,
           "meta": {
-            "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+            "description": "Autonomous Hacking Agent for Red Team",
             "language": "Python",
-            "stars": 49465,
-            "forks": 8278
+            "stars": 18595,
+            "forks": 3186
           },
-          "days_on_list": 4
+          "days_on_list": 8
         },
         {
           "rank": 4,
-          "title": "microsoft/markitdown",
-          "url": "https://github.com/microsoft/markitdown",
-          "metric": 274,
+          "title": "vllm-project/vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "metric": 157,
           "meta": {
-            "description": "Python tool for converting files and office documents to Markdown.",
+            "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
             "language": "Python",
-            "stars": 202138,
-            "forks": 15493
-          },
-          "days_on_list": 5
-        },
-        {
-          "rank": 5,
-          "title": "Anjok07/ultimatevocalremovergui",
-          "url": "https://github.com/Anjok07/ultimatevocalremovergui",
-          "metric": 105,
-          "meta": {
-            "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
-            "language": "Python",
-            "stars": 27998,
-            "forks": 2162
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 6,
-          "title": "google-research/harness2",
-          "url": "https://github.com/google-research/harness2",
-          "metric": 246,
-          "meta": {
-            "description": null,
-            "language": "Python",
-            "stars": 29023,
-            "forks": 2911
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 7,
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "metric": 726,
-          "meta": {
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-            "language": "Python",
-            "stars": 128502,
-            "forks": 14458
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 8,
-          "title": "Alishahryar1/free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "metric": 651,
-          "meta": {
-            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-            "language": "Python",
-            "stars": 80468,
-            "forks": 12493
+            "stars": 3444,
+            "forks": 3064
           },
           "days_on_list": 4
         },
         {
+          "rank": 5,
+          "title": "anthropics/knowledge-work-plugins",
+          "url": "https://github.com/anthropics/knowledge-work-plugins",
+          "metric": 196,
+          "meta": {
+            "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+            "language": "Python",
+            "stars": 38349,
+            "forks": 4328
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "MemPalace/mempalace",
+          "url": "https://github.com/MemPalace/mempalace",
+          "metric": 18,
+          "meta": {
+            "description": "The best-benchmarked open-source AI memory system. And it's free.",
+            "language": "Python",
+            "stars": 60975,
+            "forks": 7694
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "Wan-Video/Wan2.1",
+          "url": "https://github.com/Wan-Video/Wan2.1",
+          "metric": 50,
+          "meta": {
+            "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+            "language": "Python",
+            "stars": 17709,
+            "forks": 4289
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "jamwithai/production-agentic-rag-course",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "metric": 442,
+          "meta": {
+            "description": null,
+            "language": "Python",
+            "stars": 11115,
+            "forks": 2372
+          },
+          "days_on_list": 1
+        },
+        {
           "rank": 9,
-          "title": "MervinPraison/PraisonAI",
-          "url": "https://github.com/MervinPraison/PraisonAI",
-          "metric": 23,
+          "title": "apache/superset",
+          "url": "https://github.com/apache/superset",
+          "metric": 32,
           "meta": {
-            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
+            "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
             "language": "Python",
-            "stars": 10494,
-            "forks": 1889
+            "stars": 75993,
+            "forks": 18714
           },
-          "days_on_list": 5
-        },
-        {
-          "rank": 10,
-          "title": "antoniaci/blackbird",
-          "url": "https://github.com/antoniaci/blackbird",
-          "metric": 80,
-          "meta": {
-            "description": "An OSINT tool to search for accounts by username and email in social networks.",
-            "language": "Python",
-            "stars": 11257,
-            "forks": 1733
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 11,
-          "title": "anthropics/claude-plugins-official",
-          "url": "https://github.com/anthropics/claude-plugins-official",
-          "metric": 70,
-          "meta": {
-            "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-            "language": "Python",
-            "stars": 49956,
-            "forks": 5312
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "openai/skills",
-          "url": "https://github.com/openai/skills",
-          "metric": 460,
-          "meta": {
-            "description": "Skills Catalog for Codex",
-            "language": "Python",
-            "stars": 30241,
-            "forks": 2250
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 13,
-          "title": "beenuar/AiSOC",
-          "url": "https://github.com/beenuar/AiSOC",
-          "metric": 153,
-          "meta": {
-            "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-            "language": "Python",
-            "stars": 9009,
-            "forks": 997
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "oraios/serena",
-          "url": "https://github.com/oraios/serena",
-          "metric": 36,
-          "meta": {
-            "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
-            "language": "Python",
-            "stars": 32278,
-            "forks": 2234
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "VectifyAI/PageIndex",
-          "url": "https://github.com/VectifyAI/PageIndex",
-          "metric": 47,
-          "meta": {
-            "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-            "language": "Python",
-            "stars": 41332,
-            "forks": 3546
-          },
-          "days_on_list": 3
+          "days_on_list": 2
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     },
     {
       "group": "typescript",
@@ -376,188 +296,213 @@
       "items": [
         {
           "rank": 1,
-          "title": "heygen-com/hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "metric": 3193,
+          "title": "clash-verge-rev/clash-verge-rev",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+          "metric": 339,
           "meta": {
-            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+            "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
             "language": "TypeScript",
-            "stars": 106833,
-            "forks": 10090
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 2,
-          "title": "twobirdsfly/Hentai-Park",
-          "url": "https://github.com/twobirdsfly/Hentai-Park",
-          "metric": 2654,
-          "meta": {
-            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-            "language": "TypeScript",
-            "stars": 17381,
-            "forks": 2026
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 3,
-          "title": "paperclipai/paperclip",
-          "url": "https://github.com/paperclipai/paperclip",
-          "metric": 265,
-          "meta": {
-            "description": "The open-source app everyone uses to manage agents at work",
-            "language": "TypeScript",
-            "stars": 122203,
-            "forks": 20423
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 4,
-          "title": "KeygraphHQ/shannon",
-          "url": "https://github.com/KeygraphHQ/shannon",
-          "metric": 489,
-          "meta": {
-            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-            "language": "TypeScript",
-            "stars": 54452,
-            "forks": 6661
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 5,
-          "title": "cursor/plugins",
-          "url": "https://github.com/cursor/plugins",
-          "metric": 594,
-          "meta": {
-            "description": "Cursor plugin specification and official plugins",
-            "language": "TypeScript",
-            "stars": 25328,
-            "forks": 2939
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 6,
-          "title": "pmndrs/react-three-fiber",
-          "url": "https://github.com/pmndrs/react-three-fiber",
-          "metric": 38,
-          "meta": {
-            "description": "🇨🇭 A React renderer for Three.js",
-            "language": "TypeScript",
-            "stars": 34421,
-            "forks": 2198
+            "stars": 165352,
+            "forks": 11832
           },
           "days_on_list": 1
         },
         {
-          "rank": 7,
-          "title": "motiondivision/motion",
-          "url": "https://github.com/motiondivision/motion",
-          "metric": 128,
+          "rank": 2,
+          "title": "mermaid-js/mermaid",
+          "url": "https://github.com/mermaid-js/mermaid",
+          "metric": 52,
           "meta": {
-            "description": "A modern animation library for React and JavaScript",
+            "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
             "language": "TypeScript",
-            "stars": 36684,
-            "forks": 1741
+            "stars": 91549,
+            "forks": 9629
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "yikart/AiToEarn",
+          "url": "https://github.com/yikart/AiToEarn",
+          "metric": 215,
+          "meta": {
+            "description": "Let's use AI to Earn!",
+            "language": "TypeScript",
+            "stars": 29728,
+            "forks": 5140
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "metric": 1245,
+          "meta": {
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+            "language": "TypeScript",
+            "stars": 502391,
+            "forks": 120329
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "metric": 670,
+          "meta": {
+            "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+            "language": "TypeScript",
+            "stars": 2613,
+            "forks": 186
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "metric": 1633,
+          "meta": {
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+            "language": "TypeScript",
+            "stars": 109386,
+            "forks": 10186
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 7,
+          "title": "Expensify/App",
+          "url": "https://github.com/Expensify/App",
+          "metric": 5,
+          "meta": {
+            "description": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
+            "language": "TypeScript",
+            "stars": 5133,
+            "forks": 4189
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "konvajs/konva",
-          "url": "https://github.com/konvajs/konva",
-          "metric": 43,
+          "title": "CodeWithCJ/SparkyFitness",
+          "url": "https://github.com/CodeWithCJ/SparkyFitness",
+          "metric": 157,
           "meta": {
-            "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
+            "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
             "language": "TypeScript",
-            "stars": 15256,
-            "forks": 1120
+            "stars": 7386,
+            "forks": 543
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "motion-canvas/motion-canvas",
-          "url": "https://github.com/motion-canvas/motion-canvas",
-          "metric": 77,
+          "title": "sun168567/cc-desk-tunnel",
+          "url": "https://github.com/sun168567/cc-desk-tunnel",
+          "metric": 32,
           "meta": {
-            "description": "Visualize Your Ideas With Code",
+            "description": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal",
             "language": "TypeScript",
-            "stars": 21136,
-            "forks": 1065
+            "stars": 1784,
+            "forks": 299
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "koush/scrypted",
-          "url": "https://github.com/koush/scrypted",
-          "metric": 50,
+          "title": "mastra-ai/mastra",
+          "url": "https://github.com/mastra-ai/mastra",
+          "metric": 23,
           "meta": {
-            "description": "Scrypted is a high performance video integration and automation platform",
+            "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
             "language": "TypeScript",
-            "stars": 6284,
-            "forks": 467
+            "stars": 30248,
+            "forks": 3226
           },
-          "days_on_list": 2
+          "days_on_list": 4
         },
         {
           "rank": 11,
-          "title": "google/brotli",
-          "url": "https://github.com/google/brotli",
-          "metric": 5,
+          "title": "emilkowalski/sonner",
+          "url": "https://github.com/emilkowalski/sonner",
+          "metric": 24,
           "meta": {
-            "description": "Brotli compression format",
+            "description": "An opinionated toast component for React.",
             "language": "TypeScript",
-            "stars": 15242,
-            "forks": 1434
+            "stars": 13530,
+            "forks": 516
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "ocsjs/ocsjs",
-          "url": "https://github.com/ocsjs/ocsjs",
-          "metric": 89,
+          "title": "elder-plinius/T3MP3ST",
+          "url": "https://github.com/elder-plinius/T3MP3ST",
+          "metric": 84,
           "meta": {
-            "description": "OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。",
+            "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
             "language": "TypeScript",
-            "stars": 6078,
-            "forks": 409
+            "stars": 7350,
+            "forks": 1555
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "AgnesAI-Labs/agnes-harness",
-          "url": "https://github.com/AgnesAI-Labs/agnes-harness",
-          "metric": 172,
+          "title": "ui-layouts/uilayouts",
+          "url": "https://github.com/ui-layouts/uilayouts",
+          "metric": 11,
           "meta": {
-            "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+            "description": "UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.",
             "language": "TypeScript",
-            "stars": 4592,
-            "forks": 571
+            "stars": 3950,
+            "forks": 250
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "openclaw/openclaw",
-          "url": "https://github.com/openclaw/openclaw",
-          "metric": 143,
+          "title": "cloudflare/cloudflare-os",
+          "url": "https://github.com/cloudflare/cloudflare-os",
+          "metric": 58,
           "meta": {
-            "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+            "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
             "language": "TypeScript",
-            "stars": 396262,
-            "forks": 83210
+            "stars": 12069,
+            "forks": 1519
           },
-          "days_on_list": 5
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "dembrandt/dembrandt",
+          "url": "https://github.com/dembrandt/dembrandt",
+          "metric": 27,
+          "meta": {
+            "description": "Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.",
+            "language": "TypeScript",
+            "stars": 4306,
+            "forks": 366
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "truefoundry/trueforge",
+          "url": "https://github.com/truefoundry/trueforge",
+          "metric": 263,
+          "meta": {
+            "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+            "language": "TypeScript",
+            "stars": 7220,
+            "forks": 621
+          },
+          "days_on_list": 1
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     },
     {
       "group": "rust",
@@ -568,141 +513,136 @@
       "items": [
         {
           "rank": 1,
-          "title": "horizon-rust/horizon",
-          "url": "https://github.com/horizon-rust/horizon",
-          "metric": 1216,
-          "meta": {
-            "description": "Minecraft 26.3 rewritten in Rust.",
-            "language": "Rust",
-            "stars": 14037,
-            "forks": 2556
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 2,
           "title": "danieldaeschle/rusty-teams",
           "url": "https://github.com/danieldaeschle/rusty-teams",
-          "metric": 621,
+          "metric": 669,
           "meta": {
             "description": "A fast, native Microsoft Teams chat client.",
             "language": "Rust",
-            "stars": 1904,
-            "forks": 218
+            "stars": 2889,
+            "forks": 309
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 2,
+          "title": "degenview/degenview",
+          "url": "https://github.com/degenview/degenview",
+          "metric": 26,
+          "meta": {
+            "description": "Open-source TradingView alternative with Pine script support",
+            "language": "Rust",
+            "stars": 449,
+            "forks": 122
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "AlexsJones/llmfit",
-          "url": "https://github.com/AlexsJones/llmfit",
-          "metric": 486,
+          "title": "t8y2/dbx",
+          "url": "https://github.com/t8y2/dbx",
+          "metric": 226,
           "meta": {
-            "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
             "language": "Rust",
-            "stars": 41151,
-            "forks": 2957
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 4,
-          "title": "malisper/pgrust",
-          "url": "https://github.com/malisper/pgrust",
-          "metric": 35,
-          "meta": {
-            "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
-            "language": "Rust",
-            "stars": 6695,
-            "forks": 277
+            "stars": 33741,
+            "forks": 3040
           },
           "days_on_list": 4
         },
         {
-          "rank": 5,
-          "title": "longbridge/gpui-kit",
-          "url": "https://github.com/longbridge/gpui-kit",
-          "metric": 467,
+          "rank": 4,
+          "title": "storytold/pdfcraft",
+          "url": "https://github.com/storytold/pdfcraft",
+          "metric": 199,
           "meta": {
-            "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+            "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
             "language": "Rust",
-            "stars": 22991,
-            "forks": 1444
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 6,
-          "title": "cjpais/Handy",
-          "url": "https://github.com/cjpais/Handy",
-          "metric": 159,
-          "meta": {
-            "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-            "language": "Rust",
-            "stars": 42749,
-            "forks": 4088
+            "stars": 23735,
+            "forks": 8107
           },
           "days_on_list": 1
         },
         {
-          "rank": 7,
-          "title": "openai/codex",
-          "url": "https://github.com/openai/codex",
-          "metric": 193,
+          "rank": 5,
+          "title": "ardia-browser/ardia",
+          "url": "https://github.com/ardia-browser/ardia",
+          "metric": 146,
           "meta": {
-            "description": "Coding agent that runs in your terminal",
+            "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
             "language": "Rust",
-            "stars": 138667,
-            "forks": 21953
+            "stars": 4534,
+            "forks": 595
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
-          "rank": 8,
-          "title": "rust-lang/rust",
-          "url": "https://github.com/rust-lang/rust",
-          "metric": 68,
+          "rank": 6,
+          "title": "Automattic/harper",
+          "url": "https://github.com/Automattic/harper",
+          "metric": 36,
           "meta": {
-            "description": "Empowering everyone to build reliable and efficient software.",
+            "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
             "language": "Rust",
-            "stars": 121534,
-            "forks": 16541
+            "stars": 18450,
+            "forks": 932
           },
           "days_on_list": 2
         },
         {
-          "rank": 9,
-          "title": "NextAgentX/qoder-trae-workbuddy-switch",
-          "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
-          "metric": 31,
+          "rank": 7,
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "metric": 644,
           "meta": {
-            "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
+            "description": "Minecraft 26.3 rewritten in Rust.",
             "language": "Rust",
-            "stars": 631,
-            "forks": 129
+            "stars": 15070,
+            "forks": 2521
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 8,
+          "title": "FortoGraphy/prism-download-manager",
+          "url": "https://github.com/FortoGraphy/prism-download-manager",
+          "metric": 319,
+          "meta": {
+            "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+            "language": "Rust",
+            "stars": 5258,
+            "forks": 301
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "rolldown/rolldown",
+          "url": "https://github.com/rolldown/rolldown",
+          "metric": 10,
+          "meta": {
+            "description": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.",
+            "language": "Rust",
+            "stars": 14180,
+            "forks": 1003
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 10,
+          "title": "rust-unofficial/awesome-rust",
+          "url": "https://github.com/rust-unofficial/awesome-rust",
+          "metric": 47,
+          "meta": {
+            "description": "A curated list of Rust code and resources.",
+            "language": "Rust",
+            "stars": 61554,
+            "forks": 3962
           },
           "days_on_list": 1
         }
-      ],
-      "stale_since": "2026-12-16T01:52:08.387Z"
+      ]
     }
   ],
-  "errors": [
-    {
-      "group": "all",
-      "error": "402 spend_cap_reached"
-    },
-    {
-      "group": "python",
-      "error": "402 spend_cap_reached"
-    },
-    {
-      "group": "typescript",
-      "error": "402 spend_cap_reached"
-    },
-    {
-      "group": "rust",
-      "error": "402 spend_cap_reached"
-    }
-  ]
+  "errors": []
 }
