@@ -4,8 +4,8 @@ What's trending across Google, YouTube, TikTok, Apple Music, GitHub, Hacker News
 
 <!-- badges:start -->
 [![Update data](https://github.com/shivanshmehendiratta/social-trends-daily/actions/workflows/update.yml/badge.svg)](https://github.com/shivanshmehendiratta/social-trends-daily/actions/workflows/update.yml)
-![Last updated](https://img.shields.io/badge/updated-2026--12--17-2a78d6)
-![Days collected](https://img.shields.io/badge/days%20collected-16-2a78d6)
+![Last updated](https://img.shields.io/badge/updated-2026--12--18-2a78d6)
+![Days collected](https://img.shields.io/badge/days%20collected-17-2a78d6)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
 [![Collected with Groundsocial](https://img.shields.io/badge/collected%20with-Groundsocial-0b0b0b)](https://groundsocial.dev/?ref=social-trends-daily)
@@ -82,7 +82,7 @@ df[df.group == "all"].groupby("title").date.nunique().sort_values(ascending=Fals
 ## Today's snapshot
 
 <!-- snapshot:start -->
-_Snapshot from 2026-12-17 (UTC). Full lists in [data/latest](data/latest)._
+_Snapshot from 2026-12-18 (UTC). Full lists in [data/latest](data/latest)._
 
 ![Top Google searches, US](charts/google-trends-us.svg)
 
@@ -90,16 +90,16 @@ _Snapshot from 2026-12-17 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | searches | days on list |
 |---:|---|---:|---:|
-| 1 | [lakers vs timberwolves](https://trends.google.com/trends/explore?q=lakers%20vs%20timberwolves&geo=US&date=now%201-d) | 500K | 1 |
-| 2 | [knicks vs pelicans](https://trends.google.com/trends/explore?q=knicks%20vs%20pelicans&geo=US&date=now%201-d) | 100K | 1 |
-| 3 | [spurs vs raptors](https://trends.google.com/trends/explore?q=spurs%20vs%20raptors&geo=US&date=now%201-d) | 100K | 1 |
-| 4 | [warriors vs pacers](https://trends.google.com/trends/explore?q=warriors%20vs%20pacers&geo=US&date=now%201-d) | 100K | 1 |
-| 5 | [aaron gordon](https://trends.google.com/trends/explore?q=aaron%20gordon&geo=US&date=now%201-d) | 100K | 1 |
-| 6 | [liverpool vs bournemouth](https://trends.google.com/trends/explore?q=liverpool%20vs%20bournemouth&geo=US&date=now%201-d) | 100K | 1 |
-| 7 | [psg vs mamelodi sundowns](https://trends.google.com/trends/explore?q=psg%20vs%20mamelodi%20sundowns&geo=US&date=now%201-d) | 100K | 2 |
-| 8 | [trump veto](https://trends.google.com/trends/explore?q=trump%20veto&geo=US&date=now%201-d) | 50K | 1 |
-| 9 | [heat vs grizzlies](https://trends.google.com/trends/explore?q=heat%20vs%20grizzlies&geo=US&date=now%201-d) | 50K | 1 |
-| 10 | [survivor finale](https://trends.google.com/trends/explore?q=survivor%20finale&geo=US&date=now%201-d) | 50K | 1 |
+| 1 | [chargers](https://trends.google.com/trends/explore?q=chargers&geo=US&date=now%201-d) | 500K | 1 |
+| 2 | [real ávila vs real madrid](https://trends.google.com/trends/explore?q=real%20%C3%A1vila%20vs%20real%20madrid&geo=US&date=now%201-d) | 200K | 1 |
+| 3 | [tommy tuberville](https://trends.google.com/trends/explore?q=tommy%20tuberville&geo=US&date=now%201-d) | 200K | 1 |
+| 4 | [mavericks vs 76ers](https://trends.google.com/trends/explore?q=mavericks%20vs%2076ers&geo=US&date=now%201-d) | 100K | 1 |
+| 5 | [is there a post credit scene in doomsday](https://trends.google.com/trends/explore?q=is%20there%20a%20post%20credit%20scene%20in%20doomsday&geo=US&date=now%201-d) | 100K | 1 |
+| 6 | [nfl standings 49ers](https://trends.google.com/trends/explore?q=nfl%20standings%2049ers&geo=US&date=now%201-d) | 100K | 1 |
+| 7 | [pitt volleyball](https://trends.google.com/trends/explore?q=pitt%20volleyball&geo=US&date=now%201-d) | 100K | 1 |
+| 8 | [real ávila - real madrid](https://trends.google.com/trends/explore?q=real%20%C3%A1vila%20-%20real%20madrid&geo=US&date=now%201-d) | 100K | 1 |
+| 9 | [doomsday box office](https://trends.google.com/trends/explore?q=doomsday%20box%20office&geo=US&date=now%201-d) | 100K | 1 |
+| 10 | [michael durrell](https://trends.google.com/trends/explore?q=michael%20durrell&geo=US&date=now%201-d) | 50K | 1 |
 
 ![GitHub trending today](charts/github-trending.svg)
 
@@ -107,40 +107,40 @@ _Snapshot from 2026-12-17 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | stars today | days on list |
 |---:|---|---:|---:|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | 1.2K | 2 |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 1.3K | 4 |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 1.3K | 1 |
-| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 242 | 1 |
-| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 669 | 2 |
-| 6 | [gofiber/fiber](https://github.com/gofiber/fiber) | 388 | 1 |
-| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | 359 | 1 |
-| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 366 | 1 |
-| 9 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 388 | 1 |
-| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 1.4K | 6 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 1.2K | 5 |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 812 | 1 |
+| 3 | [openai/plugins](https://github.com/openai/plugins) | 1.1K | 3 |
+| 4 | [php/php-src](https://github.com/php/php-src) | 17 | 1 |
+| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 711 | 2 |
+| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | 715 | 2 |
+| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 1.2K | 2 |
+| 8 | [obra/superpowers](https://github.com/obra/superpowers) | 715 | 6 |
+| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 137 | 1 |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 16 | 1 |
 
 **Top videos board, US, past 7 days**
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
-| 1 | [I just used Tasks in Gemini to build my dream parent tracker #googlepartner @go…](https://www.tiktok.com/@kanekallaway/video/7712166611398053150) | 40.3M | 4 |
-| 2 | [#Ad Proud of where I am and excited for what's next with Wegovy®. #WegovyPartner](https://www.tiktok.com/@djkhaled/video/7707300670386261262) | 36.3M | 2 |
-| 3 | [The perfect angle is worth solving for. FlexCam helps you find it. 📸 Comment t…](https://www.tiktok.com/@thepacman82/video/7665461191656967438) | 27.7M | 13 |
-| 4 | [Yesterday, I spent the day cooking over 100 Thanksgiving meals for NYC’s delive…](https://www.tiktok.com/@eitan/video/7712879569245588766) | 24M | 5 |
+| 1 | [#Ad Proud of where I am and excited for what's next with Wegovy®. #WegovyPartner](https://www.tiktok.com/@djkhaled/video/7707300670386261262) | 39.6M | 3 |
+| 2 | [The perfect angle is worth solving for. FlexCam helps you find it. 📸 Comment t…](https://www.tiktok.com/@thepacman82/video/7665461191656967438) | 27.3M | 14 |
+| 3 | [Yesterday, I spent the day cooking over 100 Thanksgiving meals for NYC’s delive…](https://www.tiktok.com/@eitan/video/7712879569245588766) | 23.3M | 6 |
+| 4 | [My dream lunch is a burger, fries, and an ice cold Coca-Cola Zero Sugar. This n…](https://www.tiktok.com/@broccyourbody/video/7709601782481063199) | 20.5M | 1 |
 
 **Sounds used by those For You videos (US + UK), by videos then plays**
 
 | # | Title | plays of the videos using it | days on list |
 |---:|---|---:|---:|
-| 1 | [original sound - fliessurowk](https://www.tiktok.com/music/sound-0) | 3.5M | 1 |
-| 2 | [âm thanh gốc - SAM SURVIVAL](https://www.tiktok.com/music/sound-7700168530821466910) | 73.1M | 3 |
-| 3 | [original sound - f  ❤︎ ⊹.](https://www.tiktok.com/music/sound-7590410187065461506) | 27.6M | 1 |
-| 4 | [audio originale - i just post](https://www.tiktok.com/music/sound-7700168461691652896) | 21.2M | 2 |
-| 5 | [original sound - hyunn ☆★](https://www.tiktok.com/music/sound-7677234221257165569) | 19.6M | 1 |
-| 6 | [original sound - ichosesports](https://www.tiktok.com/music/sound-7644987840325110542) | 16.7M | 1 |
-| 7 | [One piece OST Mother Sea - LiL « THE » BlacK](https://www.tiktok.com/music/sound-7020325398659517189) | 13.3M | 1 |
-| 8 | [original sound - The Sun](https://www.tiktok.com/music/sound-7713125649191373601) | 8.9M | 2 |
-| 9 | [Stop The Wedding! - Ashe](https://www.tiktok.com/music/sound-7670069535470848017) | 8.5M | 1 |
-| 10 | [original sound - bunny](https://www.tiktok.com/music/sound-7704950174375807758) | 8.3M | 1 |
+| 1 | [Forever (Single Version) - The Little Dippers](https://www.tiktok.com/music/sound-6701997149992798210) | 109.1M | 2 |
+| 2 | [original sound - 𝐀𝐗𝐄𝐋](https://www.tiktok.com/music/sound-7715697218983889703) | 78.9M | 2 |
+| 3 | [original sound - Untamed Core](https://www.tiktok.com/music/sound-7714285309323660054) | 47.5M | 1 |
+| 4 | [original sound - Mentalist](https://www.tiktok.com/music/sound-7695884496238922499) | 34.8M | 1 |
+| 5 | [original sound - René Remsik](https://www.tiktok.com/music/sound-7709184044932254486) | 31.1M | 1 |
+| 6 | [original sound - Ross Smith](https://www.tiktok.com/music/sound-7707335824324774670) | 28.5M | 1 |
+| 7 | [original sound - f  ❤︎ ⊹.](https://www.tiktok.com/music/sound-7590410187065461506) | 27.8M | 2 |
+| 8 | [original sound - Bunker Mind.](https://www.tiktok.com/music/sound-7709182098812324621) | 26.1M | 1 |
+| 9 | [original sound - itgetssworseೀ](https://www.tiktok.com/music/sound-7587346947594291981) | 22.1M | 1 |
+| 10 | [sonido original - Crls_vl ⟢](https://www.tiktok.com/music/sound-7269257033940732677) | 22.1M | 4 |
 
 ![YouTube trending music, US](charts/youtube-music-us.svg)
 
@@ -148,31 +148,31 @@ _Snapshot from 2026-12-17 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | views | days on list |
 |---:|---|---:|---:|
-| 1 | [Emi Blue - LOBA (Video Oficial)](https://www.youtube.com/watch?v=ZOfbixoufTU) | 17M | 8 |
-| 2 | [Mack Geiger - Dying In This House (Official Video)](https://www.youtube.com/watch?v=9A3HjZGbu38) | 1.1M | 15 |
-| 3 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 1.6M | 16 |
-| 4 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 2.4M | 16 |
-| 5 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 650K | 16 |
-| 6 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 812K | 16 |
-| 7 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 341K | 16 |
-| 8 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 509K | 16 |
-| 9 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.3M | 16 |
-| 10 | [Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)](https://www.youtube.com/watch?v=hpeibJYbln0) | 5.6M | 16 |
+| 1 | [vintage vuitton - earfzilla](https://www.youtube.com/watch?v=oR30PyN0CPg) | 3.2M | 1 |
+| 2 | [Emi Blue - LOBA (Video Oficial)](https://www.youtube.com/watch?v=ZOfbixoufTU) | 18M | 9 |
+| 3 | [Mack Geiger - Dying In This House (Official Video)](https://www.youtube.com/watch?v=9A3HjZGbu38) | 1.1M | 16 |
+| 4 | [mthu - it's like i'm not even here (Official Music Video)](https://www.youtube.com/watch?v=UyNgewSEJBo) | 1.6M | 17 |
+| 5 | [Say Now - Hot & talking (Official Music Video)](https://www.youtube.com/watch?v=2Tp9lBaj7W8) | 2.5M | 17 |
+| 6 | [Haute & Freddy - Film Noir (Official Music Video)](https://www.youtube.com/watch?v=FeBhLqueQKY) | 652K | 17 |
+| 7 | [THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)](https://www.youtube.com/watch?v=gpverHkcoOY) | 816K | 17 |
+| 8 | [ionglitch - Dr. Souse (Official Music Video)](https://www.youtube.com/watch?v=Xw9KWCg_tEw) | 345K | 17 |
+| 9 | [Overgrown - Lay Cold (Official Music Video)](https://www.youtube.com/watch?v=j8Xmnt8YESo) | 513K | 17 |
+| 10 | [Mollie Elizabeth - Kiss The Ring (Official Music Video)](https://www.youtube.com/watch?v=yUN2mnZ5KjU) | 1.3M | 17 |
 
 **United States**
 
 | # | Title | days on list |
 |---:|---|---:|
-| 1 | [All I Want for Christmas Is You - Mariah Carey](https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803) | 16 |
-| 2 | [Jingle Bell Rock - Bobby Helms](https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132) | 16 |
-| 3 | [Underneath the Tree - Kelly Clarkson](https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368) | 16 |
-| 4 | [Sleigh Ride - The Ronettes](https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282) | 16 |
-| 5 | [Rockin' Around the Christmas Tree (Single) - Brenda Lee](https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015) | 16 |
-| 6 | [Rudolph the Red-Nosed Reindeer - Gene Autry](https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291) | 12 |
-| 7 | [VOGUE (feat. Tame Impala & FKA twigs) - Don Toliver](https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052) | 9 |
-| 8 | [The Christmas Song (Merry Christmas to You) - Nat "King" Cole](https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062) | 16 |
-| 9 | [It's the Most Wonderful Time of the Year - Andy Williams](https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594) | 16 |
-| 10 | [Last Christmas (Single Version) - Wham!](https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984) | 16 |
+| 1 | [All I Want for Christmas Is You - Mariah Carey](https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803) | 17 |
+| 2 | [Jingle Bell Rock - Bobby Helms](https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132) | 17 |
+| 3 | [Underneath the Tree - Kelly Clarkson](https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368) | 17 |
+| 4 | [Sleigh Ride - The Ronettes](https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282) | 17 |
+| 5 | [Rockin' Around the Christmas Tree (Single) - Brenda Lee](https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015) | 17 |
+| 6 | [The Christmas Song (Merry Christmas to You) - Nat "King" Cole](https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062) | 17 |
+| 7 | [Rudolph the Red-Nosed Reindeer - Gene Autry](https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291) | 13 |
+| 8 | [It's the Most Wonderful Time of the Year - Andy Williams](https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594) | 17 |
+| 9 | [Last Christmas (Single Version) - Wham!](https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984) | 17 |
+| 10 | [VOGUE (feat. Tame Impala & FKA twigs) - Don Toliver](https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052) | 10 |
 
 ![Hacker News front page](charts/hacker-news.svg)
 
@@ -180,53 +180,54 @@ _Snapshot from 2026-12-17 (UTC). Full lists in [data/latest](data/latest)._
 
 | # | Title | points | days on list |
 |---:|---|---:|---:|
-| 1 | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | 1.8K | 1 |
-| 2 | [The end of Anna's Archive](https://annas-archive.gl/) | 3.4K | 1 |
-| 3 | [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) | 190 | 1 |
-| 4 | [Own Your Phone](https://www.ownyourphone.org/) | 1.4K | 1 |
-| 5 | [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811) | 151 | 1 |
-| 6 | [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | 473 | 1 |
-| 7 | [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) | 515 | 1 |
-| 8 | [Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion) | 101 | 1 |
-| 9 | [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/) | 137 | 1 |
-| 10 | [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) | 217 | 1 |
+| 1 | [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) | 49 | 1 |
+| 2 | [The Hacker News community in your city](https://meet.hn) | 481 | 1 |
+| 3 | [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) | 103 | 1 |
+| 4 | [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) | 306 | 1 |
+| 5 | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1.4K | 1 |
+| 6 | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1.5K | 1 |
+| 7 | [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) | 143 | 1 |
+| 8 | [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en) | 340 | 1 |
+| 9 | [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | 953 | 1 |
+| 10 | [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | 391 | 1 |
 
 **r/LocalLLaMA**
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
-| 1 | [We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries over the public …](https://www.reddit.com/r/LocalLLaMA/comments/1ymnxkb/we_served_deepseek_v4_pro_16t_across_11_gpus_in_7/) | 734 | 1 |
-| 2 | [\[Fine-Tune\] Qwen3.5 2B Tsundere](https://www.reddit.com/r/LocalLLaMA/comments/1ymc0l4/finetune_qwen35_2b_tsundere/) | 305 | 1 |
-| 3 | [llama.cpp v1.2.0 released!](https://www.reddit.com/r/LocalLLaMA/comments/1ymkpxl/llamacpp_v120_released/) | 263 | 1 |
-| 4 | [Strata devs in action](https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/strata_devs_in_action/) | 237 | 1 |
-| 5 | [Qwen4 35B has made me lose interest in Qwen4 27B](https://www.reddit.com/r/LocalLLaMA/comments/1ymlhbx/qwen4_35b_has_made_me_lose_interest_in_qwen4_27b/) | 185 | 1 |
+| 1 | [Mistral NemoChonk 95B A6.7B](https://www.reddit.com/r/LocalLLaMA/comments/1yn7sde/mistral_nemochonk_95b_a67b/) | 1.6K | 1 |
+| 2 | [Mistral NemoChonk 95BA7B & 422BA24B](https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/) | 1.2K | 1 |
+| 3 | [Mistral NemoChonk Nano 95B A7B Uncensored](https://www.reddit.com/r/LocalLLaMA/comments/1yn9kbm/mistral_nemochonk_nano_95b_a7b_uncensored/) | 718 | 1 |
+| 4 | [https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview](https://www.reddit.com/r/LocalLLaMA/comments/1yn7c5u/httpshuggingfacecomistralainemochonkflash422ba24bp/) | 367 | 1 |
+| 5 | [What do we think Skydive is, and when could an open source alternative emerge?](https://www.reddit.com/r/LocalLLaMA/comments/1yndlc9/what_do_we_think_skydive_is_and_when_could_an/) | 316 | 1 |
 
 **r/programming**
 
 | # | Title | score | days on list |
 |---:|---|---:|---:|
-| 1 | [How do you make a game bot bad on purpose?](https://www.reddit.com/r/programming/comments/1ymabh6/how_do_you_make_a_game_bot_bad_on_purpose/) | 77 | 1 |
-| 2 | [From a 201M query to an automated fix, a lesson in hidden SQL costs](https://www.reddit.com/r/programming/comments/1ymzcdr/from_a_201m_query_to_an_automated_fix_a_lesson_in/) | 14 | 1 |
-| 3 | [Julia's CI secrets were stolen after a sealing key was compromised in May.](https://www.reddit.com/r/programming/comments/1ymlysi/julias_ci_secrets_were_stolen_after_a_sealing_key/) | 11 | 1 |
-| 4 | [Go vs Rust: What happens under the hood](https://www.reddit.com/r/programming/comments/1ymh50o/go_vs_rust_what_happens_under_the_hood/) | 0 | 1 |
+| 1 | [Announcing TypeScript 7.1](https://www.reddit.com/r/programming/comments/1yndzwk/announcing_typescript_71/) | 175 | 1 |
+| 2 | [The case of the bug that caused network cards to catch fire, literally - The Ol…](https://www.reddit.com/r/programming/comments/1yn7x9t/the_case_of_the_bug_that_caused_network_cards_to/) | 74 | 1 |
+| 3 | [Recalculating How We Use WebAssembly](https://www.reddit.com/r/programming/comments/1yn22ar/recalculating_how_we_use_webassembly/) | 68 | 1 |
+| 4 | [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in I…](https://www.reddit.com/r/programming/comments/1yngs7v/php_patches_5_critical_flaws_including_decadesold/) | 60 | 1 |
+| 5 | [40 Years of Postgres: An Illustrated History, 1986–2026](https://www.reddit.com/r/programming/comments/1yn2ajp/40_years_of_postgres_an_illustrated_history/) | 48 | 1 |
 
 **Trending now**
 
 | # | Title | posts | days on list |
 |---:|---|---:|---:|
-| 1 | [Burnham unveils 10-year plan](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ba77f5f17f19) | 949 | 1 |
-| 2 | [Sara Duterte impeachment trial verdict](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c155432ae639) | 207 | 1 |
-| 3 | [xkcd's "Internet Friends" comic](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13aff805f7e2) | 3.9K | 1 |
-| 4 | [Trump says Putin wants deal](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d2190e27300) | 1.7K | 1 |
-| 5 | [Nandy announces £150 BBC levy](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f7e6f222f9b4) | 1K | 1 |
-| 6 | [Avengers: Doomsday anticipation](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52) | 1.1K | 1 |
-| 7 | [Sam Altman proposes AI token income](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fc689fc8ac42) | 2.7K | 1 |
-| 8 | [Google FTC AI mode case](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3e17c12cecd3) | 813 | 1 |
-| 9 | [Falcom announces two Trails remakes](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13a245288fe7) | 139 | 1 |
-| 10 | [Favorite opening credits sequences](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e00caf680fbe) | 167 | 1 |
+| 1 | [Epstein files release](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/01222edc9c98) | 5.3K | 1 |
+| 2 | [Avengers: Doomsday reviews](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52) | 4.8K | 1 |
+| 3 | [Zelensky calls Trump claim nonsense](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d2190e27300) | 2.6K | 1 |
+| 4 | [Burnham's House of Lords plan](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/929bdb51ef06) | 2.6K | 1 |
+| 5 | [Bluesky launches post editing beta](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/751b390d9951) | 5.3K | 2 |
+| 6 | [Senators question Howard Lutnick](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1adf8c1917e7) | 569 | 1 |
+| 7 | [Boreen daily trivia scores](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f) | 4.8K | 2 |
+| 8 | [Elder millennials meme](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/63e7baf5793b) | 442 | 1 |
+| 9 | [Tom Holland's "Umbrella" lip sync](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0095dde5d04a) | 127 | 1 |
+| 10 | [Daniela Amodei richest self-made woman](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/adddeadb8d19) | 232 | 1 |
 
 
-Last run: 2026-12-17T12:18:48.005Z, 8 datasets, 46 API credits.
+Last run: 2026-12-18T11:56:19.904Z, 8 datasets, 46 API credits.
 <!-- snapshot:end -->50B valuation in a Shanghai IPO](https://maccus.fr/en/deepseek-ipo-250-billion/) | 288 | 1 |
 | 6 | [Attention (Really) Is All You Need](https://nickalexander.org/attention-really-is-all-you-need.html) | 121 | 1 |
 | 7 | [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure) | 1 | 1 |

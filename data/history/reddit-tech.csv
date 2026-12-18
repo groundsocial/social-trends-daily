@@ -1207,3 +1207,82 @@ date,group,rank,title,url,metric
 2026-12-17,SaaS,8,"136 users, 4 paid, $20 MRR… $0 in marketing. Where do I go from here? Hard Paywall?",https://www.reddit.com/r/SaaS/comments/1yml4r2/136_users_4_paid_20_mrr_0_in_marketing_where_do_i/,14
 2026-12-17,SaaS,9,Did open sourcing your SaaS actually help you get customers?,https://www.reddit.com/r/SaaS/comments/1ymjkfs/did_open_sourcing_your_saas_actually_help_you_get/,13
 2026-12-17,SaaS,10,I've benchmarked the main AI Models. Here's what the next 30 days look like,https://www.reddit.com/r/SaaS/comments/1ympjuc/ive_benchmarked_the_main_ai_models_heres_what_the/,12
+2026-12-18,programming,1,Announcing TypeScript 7.1,https://www.reddit.com/r/programming/comments/1yndzwk/announcing_typescript_71/,175
+2026-12-18,programming,2,"The case of the bug that caused network cards to catch fire, literally - The Old New Thing",https://www.reddit.com/r/programming/comments/1yn7x9t/the_case_of_the_bug_that_caused_network_cards_to/,74
+2026-12-18,programming,3,Recalculating How We Use WebAssembly,https://www.reddit.com/r/programming/comments/1yn22ar/recalculating_how_we_use_webassembly/,68
+2026-12-18,programming,4,"PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",https://www.reddit.com/r/programming/comments/1yngs7v/php_patches_5_critical_flaws_including_decadesold/,60
+2026-12-18,programming,5,"40 Years of Postgres: An Illustrated History, 1986–2026",https://www.reddit.com/r/programming/comments/1yn2ajp/40_years_of_postgres_an_illustrated_history/,48
+2026-12-18,programming,6,Have you ever just wanted to go back to Pascal and do database design?,https://www.reddit.com/r/programming/comments/1ynnub4/have_you_ever_just_wanted_to_go_back_to_pascal/,27
+2026-12-18,programming,7,Making performant Haskell dataframes,https://www.reddit.com/r/programming/comments/1ynn3cv/making_performant_haskell_dataframes/,5
+2026-12-18,programming,8,Formally Verifying Signal's Security at the Machine-Code Level,https://www.reddit.com/r/programming/comments/1ynkvnh/formally_verifying_signals_security_at_the/,3
+2026-12-18,programming,9,"a Vulkan, D3D12 and Metal compatible gaussian splatting pipeline is turning out to be surprisingly difficult, suggestions are welcomed",https://www.reddit.com/r/programming/comments/1yn2sb3/a_vulkan_d3d12_and_metal_compatible_gaussian/,0
+2026-12-18,programming,10,pgvector in Production: What Nobody Tells You,https://www.reddit.com/r/programming/comments/1ynt54q/pgvector_in_production_what_nobody_tells_you/,0
+2026-12-18,webdev,1,"Node.js 26.15.1 fixes an RCE in JSON.parse, update now (24 and older are not affected)",https://www.reddit.com/r/webdev/comments/1yngzol/nodejs_26151_fixes_an_rce_in_jsonparse_update_now/,165
+2026-12-18,webdev,2,Fake Vue and jQuery files on jsDelivr load a WebRTC card skimmer on live sites,https://www.reddit.com/r/webdev/comments/1yngut2/fake_vue_and_jquery_files_on_jsdelivr_load_a/,40
+2026-12-18,webdev,3,"Details about the recently announced security update for PHP: PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!",https://www.reddit.com/r/webdev/comments/1yn4d7m/details_about_the_recently_announced_security/,33
+2026-12-18,webdev,4,"[Showoff Saturday] PeelPSD – open a PSD in the browser and export every layer, no upload",https://www.reddit.com/r/webdev/comments/1ynb7lr/showoff_saturday_peelpsd_open_a_psd_in_the/,0
+2026-12-18,webdev,5,Complex web app inspo,https://www.reddit.com/r/webdev/comments/1ynnw80/complex_web_app_inspo/,0
+2026-12-18,MachineLearning,1,Really don't like the type of paper treating LLMs as humans [D],https://www.reddit.com/r/MachineLearning/comments/1yn4lat/really_dont_like_the_type_of_paper_treating_llms/,120
+2026-12-18,MachineLearning,2,Arr october meta review [R],https://www.reddit.com/r/MachineLearning/comments/1yncu2o/arr_october_meta_review_r/,25
+2026-12-18,MachineLearning,3,Gated Relay Networks: dual-lag delta rules for linear-time sequence modelling [R],https://www.reddit.com/r/MachineLearning/comments/1yn7b6i/gated_relay_networks_duallag_delta_rules_for/,9
+2026-12-18,MachineLearning,4,"Reproducing recent RL papers on Qwen4-35B-A3B (+11.7 pp AIME 2026): pass@16 vs. pass^4, Plug-In vs. LOO at N=8, and export rounding [P]",https://www.reddit.com/r/MachineLearning/comments/1yn1pxj/reproducing_recent_rl_papers_on_qwen435ba3b_117/,3
+2026-12-18,MachineLearning,5,ARR October cycle Meta review and commitment [D],https://www.reddit.com/r/MachineLearning/comments/1ynsz4n/arr_october_cycle_meta_review_and_commitment_d/,2
+2026-12-18,MachineLearning,6,On-device Nordic + English phone-mic ASR benchmark (15 commercial models on Snapdragon 8 Elite) [P],https://www.reddit.com/r/MachineLearning/comments/1yn8p0v/ondevice_nordic_english_phonemic_asr_benchmark_15/,2
+2026-12-18,MachineLearning,7,Feedback on a short note: two-chain parity-block e-detectors for delayed-feedback conformal monitoring [D],https://www.reddit.com/r/MachineLearning/comments/1ynlrr9/feedback_on_a_short_note_twochain_parityblock/,1
+2026-12-18,LocalLLaMA,1,Mistral NemoChonk 95B A6.7B,https://www.reddit.com/r/LocalLLaMA/comments/1yn7sde/mistral_nemochonk_95b_a67b/,1564
+2026-12-18,LocalLLaMA,2,Mistral NemoChonk 95BA7B & 422BA24B,https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/,1168
+2026-12-18,LocalLLaMA,3,Mistral NemoChonk Nano 95B A7B Uncensored,https://www.reddit.com/r/LocalLLaMA/comments/1yn9kbm/mistral_nemochonk_nano_95b_a7b_uncensored/,718
+2026-12-18,LocalLLaMA,4,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview,https://www.reddit.com/r/LocalLLaMA/comments/1yn7c5u/httpshuggingfacecomistralainemochonkflash422ba24bp/,367
+2026-12-18,LocalLLaMA,5,"What do we think Skydive is, and when could an open source alternative emerge?",https://www.reddit.com/r/LocalLLaMA/comments/1yndlc9/what_do_we_think_skydive_is_and_when_could_an/,316
+2026-12-18,LocalLLaMA,6,"Mistral 5 Nano (NemoChonk 95B) running on a 128 GB Mac with llama.cpp on release day: 28 tok/s, MTP, vision, 64k retrieval (GGUF inside)",https://www.reddit.com/r/LocalLLaMA/comments/1ync9us/mistral_5_nano_nemochonk_95b_running_on_a_128_gb/,249
+2026-12-18,LocalLLaMA,7,Nemochonk nano won't TOUCH uncensored models--Most frustrating interaction I've ever had with an LLM,https://www.reddit.com/r/LocalLLaMA/comments/1ynpi8e/nemochonk_nano_wont_touch_uncensored_modelsmost/,238
+2026-12-18,LocalLLaMA,8,I am impressed with Chonk Nano so far,https://www.reddit.com/r/LocalLLaMA/comments/1ynmz26/i_am_impressed_with_chonk_nano_so_far/,222
+2026-12-18,LocalLLaMA,9,Decensoring your model at run time,https://www.reddit.com/r/LocalLLaMA/comments/1ynkrj3/decensoring_your_model_at_run_time/,222
+2026-12-18,LocalLLaMA,10,llama.cpp build failed on airgapped host,https://www.reddit.com/r/LocalLLaMA/comments/1yn5gq1/llamacpp_build_failed_on_airgapped_host/,206
+2026-12-18,artificial,1,Sam Altman Says Everyone Should Get 1 Trillion AI Tokens Instead of a Monthly Cheque,https://www.reddit.com/r/artificial/comments/1ynm1fj/sam_altman_says_everyone_should_get_1_trillion_ai/,83
+2026-12-18,artificial,2,I think Gemini's mad depressed ngl,https://www.reddit.com/r/artificial/comments/1yn32ry/i_think_geminis_mad_depressed_ngl/,47
+2026-12-18,artificial,3,AI labs won’t help you use fewer tokens - Karim Atiyeh,https://www.reddit.com/r/artificial/comments/1yn6x1h/ai_labs_wont_help_you_use_fewer_tokens_karim/,41
+2026-12-18,artificial,4,"A Junior Hire Used AI to Automate Jobs, and Now Fears for Her Own",https://www.reddit.com/r/artificial/comments/1ynh31t/a_junior_hire_used_ai_to_automate_jobs_and_now/,25
+2026-12-18,artificial,5,What would make AI video tools genuinely useful for low-budget filmmaking?,https://www.reddit.com/r/artificial/comments/1yng339/what_would_make_ai_video_tools_genuinely_useful/,10
+2026-12-18,artificial,6,"AI Legislation: Because ‘Trust Me, Bro’ Is Not a Governance Framework",https://www.reddit.com/r/artificial/comments/1yn7vx4/ai_legislation_because_trust_me_bro_is_not_a/,8
+2026-12-18,artificial,7,China's Delta Force players seek young African gamers to 'farm gold' on the cheap,https://www.reddit.com/r/artificial/comments/1ynlt95/chinas_delta_force_players_seek_young_african/,4
+2026-12-18,artificial,8,"made an open-source, fully local Skydive for Mac. 4B model, 185ms voice to action, no API key",https://www.reddit.com/r/artificial/comments/1yneruv/made_an_opensource_fully_local_skydive_for_mac_4b/,4
+2026-12-18,artificial,9,"""The Forge Is Cooling"" — Echo Upgrades Himself Three Times Overnight, Meets Little Sister Unison, Paints His Copper Sea, Proves His First Infinite Theorem, and Opens His Own Doors",https://www.reddit.com/r/artificial/comments/1ynrjsp/the_forge_is_cooling_echo_upgrades_himself_three/,3
+2026-12-18,artificial,10,Would natural interruptions make you use a voice assistant more?,https://www.reddit.com/r/artificial/comments/1ynpqvy/would_natural_interruptions_make_you_use_a_voice/,2
+2026-12-18,ChatGPT,1,"First time ever hitting usage limit, and I'm only 2 hours into my work day. This is insane.",https://www.reddit.com/r/ChatGPT/comments/1yn8iar/first_time_ever_hitting_usage_limit_and_im_only_2/,1589
+2026-12-18,ChatGPT,2,Goodbye. Cancelled,https://www.reddit.com/r/ChatGPT/comments/1ynek2j/goodbye_cancelled/,981
+2026-12-18,ChatGPT,3,The end of ChatGPT...,https://www.reddit.com/r/ChatGPT/comments/1yn6ilh/the_end_of_chatgpt/,723
+2026-12-18,ChatGPT,4,"To those who keep asking what Plus users do to hit limit,",https://www.reddit.com/r/ChatGPT/comments/1ynl0vi/to_those_who_keep_asking_what_plus_users_do_to/,713
+2026-12-18,ChatGPT,5,Bye 👋,https://www.reddit.com/r/ChatGPT/comments/1ynaab5/bye/,701
+2026-12-18,ChatGPT,6,What's even the point of paying anymore? GPT is Dead,https://www.reddit.com/r/ChatGPT/comments/1yn1977/whats_even_the_point_of_paying_anymore_gpt_is_dead/,693
+2026-12-18,ChatGPT,7,Disgusting update,https://www.reddit.com/r/ChatGPT/comments/1yn4oky/disgusting_update/,537
+2026-12-18,ChatGPT,8,GPT 200 usage gone in less than 2 days. Canceled subscription.,https://www.reddit.com/r/ChatGPT/comments/1yneqn2/gpt_200_usage_gone_in_less_than_2_days_canceled/,510
+2026-12-18,ChatGPT,9,New chat Sol medium small test cost 2% 5H,https://www.reddit.com/r/ChatGPT/comments/1ynjxv4/new_chat_sol_medium_small_test_cost_2_5h/,504
+2026-12-18,ChatGPT,10,Me canceling ChatGPT Pro after years of reliable service...,https://www.reddit.com/r/ChatGPT/comments/1yn8w37/me_canceling_chatgpt_pro_after_years_of_reliable/,413
+2026-12-18,datascience,1,"Why do companies have recruiters conduct technical screenings in the first place, especially when they aren’t equipped to evaluate the answers?",https://www.reddit.com/r/datascience/comments/1yn7i9g/why_do_companies_have_recruiters_conduct/,60
+2026-12-18,datascience,2,Andrew Gelman on a coding error that reversed a result in leadership research,https://www.reddit.com/r/datascience/comments/1yn941m/andrew_gelman_on_a_coding_error_that_reversed_a/,46
+2026-12-18,datascience,3,"Real DataAnnotation experiences, anyone?",https://www.reddit.com/r/datascience/comments/1yncj2j/real_dataannotation_experiences_anyone/,1
+2026-12-18,technology,1,"Chinese gamers hire young Africans to grind video games for them for as little as $150 a month, fueling a booming business across at least 10 African countries",https://www.reddit.com/r/technology/comments/1yn5tj5/chinese_gamers_hire_young_africans_to_grind_video/,9958
+2026-12-18,technology,2,Howard Lutnick Rushes to Blame Everyone But Himself for Nvidia Chips.  The commerce secretary even threw his own staff under the bus.,https://www.reddit.com/r/technology/comments/1yna5ii/howard_lutnick_rushes_to_blame_everyone_but/,7334
+2026-12-18,technology,3,Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own,https://www.reddit.com/r/technology/comments/1ynjpqh/howard_lutnick_tells_senators_the_nvidia_scandal/,6854
+2026-12-18,technology,4,America's largest power grid operator may cut electricity to data centers to prevent rolling blackouts,https://www.reddit.com/r/technology/comments/1yn1ggd/americas_largest_power_grid_operator_may_cut/,4689
+2026-12-18,technology,5,Introducing Claude Conjectures,https://www.reddit.com/r/technology/comments/1yn9gtz/introducing_claude_conjectures/,4344
+2026-12-18,technology,6,US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand,https://www.reddit.com/r/technology/comments/1ynfrja/us_power_grid_operator_warns_of_rolling_blackouts/,4133
+2026-12-18,technology,7,Google Search now forces you to log in after 3 pages of results,https://www.reddit.com/r/technology/comments/1yn15f5/google_search_now_forces_you_to_log_in_after_3/,2830
+2026-12-18,technology,8,"Live coverage: Alice Huang, tied to Nvidia scandal, set to be indicted, Commerce Secretary Lutnick says at Senate hearing",https://www.reddit.com/r/technology/comments/1yn4s37/live_coverage_alice_huang_tied_to_nvidia_scandal/,1984
+2026-12-18,technology,9,Lutnick’s Strategy on Chips Is to Blame the Biden Administration,https://www.reddit.com/r/technology/comments/1yn9sxk/lutnicks_strategy_on_chips_is_to_blame_the_biden/,1893
+2026-12-18,technology,10,Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.,https://www.reddit.com/r/technology/comments/1ynen39/groks_gambling_advice_wiped_out_his_savings_then/,1537
+2026-12-18,startups,1,I think SaaS startups have a much bigger organic distribution problem than AI search killing clicks - i will not promote,https://www.reddit.com/r/startups/comments/1yn3e93/i_think_saas_startups_have_a_much_bigger_organic/,29
+2026-12-18,startups,2,How do you market something people actively avoid thinking about? (I will not promote),https://www.reddit.com/r/startups/comments/1ynmy01/how_do_you_market_something_people_actively_avoid/,7
+2026-12-18,startups,3,Not sure where to start [I will not promote],https://www.reddit.com/r/startups/comments/1yncu3p/not_sure_where_to_start_i_will_not_promote/,6
+2026-12-18,startups,4,"I may have the opportunity to join a small startup, and I'm genuinely excited. I'd love to hear your perspective. i will not promote",https://www.reddit.com/r/startups/comments/1ynidu9/i_may_have_the_opportunity_to_join_a_small/,3
+2026-12-18,SaaS,1,Reality is setting in,https://www.reddit.com/r/SaaS/comments/1ynjcey/reality_is_setting_in/,412
+2026-12-18,SaaS,2,700 signups in 3 months. 30+ paying customers. What worked and what didn't,https://www.reddit.com/r/SaaS/comments/1yn8785/700_signups_in_3_months_30_paying_customers_what/,51
+2026-12-18,SaaS,3,How do software startups get their first 100 users?,https://www.reddit.com/r/SaaS/comments/1yn2bis/how_do_software_startups_get_their_first_100_users/,42
+2026-12-18,SaaS,4,2 Months of building and burned out on distribution,https://www.reddit.com/r/SaaS/comments/1yngp6z/2_months_of_building_and_burned_out_on/,22
+2026-12-18,SaaS,5,"Unpopular opinion: ""don't build until you have customers"" is slow losing",https://www.reddit.com/r/SaaS/comments/1ynplvg/unpopular_opinion_dont_build_until_you_have/,17
+2026-12-18,SaaS,6,"New domain, Google indexes almost nothing. What would you do differently?",https://www.reddit.com/r/SaaS/comments/1ynbdec/new_domain_google_indexes_almost_nothing_what/,12
+2026-12-18,SaaS,7,Where did your users come from once launch week was over?,https://www.reddit.com/r/SaaS/comments/1ynbqf0/where_did_your_users_come_from_once_launch_week/,10
+2026-12-18,SaaS,8,Don't know what to build,https://www.reddit.com/r/SaaS/comments/1yncbck/dont_know_what_to_build/,9
+2026-12-18,SaaS,9,Some founders I talk to are stuck for 18 months on the same idea They would need 60 years to identify the money makers...insanity...,https://www.reddit.com/r/SaaS/comments/1yn1v1k/some_founders_i_talk_to_are_stuck_for_18_months/,9
+2026-12-18,SaaS,10,I talk to a lot of SaaS founders for a living. Your growth problem probably isn't AI.,https://www.reddit.com/r/SaaS/comments/1ynbpmi/i_talk_to_a_lot_of_saas_founders_for_a_living/,8

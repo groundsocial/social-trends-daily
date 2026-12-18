@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-17T12:18:48.005Z",
-  "days_collected": 16,
+  "updated_at": "2026-12-18T11:56:19.904Z",
+  "days_collected": 17,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
-          "title": "Burnham unveils 10-year plan",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ba77f5f17f19",
-          "metric": 949,
+          "title": "Epstein files release",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/01222edc9c98",
+          "metric": 5327,
           "meta": {
-            "status": "trending",
+            "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-16T08:24:23.076079+00:00",
-            "description": "Andy Burnham promises free buses for 16- and 17-year-olds, train fare caps, and water takeovers."
+            "started_at": "2026-12-17T16:04:23.265031+00:00",
+            "description": "Users discuss Donald Trump and claims that FBI interviews are missing from the released documents."
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Sara Duterte impeachment trial verdict",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c155432ae639",
-          "metric": 207,
+          "title": "Avengers: Doomsday reviews",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
+          "metric": 4778,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-17T09:04:29.655715+00:00",
-            "description": "Philippine senators vote in the impeachment trial of Vice President Sara Duterte."
+            "category": "entertainment",
+            "started_at": "2026-12-16T22:04:34.076634+00:00",
+            "description": "Users share a Marvel fan's posts flipping from defending the film to calling it bad after viewing."
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "xkcd's \"Internet Friends\" comic",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13aff805f7e2",
-          "metric": 3857,
+          "title": "Zelensky calls Trump claim nonsense",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d2190e27300",
+          "metric": 2649,
           "meta": {
             "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-16T21:44:28.988081+00:00",
-            "description": "A long new webcomic looks back at the dial-up AOL era and how people made friends online."
+            "category": "politics",
+            "started_at": "2026-12-15T20:44:33.573341+00:00",
+            "description": "Volodymyr Zelensky says Donald Trump sides with Russia by claiming Ukraine resists peace."
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Trump says Putin wants deal",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d2190e27300",
-          "metric": 1710,
+          "title": "Burnham's House of Lords plan",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/929bdb51ef06",
+          "metric": 2606,
           "meta": {
             "status": "cooling",
             "category": "politics",
-            "started_at": "2026-12-15T20:44:33.573341+00:00",
-            "description": "Donald Trump claims Vladimir Putin seeks to end the war but Volodymyr Zelensky does not."
+            "started_at": "2026-12-17T10:24:22.749819+00:00",
+            "description": "Andy Burnham pledges an elected \"Senate of Nations and Regions\" before the next UK election."
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Nandy announces £150 BBC levy",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f7e6f222f9b4",
-          "metric": 1029,
+          "title": "Bluesky launches post editing beta",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/751b390d9951",
+          "metric": 5265,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-16T10:44:28.429381+00:00",
-            "description": "Culture Secretary Lisa Nandy says all households will pay under a new national media licence."
+            "category": "science-tech",
+            "started_at": "2026-12-15T17:14:24.251184+00:00",
+            "description": "Users get five minutes to fix text after publishing, with a public edit history."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 6,
-          "title": "Avengers: Doomsday anticipation",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
-          "metric": 1122,
+          "title": "Senators question Howard Lutnick",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1adf8c1917e7",
+          "metric": 569,
           "meta": {
-            "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-16T22:04:34.076634+00:00",
-            "description": "Marvel fans prepare for the upcoming film, including Patrick Stewart's return as Professor X."
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-17T19:14:20.944887+00:00",
+            "description": "Republican senators press Commerce Secretary Howard Lutnick on AI policy, deals, and ties to Trump."
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Sam Altman proposes AI token income",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fc689fc8ac42",
-          "metric": 2664,
+          "title": "Boreen daily trivia scores",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
+          "metric": 4850,
           "meta": {
             "status": "stale",
-            "category": "science-tech",
-            "started_at": "2026-12-16T19:24:21.897562+00:00",
-            "description": "OpenAI's CEO suggested universal basic income paid in AI tokens, drawing comparisons to company scrip."
+            "category": "entertainment",
+            "started_at": "2026-11-24T08:54:19.623256+00:00",
+            "description": "Users share their mileage from puzzle 016 of the English trivia game that rewards rare answers."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 8,
-          "title": "Google FTC AI mode case",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3e17c12cecd3",
-          "metric": 813,
+          "title": "Elder millennials meme",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/63e7baf5793b",
+          "metric": 442,
           "meta": {
             "status": "stale",
-            "category": "science-tech",
-            "started_at": "2026-12-16T16:04:27.984627+00:00",
-            "description": "FTC case against Alphabet over AI search features, Gemini, and parent and school controls."
+            "category": "culture",
+            "started_at": "2026-12-17T21:24:25.135702+00:00",
+            "description": "Users aged 38 to 45 relate to a viral list about economic crises, aging and unclear retirement."
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Falcom announces two Trails remakes",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13a245288fe7",
-          "metric": 139,
+          "title": "Tom Holland's \"Umbrella\" lip sync",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0095dde5d04a",
+          "metric": 127,
           "meta": {
             "status": "stale",
             "category": "entertainment",
-            "started_at": "2026-12-17T05:14:28.514022+00:00",
-            "description": "Nihon Falcom confirms full 3D remakes of Trails in the Sky the 3rd and Trails from Zero."
+            "started_at": "2026-12-18T03:34:30.417124+00:00",
+            "description": "Users revisit the actor's Rihanna performance as a lasting example of secure masculinity."
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Favorite opening credits sequences",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e00caf680fbe",
-          "metric": 167,
+          "title": "Daniela Amodei richest self-made woman",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/adddeadb8d19",
+          "metric": 232,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-16T21:54:33.206576+00:00",
-            "description": "Users name the film and TV intros they love, from Severance and Silo to The Warriors."
+            "category": "business",
+            "started_at": "2026-12-17T23:14:23.498149+00:00",
+            "description": "Anthropic's co-founder and president is now worth roughly $32 billion, according to CNBC."
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Howard Lutnick faces Senate scrutiny",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bd8415955451",
-          "metric": 593,
+          "title": "Nandy announces £150 BBC levy",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f7e6f222f9b4",
+          "metric": 1493,
           "meta": {
-            "status": "cooling",
+            "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-16T13:34:21.264344+00:00",
-            "description": "The Commerce Secretary will testify about Nvidia chip sales to China and his ties to USA Rare Earth."
+            "started_at": "2026-12-16T10:44:28.429381+00:00",
+            "description": "Culture Secretary Lisa Nandy says all households will pay under a new national media licence."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 12,
-          "title": "Trump delays signing second Epstein bill",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/88143b379c53",
-          "metric": 8694,
+          "title": "Antisemitism royal commission report tabled",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/91e27a8ce95a",
+          "metric": 227,
           "meta": {
-            "status": "cooling",
+            "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-09T11:34:20.805871+00:00",
-            "description": "Thomas Massie and Marjorie Taylor Greene ask why the new file-release measure sits unsigned."
+            "started_at": "2026-12-17T23:44:23.349434+00:00",
+            "description": "Australia's final report on social cohesion after the Bondi attack covers the IHRA definition and ABC."
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Tommy Robinson sentencing hearing",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/896a3c4bba8d",
-          "metric": 467,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-16T09:54:19.689874+00:00",
-            "description": "Stephen Yaxley-Lennon appears for sentencing; his lawyer cited severe ADHD."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "Media blackout of Trump's naps",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fc724f937317",
-          "metric": 863,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-16T16:24:22.224306+00:00",
-            "description": "Popular Information finds major outlets skipped clips of Trump appearing to fall asleep at meetings."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "Supreme Court weighs Carroll defamation appeal",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb2a03a7a56b",
-          "metric": 1936,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-16T14:44:21.727096+00:00",
-            "description": "Donald Trump claims presidential immunity in E. Jean Carroll's $83 million case, asking justices to step in."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
           "title": "Arrest warrant for Border Patrol agent",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a7fcc7269bd7",
-          "metric": 4690,
+          "metric": 5126,
           "meta": {
             "status": "stale",
             "category": "politics",
             "started_at": "2026-12-15T19:44:21.749683+00:00",
             "description": "Jesus Ochoa faces a state murder complaint over Alex Pretti's death, and his whereabouts are unknown."
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
-          "rank": 17,
-          "title": "Harris 2028 poll results",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/42d52b60bb0e",
-          "metric": 971,
+          "rank": 14,
+          "title": "Dune: Part Three hits theaters",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+          "metric": 431,
           "meta": {
             "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-14T17:34:28.252170+00:00",
-            "description": "Washington Post-Ipsos poll asks Democratic voters about a potential Kamala Harris 2028 bid."
+            "category": "entertainment",
+            "started_at": "2026-12-17T12:54:23.776767+00:00",
+            "description": "Denis Villeneuve's final chapter of the trilogy, adapting Dune Messiah, is now playing."
           },
           "days_on_list": 1
         },
         {
-          "rank": 18,
-          "title": "ICE testimony in federal courts",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9185f274d1c2",
-          "metric": 848,
+          "rank": 15,
+          "title": "Six Republicans cast no votes",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/88143b379c53",
+          "metric": 17450,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-16T00:24:23.009615+00:00",
-            "description": "Federal court rulings on immigration officers' records and testimony across more than 40 cases"
+            "started_at": "2026-12-09T11:34:20.805871+00:00",
+            "description": "Tommy Tuberville, Chuck Edwards, Clay Higgins, Tom McClintock, Andy Ogles and John Rutherford voted no."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "49ers vs. Chargers",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b2d3f4250b1b",
+          "metric": 179,
+          "meta": {
+            "status": "stale",
+            "category": "sports",
+            "started_at": "2026-12-17T19:04:23.574567+00:00",
+            "description": "San Francisco hosts Los Angeles at Levi's Stadium, with Brock Purdy finding Christian McCaffrey."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
+          "title": "Home Christmas tree decorating",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
+          "metric": 6547,
+          "meta": {
+            "status": "stale",
+            "category": "culture",
+            "started_at": "2026-12-03T03:04:25.721362+00:00",
+            "description": "Users share photos of their own decorated trees and holiday lights as the season gets going."
+          },
+          "days_on_list": 6
+        },
+        {
+          "rank": 18,
+          "title": "Ted Cruz blocks Valkyries resolution",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e33e4be6f71a",
+          "metric": 272,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-17T22:54:24.127350+00:00",
+            "description": "Senate honor for WNBA champions stalls after Adam Schiff refuses to remove diversity language."
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "House defense bill vote",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/909aa5205439",
-          "metric": 439,
+          "title": "Logos better than Oreo's new logo",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d78179f884ed",
+          "metric": 806,
           "meta": {
             "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-14T21:04:24.218614+00:00",
-            "description": "House votes on the annual Pentagon policy bill, which has passed every year for 65 years."
+            "category": "culture",
+            "started_at": "2026-12-17T17:14:21.920371+00:00",
+            "description": "Users quote-post brand, game, and show logos they think have more personality than Oreo's redesign."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Survivor 51 finale",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/12adcafa4b8d",
-          "metric": 169,
+          "title": "Trump claims big-city crime wave",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/60f87c09f5cc",
+          "metric": 291,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-17T00:44:24.927922+00:00",
-            "description": "Fans live-post the three-hour season ending and share picks for who will take the title."
+            "category": "politics",
+            "started_at": "2026-12-17T20:44:26.357210+00:00",
+            "description": "Donald Trump posted \"Murder, Murder everywhere!\" about New York City, Chicago, and L.A., and offered to help."
           },
           "days_on_list": 1
         }
