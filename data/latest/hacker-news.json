@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-20T11:35:32.646Z",
-  "days_collected": 19,
+  "updated_at": "2026-12-21T14:08:08.430Z",
+  "days_collected": 20,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "Show HN: A web browser for going down rabbit holes",
-          "url": "https://news.ycombinator.com/item?id=50975131",
-          "metric": 60,
+          "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "metric": 42,
           "meta": {
-            "comments": 29,
-            "discussion": "https://news.ycombinator.com/item?id=50975131",
-            "by": "johndamaia"
+            "comments": 8,
+            "discussion": "https://news.ycombinator.com/item?id=50989948",
+            "by": "frostbyte7"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers",
-          "metric": 198,
+          "title": "Working on Servo and improving the web platform for everyone",
+          "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+          "metric": 223,
           "meta": {
-            "comments": 41,
-            "discussion": "https://news.ycombinator.com/item?id=50974454",
-            "by": "colinmcd"
+            "comments": 68,
+            "discussion": "https://news.ycombinator.com/item?id=50988234",
+            "by": "robin_reala"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "We Still Need to Memorise",
-          "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-          "metric": 32,
+          "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+          "url": "https://actionmeshv2.rsabathier.com/",
+          "metric": 61,
           "meta": {
-            "comments": 11,
-            "discussion": "https://news.ycombinator.com/item?id=50945257",
-            "by": "cauliflower99"
+            "comments": 8,
+            "discussion": "https://news.ycombinator.com/item?id=50989370",
+            "by": "lnyan"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "The reconstructed Simula 1986 standard is now available",
-          "url": "https://news.ycombinator.com/item?id=50929628",
-          "metric": 82,
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "metric": 689,
           "meta": {
-            "comments": 4,
-            "discussion": "https://news.ycombinator.com/item?id=50929628",
-            "by": "Rochus"
+            "comments": 281,
+            "discussion": "https://news.ycombinator.com/item?id=50988103",
+            "by": "matthieu_bl"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-          "url": "https://github.com/jordanful/supergif",
-          "metric": 43,
+          "title": "Formal Methods Theater",
+          "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+          "metric": 230,
           "meta": {
-            "comments": 14,
-            "discussion": "https://news.ycombinator.com/item?id=50950997",
-            "by": "jordanf"
+            "comments": 84,
+            "discussion": "https://news.ycombinator.com/item?id=50952351",
+            "by": "jgrodziski"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "url": "https://news.ycombinator.com/item?id=50968353",
-          "metric": 1514,
+          "title": "Meta Spies on Muse Conversations",
+          "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+          "metric": 100,
           "meta": {
-            "comments": 473,
-            "discussion": "https://news.ycombinator.com/item?id=50968353",
-            "by": "f6v"
+            "comments": 40,
+            "discussion": "https://news.ycombinator.com/item?id=50989599",
+            "by": "ndr"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "metric": 440,
+          "title": "Good Rag: Typography details and meticulous typesetting",
+          "url": "https://goodrag.design/",
+          "metric": 39,
           "meta": {
-            "comments": 199,
-            "discussion": "https://news.ycombinator.com/item?id=50972876",
-            "by": "ethicsNotFound"
+            "comments": 15,
+            "discussion": "https://news.ycombinator.com/item?id=50959387",
+            "by": "hn-aarvin"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-          "metric": 278,
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "metric": 246,
           "meta": {
-            "comments": 225,
-            "discussion": "https://news.ycombinator.com/item?id=50972208",
-            "by": "aghuang"
+            "comments": 102,
+            "discussion": "https://news.ycombinator.com/item?id=50983461",
+            "by": "tomclancy"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Don't pay Claude API rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "metric": 806,
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": "https://news.ycombinator.com/item?id=50977627",
+          "metric": 674,
           "meta": {
-            "comments": 371,
-            "discussion": "https://news.ycombinator.com/item?id=50971112",
-            "by": "lukasschwab"
+            "comments": 1386,
+            "discussion": "https://news.ycombinator.com/item?id=50977627",
+            "by": "csomar"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-          "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-          "metric": 356,
+          "title": "The digital library of inscriptions and calligraphies",
+          "url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
+          "metric": 4,
           "meta": {
-            "comments": 180,
-            "discussion": "https://news.ycombinator.com/item?id=50961166",
-            "by": "thunderbong"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50983544",
+            "by": "brudgers"
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "What code looks like when you're blind",
-          "url": "https://quin.fyi/posts/what-code-looks-like.html",
-          "metric": 391,
+          "title": "Unexpected goal drift during use of an internal model",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "metric": 446,
           "meta": {
-            "comments": 44,
-            "discussion": "https://news.ycombinator.com/item?id=50965110",
-            "by": "mwcampbell"
+            "comments": 458,
+            "discussion": "https://news.ycombinator.com/item?id=50982847",
+            "by": "hatgfx"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "City Wikis could make the internet kinda fun again",
-          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-          "metric": 294,
+          "title": "Mistral 5 Architecture Notes",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+          "metric": 542,
           "meta": {
-            "comments": 104,
-            "discussion": "https://news.ycombinator.com/item?id=50955613",
-            "by": "cookmeplox"
+            "comments": 56,
+            "discussion": "https://news.ycombinator.com/item?id=50952276",
+            "by": "ModelForge"
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "AMD's Venice SoC: Navigating the Data Canals",
-          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-          "metric": 70,
+          "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+          "url": "https://words.filippo.io/yubikey-agent-pqc/",
+          "metric": 137,
           "meta": {
-            "comments": 13,
-            "discussion": "https://news.ycombinator.com/item?id=50973175",
-            "by": "zdw"
+            "comments": 27,
+            "discussion": "https://news.ycombinator.com/item?id=50984249",
+            "by": "todsacerdoti"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "url": "https://github.com/gianklug/esp-dect",
-          "metric": 103,
+          "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+          "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
+          "metric": 3,
           "meta": {
-            "comments": 30,
-            "discussion": "https://news.ycombinator.com/item?id=50972864",
-            "by": "coderion"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=50980673",
+            "by": "NaOH"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "metric": 2505,
+          "title": "It took me 13 years to build a successor to Excel VBA",
+          "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+          "metric": 179,
           "meta": {
-            "comments": 849,
-            "discussion": "https://news.ycombinator.com/item?id=50965083",
-            "by": "fauigerzigerk"
+            "comments": 54,
+            "discussion": "https://news.ycombinator.com/item?id=50950956",
+            "by": "fzumstein"
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "1Password to stop using Linux devices after fake job interview led to breach",
-          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-          "metric": 383,
+          "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+          "url": "https://forkscript.com/",
+          "metric": 19,
           "meta": {
-            "comments": 349,
-            "discussion": "https://news.ycombinator.com/item?id=50965782",
-            "by": "taubek"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=50956987",
+            "by": "sbking"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-          "url": "https://mightycamera.com/pro",
-          "metric": 8,
+          "title": "Free the Firmware",
+          "url": "https://freethefirmware.org/",
+          "metric": 32,
           "meta": {
-            "comments": 3,
-            "discussion": "https://news.ycombinator.com/item?id=50939404",
-            "by": "asadm"
+            "comments": 9,
+            "discussion": "https://news.ycombinator.com/item?id=50987260",
+            "by": "catab"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "FLAME: Modified LAME MP3 encoder",
-          "url": "https://github.com/marcoarment/flame",
-          "metric": 199,
+          "title": "Everyone knows your location: tracking myself down through in-app ads (2025)",
+          "url": "https://timsh.org/tracking-myself-down-through-in-app-ads/",
+          "metric": 16,
           "meta": {
-            "comments": 83,
-            "discussion": "https://news.ycombinator.com/item?id=50945868",
-            "by": "josephduffy"
+            "comments": 1,
+            "discussion": "https://news.ycombinator.com/item?id=50935854",
+            "by": "ohy"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Notes from atop the A.I. summit",
-          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-          "metric": 287,
+          "title": "Where does one find a surviving compact X terminal?",
+          "url": "https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen",
+          "metric": 40,
           "meta": {
-            "comments": 181,
-            "discussion": "https://news.ycombinator.com/item?id=50951469",
-            "by": "jashkenas"
+            "comments": 14,
+            "discussion": "https://news.ycombinator.com/item?id=50957136",
+            "by": "rbanffy"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Replicas halved p99 for my vector search; shards didn't",
-          "url": "https://philipychen.com/writing/replicate-vs-shard/",
-          "metric": 27,
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "metric": 146,
           "meta": {
-            "comments": 3,
-            "discussion": "https://news.ycombinator.com/item?id=50955262",
-            "by": "philipchen32"
+            "comments": 7,
+            "discussion": "https://news.ycombinator.com/item?id=50982646",
+            "by": "frozenseven"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-          "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-          "metric": 44,
+          "title": "The rise and fall of hallucinated citations",
+          "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+          "metric": 101,
           "meta": {
-            "comments": 2,
-            "discussion": "https://news.ycombinator.com/item?id=50918742",
-            "by": "surprisetalk"
+            "comments": 28,
+            "discussion": "https://news.ycombinator.com/item?id=50951571",
+            "by": "gjuggler"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "5k chariots: the largest chariot battle ever fought",
-          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-          "metric": 41,
+          "title": "Rocq4All: A certified kernel for Lean and Rocq",
+          "url": "https://galilei.com/research/who-specs-the-provers/",
+          "metric": 59,
           "meta": {
-            "comments": 22,
-            "discussion": "https://news.ycombinator.com/item?id=50934922",
-            "by": "redwood"
+            "comments": 25,
+            "discussion": "https://news.ycombinator.com/item?id=50950316",
+            "by": "Luc"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "Claudnt: A chatbot that refuses every request",
-          "url": "https://www.daniellitt.com/research-preview/",
-          "metric": 319,
+          "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+          "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+          "metric": 106,
           "meta": {
-            "comments": 58,
-            "discussion": "https://news.ycombinator.com/item?id=50972693",
-            "by": "brian-bfz"
+            "comments": 43,
+            "discussion": "https://news.ycombinator.com/item?id=50987861",
+            "by": "xbmcuser"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "Brilliant computer chip Diné weaving",
-          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-          "metric": 168,
+          "title": "A 17 year old macOS bug",
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "metric": 237,
           "meta": {
-            "comments": 19,
-            "discussion": "https://news.ycombinator.com/item?id=50967977",
+            "comments": 29,
+            "discussion": "https://news.ycombinator.com/item?id=50979750",
             "by": "todsacerdoti"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "url": "https://github.com/the-shop/mitnc",
-          "metric": 1944,
+          "title": "MIT IAP 2027",
+          "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+          "metric": 66,
           "meta": {
-            "comments": 450,
-            "discussion": "https://news.ycombinator.com/item?id=50966598",
-            "by": "grej"
+            "comments": 11,
+            "discussion": "https://news.ycombinator.com/item?id=50984568",
+            "by": "vismit2000"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-          "metric": 109,
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "metric": 818,
           "meta": {
-            "comments": 8,
-            "discussion": "https://news.ycombinator.com/item?id=50969462",
-            "by": "embedding-shape"
+            "comments": 218,
+            "discussion": "https://news.ycombinator.com/item?id=50980867",
+            "by": "sdko"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "The Icing Problem",
-          "url": "https://icinganalysis.github.io/the-icing-problem.html",
-          "metric": 17,
+          "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+          "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+          "metric": 230,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=50938455",
-            "by": "pombo"
+            "comments": 78,
+            "discussion": "https://news.ycombinator.com/item?id=50935846",
+            "by": "surprisetalk"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-          "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-          "metric": 55,
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "metric": 1577,
           "meta": {
-            "comments": 25,
-            "discussion": "https://news.ycombinator.com/item?id=50958100",
-            "by": "bookofjoe"
+            "comments": 797,
+            "discussion": "https://news.ycombinator.com/item?id=50983207",
+            "by": "v_e_r_n_e"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Google confirms sign-in requirement for extensive search results",
-          "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-          "metric": 25,
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+          "metric": 139,
           "meta": {
-            "comments": 3,
-            "discussion": "https://news.ycombinator.com/item?id=50975289",
-            "by": "emerongi"
+            "comments": 109,
+            "discussion": "https://news.ycombinator.com/item?id=50984976",
+            "by": "el_io"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "The idea was so cool I just had to try it",
-          "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-          "metric": 108,
+          "title": "Iskierka – programming language for synthetic data generation",
+          "url": "https://github.com/wojfil/iskierka",
+          "metric": 99,
           "meta": {
-            "comments": 18,
-            "discussion": "https://news.ycombinator.com/item?id=50935372",
-            "by": "surprisetalk"
+            "comments": 8,
+            "discussion": "https://news.ycombinator.com/item?id=50981562",
+            "by": "wojfilgames"
           },
           "days_on_list": 1
         }

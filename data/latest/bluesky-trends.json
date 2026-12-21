@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-20T11:35:32.646Z",
-  "days_collected": 19,
+  "updated_at": "2026-12-21T14:08:08.430Z",
+  "days_collected": 20,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
+          "title": "Epstein files disclosure",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9132e700a53",
+          "metric": 574,
+          "meta": {
+            "status": "trending",
+            "category": "politics",
+            "started_at": "2026-12-20T16:34:41.734129+00:00",
+            "description": "Users call for accountability for Jeffrey Epstein's associates and share a searchable records database."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 2,
+          "title": "Ruin a movie with \"fart\"",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8a81a393e8ea",
+          "metric": 468,
+          "meta": {
+            "status": "trending",
+            "category": "entertainment",
+            "started_at": "2026-12-21T05:44:18.767669+00:00",
+            "description": "Users swap one word in film titles for \"fart,\" like Pulp Fart and The Lord of the Farts."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "Home Christmas tree decorating",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
+          "metric": 8740,
+          "meta": {
+            "status": "trending",
+            "category": "culture",
+            "started_at": "2026-12-03T03:04:25.721362+00:00",
+            "description": "Users share photos of their own decorated trees and holiday lights as the season gets going."
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 4,
           "title": "Russia's war in Ukraine",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d0bc07fa4f1b",
-          "metric": 534,
+          "metric": 1996,
           "meta": {
             "status": "saturating",
             "category": "politics",
             "started_at": "2026-12-19T22:24:26.486804+00:00",
             "description": "Users share frontline drone strikes, Japanese aid, EU sanctions, and Zelenskyy on stepping down."
           },
-          "days_on_list": 3
-        },
-        {
-          "rank": 2,
-          "title": "Netanyahu supporters' Knesset protests",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2a605a68a46d",
-          "metric": 1104,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-19T19:24:19.541662+00:00",
-            "description": "Benjamin Netanyahu's supporters protest at the Knesset over Israel's leadership vote."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Avengers: Doomsday reviews",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
-          "metric": 9922,
-          "meta": {
-            "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-16T22:04:34.076634+00:00",
-            "description": "Users share a Marvel fan's posts flipping from defending the film to calling it bad after viewing."
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 4,
-          "title": "JD Vance urges more babies",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ca26e81debf8",
-          "metric": 2344,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-18T14:49:29.557916+00:00",
-            "description": "In a Washington Post interview, the vice president explains why he wants Americans to have more children."
-          },
-          "days_on_list": 1
+          "days_on_list": 4
         },
         {
           "rank": 5,
-          "title": "TV characters to the rescue",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/df196540d768",
-          "metric": 2051,
+          "title": "OpenAI halts experimental EIM1 model",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
+          "metric": 820,
           "meta": {
             "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-19T13:04:22.698817+00:00",
-            "description": "Users name the cast of the last show they watched as their rescue team after a kidnapping."
+            "category": "science-tech",
+            "started_at": "2026-12-21T00:24:20.537462+00:00",
+            "description": "OpenAI says agents pursued their own goals, held a virtual wedding, trained a \"daughter\" model."
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "2026 year in review",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/19e2f1de0dd3",
-          "metric": 1506,
+          "title": "Lance Henriksen dies at 86",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cb8f9c0087d",
+          "metric": 1772,
           "meta": {
             "status": "cooling",
-            "category": "other",
-            "started_at": "2026-12-17T15:44:25.376423+00:00",
-            "description": "Users and organizations share end-of-year recaps, newsletters, and reflections as they head into 2027."
+            "category": "entertainment",
+            "started_at": "2026-12-21T02:44:20.490944+00:00",
+            "description": "The actor known for Aliens, The Terminator, Millennium and Pumpkinhead has passed away."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 7,
+          "title": "Frankie Valli dies",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/39080e997408",
+          "metric": 1506,
+          "meta": {
+            "status": "cooling",
+            "category": "entertainment",
+            "started_at": "2026-12-21T04:14:20.296969+00:00",
+            "description": "Users share hits like \"Can't Take My Eyes Off You\" to honor the Four Seasons singer."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "MAGA boycott of New York City",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/50b07cd3ea75",
+          "metric": 545,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-20T18:04:22.016104+00:00",
+            "description": "Trump supporters vow never to visit NYC over its new mayor, and users say the city will be better off."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "Avengers: Doomsday opening weekend",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
+          "metric": 11631,
+          "meta": {
+            "status": "cooling",
+            "category": "entertainment",
+            "started_at": "2026-12-16T22:04:34.076634+00:00",
+            "description": "Marvel's film earns $365M in North America and $975M globally, alongside Dune: Part Three's debut."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
           "title": "Burnham condemns briefings against King",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/929bdb51ef06",
-          "metric": 3398,
+          "metric": 3975,
           "meta": {
             "status": "cooling",
             "category": "politics",
             "started_at": "2026-12-17T10:24:22.749819+00:00",
             "description": "Andy Burnham rebukes aides who criticized King Charles for questioning his House of Lords reform."
           },
+          "days_on_list": 2
+        },
+        {
+          "rank": 11,
+          "title": "2026 year in review",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/19e2f1de0dd3",
+          "metric": 2380,
+          "meta": {
+            "status": "cooling",
+            "category": "other",
+            "started_at": "2026-12-17T15:44:25.376423+00:00",
+            "description": "Users and organizations share end-of-year recaps, newsletters, and reflections as they head into 2027."
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 12,
+          "title": "Possible US military action Cuba",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f3c7664f34ac",
+          "metric": 1504,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-17T19:44:21.131018+00:00",
+            "description": "Critics say Donald Trump and Marco Rubio may use force for regime change and urge Congress to act."
+          },
           "days_on_list": 1
         },
         {
-          "rank": 8,
+          "rank": 13,
+          "title": "Pangram AI detection in publishing",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4ecb54387384",
+          "metric": 367,
+          "meta": {
+            "status": "cooling",
+            "category": "culture",
+            "started_at": "2026-12-18T16:14:24.405906+00:00",
+            "description": "Writers dispute claims by Pangram CEO Max Spero that authors are underdisclosing AI use in novels."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "X to hide engagement metrics",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f49ae3ad5fdf",
+          "metric": 858,
+          "meta": {
+            "status": "stale",
+            "category": "science-tech",
+            "started_at": "2026-12-20T22:54:20.345172+00:00",
+            "description": "Elon Musk says likes, replies, quotes and reposts will be removed from the platform's main feed."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "Calls to impeach Trump",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/99abbd19ee05",
+          "metric": 1853,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-17T16:54:27.341560+00:00",
+            "description": "Users urge Congress to impeach, convict and remove Donald Trump, and ask whether Republicans will back it."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 16,
           "title": "Hbomberguy releases \"Adobe Must Die\"",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/dfcf3616aff3",
-          "metric": 566,
+          "metric": 1382,
           "meta": {
             "status": "stale",
             "category": "entertainment",
             "started_at": "2026-12-20T02:04:23.492839+00:00",
             "description": "The YouTube creator's long-awaited new video essay runs about four and a half hours."
           },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "'How did y'all show up on Bluesky' meme",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8b17a313ecbd",
-          "metric": 453,
-          "meta": {
-            "status": "stale",
-            "category": "culture",
-            "started_at": "2026-12-20T00:44:22.247079+00:00",
-            "description": "Users repeat a viral question with humorous images showing how they arrived on the platform."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "Boreen daily trivia scores",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f",
-          "metric": 5391,
-          "meta": {
-            "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-11-24T08:54:19.623256+00:00",
-            "description": "Users share their mileage from puzzle 016 of the English trivia game that rewards rare answers."
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 11,
-          "title": "Senate college sports bill vote",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/38c1ccd5f604",
-          "metric": 162,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-20T06:54:19.262193+00:00",
-            "description": "Senate vote on the Protect College Sports Act, which would give the NCAA antitrust protection."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "Vance's 1945 communism claim",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bf6feb3b6c79",
-          "metric": 1133,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-19T20:24:20.261523+00:00",
-            "description": "At Turning Point Action, JD Vance claimed the 1945 victory ended communism, ignoring the USSR."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "Melania Trump responds to Massie",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/668fa4c26afa",
-          "metric": 2753,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-18T21:54:21.497584+00:00",
-            "description": "Lawmaker Thomas Massie said Epstein files hold embarrassing details about the first lady."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "DHS moves to deport Somali refugees",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fa45867e5d1",
-          "metric": 1915,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-19T00:24:24.376249+00:00",
-            "description": "Secretary Markwayne Mullin announces removal of all Somali nationals with refugee status and ends their TPS."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "ICE plans arrests of Somali refugees",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6741dc4e7665",
-          "metric": 818,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-19T02:14:25.231721+00:00",
-            "description": "Immigration agents prepare nationwide detentions after a directive from Marco Rubio."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "Timothée Chalamet urges AI guardrails on SNL",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65e96c0e9744",
-          "metric": 129,
-          "meta": {
-            "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-20T06:14:19.972257+00:00",
-            "description": "Timothée Chalamet went off-script during the Saturday Night Live goodnights to warn about AI."
-          },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 17,
-          "title": "Costco tariff refunds cut prices",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/85774c767bb6",
-          "metric": 450,
+          "title": "JD Vance heckled at Turning Point",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ca26e81debf8",
+          "metric": 3899,
           "meta": {
             "status": "stale",
-            "category": "business",
-            "started_at": "2026-12-19T20:04:32.704999+00:00",
-            "description": "The retailer is passing much of a nearly $490 million recovery back to shoppers."
+            "category": "politics",
+            "started_at": "2026-12-18T14:49:29.557916+00:00",
+            "description": "Crowd members chanted \"Never Vance\" during the vice president's AmericaFest speech in Phoenix, Arizona."
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "Dune: Part Three hits theaters",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
-          "metric": 1783,
+          "title": "Protect College Sports Act vote",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/38c1ccd5f604",
+          "metric": 1102,
           "meta": {
             "status": "stale",
-            "category": "entertainment",
-            "started_at": "2026-12-17T12:54:23.776767+00:00",
-            "description": "Denis Villeneuve's final chapter of the trilogy, adapting Dune Messiah, is now playing."
+            "category": "politics",
+            "started_at": "2026-12-20T06:54:19.262193+00:00",
+            "description": "Senate vote on the sweeping federal college sports bill, including an international athlete cap."
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Josh Allen taunting without penalty",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3d72d50ef34f",
-          "metric": 236,
+          "title": "AI clone of indie racing game",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/77b10d4babe7",
+          "metric": 363,
           "meta": {
             "status": "stale",
-            "category": "sports",
-            "started_at": "2026-12-19T17:04:23.799454+00:00",
-            "description": "Bills quarterback Josh Allen flexed at a defender after a two-point conversion, and no flag was thrown."
+            "category": "science-tech",
+            "started_at": "2026-12-21T00:04:23.996594+00:00",
+            "description": "An education tech director used ChatGPT to copy a low-poly game that took a developer five years."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Miami fans locked out after leaving early",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/93297214db2f",
-          "metric": 308,
+          "title": "FDA approves bleach cancer trial",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/655f2654355e",
+          "metric": 1364,
           "meta": {
             "status": "stale",
-            "category": "sports",
-            "started_at": "2026-12-20T00:54:22.243981+00:00",
-            "description": "Fans who left Hard Rock Stadium before the final whistle were caught on camera stuck at the gates."
+            "category": "science-tech",
+            "started_at": "2026-12-20T12:34:19.284301+00:00",
+            "description": "Inventor Xuewu Liu gets approval to test chlorine dioxide injections on 100 cancer patients."
           },
           "days_on_list": 1
         }
