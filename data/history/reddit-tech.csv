@@ -1571,3 +1571,80 @@ date,group,rank,title,url,metric
 2026-12-22,SaaS,8,I launched my saas on december and just reached 100$ of revenue,https://www.reddit.com/r/SaaS/comments/1yqj9rr/i_launched_my_saas_on_december_and_just_reached/,13
 2026-12-22,SaaS,9,"Got my first saas acquired, here’s what I’d do differently.",https://www.reddit.com/r/SaaS/comments/1yqg2u0/got_my_first_saas_acquired_heres_what_id_do/,13
 2026-12-22,SaaS,10,Anyone else building faster with AI but becoming less confident in what they're shipping?,https://www.reddit.com/r/SaaS/comments/1yqa3it/anyone_else_building_faster_with_ai_but_becoming/,10
+2026-12-23,programming,1,"Turkish crypto exchange Paribu, which has its HR team writing code, just got hacked for $15 MILLION",https://www.reddit.com/r/programming/comments/1yrkqc4/turkish_crypto_exchange_paribu_which_has_its_hr/,500
+2026-12-23,programming,2,How we optimized our graph search performance by 835x,https://www.reddit.com/r/programming/comments/1yrdh7w/how_we_optimized_our_graph_search_performance_by/,57
+2026-12-23,programming,3,How to speed up the Rust compiler in December 2026,https://www.reddit.com/r/programming/comments/1yrjxjy/how_to_speed_up_the_rust_compiler_in_december_2026/,27
+2026-12-23,programming,4,Faster ISO Week Date Algorithms,https://www.reddit.com/r/programming/comments/1yrfj5y/faster_iso_week_date_algorithms/,22
+2026-12-23,programming,5,How the Fastest Data Platform on the Planet Leverages D,https://www.reddit.com/r/programming/comments/1yrnvbq/how_the_fastest_data_platform_on_the_planet/,4
+2026-12-23,programming,6,Java 28: What's Coming and What You Need to Know,https://www.reddit.com/r/programming/comments/1yrrfyq/java_28_whats_coming_and_what_you_need_to_know/,0
+2026-12-23,programming,7,I’ve changed my mind about CS degrees,https://www.reddit.com/r/programming/comments/1yr2cwx/ive_changed_my_mind_about_cs_degrees/,0
+2026-12-23,webdev,1,How can I use html/css to wrap text around an image?,https://www.reddit.com/r/webdev/comments/1yrhq50/how_can_i_use_htmlcss_to_wrap_text_around_an_image/,188
+2026-12-23,webdev,2,W3C hacked (change passwords),https://www.reddit.com/r/webdev/comments/1yr8eyr/w3c_hacked_change_passwords/,135
+2026-12-23,webdev,3,What Google demand from us not apply to them. Surprise!?,https://www.reddit.com/r/webdev/comments/1yronhq/what_google_demand_from_us_not_apply_to_them/,50
+2026-12-23,webdev,4,[Scam] targeting web design agencies using a convincing Calendly lookalike,https://www.reddit.com/r/webdev/comments/1yrknrm/scam_targeting_web_design_agencies_using_a/,19
+2026-12-23,webdev,5,Google's Antigravity lands on Android and iOS in mobile launch,https://www.reddit.com/r/webdev/comments/1yr0l0n/googles_antigravity_lands_on_android_and_ios_in/,17
+2026-12-23,webdev,6,"Do you think people forget about RSS and XML? I'm including it in a small project I'm working on, but wonder what you all think about it's use?",https://www.reddit.com/r/webdev/comments/1yrrd61/do_you_think_people_forget_about_rss_and_xml_im/,3
+2026-12-23,webdev,7,Static site that processes sensitive CSV files in the browser (Pyodide/stlite) on Render: is the data really never sent anywhere? How do I verify it?,https://www.reddit.com/r/webdev/comments/1yr0hxf/static_site_that_processes_sensitive_csv_files_in/,3
+2026-12-23,webdev,8,How Vulnerability Detection Works - Software Component Analysis,https://www.reddit.com/r/webdev/comments/1yrg2vu/how_vulnerability_detection_works_software/,2
+2026-12-23,webdev,9,I want to create web app for my 50-100 products eccomerce site.,https://www.reddit.com/r/webdev/comments/1yrlx6t/i_want_to_create_web_app_for_my_50100_products/,0
+2026-12-23,webdev,10,One comprehensive page or hub-and-spoke for 800+ building pages?,https://www.reddit.com/r/webdev/comments/1yraxpd/one_comprehensive_page_or_hubandspoke_for_800/,0
+2026-12-23,MachineLearning,1,"Open Pretraining Guide: a free course on LLM pretraining, with tested exercises for one consumer GPU [P]",https://www.reddit.com/r/MachineLearning/comments/1yr0vc8/open_pretraining_guide_a_free_course_on_llm/,8
+2026-12-23,MachineLearning,2,"Trying to reproduce Cartesia's in-context tokenization (H-Net, <1M params) [P]",https://www.reddit.com/r/MachineLearning/comments/1yrps40/trying_to_reproduce_cartesias_incontext/,2
+2026-12-23,MachineLearning,3,My 3.125-bit single-LUT quant beat 4-bit PTQ and llama.cpp Q3_K_M on reasoning[R],https://www.reddit.com/r/MachineLearning/comments/1yr8cf6/my_3125bit_singlelut_quant_beat_4bit_ptq_and/,0
+2026-12-23,MachineLearning,4,"Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding [R]",https://www.reddit.com/r/MachineLearning/comments/1yr3dtp/weightspace_programming_doesnt_replace_thinking/,0
+2026-12-23,MachineLearning,5,"Kestrel: Claude designed a two-arm robot, then Opus 5.6 used it to complete a long-horizon household task in simulation [R]",https://www.reddit.com/r/MachineLearning/comments/1yr23b0/kestrel_claude_designed_a_twoarm_robot_then_opus/,0
+2026-12-23,MachineLearning,6,Giving LLMs a physical sense of touch and comfort (advice and repos) [D],https://www.reddit.com/r/MachineLearning/comments/1yr0isj/giving_llms_a_physical_sense_of_touch_and_comfort/,0
+2026-12-23,LocalLLaMA,1,Huggingface introduced a local LLM leaderboard and it's extremely promising,https://www.reddit.com/r/LocalLLaMA/comments/1yr9gjd/huggingface_introduced_a_local_llm_leaderboard/,2037
+2026-12-23,LocalLLaMA,2,I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s prefill 25 tok/s gen,https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/i_got_qwen435ba3b_q4_running_on_2_phones_at_115/,1556
+2026-12-23,LocalLLaMA,3,155k parameter tsundere model capable of multi-turn english conversation natively fp4. Runs on calculator.,https://www.reddit.com/r/LocalLLaMA/comments/1yr8ia6/155k_parameter_tsundere_model_capable_of/,947
+2026-12-23,LocalLLaMA,4,What if we’ve been massively overestimating the difficulty of pre-training?,https://www.reddit.com/r/LocalLLaMA/comments/1yri5xv/what_if_weve_been_massively_overestimating_the/,545
+2026-12-23,LocalLLaMA,5,China warns of countermeasures if US proceeds with AI export controls passed by Congress,https://www.reddit.com/r/LocalLLaMA/comments/1yr4juk/china_warns_of_countermeasures_if_us_proceeds/,502
+2026-12-23,LocalLLaMA,6,Google just released an experimental autonomous agent system that helps customize foundation models,https://www.reddit.com/r/LocalLLaMA/comments/1yrko46/google_just_released_an_experimental_autonomous/,420
+2026-12-23,LocalLLaMA,7,"TheDrummer's Amuse Glummer 30B v1 - A strong contender to Gemma for creative writing. Welcome back, Facebook!",https://www.reddit.com/r/LocalLLaMA/comments/1yr55yl/thedrummers_amuse_glummer_30b_v1_a_strong/,398
+2026-12-23,LocalLLaMA,8,Announcing Mistral 5 Flash (422B) & Nano (95B) Unbound with Day 1 GGUF + Basalt support -- both models rank #1 in terms of refusals + usefulness on UnboundBench (vs. other abliterated versions available),https://www.reddit.com/r/LocalLLaMA/comments/1yr0wy7/announcing_mistral_5_flash_422b_nano_95b_unbound/,388
+2026-12-23,LocalLLaMA,9,This month is literally insane,https://www.reddit.com/r/LocalLLaMA/comments/1yrgab9/this_month_is_literally_insane/,363
+2026-12-23,LocalLLaMA,10,nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 · Hugging Face,https://www.reddit.com/r/LocalLLaMA/comments/1yr70qe/nvidianvidianemotronlabsdory204bbf16_hugging_face/,251
+2026-12-23,artificial,1,"Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history — lawsuit claims 2,000 AWS servers ran torrents for 21 months",https://www.reddit.com/r/artificial/comments/1yrjazl/meta_allegedly_seeded_82_tb_of_pirated_books_via/,220
+2026-12-23,artificial,2,AI hacking agents played 147 games of Tetris and still couldn't log in,https://www.reddit.com/r/artificial/comments/1yrcgpi/ai_hacking_agents_played_147_games_of_tetris_and/,78
+2026-12-23,artificial,3,Will AI Eventually Become Affordable and Accessible to Everyone?,https://www.reddit.com/r/artificial/comments/1yr1eaa/will_ai_eventually_become_affordable_and/,17
+2026-12-23,artificial,4,$45 Billion Data Center Collapses in on Itself During High Winds,https://www.reddit.com/r/artificial/comments/1yrs0pc/45_billion_data_center_collapses_in_on_itself/,15
+2026-12-23,artificial,5,I made a website that lets you watch late-night television from another planet,https://www.reddit.com/r/artificial/comments/1yrnwjw/i_made_a_website_that_lets_you_watch_latenight/,14
+2026-12-23,artificial,6,Cloudflare's Responsible AI page dropped its broad no-training promises,https://www.reddit.com/r/artificial/comments/1yrkp01/cloudflares_responsible_ai_page_dropped_its_broad/,10
+2026-12-23,artificial,7,"AI Doomsday Sammy: Houston, We Have a Problem!",https://www.reddit.com/r/artificial/comments/1yrd7pm/ai_doomsday_sammy_houston_we_have_a_problem/,10
+2026-12-23,artificial,8,How AI hacked the Internet in 2026,https://www.reddit.com/r/artificial/comments/1yr7heo/how_ai_hacked_the_internet_in_2026/,8
+2026-12-23,artificial,9,The economics of software will change drastically and I think SaaS is right in the crosshairs,https://www.reddit.com/r/artificial/comments/1yr23e1/the_economics_of_software_will_change_drastically/,8
+2026-12-23,artificial,10,New research led by Cornell University suggests that combining human and AI capabilities can produce a better balance of creativity and diversity than either can achieve independently.,https://www.reddit.com/r/artificial/comments/1yresvy/new_research_led_by_cornell_university_suggests/,6
+2026-12-23,ChatGPT,1,"Axios reporter on what AI researchers say behind closed doors while their CEOs talk about safety: ""Over two dozen sources of mine in and around the frontier AI labs are concerned that humans have already lost control."" ... ""They want to stop.""",https://www.reddit.com/r/ChatGPT/comments/1yrl1ut/axios_reporter_on_what_ai_researchers_say_behind/,555
+2026-12-23,ChatGPT,2,Made a short film about growing up in India using GPT-6.3 Astra in Blender. No video model.,https://www.reddit.com/r/ChatGPT/comments/1yrkdb6/made_a_short_film_about_growing_up_in_india_using/,474
+2026-12-23,ChatGPT,3,I asked ChatGPT to audit 18 years of Amazon purchases. It produced a 19-tab Excel workbook and emotional damage.,https://www.reddit.com/r/ChatGPT/comments/1yrf5xe/i_asked_chatgpt_to_audit_18_years_of_amazon/,432
+2026-12-23,ChatGPT,4,OpenAI Pulls the Rug From Under ChatGPT Plus,https://www.reddit.com/r/ChatGPT/comments/1yrmo10/openai_pulls_the_rug_from_under_chatgpt_plus/,304
+2026-12-23,ChatGPT,5,"Tomorrow, ChatGPT Plus becomes a one-model subscription",https://www.reddit.com/r/ChatGPT/comments/1yrfx2m/tomorrow_chatgpt_plus_becomes_a_onemodel/,214
+2026-12-23,ChatGPT,6,Anthropic is getting out of hand,https://www.reddit.com/r/ChatGPT/comments/1yrh4m1/anthropic_is_getting_out_of_hand/,181
+2026-12-23,ChatGPT,7,Is this Usage thing going to be fixed?,https://www.reddit.com/r/ChatGPT/comments/1yrb7oc/is_this_usage_thing_going_to_be_fixed/,138
+2026-12-23,ChatGPT,8,Joining the cancellation bandwagon,https://www.reddit.com/r/ChatGPT/comments/1yr4pel/joining_the_cancellation_bandwagon/,119
+2026-12-23,ChatGPT,9,I’m a commercial director. I spent the last few days directing an Instagram spec ad almost entirely through a conversation with ChatGPT. Here’s the result.,https://www.reddit.com/r/ChatGPT/comments/1yrjk6c/im_a_commercial_director_i_spent_the_last_few/,77
+2026-12-23,ChatGPT,10,Content warning and more sensitive guardrails?,https://www.reddit.com/r/ChatGPT/comments/1yr1tjp/content_warning_and_more_sensitive_guardrails/,58
+2026-12-23,technology,1,New bipartisan bill would ban AI making health insurance denials,https://www.reddit.com/r/technology/comments/1yr7wg9/new_bipartisan_bill_would_ban_ai_making_health/,15963
+2026-12-23,technology,2,"Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",https://www.reddit.com/r/technology/comments/1yr2x8o/police_accused_of_searching_96486_flock_cameras/,15167
+2026-12-23,technology,3,X Is Down for Everyone,https://www.reddit.com/r/technology/comments/1yr8upd/x_is_down_for_everyone/,13732
+2026-12-23,technology,4,US court finds FBI violated domestic surveillance rules,https://www.reddit.com/r/technology/comments/1yrj8oo/us_court_finds_fbi_violated_domestic_surveillance/,7512
+2026-12-23,technology,5,Google admits AI search is making ‘far fewer people’ visit websites,https://www.reddit.com/r/technology/comments/1yreyj8/google_admits_ai_search_is_making_far_fewer/,7173
+2026-12-23,technology,6,The ‘Dune’ Universe Hates AI Weapons. We All Should | Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.,https://www.reddit.com/r/technology/comments/1yrb3ne/the_dune_universe_hates_ai_weapons_we_all_should/,4153
+2026-12-23,technology,7,US hospitals are pushing AI. Nurses say it makes everything worse,https://www.reddit.com/r/technology/comments/1yr05j3/us_hospitals_are_pushing_ai_nurses_say_it_makes/,2847
+2026-12-23,technology,8,"Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",https://www.reddit.com/r/technology/comments/1yr978q/scientists_found_the_missing_nutrients_bees_need/,2838
+2026-12-23,technology,9,Sam Altman builds $30M compound with possible doomsday bunker,https://www.reddit.com/r/technology/comments/1yrm7qu/sam_altman_builds_30m_compound_with_possible/,2387
+2026-12-23,technology,10,U.S. Chips Powered Iranian Drones That Attacked American Forces (Gift Article),https://www.reddit.com/r/technology/comments/1yrc949/us_chips_powered_iranian_drones_that_attacked/,2096
+2026-12-23,startups,1,Is it true that startups with Chinese founders are facing difficulties with US VCs? I will not promote,https://www.reddit.com/r/startups/comments/1yrcqlk/is_it_true_that_startups_with_chinese_founders/,14
+2026-12-23,startups,2,"Customer outreach question, i will not promote",https://www.reddit.com/r/startups/comments/1yrcp0k/customer_outreach_question_i_will_not_promote/,6
+2026-12-23,startups,3,How are you using the holidays period - I will not promote,https://www.reddit.com/r/startups/comments/1yrc68f/how_are_you_using_the_holidays_period_i_will_not/,6
+2026-12-23,startups,4,How do you tell a temporary price war from a permanent cost advantage? (I will not promote),https://www.reddit.com/r/startups/comments/1yrp89i/how_do_you_tell_a_temporary_price_war_from_a/,5
+2026-12-23,SaaS,1,Ramp’s marketing team is getting creative lol,https://www.reddit.com/r/SaaS/comments/1yri39b/ramps_marketing_team_is_getting_creative_lol/,45
+2026-12-23,SaaS,2,Do you think SaaS will die?,https://www.reddit.com/r/SaaS/comments/1yrnjsq/do_you_think_saas_will_die/,39
+2026-12-23,SaaS,3,It’s clear AI is dominating,https://www.reddit.com/r/SaaS/comments/1yriaa2/its_clear_ai_is_dominating/,37
+2026-12-23,SaaS,4,Me when opening X to share my first $100,https://www.reddit.com/r/SaaS/comments/1yraah9/me_when_opening_x_to_share_my_first_100/,34
+2026-12-23,SaaS,5,Why are so many SaaS founders ignoring Bing?,https://www.reddit.com/r/SaaS/comments/1yre92y/why_are_so_many_saas_founders_ignoring_bing/,27
+2026-12-23,SaaS,6,Quit my job. Going all in on my SaaS,https://www.reddit.com/r/SaaS/comments/1yrs5tn/quit_my_job_going_all_in_on_my_saas/,22
+2026-12-23,SaaS,7,Building software is getting cheap. How did you solve distribution?,https://www.reddit.com/r/SaaS/comments/1yrktgw/building_software_is_getting_cheap_how_did_you/,20
+2026-12-23,SaaS,8,I have 0 users and feel aimless trying to get my first one. How did you get out of this?,https://www.reddit.com/r/SaaS/comments/1yrcmo0/i_have_0_users_and_feel_aimless_trying_to_get_my/,15
+2026-12-23,SaaS,9,Can't see where trial users quit our onboarding form. Which online form builder tracks that?,https://www.reddit.com/r/SaaS/comments/1yr36sf/cant_see_where_trial_users_quit_our_onboarding/,13
+2026-12-23,SaaS,10,My First Sale,https://www.reddit.com/r/SaaS/comments/1yr0e6k/my_first_sale/,12

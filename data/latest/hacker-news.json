@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-22T13:26:06.546Z",
-  "days_collected": 21,
+  "updated_at": "2026-12-23T13:02:49.953Z",
+  "days_collected": 22,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-          "metric": 964,
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "metric": 608,
           "meta": {
-            "comments": 255,
-            "discussion": "https://news.ycombinator.com/item?id=51002442",
-            "by": "hoodied"
+            "comments": 217,
+            "discussion": "https://news.ycombinator.com/item?id=51019938",
+            "by": "cik"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-          "url": "https://news.ycombinator.com/item?id=51004044",
-          "metric": 552,
+          "title": "Moonshot Kimi 3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "metric": 239,
           "meta": {
-            "comments": 222,
-            "discussion": "https://news.ycombinator.com/item?id=51004044",
-            "by": "pif"
+            "comments": 64,
+            "discussion": "https://news.ycombinator.com/item?id=51019176",
+            "by": "ma2kx"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "\"I can't give you that tokenizer\"",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-          "metric": 2372,
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "metric": 187,
           "meta": {
-            "comments": 669,
-            "discussion": "https://news.ycombinator.com/item?id=50999227",
-            "by": "ubutler"
+            "comments": 107,
+            "discussion": "https://news.ycombinator.com/item?id=51020354",
+            "by": "fouc"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Bosch launches official heat pump APIs for local and remote access",
-          "url": "https://developer.bosch-homecomfortgroup.com/",
-          "metric": 55,
+          "title": "The PhD System in Mathematics",
+          "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+          "metric": 68,
           "meta": {
-            "comments": 25,
-            "discussion": "https://news.ycombinator.com/item?id=51005157",
-            "by": "n03dic0de3"
+            "comments": 35,
+            "discussion": "https://news.ycombinator.com/item?id=51020661",
+            "by": "mathgenius"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-          "metric": 844,
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+          "metric": 245,
           "meta": {
-            "comments": 419,
-            "discussion": "https://news.ycombinator.com/item?id=51000839",
-            "by": "0xbadcafebee"
+            "comments": 21,
+            "discussion": "https://news.ycombinator.com/item?id=51018472",
+            "by": "BOOSTERHIDROGEN"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Kimi K3.2 Flash",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-          "metric": 721,
+          "title": "Baldur's Gate II",
+          "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+          "metric": 143,
           "meta": {
-            "comments": 140,
-            "discussion": "https://news.ycombinator.com/item?id=51000756",
-            "by": "tocariimaa"
+            "comments": 60,
+            "discussion": "https://news.ycombinator.com/item?id=51019482",
+            "by": "doppp"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Ask HN: Where did you move to from Claude Code",
-          "url": "https://news.ycombinator.com/item?id=51002896",
-          "metric": 592,
+          "title": "Microsoft's 1.4B Buildings",
+          "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+          "metric": 105,
           "meta": {
-            "comments": 285,
-            "discussion": "https://news.ycombinator.com/item?id=51002896",
-            "by": "fnoef"
+            "comments": 14,
+            "discussion": "https://news.ycombinator.com/item?id=51019777",
+            "by": "marklit"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "I'm canceling my Anthropic Max subscription",
-          "url": "https://news.ycombinator.com/item?id=51002983",
-          "metric": 650,
+          "title": "Ask HN: What is your experience with DeepSeek harness?",
+          "url": "https://news.ycombinator.com/item?id=51021542",
+          "metric": 36,
           "meta": {
-            "comments": 168,
-            "discussion": "https://news.ycombinator.com/item?id=51002983",
-            "by": "Can_K"
+            "comments": 28,
+            "discussion": "https://news.ycombinator.com/item?id=51021542",
+            "by": "SweetSoftPillow"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "A Language Model Built by Hand",
-          "url": "https://www.vals.ai/research/hand-built-language-model",
-          "metric": 25,
+          "title": "Using GitHub from IPv6-only hosts",
+          "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+          "metric": 98,
           "meta": {
-            "comments": 3,
-            "discussion": "https://news.ycombinator.com/item?id=51005287",
-            "by": "bearbin"
+            "comments": 45,
+            "discussion": "https://news.ycombinator.com/item?id=51019417",
+            "by": "mohaera"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "metric": 1220,
+          "title": "Show HN: Cubicles",
+          "url": "https://karimmaassen.com/cubicles/",
+          "metric": 9,
           "meta": {
-            "comments": 1308,
-            "discussion": "https://news.ycombinator.com/item?id=50995718",
-            "by": "_hmj"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=51021826",
+            "by": "karimmaassen"
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-          "metric": 555,
+          "title": "Verified ZDR",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "metric": 498,
           "meta": {
-            "comments": 84,
-            "discussion": "https://news.ycombinator.com/item?id=50999634",
-            "by": "acossta"
+            "comments": 217,
+            "discussion": "https://news.ycombinator.com/item?id=51012951",
+            "by": "Seattle3503"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Simulated Violin",
-          "url": "https://www.virtu.is/p/simulated-violin",
-          "metric": 69,
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "metric": 619,
           "meta": {
-            "comments": 16,
-            "discussion": "https://news.ycombinator.com/item?id=50988579",
-            "by": "chaosprint"
+            "comments": 67,
+            "discussion": "https://news.ycombinator.com/item?id=51016411",
+            "by": "brushfoot"
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "url": "https://commontraces.org/",
-          "metric": 831,
+          "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+          "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+          "metric": 27,
           "meta": {
-            "comments": 254,
-            "discussion": "https://news.ycombinator.com/item?id=50996047",
-            "by": "MonLiH"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=50990518",
+            "by": "crispweed"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-          "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-          "metric": 135,
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing/",
+          "metric": 368,
           "meta": {
-            "comments": 34,
-            "discussion": "https://news.ycombinator.com/item?id=51002321",
-            "by": "thelastgallon"
+            "comments": 102,
+            "discussion": "https://news.ycombinator.com/item?id=51014479",
+            "by": "perks_12"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-          "url": "https://news.ycombinator.com/item?id=51000903",
-          "metric": 594,
+          "title": "Companies Race to Make Their Cochlear Implants Invisible",
+          "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+          "metric": 3,
           "meta": {
-            "comments": 89,
-            "discussion": "https://news.ycombinator.com/item?id=51000903",
-            "by": "epsteingpt"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51022222",
+            "by": "sohkamyung"
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-          "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-          "metric": 244,
+          "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+          "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+          "metric": 24,
           "meta": {
-            "comments": 39,
-            "discussion": "https://news.ycombinator.com/item?id=50987780",
-            "by": "janmo"
+            "comments": 20,
+            "discussion": "https://news.ycombinator.com/item?id=51021662",
+            "by": "makaimc"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Does Software Architecture Still Matter When AI Writes All the Code",
-          "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-          "metric": 23,
+          "title": "The UK Web Archive: continuing our work behind the scenes",
+          "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+          "metric": 6,
           "meta": {
-            "comments": 25,
-            "discussion": "https://news.ycombinator.com/item?id=51004292",
-            "by": "tomerbd"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51022194",
+            "by": "latein"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "Pi Roam",
-          "url": "https://pi.dev/roam",
-          "metric": 865,
+          "title": "Targeted model compression leads to compute multipliers",
+          "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+          "metric": 71,
           "meta": {
-            "comments": 242,
-            "discussion": "https://news.ycombinator.com/item?id=50993391",
-            "by": "warthog"
+            "comments": 18,
+            "discussion": "https://news.ycombinator.com/item?id=51019239",
+            "by": "ifiamyourllm"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "The Sword Polisher Who Chooses Not to Finish",
-          "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
-          "metric": 9,
+          "title": "Starship Caught",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "metric": 1560,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=50970088",
-            "by": "bookofjoe"
+            "comments": 829,
+            "discussion": "https://news.ycombinator.com/item?id=51012156",
+            "by": "iamronaldo"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "I'm in Love with the Logo",
-          "url": "https://hitogata.neocities.org/Logo",
-          "metric": 54,
+          "title": "How the Clipboard Works (2022)",
+          "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+          "metric": 23,
           "meta": {
-            "comments": 15,
-            "discussion": "https://news.ycombinator.com/item?id=50989360",
-            "by": "surprisetalk"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=51021098",
+            "by": "hk__2"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Astra Refuses to Write Code",
-          "url": "https://news.ycombinator.com/item?id=51004152",
-          "metric": 99,
+          "title": "Show HN: A benchmark for Libc string/memory functions",
+          "url": "https://github.com/ClickHouse/libcBench",
+          "metric": 26,
           "meta": {
-            "comments": 42,
-            "discussion": "https://news.ycombinator.com/item?id=51004152",
-            "by": "8lamaster8"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51007158",
+            "by": "zX41ZdbW"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "A Little Gift: Inboxctl",
-          "url": "https://xlii.space/eng/little-gift-inboxctl/",
-          "metric": 37,
+          "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+          "url": "https://random.earth/",
+          "metric": 44,
           "meta": {
-            "comments": 17,
-            "discussion": "https://news.ycombinator.com/item?id=51004507",
-            "by": "xlii"
+            "comments": 13,
+            "discussion": "https://news.ycombinator.com/item?id=51008513",
+            "by": "kirchhoff"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
-          "url": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
-          "metric": 11,
+          "title": "WebAssembly components define a canonical ABI for cross-language values",
+          "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+          "metric": 60,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=50973891",
-            "by": "classichasclass"
+            "comments": 10,
+            "discussion": "https://news.ycombinator.com/item?id=51004801",
+            "by": "vexel2951"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "Google Antigravity on Android and iOS",
-          "url": "https://antigravity.google/blog/antigravity-mobile/",
-          "metric": 509,
+          "title": "Tell HN: Upvote interesting stories on /newest",
+          "url": "https://news.ycombinator.com/item?id=51008888",
+          "metric": 925,
           "meta": {
-            "comments": 166,
-            "discussion": "https://news.ycombinator.com/item?id=50994007",
-            "by": "xnx"
+            "comments": 104,
+            "discussion": "https://news.ycombinator.com/item?id=51008888",
+            "by": "surprisetalk"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "Zotero 11",
-          "url": "https://www.zotero.org/blog/zotero-11/",
-          "metric": 52,
+          "title": "Building a Flying Whale",
+          "url": "https://uzupan.com/projects/flying-whale/",
+          "metric": 8,
           "meta": {
-            "comments": 3,
-            "discussion": "https://news.ycombinator.com/item?id=51002970",
-            "by": "y1zhou"
+            "comments": 1,
+            "discussion": "https://news.ycombinator.com/item?id=51021960",
+            "by": "sshah03"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-          "url": "https://mesmer.tools/free-tools/tts-generator",
-          "metric": 202,
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "metric": 1523,
           "meta": {
-            "comments": 42,
-            "discussion": "https://news.ycombinator.com/item?id=51000025",
-            "by": "mesmertech"
+            "comments": 311,
+            "discussion": "https://news.ycombinator.com/item?id=51008586",
+            "by": "notfried"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "A map of almost 40k places in the US that have been renamed",
-          "url": "https://www.beautifulpublicdata.com/places-renamed/",
-          "metric": 37,
+          "title": "The Blood programming language",
+          "url": "https://github.com/anomalyco/blood",
+          "metric": 530,
           "meta": {
-            "comments": 30,
-            "discussion": "https://news.ycombinator.com/item?id=51001011",
-            "by": "jonathanmkeegan"
+            "comments": 268,
+            "discussion": "https://news.ycombinator.com/item?id=51013015",
+            "by": "closetheloopdev"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "Apple Container (2025)",
-          "url": "https://github.com/apple/container",
-          "metric": 238,
+          "title": "A woman who mapped the moon",
+          "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+          "metric": 145,
           "meta": {
-            "comments": 54,
-            "discussion": "https://news.ycombinator.com/item?id=50999318",
-            "by": "based2"
+            "comments": 10,
+            "discussion": "https://news.ycombinator.com/item?id=51016173",
+            "by": "unpredict"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-          "url": "https://github.com/day50-dev/unrefuse",
-          "metric": 102,
+          "title": "Clint Eastwood has died",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "metric": 795,
           "meta": {
-            "comments": 11,
-            "discussion": "https://news.ycombinator.com/item?id=51001491",
-            "by": "kristopolous"
+            "comments": 178,
+            "discussion": "https://news.ycombinator.com/item?id=51017091",
+            "by": "iamronaldo"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "ASML Statement on Match Act",
-          "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-          "metric": 151,
+          "title": "The bitter lesson is still upon us",
+          "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+          "metric": 230,
           "meta": {
-            "comments": 133,
-            "discussion": "https://news.ycombinator.com/item?id=51002999",
-            "by": "felipevb"
+            "comments": 126,
+            "discussion": "https://news.ycombinator.com/item?id=51017768",
+            "by": "gmays"
           },
           "days_on_list": 1
         }
