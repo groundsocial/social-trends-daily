@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-24T13:11:14.334Z",
-  "days_collected": 23,
+  "updated_at": "2026-12-25T12:59:45.026Z",
+  "days_collected": 24,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-          "metric": 275,
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "metric": 1687,
           "meta": {
-            "comments": 80,
-            "discussion": "https://news.ycombinator.com/item?id=51036197",
-            "by": "Vinnl"
+            "comments": 606,
+            "discussion": "https://news.ycombinator.com/item?id=51027595",
+            "by": "jorispeeters"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Meta Glasses Banned in the Netherlands",
-          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-          "metric": 190,
+          "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+          "url": "https://yle.fi/a/74-20264001",
+          "metric": 183,
           "meta": {
-            "comments": 33,
-            "discussion": "https://news.ycombinator.com/item?id=51036267",
-            "by": "dkams"
+            "comments": 130,
+            "discussion": "https://news.ycombinator.com/item?id=51048515",
+            "by": "Sami_Lehtinen"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "metric": 225,
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "metric": 887,
           "meta": {
-            "comments": 154,
-            "discussion": "https://news.ycombinator.com/item?id=51036170",
-            "by": "theanonymousone"
+            "comments": 292,
+            "discussion": "https://news.ycombinator.com/item?id=51046440",
+            "by": "pr337h4m"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "url": "https://www.fermionresearch.com/research/neutrino-2/",
-          "metric": 461,
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "metric": 1202,
           "meta": {
-            "comments": 211,
-            "discussion": "https://news.ycombinator.com/item?id=51033885",
-            "by": "thrtythreeforty"
+            "comments": 161,
+            "discussion": "https://news.ycombinator.com/item?id=50991550",
+            "by": "abalashov"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-          "url": "https://mackgrenfell.com/berlin-wall",
-          "metric": 49,
+          "title": "Show HN: Open-source Pixel Art games harness",
+          "url": "https://pixelart.studio/",
+          "metric": 18,
           "meta": {
-            "comments": 29,
-            "discussion": "https://news.ycombinator.com/item?id=51035998",
-            "by": "mektrik"
+            "comments": 10,
+            "discussion": "https://news.ycombinator.com/item?id=51048456",
+            "by": "legocoder"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-          "metric": 60,
+          "title": "What's New in Ruby 4.1",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/",
+          "metric": 204,
           "meta": {
-            "comments": 33,
-            "discussion": "https://news.ycombinator.com/item?id=51035653",
-            "by": "giuliomagnifico"
+            "comments": 76,
+            "discussion": "https://news.ycombinator.com/item?id=51045612",
+            "by": "nithinbekal"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Samsung moves SmartThings API access behind paywall",
-          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-          "metric": 114,
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "metric": 602,
           "meta": {
-            "comments": 36,
-            "discussion": "https://news.ycombinator.com/item?id=51034783",
-            "by": "mnkypete"
+            "comments": 219,
+            "discussion": "https://news.ycombinator.com/item?id=51041924",
+            "by": "amlweems"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Shellvetica",
-          "url": "https://eieio.games/shellvetica/",
-          "metric": 1186,
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "url": "https://calif.io/research/airdrop",
+          "metric": 361,
           "meta": {
-            "comments": 156,
-            "discussion": "https://news.ycombinator.com/item?id=51025885",
-            "by": "samwho"
+            "comments": 107,
+            "discussion": "https://news.ycombinator.com/item?id=51043148",
+            "by": "tech234a"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "metric": 123,
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "metric": 1450,
           "meta": {
-            "comments": 66,
-            "discussion": "https://news.ycombinator.com/item?id=51036098",
-            "by": "jacquesm"
+            "comments": 422,
+            "discussion": "https://news.ycombinator.com/item?id=51039205",
+            "by": "Bluestein"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Sale of Meta glasses banned in the Netherlands",
-          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-          "metric": 22,
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "metric": 896,
           "meta": {
-            "comments": 6,
-            "discussion": "https://news.ycombinator.com/item?id=51036136",
-            "by": "jeroenhd"
+            "comments": 1096,
+            "discussion": "https://news.ycombinator.com/item?id=51036098",
+            "by": "jacquesm"
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 11,
-          "title": "We are entering the software singularity",
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-          "metric": 775,
+          "title": "Anacron was backdoored, what now",
+          "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+          "metric": 120,
           "meta": {
-            "comments": 1116,
-            "discussion": "https://news.ycombinator.com/item?id=50999769",
-            "by": "carnevalem"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "The PalmPilot was a software wonderland–no app store required",
-          "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-          "metric": 194,
-          "meta": {
-            "comments": 137,
-            "discussion": "https://news.ycombinator.com/item?id=51010247",
-            "by": "rbanffy"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-          "url": "https://devin.ai/blog/neon-vs-opus",
-          "metric": 401,
-          "meta": {
-            "comments": 141,
-            "discussion": "https://news.ycombinator.com/item?id=51030851",
-            "by": "gmays"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "New Inkling Interaction Model",
-          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-          "metric": 115,
-          "meta": {
-            "comments": 20,
-            "discussion": "https://news.ycombinator.com/item?id=51011477",
-            "by": "maxall4"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "Ugly (But Fast) Dot Product",
-          "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-          "metric": 79,
-          "meta": {
-            "comments": 18,
-            "discussion": "https://news.ycombinator.com/item?id=51014394",
-            "by": "goshtasb"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "metric": 458,
-          "meta": {
-            "comments": 212,
-            "discussion": "https://news.ycombinator.com/item?id=51026332",
-            "by": "hubraumhugo"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 17,
-          "title": "Derek Lowe: A Clinical Trial Nightmare",
-          "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-          "metric": 67,
-          "meta": {
-            "comments": 15,
-            "discussion": "https://news.ycombinator.com/item?id=51034426",
-            "by": "400thecat"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 18,
-          "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-          "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-          "metric": 1,
-          "meta": {
-            "comments": null,
-            "discussion": "https://news.ycombinator.com/item?id=51034329",
-            "by": "bluepnume"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 19,
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-          "metric": 535,
-          "meta": {
-            "comments": 258,
-            "discussion": "https://news.ycombinator.com/item?id=51030873",
-            "by": "seizethecheese"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "A (Long) Peek into Reinforcement Learning (2018)",
-          "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
-          "metric": 4,
-          "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=51018966",
-            "by": "shenli3514"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "ChromaType: Syntax Highlighting Baked into the Font",
-          "url": "https://paulirish.github.io/chromatype/",
-          "metric": 82,
-          "meta": {
-            "comments": 7,
-            "discussion": "https://news.ycombinator.com/item?id=51016384",
-            "by": "paulirish"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 22,
-          "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-          "metric": 63,
-          "meta": {
-            "comments": 41,
-            "discussion": "https://news.ycombinator.com/item?id=51022204",
-            "by": "ColinWright"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 23,
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "metric": 381,
-          "meta": {
-            "comments": 144,
-            "discussion": "https://news.ycombinator.com/item?id=51025260",
-            "by": "solaarphunk"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 24,
-          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-          "metric": 232,
-          "meta": {
-            "comments": 126,
-            "discussion": "https://news.ycombinator.com/item?id=51029028",
-            "by": "pavel_lishin"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 25,
-          "title": "Beyond the camera bump – An interview with MetaOptics",
-          "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
-          "metric": 15,
-          "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=51009467",
-            "by": "ksec"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 26,
-          "title": "Paged Out Issue #10 [pdf]",
-          "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-          "metric": 272,
-          "meta": {
-            "comments": 27,
-            "discussion": "https://news.ycombinator.com/item?id=51028780",
+            "comments": 83,
+            "discussion": "https://news.ycombinator.com/item?id=51045657",
             "by": "todsacerdoti"
           },
           "days_on_list": 1
         },
         {
-          "rank": 27,
-          "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-          "url": "https://news.ycombinator.com/item?id=51031812",
-          "metric": 186,
+          "rank": 12,
+          "title": "Zerotier Data Security Incident",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "metric": 141,
           "meta": {
-            "comments": 89,
-            "discussion": "https://news.ycombinator.com/item?id=51031812",
-            "by": "nojs"
+            "comments": 55,
+            "discussion": "https://news.ycombinator.com/item?id=51045551",
+            "by": "deepspace"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 13,
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "url": "https://regolith-desktop.com/",
+          "metric": 55,
+          "meta": {
+            "comments": 30,
+            "discussion": "https://news.ycombinator.com/item?id=51046821",
+            "by": "kermatt"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "metric": 510,
+          "meta": {
+            "comments": 233,
+            "discussion": "https://news.ycombinator.com/item?id=51039008",
+            "by": "trollied"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "Trying Nuance Audio's Glasses",
+          "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+          "metric": 4,
+          "meta": {
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51048483",
+            "by": "edent"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
+          "metric": 1406,
+          "meta": {
+            "comments": 166,
+            "discussion": "https://news.ycombinator.com/item?id=51025885",
+            "by": "samwho"
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 17,
+          "title": "CollectWise (YC F24) Is Hiring",
+          "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+          "metric": 1,
+          "meta": {
+            "comments": null,
+            "discussion": "https://news.ycombinator.com/item?id=51046929",
+            "by": "OBrien_1107"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 18,
+          "title": "The hard problem of consciousness doesn't correlate with anything",
+          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+          "metric": 284,
+          "meta": {
+            "comments": 496,
+            "discussion": "https://news.ycombinator.com/item?id=51030842",
+            "by": "paulpauper"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 19,
+          "title": "Evenlab, a new color space",
+          "url": "https://meetevenlab.vercel.app/",
+          "metric": 69,
+          "meta": {
+            "comments": 21,
+            "discussion": "https://news.ycombinator.com/item?id=51046539",
+            "by": "hn-aarvin"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 20,
+          "title": "KFC Japan breach exposes up to 17.45M app accounts",
+          "url": "https://japan.kfc.co.jp/news_release/8208",
+          "metric": 6,
+          "meta": {
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51048325",
+            "by": "frostbyte64"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 21,
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "metric": 271,
+          "meta": {
+            "comments": 129,
+            "discussion": "https://news.ycombinator.com/item?id=51040075",
+            "by": "Jimmc414"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 22,
+          "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+          "metric": 190,
+          "meta": {
+            "comments": 101,
+            "discussion": "https://news.ycombinator.com/item?id=51028723",
+            "by": "toomuchtodo"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 23,
+          "title": "The IBM mainframe: How it runs and why it survives (2023)",
+          "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+          "metric": 200,
+          "meta": {
+            "comments": 91,
+            "discussion": "https://news.ycombinator.com/item?id=51032936",
+            "by": "abixb"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 24,
+          "title": "Show HN: Say Sans – see how English sounds",
+          "url": "https://adam.am/saysans/",
+          "metric": 244,
+          "meta": {
+            "comments": 128,
+            "discussion": "https://news.ycombinator.com/item?id=51028540",
+            "by": "adammiribyan"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 25,
+          "title": "Roc is sans-io",
+          "url": "https://arjunbajaj.com/roc-is-sans-io/",
+          "metric": 153,
+          "meta": {
+            "comments": 36,
+            "discussion": "https://news.ycombinator.com/item?id=51042528",
+            "by": "arjunbajaj"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 26,
+          "title": "I built a live commentator for my kids' table hockey game",
+          "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+          "metric": 178,
+          "meta": {
+            "comments": 26,
+            "discussion": "https://news.ycombinator.com/item?id=51035762",
+            "by": "Brajeshwar"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 27,
+          "title": "Windows 3.1 source code from OS/2 leaked",
+          "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+          "metric": 120,
+          "meta": {
+            "comments": 29,
+            "discussion": "https://news.ycombinator.com/item?id=51046210",
+            "by": "khangaroo"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "A sonnet for another machine",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-          "metric": 407,
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+          "metric": 6,
           "meta": {
-            "comments": 400,
-            "discussion": "https://news.ycombinator.com/item?id=51032133",
-            "by": "frabjoused"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51048937",
+            "by": "kyzo"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-          "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-          "metric": 202,
+          "title": "An Ode to Header Files (2025)",
+          "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+          "metric": 135,
           "meta": {
-            "comments": 49,
-            "discussion": "https://news.ycombinator.com/item?id=51028154",
-            "by": "hasheddan"
+            "comments": 103,
+            "discussion": "https://news.ycombinator.com/item?id=51041097",
+            "by": "faresahmed"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-          "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-          "metric": 143,
+          "title": "I spent three months investigating Pangram's false positives",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+          "metric": 174,
           "meta": {
-            "comments": 54,
-            "discussion": "https://news.ycombinator.com/item?id=51028871",
-            "by": "PaulHoule"
+            "comments": 97,
+            "discussion": "https://news.ycombinator.com/item?id=51023662",
+            "by": "ravenical"
           },
           "days_on_list": 1
         }

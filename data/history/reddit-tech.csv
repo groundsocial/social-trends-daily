@@ -1715,3 +1715,63 @@ date,group,rank,title,url,metric
 2026-12-24,SaaS,8,I think a lot of indie hackers are avoiding marketing by building more features.,https://www.reddit.com/r/SaaS/comments/1ys9of1/i_think_a_lot_of_indie_hackers_are_avoiding/,14
 2026-12-24,SaaS,9,What web scraping APIs are people using for their AI agents in 2027 ?,https://www.reddit.com/r/SaaS/comments/1ys3wog/what_web_scraping_apis_are_people_using_for_their/,11
 2026-12-24,SaaS,10,Should I recruit more beta testers or launch after validating with one user?,https://www.reddit.com/r/SaaS/comments/1ys4xfa/should_i_recruit_more_beta_testers_or_launch/,10
+2026-12-25,programming,1,Announcing Rust 1.101.0,https://www.reddit.com/r/programming/comments/1ysoob0/announcing_rust_11010/,248
+2026-12-25,programming,2,[oss-security] backdoor in upstream anacron [Debian] since Dec 2025,https://www.reddit.com/r/programming/comments/1ysxb95/osssecurity_backdoor_in_upstream_anacron_debian/,161
+2026-12-25,programming,3,Exponential time hypothesis disproved,https://www.reddit.com/r/programming/comments/1yt6h3v/exponential_time_hypothesis_disproved/,49
+2026-12-25,programming,4,Adoptium bot accounts were used to dump CI secrets into public github actions logs today,https://www.reddit.com/r/programming/comments/1ysrx9s/adoptium_bot_accounts_were_used_to_dump_ci/,30
+2026-12-25,programming,5,"Writing a DGEMM from scratch that matches BLIS-like performance on a single core (upto 46 GFLOPS, 90% of theoretical peak)",https://www.reddit.com/r/programming/comments/1ysnc21/writing_a_dgemm_from_scratch_that_matches/,4
+2026-12-25,webdev,1,Importing ASCII-art.txt into HTML document?,https://www.reddit.com/r/webdev/comments/1yspi0g/importing_asciiarttxt_into_html_document/,6
+2026-12-25,MachineLearning,1,SIREN with Positional Encoding better then SIREN  [R],https://www.reddit.com/r/MachineLearning/comments/1yt1e7a/siren_with_positional_encoding_better_then_siren_r/,9
+2026-12-25,LocalLLaMA,1,Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027,https://www.reddit.com/r/LocalLLaMA/comments/1ysu9cc/frontier_ai_capabilities_reach_48gb_laptops_in/,1492
+2026-12-25,LocalLLaMA,2,"I trained the world's safest AI. It only says ""Merry Christmas!"".",https://www.reddit.com/r/LocalLLaMA/comments/1yss4uf/i_trained_the_worlds_safest_ai_it_only_says_merry/,1284
+2026-12-25,LocalLLaMA,3,The market is flooded with GPUs now. Why?,https://www.reddit.com/r/LocalLLaMA/comments/1ysv0nw/the_market_is_flooded_with_gpus_now_why/,920
+2026-12-25,LocalLLaMA,4,The dangers of restricting open source models. Even many here don't fully grasp all the implications.,https://www.reddit.com/r/LocalLLaMA/comments/1ystdih/the_dangers_of_restricting_open_source_models/,450
+2026-12-25,LocalLLaMA,5,[Release] Mistral NemoChonk Nano 95B GSQ-RCO,https://www.reddit.com/r/LocalLLaMA/comments/1yso9ol/release_mistral_nemochonk_nano_95b_gsqrco/,407
+2026-12-25,LocalLLaMA,6,GPT-6.3 Astra isn't the only model that can script Blender 3D videos. Built this floating city in Blender 5.3 with MiniMax M4,https://www.reddit.com/r/LocalLLaMA/comments/1yt60tp/gpt63_astra_isnt_the_only_model_that_can_script/,263
+2026-12-25,LocalLLaMA,7,Finally happened to me today.,https://www.reddit.com/r/LocalLLaMA/comments/1ysriey/finally_happened_to_me_today/,238
+2026-12-25,LocalLLaMA,8,Nemochonk - the most autistic (non-derogatory) model I've ever seen.,https://www.reddit.com/r/LocalLLaMA/comments/1ystopk/nemochonk_the_most_autistic_nonderogatory_model/,220
+2026-12-25,LocalLLaMA,9,Anyone tired of the obsession with what a model can one shot,https://www.reddit.com/r/LocalLLaMA/comments/1yt373z/anyone_tired_of_the_obsession_with_what_a_model/,189
+2026-12-25,LocalLLaMA,10,"Introducing the Telperion Capabilities Index: 300+ models, 5500+ evaluations; open-weights emphasis",https://www.reddit.com/r/LocalLLaMA/comments/1ysoya3/introducing_the_telperion_capabilities_index_300/,182
+2026-12-25,artificial,1,Claude is still silently sabotaging ML research,https://www.reddit.com/r/artificial/comments/1yt460b/claude_is_still_silently_sabotaging_ml_research/,368
+2026-12-25,artificial,2,Kansas Declares State of Emergency After AI Cyberattack on Unemployment System,https://www.reddit.com/r/artificial/comments/1ysrajm/kansas_declares_state_of_emergency_after_ai/,231
+2026-12-25,artificial,3,Dutch court orders Meta to stop selling smart glasses over privacy infringement,https://www.reddit.com/r/artificial/comments/1ysqehw/dutch_court_orders_meta_to_stop_selling_smart/,58
+2026-12-25,artificial,4,"Overworked AI Agents Turn Marxist, Researchers Find",https://www.reddit.com/r/artificial/comments/1yszbit/overworked_ai_agents_turn_marxist_researchers_find/,53
+2026-12-25,artificial,5,A pre-mortem prompt I actually reuse before big decisions (copy-paste),https://www.reddit.com/r/artificial/comments/1yst8e4/a_premortem_prompt_i_actually_reuse_before_big/,22
+2026-12-25,artificial,6,"OpenAI, Anthropic pitch nine-figure deals for unreleased models",https://www.reddit.com/r/artificial/comments/1yslmos/openai_anthropic_pitch_ninefigure_deals_for/,21
+2026-12-25,artificial,7,"Ohh so you can take down anna's archive for copyright, but you can't take down the AI labs/companies?",https://www.reddit.com/r/artificial/comments/1ysw89j/ohh_so_you_can_take_down_annas_archive_for/,19
+2026-12-25,artificial,8,Neutrino-2: Frontier 26B Reasoning in 4.8 GB,https://www.reddit.com/r/artificial/comments/1ysvlrb/neutrino2_frontier_26b_reasoning_in_48_gb/,12
+2026-12-25,artificial,9,Paying for Google AI Pro and Gemini Live still feels way dumber than ChatGPT Voice,https://www.reddit.com/r/artificial/comments/1yso5dx/paying_for_google_ai_pro_and_gemini_live_still/,11
+2026-12-25,artificial,10,Trump will sign sweeping export controls bill despite reservations,https://www.reddit.com/r/artificial/comments/1ysr2wg/trump_will_sign_sweeping_export_controls_bill/,7
+2026-12-25,ChatGPT,1,AI found a way to beat Super Mario Bros in under a minute. The record stood at 4:54 for 15 years,https://www.reddit.com/r/ChatGPT/comments/1yssdia/ai_found_a_way_to_beat_super_mario_bros_in_under/,1981
+2026-12-25,ChatGPT,2,"ChatGPT accessed my health data 5,071 times in 24 hours",https://www.reddit.com/r/ChatGPT/comments/1ysoftr/chatgpt_accessed_my_health_data_5071_times_in_24/,908
+2026-12-25,ChatGPT,3,I asked an AI chat bot to tell jokes about humanity for an AI audience…”,https://www.reddit.com/r/ChatGPT/comments/1yt308r/i_asked_an_ai_chat_bot_to_tell_jokes_about/,897
+2026-12-25,ChatGPT,4,Using AI to get out of work,https://www.reddit.com/r/ChatGPT/comments/1yt2l0w/using_ai_to_get_out_of_work/,698
+2026-12-25,ChatGPT,5,Anyone else suffer from AGI nihilism?,https://www.reddit.com/r/ChatGPT/comments/1yt6hu6/anyone_else_suffer_from_agi_nihilism/,465
+2026-12-25,ChatGPT,6,Remember when people thought 'prompt engineer' would be a real job,https://www.reddit.com/r/ChatGPT/comments/1ysxzx8/remember_when_people_thought_prompt_engineer/,377
+2026-12-25,ChatGPT,7,Do you guys see this? Really?,https://www.reddit.com/r/ChatGPT/comments/1ysnf7c/do_you_guys_see_this_really/,308
+2026-12-25,ChatGPT,8,I'm sorry I didn't believe people when they said their usage was getting torpedoed,https://www.reddit.com/r/ChatGPT/comments/1yt0pmc/im_sorry_i_didnt_believe_people_when_they_said/,137
+2026-12-25,ChatGPT,9,"Claude: All your future intellectual property belongs to us, no more chain of thought, oh and nothing sexy.",https://www.reddit.com/r/ChatGPT/comments/1yt2w8i/claude_all_your_future_intellectual_property/,113
+2026-12-25,ChatGPT,10,chatgpt turned this to a real game https://nightshift.cal.host/,https://www.reddit.com/r/ChatGPT/comments/1yszkk3/chatgpt_turned_this_to_a_real_game/,108
+2026-12-25,technology,1,CD and DVD sales soar as buyers get ‘fed up’ with streaming / More people appear to be going back to physical media,https://www.reddit.com/r/technology/comments/1ysmssl/cd_and_dvd_sales_soar_as_buyers_get_fed_up_with/,23623
+2026-12-25,technology,2,Xerox Shares Soar 110% as Investors See Paper Documents as Protection From AI Cyberattacks,https://www.reddit.com/r/technology/comments/1yt3a2a/xerox_shares_soar_110_as_investors_see_paper/,5865
+2026-12-25,technology,3,Kansas Declares State of Emergency After AI Cyberattack on Unemployment System,https://www.reddit.com/r/technology/comments/1ysmndp/kansas_declares_state_of_emergency_after_ai/,5163
+2026-12-25,technology,4,Sam Altman spends $30 million on a doomsday prep compound,https://www.reddit.com/r/technology/comments/1ysq4l2/sam_altman_spends_30_million_on_a_doomsday_prep/,3895
+2026-12-25,technology,5,Dutch court bans sale of Meta 'pervert glasses' citing public privacy risks,https://www.reddit.com/r/technology/comments/1ysomsy/dutch_court_bans_sale_of_meta_pervert_glasses/,3857
+2026-12-25,technology,6,"Did a human even see your resume? Unions, students demand AI job-screening regulation",https://www.reddit.com/r/technology/comments/1yt1ask/did_a_human_even_see_your_resume_unions_students/,3167
+2026-12-25,technology,7,'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks,https://www.reddit.com/r/technology/comments/1ysv5jy/much_worse_is_coming_new_york_city_official/,1636
+2026-12-25,technology,8,The FCC is retroactively banning ‘DJI white-label’ products,https://www.reddit.com/r/technology/comments/1ysmqbl/the_fcc_is_retroactively_banning_dji_whitelabel/,1086
+2026-12-25,technology,9,"Amazon dropped its OpenAI film after Jassy watched it, WSJ reports: Amazon's CEO discussed getting rid of the $45m film, which shows Sam Altman as dishonest. Its studio chief says it did not match expectations, and Neon opens it on Christmas Day.",https://www.reddit.com/r/technology/comments/1ysq84i/amazon_dropped_its_openai_film_after_jassy/,1043
+2026-12-25,technology,10,A Japanese firm tells employees they can now only do 3 things at work. Everything else goes to AI.,https://www.reddit.com/r/technology/comments/1yspg9h/a_japanese_firm_tells_employees_they_can_now_only/,936
+2026-12-25,startups,1,"40,000 rankings in, and I still can't grow without paying for every user. What would you do? I will not promote",https://www.reddit.com/r/startups/comments/1yt2u13/40000_rankings_in_and_i_still_cant_grow_without/,12
+2026-12-25,startups,2,Are too many features killing an early-stage startup? [I WILL NOT PROMOTE],https://www.reddit.com/r/startups/comments/1yt5m13/are_too_many_features_killing_an_earlystage/,8
+2026-12-25,startups,3,"Non-technical cofounder here. I started vibe coding our internal marketing ops, and now nobody else can maintain it - i will not promote",https://www.reddit.com/r/startups/comments/1ysmkfx/nontechnical_cofounder_here_i_started_vibe_coding/,0
+2026-12-25,SaaS,1,Building software has never been easier. Getting anyone to give a f#ck has never been harder.,https://www.reddit.com/r/SaaS/comments/1yslfum/building_software_has_never_been_easier_getting/,79
+2026-12-25,SaaS,2,"SaaS founders: have your users ever cancelled with ""we will just rebuild it with AI""? How did you respond?",https://www.reddit.com/r/SaaS/comments/1ysq8bw/saas_founders_have_your_users_ever_cancelled_with/,23
+2026-12-25,SaaS,3,Nobody's waiting on your launch post. But somebody's mad at your competitor right now.,https://www.reddit.com/r/SaaS/comments/1yt21nr/nobodys_waiting_on_your_launch_post_but_somebodys/,20
+2026-12-25,SaaS,4,GTM endpoint,https://www.reddit.com/r/SaaS/comments/1ysoffn/gtm_endpoint/,7
+2026-12-25,SaaS,5,"SaaS founders, how do you test your application's access controls?",https://www.reddit.com/r/SaaS/comments/1yt8a8c/saas_founders_how_do_you_test_your_applications/,5
+2026-12-25,SaaS,6,How do you get your first few SaaS customers as a solo founder?,https://www.reddit.com/r/SaaS/comments/1yt8609/how_do_you_get_your_first_few_saas_customers_as_a/,4
+2026-12-25,SaaS,7,"Lower price, more buyers? Not so fast.",https://www.reddit.com/r/SaaS/comments/1yt68rb/lower_price_more_buyers_not_so_fast/,4
+2026-12-25,SaaS,8,Stuck in ideation phase,https://www.reddit.com/r/SaaS/comments/1ysy2rl/stuck_in_ideation_phase/,4
+2026-12-25,SaaS,9,"12+ years as Java devs, zero clue how to market. Me and my brother built OneCoreBox using Claude, where do we even start?",https://www.reddit.com/r/SaaS/comments/1ystxju/12_years_as_java_devs_zero_clue_how_to_market_me/,4
+2026-12-25,SaaS,10,What is the future of Saas products?,https://www.reddit.com/r/SaaS/comments/1yss14z/what_is_the_future_of_saas_products/,4

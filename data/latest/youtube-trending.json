@@ -6,8 +6,8 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-24T13:11:14.334Z",
-  "days_collected": 23,
+  "updated_at": "2026-12-25T12:59:45.026Z",
+  "days_collected": 24,
   "groups": [
     {
       "group": "music",
@@ -20,7 +20,7 @@
           "rank": 1,
           "title": "vintage vuitton - earfzilla",
           "url": "https://www.youtube.com/watch?v=oR30PyN0CPg",
-          "metric": 3600000,
+          "metric": 3700000,
           "meta": {
             "channel": "earfzilla",
             "channel_url": "https://www.youtube.com/channel/UCa4ifokNFQ34uIeR8QooUlQ",
@@ -28,7 +28,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 7
+          "days_on_list": 8
         },
         {
           "rank": 2,
@@ -42,7 +42,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 15
+          "days_on_list": 16
         },
         {
           "rank": 3,
@@ -56,13 +56,13 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 22
+          "days_on_list": 23
         },
         {
           "rank": 4,
           "title": "mthu - it's like i'm not even here (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=UyNgewSEJBo",
-          "metric": 1700000,
+          "metric": 1800000,
           "meta": {
             "channel": "mthu",
             "channel_url": "https://www.youtube.com/@mthu143",
@@ -70,7 +70,7 @@
             "published": "4 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 5,
@@ -84,13 +84,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 6,
           "title": "Haute & Freddy - Film Noir (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=FeBhLqueQKY",
-          "metric": 664000,
+          "metric": 666000,
           "meta": {
             "channel": "Haute & Freddy",
             "channel_url": "https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw",
@@ -98,13 +98,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 7,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 835000,
+          "metric": 838000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -112,13 +112,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 8,
           "title": "ionglitch - Dr. Souse (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=Xw9KWCg_tEw",
-          "metric": 371000,
+          "metric": 375000,
           "meta": {
             "channel": "ionglitch",
             "channel_url": "https://www.youtube.com/channel/UCb1y0kj232qOIJWSfeJAE3g",
@@ -126,13 +126,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 9,
           "title": "Overgrown - Lay Cold (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=j8Xmnt8YESo",
-          "metric": 537000,
+          "metric": 541000,
           "meta": {
             "channel": "Overgrown",
             "channel_url": "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
@@ -140,7 +140,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 10,
@@ -154,13 +154,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 11,
           "title": "Luh Nae - Geeked Shit Remix feat. PLUTO (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=hpeibJYbln0",
-          "metric": 5900000,
+          "metric": 6000000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -168,7 +168,7 @@
             "published": "5 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
           "rank": 12,
@@ -182,7 +182,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 23
+          "days_on_list": 24
         }
       ]
     },
@@ -203,191 +203,177 @@
       "items": [
         {
           "rank": 1,
-          "title": "Christmas Eve storm brings state of emergency, flooding to Jersey Shore and delays to PHL",
-          "url": "https://www.youtube.com/watch?v=LdE8ojEFZF8",
-          "metric": 728,
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.youtube.com/watch?v=yN3Soli20WY",
+          "metric": 133,
           "meta": {
-            "channel": "FOX 29 Philadelphia",
-            "channel_url": "https://www.youtube.com/@Fox29Philly",
-            "duration_seconds": 294,
-            "published": "21 minutes ago",
+            "channel": "WPLG Local 10",
+            "channel_url": "https://www.youtube.com/@WPLGLocal10",
+            "duration_seconds": 39,
+            "published": "13 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Heavy rain and snow greet Christmas Eve travelers",
-          "url": "https://www.youtube.com/watch?v=SYfulWZOeF8",
-          "metric": 1130,
+          "title": "Pope Leo appeals for unity on Christmas Eve",
+          "url": "https://www.youtube.com/watch?v=RMh4o1LhzFM",
+          "metric": 797,
           "meta": {
-            "channel": "KABB FOX San Antonio",
-            "channel_url": "https://www.youtube.com/@KABBFOXSanAntonio",
-            "duration_seconds": 572,
-            "published": "31 minutes ago",
+            "channel": "Reuters",
+            "channel_url": "https://www.youtube.com/@Reuters",
+            "duration_seconds": 70,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Christmas storms slam the Midwest",
-          "url": "https://www.youtube.com/watch?v=c8NL6cEpRzc",
-          "metric": 1752,
+          "title": "Pope Leo calls for 'strands of hope' amid world’s tangled troubles",
+          "url": "https://www.youtube.com/watch?v=OoOBd7RBA-I",
+          "metric": 32107,
           "meta": {
-            "channel": "WRAL",
-            "channel_url": "https://www.youtube.com/@WRAL5",
-            "duration_seconds": 104,
-            "published": "41 minutes ago",
+            "channel": "CNN",
+            "channel_url": "https://www.youtube.com/@CNN",
+            "duration_seconds": 60,
+            "published": "6 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "From blizzards to tornados, severe weather disrupting holiday travel cross the US",
-          "url": "https://www.youtube.com/watch?v=LFoZVebzXbY",
-          "metric": 751,
+          "title": "Pope Leo leads Midnight Mass",
+          "url": "https://www.youtube.com/watch?v=Yyk03q8M-6c",
+          "metric": 7290,
           "meta": {
-            "channel": "We Are Iowa Local 5 News",
-            "channel_url": "https://www.youtube.com/@WeAreIowa",
-            "duration_seconds": 107,
-            "published": "36 minutes ago",
+            "channel": "WFAA",
+            "channel_url": "https://www.youtube.com/@Wfaa8",
+            "duration_seconds": 55,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Powerful Storm System Disrupts Christmas Eve Air Travel",
-          "url": "https://www.youtube.com/watch?v=ikiC-LQVVn8",
-          "metric": 1206,
+          "title": "Pope Leo XIV Presides Over Christmas Eve Midnight Mass At St. Peter’s Basilica In Vatican City",
+          "url": "https://www.youtube.com/watch?v=mvTDwzkuwiU",
+          "metric": 301354,
           "meta": {
-            "channel": "TODAY",
-            "channel_url": "https://www.youtube.com/@TODAY",
-            "duration_seconds": 195,
-            "published": "42 minutes ago",
+            "channel": "Forbes Breaking News",
+            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
+            "duration_seconds": 7157,
+            "published": "11 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Holiday travel ramps up as weather threatens delays across SC",
-          "url": "https://www.youtube.com/watch?v=zjPkBcNcD8Q",
-          "metric": 418,
+          "title": "Pope Leo leads Christmas Eve Mass at St. Peter’s",
+          "url": "https://www.youtube.com/watch?v=OBFKuu5HyiE",
+          "metric": 19435,
           "meta": {
-            "channel": "WSPA 7News",
-            "channel_url": "https://www.youtube.com/@WSPA_7NEWS",
-            "duration_seconds": 171,
-            "published": "36 minutes ago",
+            "channel": "NBC News",
+            "channel_url": "https://www.youtube.com/@NBCNews",
+            "duration_seconds": 68,
+            "published": "11 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Heavy rain and snow greet Christmas Eve travelers",
-          "url": "https://www.youtube.com/watch?v=FdhNOzvfS3M",
-          "metric": 306,
+          "title": "Pope celebrates Christmas Eve Mass in St. Peter's basilica",
+          "url": "https://www.youtube.com/watch?v=YHjFAI6DKAs",
+          "metric": 9085,
           "meta": {
-            "channel": "News 4 (WOAI) San Antonio",
-            "channel_url": "https://www.youtube.com/@WOAIVideo",
-            "duration_seconds": 572,
-            "published": "37 minutes ago",
+            "channel": "Associated Press",
+            "channel_url": "https://www.youtube.com/@AssociatedPress",
+            "duration_seconds": 72,
+            "published": "11 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Christmas Eve storm brings slick roads to DMV; Montgomery County reports 77 DUIs",
-          "url": "https://www.youtube.com/watch?v=-j6owR_WbyI",
-          "metric": 216,
+          "title": "Pope Leo leads Christmas midnight mass at St. Peter's Basilica",
+          "url": "https://www.youtube.com/watch?v=gZTLoErTLvs",
+          "metric": 4901,
           "meta": {
-            "channel": "FOX 5 Washington DC",
-            "channel_url": "https://www.youtube.com/@fox5dc",
-            "duration_seconds": 499,
-            "published": "44 minutes ago",
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
+            "duration_seconds": 46,
+            "published": "12 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Christmas Eve Storm Drenching Eastern Seaboard As Flash Flood Threat Stretches From Florida To Maine",
-          "url": "https://www.youtube.com/watch?v=asYoYvhz50M",
-          "metric": 1530,
+          "title": "Pope Leo holds first Christmas Eve mass",
+          "url": "https://www.youtube.com/watch?v=lzGETcvoPtI",
+          "metric": 85,
           "meta": {
-            "channel": "FOX Weather",
-            "channel_url": "https://www.youtube.com/@Foxweather",
-            "duration_seconds": 549,
-            "published": "58 minutes ago",
+            "channel": "KCENNews",
+            "channel_url": "https://www.youtube.com/@KCENNews",
+            "duration_seconds": 24,
+            "published": "13 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Minor flight delays at DCA during Christmas Eve travel",
-          "url": "https://www.youtube.com/watch?v=YcDPkEm5JcU",
-          "metric": 303,
+          "title": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
+          "url": "https://www.youtube.com/watch?v=XMfcp3ll7m0",
+          "metric": 5886,
           "meta": {
-            "channel": "WUSA9",
-            "channel_url": "https://www.youtube.com/@WUSA9news",
-            "duration_seconds": 110,
-            "published": "45 minutes ago",
+            "channel": "CBS News",
+            "channel_url": "https://www.youtube.com/@CBSNews",
+            "duration_seconds": 195,
+            "published": "17 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Christmas Eve storm: Tracking tough travel conditions",
-          "url": "https://www.youtube.com/watch?v=s7wWJAzH2xY",
-          "metric": 24,
+          "title": "Pope Leo XIV holding Christmas Eve and Christmas Day Mass",
+          "url": "https://www.youtube.com/watch?v=kJVePZ2swhk",
+          "metric": 751,
           "meta": {
-            "channel": "WMUR-TV",
-            "channel_url": "https://www.youtube.com/@WMUR",
-            "duration_seconds": 65,
-            "published": "16 minutes ago",
+            "channel": "6abc Philadelphia",
+            "channel_url": "https://www.youtube.com/@6abcActionNews",
+            "duration_seconds": 40,
+            "published": "20 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Indianapolis Christmas eve forecast: snow squalls, 40 mph wind gusts, travel impacts",
-          "url": "https://www.youtube.com/watch?v=B5ZIbhGXVEg",
-          "metric": 318,
+          "title": "Pope Leo XIV urges Vatican to do more for abuse survivors",
+          "url": "https://www.youtube.com/watch?v=EIAFubBK5Sw",
+          "metric": 171,
           "meta": {
-            "channel": "WISH-TV",
-            "channel_url": "https://www.youtube.com/@WISHNews8",
-            "duration_seconds": 232,
-            "published": "49 minutes ago",
+            "channel": "WKYC Channel 3",
+            "channel_url": "https://www.youtube.com/@WKYCChannel3",
+            "duration_seconds": 57,
+            "published": "3 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "NORAD Santa tracker 2026: LIVE tracking of Santa on Christmas Eve",
-          "url": "https://www.youtube.com/watch?v=U8La1qv4UOk",
-          "metric": 8583,
-          "meta": {
-            "channel": "Associated Press",
-            "channel_url": "https://www.youtube.com/@AssociatedPress",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
           "title": "LIVE: Dateline 24/7",
           "url": "https://www.youtube.com/watch?v=wJz2hdgnIlA",
-          "metric": 2922,
+          "metric": 3011,
           "meta": {
             "channel": "Dateline NBC",
             "channel_url": "https://www.youtube.com/@DatelineNBC",
@@ -395,13 +381,27 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 19
+          "days_on_list": 20
+        },
+        {
+          "rank": 14,
+          "title": "LIVE: ABC 7 New York Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
+          "metric": 647,
+          "meta": {
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 21
         },
         {
           "rank": 15,
-          "title": "LIVE: NBC News NOW - Dec. 24",
-          "url": "https://www.youtube.com/watch?v=k54oR7xMh8w",
-          "metric": 4202,
+          "title": "LIVE: NBC News NOW - Dec. 25",
+          "url": "https://www.youtube.com/watch?v=2u1tIBwoSN0",
+          "metric": 1027,
           "meta": {
             "channel": "NBC News",
             "channel_url": "https://www.youtube.com/@NBCNews",
@@ -413,37 +413,9 @@
         },
         {
           "rank": 16,
-          "title": "Bloomberg Business News Live",
-          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-          "metric": 5805,
-          "meta": {
-            "channel": "Bloomberg Television",
-            "channel_url": "https://www.youtube.com/@markets",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 16
-        },
-        {
-          "rank": 17,
-          "title": "LIVE: ABC 7 New York Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
-          "metric": 630,
-          "meta": {
-            "channel": "Eyewitness News ABC7NY",
-            "channel_url": "https://www.youtube.com/@abc7NY",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 20
-        },
-        {
-          "rank": 18,
           "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
           "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
-          "metric": 1096,
+          "metric": 855,
           "meta": {
             "channel": "WRAL",
             "channel_url": "https://www.youtube.com/@WRAL5",
@@ -451,16 +423,30 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 20
+          "days_on_list": 21
         },
         {
-          "rank": 19,
-          "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
-          "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
-          "metric": 1338,
+          "rank": 17,
+          "title": "ABC13 Houston | Live Local News and Weather",
+          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
+          "metric": 656,
           "meta": {
-            "channel": "Bloomberg Podcasts",
-            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
+            "channel": "ABC13 Houston",
+            "channel_url": "https://www.youtube.com/@ABC13Houston",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 21
+        },
+        {
+          "rank": 18,
+          "title": "Local 10 News South Florida, Miami, Fort Lauderdale and the Keys",
+          "url": "https://www.youtube.com/watch?v=fPQYv3QD4_I",
+          "metric": 998,
+          "meta": {
+            "channel": "WPLG Local 10",
+            "channel_url": "https://www.youtube.com/@WPLGLocal10",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -468,10 +454,24 @@
           "days_on_list": 17
         },
         {
+          "rank": 19,
+          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
+          "metric": 1120,
+          "meta": {
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 22
+        },
+        {
           "rank": 20,
-          "title": "LIVE: ABC News Live - Thursday, December 24",
-          "url": "https://www.youtube.com/watch?v=yOk5zmaHtt0",
-          "metric": 1620,
+          "title": "LIVE: ABC News Live - Friday, December 25",
+          "url": "https://www.youtube.com/watch?v=WcRSYQe81xw",
+          "metric": 993,
           "meta": {
             "channel": "ABC News",
             "channel_url": "https://www.youtube.com/@ABCNews",
@@ -483,23 +483,9 @@
         },
         {
           "rank": 21,
-          "title": "Local 10 News South Florida, Miami, Fort Lauderdale and the Keys",
-          "url": "https://www.youtube.com/watch?v=fPQYv3QD4_I",
-          "metric": 1248,
-          "meta": {
-            "channel": "WPLG Local 10",
-            "channel_url": "https://www.youtube.com/@WPLGLocal10",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 16
-        },
-        {
-          "rank": 22,
           "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
           "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
-          "metric": 791,
+          "metric": 487,
           "meta": {
             "channel": "News 12",
             "channel_url": "https://www.youtube.com/@news12",
@@ -507,13 +493,13 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 17
+          "days_on_list": 18
         },
         {
-          "rank": 23,
+          "rank": 22,
           "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
           "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "metric": 861,
+          "metric": 699,
           "meta": {
             "channel": "LiveNOW from FOX",
             "channel_url": "https://www.youtube.com/@livenowfox",
@@ -521,13 +507,27 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 21
+          "days_on_list": 22
+        },
+        {
+          "rank": 23,
+          "title": "Bloomberg Business News Live",
+          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
+          "metric": 1347,
+          "meta": {
+            "channel": "Bloomberg Television",
+            "channel_url": "https://www.youtube.com/@markets",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 17
         },
         {
           "rank": 24,
           "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
           "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
-          "metric": 788,
+          "metric": 440,
           "meta": {
             "channel": "FOX Weather",
             "channel_url": "https://www.youtube.com/@Foxweather",
@@ -535,55 +535,27 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 21
+          "days_on_list": 22
         },
         {
           "rank": 25,
-          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
-          "metric": 1271,
+          "title": "CNN Headlines: 24/7 Live News",
+          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
+          "metric": 1056,
           "meta": {
-            "channel": "ABC News",
-            "channel_url": "https://www.youtube.com/@ABCNews",
+            "channel": "CNN",
+            "channel_url": "https://www.youtube.com/@CNN",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 21
+          "days_on_list": 22
         },
         {
           "rank": 26,
-          "title": "LIVE: 6abc Philadelphia",
-          "url": "https://www.youtube.com/watch?v=sNi1KbGCJ3o",
-          "metric": 583,
-          "meta": {
-            "channel": "6abc Philadelphia",
-            "channel_url": "https://www.youtube.com/@6abcActionNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 27,
-          "title": "ABC13 Houston | Live Local News and Weather",
-          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
-          "metric": 996,
-          "meta": {
-            "channel": "ABC13 Houston",
-            "channel_url": "https://www.youtube.com/@ABC13Houston",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 20
-        },
-        {
-          "rank": 28,
           "title": "LIVE NEWS: FOX LOCAL Tampa Bay 24/7 Live Stream",
           "url": "https://www.youtube.com/watch?v=OY1dcr-zr6Q",
-          "metric": 428,
+          "metric": 262,
           "meta": {
             "channel": "FOX 13 Tampa Bay",
             "channel_url": "https://www.youtube.com/@fox13tampa",
@@ -591,13 +563,27 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 11
+          "days_on_list": 12
         },
         {
-          "rank": 29,
-          "title": "LIVE UPDATES: Severe storm threat lessens as Chicago area travels for holidays",
+          "rank": 27,
+          "title": "LIVE: NBC10 Philadelphia News 24/7 Streaming Channel",
+          "url": "https://www.youtube.com/watch?v=SDIgu9pkcMA",
+          "metric": 287,
+          "meta": {
+            "channel": "NBC10 Philadelphia",
+            "channel_url": "https://www.youtube.com/@NBC10Philadelphia",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 28,
+          "title": "LIVE UPDATES: Windy and cold in Chicago area for Christmas, holiday events and fun underway",
           "url": "https://www.youtube.com/watch?v=sj2cWegO1OU",
-          "metric": 644,
+          "metric": 103,
           "meta": {
             "channel": "ABC 7 Chicago",
             "channel_url": "https://www.youtube.com/@ABC7Chicago",
@@ -608,41 +594,55 @@
           "days_on_list": 1
         },
         {
-          "rank": 30,
-          "title": "LIVE: 69 News & Weather | WFMZ-TV 24/7 Stream",
-          "url": "https://www.youtube.com/watch?v=CFTJicPqfiE",
-          "metric": 340,
+          "rank": 29,
+          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
+          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
+          "metric": 227,
           "meta": {
-            "channel": "69News WFMZ-TV",
-            "channel_url": "https://www.youtube.com/@69NewsWFMZTV",
+            "channel": "Roland S. Martin",
+            "channel_url": "https://www.youtube.com/@rolandsmartin",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 4
+          "days_on_list": 10
+        },
+        {
+          "rank": 30,
+          "title": "LIVE NEWS: FOX LOCAL NY 24/7 Live Stream",
+          "url": "https://www.youtube.com/watch?v=ADXWeM9wsDw",
+          "metric": 200,
+          "meta": {
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 7
         },
         {
           "rank": 31,
-          "title": "LIVE: ABC11 Raleigh-Durham",
-          "url": "https://www.youtube.com/watch?v=ueregi3uBNQ",
-          "metric": 312,
+          "title": "LIVE: Norad Santa Tracker 2026, Holiday Lights Viewer Takeover",
+          "url": "https://www.youtube.com/watch?v=OjJpz9yA_58",
+          "metric": 222,
           "meta": {
-            "channel": "ABC11",
-            "channel_url": "https://www.youtube.com/@ABC11WTVD",
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 6
+          "days_on_list": 1
         },
         {
           "rank": 32,
-          "title": "WINK News Live",
-          "url": "https://www.youtube.com/watch?v=mk9vPn0bEfM",
-          "metric": 311,
+          "title": "LIVE NEWS: FOX LOCAL Atlanta 24/7 Live Stream",
+          "url": "https://www.youtube.com/watch?v=egVaFAi74cI",
+          "metric": 157,
           "meta": {
-            "channel": "WINK News",
-            "channel_url": "https://www.youtube.com/@WINKNewsTV",
+            "channel": "FOX 5 Atlanta",
+            "channel_url": "https://www.youtube.com/@fox5atlanta",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -651,51 +651,23 @@
         },
         {
           "rank": 33,
-          "title": "LIVE NEWS: FOX LOCAL Detroit 24/7 Live Stream",
-          "url": "https://www.youtube.com/watch?v=_Yf-hAf3mvM",
-          "metric": 372,
+          "title": "LIVE NEWS: FOX LOCAL DC 24/7 Live Stream | FOX 5 DC",
+          "url": "https://www.youtube.com/watch?v=CpYKIeqU1qc",
+          "metric": 132,
           "meta": {
-            "channel": "FOX 2 Detroit",
-            "channel_url": "https://www.youtube.com/@FOX2Detroit",
+            "channel": "FOX 5 Washington DC",
+            "channel_url": "https://www.youtube.com/@fox5dc",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 34,
-          "title": "CNN Headlines: 24/7 Live News",
-          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
-          "metric": 1161,
-          "meta": {
-            "channel": "CNN",
-            "channel_url": "https://www.youtube.com/@CNN",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 21
-        },
-        {
-          "rank": 35,
-          "title": "LIVE NEWS: FOX LOCAL NY 24/7 Live Stream",
-          "url": "https://www.youtube.com/watch?v=ADXWeM9wsDw",
-          "metric": 481,
-          "meta": {
-            "channel": "FOX 5 New York",
-            "channel_url": "https://www.youtube.com/@fox5ny",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 36,
           "title": "LIVE NEWS: FOX LOCAL Dallas 24/7 Live Stream",
           "url": "https://www.youtube.com/watch?v=HkfKsRa9qnE",
-          "metric": 338,
+          "metric": 171,
           "meta": {
             "channel": "FOX 4 Dallas-Fort Worth",
             "channel_url": "https://www.youtube.com/@fox4news",
@@ -703,199 +675,227 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 6
+          "days_on_list": 7
+        },
+        {
+          "rank": 35,
+          "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
+          "url": "https://www.youtube.com/watch?v=c660thEPeeY",
+          "metric": 2207,
+          "meta": {
+            "channel": "Noticias Telemundo",
+            "channel_url": "https://www.youtube.com/@noticias",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 16
+        },
+        {
+          "rank": 36,
+          "title": "News 9 | 24/7 Streaming",
+          "url": "https://www.youtube.com/watch?v=44nvRDCFob0",
+          "metric": 99,
+          "meta": {
+            "channel": "Oklahoma's Own",
+            "channel_url": "https://www.youtube.com/@OklahomasOwn",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 3
         },
         {
           "rank": 37,
-          "title": "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built",
-          "url": "https://www.youtube.com/watch?v=dK9HlocvLwQ",
-          "metric": 23655,
+          "title": "Flood Threat Lingers Over Parts Of The Northeast After Christmas Storm Shattered Rain Records",
+          "url": "https://www.youtube.com/watch?v=UcoQgh4CweU",
+          "metric": 1141,
           "meta": {
-            "channel": "CNN",
-            "channel_url": "https://www.youtube.com/@CNN",
-            "duration_seconds": 5169,
-            "published": "7 hours ago",
+            "channel": "FOX Weather",
+            "channel_url": "https://www.youtube.com/@Foxweather",
+            "duration_seconds": 468,
+            "published": "18 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 38,
-          "title": "Marines sent to Guantanamo Bay: What’s happening with Cuba?",
-          "url": "https://www.youtube.com/watch?v=KKoTFi8BZpY",
-          "metric": 340257,
+          "title": "Airlines Play Catch Up After Christmas Eve Flight Chaos",
+          "url": "https://www.youtube.com/watch?v=Fo-aUsosPCU",
+          "metric": 1061,
           "meta": {
-            "channel": "KTVU FOX 2 San Francisco",
-            "channel_url": "https://www.youtube.com/@KTVUFox2",
-            "duration_seconds": 138,
-            "published": "11 hours ago",
+            "channel": "TODAY",
+            "channel_url": "https://www.youtube.com/@TODAY",
+            "duration_seconds": 103,
+            "published": "37 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 39,
-          "title": "Cuban Americans in Florida react to potential operation",
-          "url": "https://www.youtube.com/watch?v=mSOZYq6D2jU",
-          "metric": 3290,
+          "title": "Major holiday storm creates chaos for travelers, delaying thousands",
+          "url": "https://www.youtube.com/watch?v=_lM6tiiMVnc",
+          "metric": 2564,
           "meta": {
-            "channel": "WFLA News Channel 8",
-            "channel_url": "https://www.youtube.com/@WflaNewsChannel8",
-            "duration_seconds": 160,
-            "published": "12 hours ago",
+            "channel": "MS NOW",
+            "channel_url": "https://www.youtube.com/@msnow",
+            "duration_seconds": 235,
+            "published": "59 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 40,
-          "title": "Trump WARNS Cuba over weapons and drones as US weighs next move",
-          "url": "https://www.youtube.com/watch?v=Tr1vMiqdMMQ",
-          "metric": 164546,
+          "title": "Cinthia’s Forecast: Christmas Eve rain",
+          "url": "https://www.youtube.com/watch?v=m-IJK3Ajr8E",
+          "metric": 8138,
           "meta": {
-            "channel": "Fox News",
-            "channel_url": "https://www.youtube.com/@FoxNews",
-            "duration_seconds": 340,
-            "published": "12 hours ago",
+            "channel": "NBC Bay Area",
+            "channel_url": "https://www.youtube.com/@NBCBayArea",
+            "duration_seconds": 196,
+            "published": "5 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 41,
-          "title": "Sen. Moran warns Trump against military action in Cuba",
-          "url": "https://www.youtube.com/watch?v=v6N_WlyncXM",
-          "metric": 8832,
+          "title": "Weather impacts millions traveling for Christmas | WHIO-TV",
+          "url": "https://www.youtube.com/watch?v=yEk5h4NWL1c",
+          "metric": 7891,
           "meta": {
-            "channel": "KSN TV",
-            "channel_url": "https://www.youtube.com/@KSNTV",
-            "duration_seconds": 22,
-            "published": "12 hours ago",
+            "channel": "WHIO",
+            "channel_url": "https://www.youtube.com/@WHIO7",
+            "duration_seconds": 104,
+            "published": "5 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 42,
-          "title": "Trump increases pressure on Cuba as U.S. sends more Marines to Guantanamo Bay",
-          "url": "https://www.youtube.com/watch?v=21x9gIS5HBQ",
-          "metric": 14288,
+          "title": "Updates on Christmas Eve storm across Tri-State area",
+          "url": "https://www.youtube.com/watch?v=8A1L7mDjDWo",
+          "metric": 23647,
           "meta": {
-            "channel": "CBS6 Albany",
-            "channel_url": "https://www.youtube.com/@CBS6Albany",
-            "duration_seconds": 111,
-            "published": "13 hours ago",
+            "channel": "CBS New York",
+            "channel_url": "https://www.youtube.com/@CBSNewYork",
+            "duration_seconds": 256,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 43,
-          "title": "Military exercises near Cuba intensify as Trump weighs next move",
-          "url": "https://www.youtube.com/watch?v=fXzEz6nPB5I",
-          "metric": 17297,
+          "title": "Christmas Eve storm knocks out power, floods streets across Boston area",
+          "url": "https://www.youtube.com/watch?v=UyTOgG5y-j0",
+          "metric": 42576,
           "meta": {
-            "channel": "WPLG Local 10",
-            "channel_url": "https://www.youtube.com/@WPLGLocal10",
-            "duration_seconds": 92,
-            "published": "13 hours ago",
+            "channel": "NBC10 Boston",
+            "channel_url": "https://www.youtube.com/@NBC10Boston",
+            "duration_seconds": 354,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 44,
-          "title": "Trump escalates pressure on Cuba, says military action isn't imminent",
-          "url": "https://www.youtube.com/watch?v=E0mPb3uVhxU",
-          "metric": 9926,
+          "title": "Holiday travel impacted by storms in the Northeast",
+          "url": "https://www.youtube.com/watch?v=dQW8_NqFMKo",
+          "metric": 5763,
           "meta": {
-            "channel": "KUTV 2 News Salt Lake City",
-            "channel_url": "https://www.youtube.com/@KUTV2News",
-            "duration_seconds": 106,
-            "published": "13 hours ago",
+            "channel": "WFAA",
+            "channel_url": "https://www.youtube.com/@Wfaa8",
+            "duration_seconds": 42,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 45,
-          "title": "President Trump is turning up the pressure on Cuba",
-          "url": "https://www.youtube.com/watch?v=JFDdAgDqOu4",
-          "metric": 4194,
+          "title": "Storms in U.S. cause flight delays, hazards on roads",
+          "url": "https://www.youtube.com/watch?v=6Wzk0A3EW9I",
+          "metric": 3352,
           "meta": {
-            "channel": "NBC Montana",
-            "channel_url": "https://www.youtube.com/@NBCMontana",
-            "duration_seconds": 106,
-            "published": "14 hours ago",
+            "channel": "CBS Detroit",
+            "channel_url": "https://www.youtube.com/@CBSDetroit",
+            "duration_seconds": 88,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 46,
-          "title": "U.S. increasing military activity near Cuba, sources say",
-          "url": "https://www.youtube.com/watch?v=-Ug3nyIDEdE",
-          "metric": 203726,
+          "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+          "url": "https://www.youtube.com/watch?v=J_NoRIaplP0",
+          "metric": 11390,
           "meta": {
-            "channel": "CBS News",
-            "channel_url": "https://www.youtube.com/@CBSNews",
-            "duration_seconds": 201,
-            "published": "14 hours ago",
+            "channel": "News 19 WLTX",
+            "channel_url": "https://www.youtube.com/@News19WLTX",
+            "duration_seconds": 103,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 47,
-          "title": "Trump no descarta una acción militar contra Cuba",
-          "url": "https://www.youtube.com/watch?v=gOER179hckI",
-          "metric": 24444,
+          "title": "At peak holiday season, severe weather leads to travel chaos in large parts of the country",
+          "url": "https://www.youtube.com/watch?v=RvYrBb4wPYA",
+          "metric": 10734,
           "meta": {
-            "channel": "CNN en Español",
-            "channel_url": "https://www.youtube.com/@cnnee",
-            "duration_seconds": 390,
-            "published": "15 hours ago",
+            "channel": "WUSA9",
+            "channel_url": "https://www.youtube.com/@WUSA9news",
+            "duration_seconds": 116,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 48,
-          "title": "Trump ramps up pressure on Cuba with new sanctions, military buildup",
-          "url": "https://www.youtube.com/watch?v=CmbOb3wYLc8",
-          "metric": 19632,
+          "title": "Christmas Eve storm causes flight delays, cancellations",
+          "url": "https://www.youtube.com/watch?v=gz-zlPMmRes",
+          "metric": 491,
           "meta": {
-            "channel": "13WHAM ABC News",
-            "channel_url": "https://www.youtube.com/@13WHAMTVNews",
-            "duration_seconds": 106,
-            "published": "15 hours ago",
+            "channel": "WPRI",
+            "channel_url": "https://www.youtube.com/@WPRI",
+            "duration_seconds": 141,
+            "published": "8 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 49,
-          "title": "Trump signs farm bill as Russia-Ukraine Christmas ceasefire begins",
-          "url": "https://www.youtube.com/watch?v=IagfmfXdL4s",
-          "metric": 93,
+          "title": "President Donald Trump remains vague about possible Cuba action",
+          "url": "https://www.youtube.com/watch?v=Kdior8ObFT0",
+          "metric": 177,
           "meta": {
-            "channel": "KCENNews",
-            "channel_url": "https://www.youtube.com/@KCENNews",
-            "duration_seconds": 87,
-            "published": "11 minutes ago",
+            "channel": "WPLG Local 10",
+            "channel_url": "https://www.youtube.com/@WPLGLocal10",
+            "duration_seconds": 58,
+            "published": "17 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 50,
-          "title": "Ukrainian ceasefire agreement",
-          "url": "https://www.youtube.com/watch?v=0uaXAbGEt4o",
-          "metric": 1779,
+          "title": "Trump hints at military action in Cuba amid ongoing Iran conflict - The Hill | NEWSNATION",
+          "url": "https://www.youtube.com/watch?v=Om9SDPQc3jw",
+          "metric": 2269,
           "meta": {
-            "channel": "WRAL",
-            "channel_url": "https://www.youtube.com/@WRAL5",
-            "duration_seconds": 83,
+            "channel": "The Hill",
+            "channel_url": "https://www.youtube.com/@thehill",
+            "duration_seconds": 2482,
             "published": "2 hours ago",
             "views_approximate": false
           },
@@ -914,123 +914,123 @@
           "rank": 1,
           "title": "Manchester City v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
           "url": "https://www.youtube.com/watch?v=XD68umVcSxU",
-          "metric": 1758658,
+          "metric": 1764041,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
             "duration_seconds": 787,
-            "published": "11 days ago",
+            "published": "12 days ago",
             "views_approximate": false
           },
-          "days_on_list": 10
+          "days_on_list": 11
         },
         {
           "rank": 2,
           "title": "One Of The Greatest Matches We've Ever Had! (Bob Does Sports Vs Jackson Koivun)",
           "url": "https://www.youtube.com/watch?v=bGL8rYw_3So",
-          "metric": 1594681,
+          "metric": 1625035,
           "meta": {
             "channel": "Bob Does Sports",
             "channel_url": "https://www.youtube.com/@Bobdoessports",
             "duration_seconds": 4636,
-            "published": "6 days ago",
+            "published": "7 days ago",
             "views_approximate": false
           },
-          "days_on_list": 4
+          "days_on_list": 5
         },
         {
           "rank": 3,
           "title": "Deontay Wilder vs. Martin Bakole FULL Highlights | Netflix",
           "url": "https://www.youtube.com/watch?v=d_JIPhIXIi0",
-          "metric": 5171989,
+          "metric": 5224638,
           "meta": {
             "channel": null,
             "channel_url": null,
             "duration_seconds": 175,
-            "published": "12 days ago",
+            "published": "13 days ago",
             "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 9
         },
         {
           "rank": 4,
-          "title": "Liverpool v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
-          "url": "https://www.youtube.com/watch?v=AkmqbRpRQJc",
-          "metric": 498903,
+          "title": "Manchester City v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+          "url": "https://www.youtube.com/watch?v=snD7BXMRfrc",
+          "metric": 665705,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 555,
-            "published": "11 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 5,
-          "title": "Hull City v. Tottenham Hotspur | PREMIER LEAGUE HIGHLIGHTS | 12/14/2026",
-          "url": "https://www.youtube.com/watch?v=2g95W_vWXKI",
-          "metric": 490351,
-          "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 745,
-            "published": "9 days ago",
+            "duration_seconds": 771,
+            "published": "5 days ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
-          "rank": 6,
-          "title": "Iowa vs Tennessee LIVE | NCAAF Live Scoreboard & Play-by-Play",
-          "url": "https://www.youtube.com/watch?v=lo1t-DEe9B8",
-          "metric": 477955,
+          "rank": 5,
+          "title": "Liverpool v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
+          "url": "https://www.youtube.com/watch?v=AkmqbRpRQJc",
+          "metric": 499148,
           "meta": {
-            "channel": "Sports Lounge",
-            "channel_url": "https://www.youtube.com/@Sportslounge7",
-            "duration_seconds": 15661,
-            "published": "Streamed 4 days ago",
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 555,
+            "published": "12 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 6,
+          "title": "Hull City v. Tottenham Hotspur | PREMIER LEAGUE HIGHLIGHTS | 12/14/2026",
+          "url": "https://www.youtube.com/watch?v=2g95W_vWXKI",
+          "metric": 491385,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 745,
+            "published": "10 days ago",
             "views_approximate": false
           },
           "days_on_list": 2
         },
         {
           "rank": 7,
-          "title": "What's at stake in Rams-Seahawks XMAS matchup? 👀 + Chiefs' biggest priority vs. 49ers | NFL Live",
-          "url": "https://www.youtube.com/watch?v=l_6pBuwdo1A",
-          "metric": 41463,
+          "title": "Rivalry Revenge: Bears getting reinforcements ahead of Packers game? | Toyota Talks",
+          "url": "https://www.youtube.com/watch?v=Dsb02_lcum8",
+          "metric": 13116,
           "meta": {
-            "channel": "ESPN",
-            "channel_url": "https://www.youtube.com/@espn",
-            "duration_seconds": 737,
-            "published": "14 hours ago",
+            "channel": "FOX 32 Chicago",
+            "channel_url": "https://www.youtube.com/@FOX32Chicago",
+            "duration_seconds": 742,
+            "published": "1 day ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Rip City Wrap-Up: Blazers lose to the Celtics, 107-104",
-          "url": "https://www.youtube.com/watch?v=3HkWcqB4L9c",
-          "metric": 947,
+          "title": "Bears-Packers Christmas Day matchup preview | ChicagoLIVE Prime-Time",
+          "url": "https://www.youtube.com/watch?v=QTd4TGrOV08",
+          "metric": 1566,
           "meta": {
-            "channel": "KATU News",
-            "channel_url": "https://www.youtube.com/@KATUNews",
-            "duration_seconds": 3474,
-            "published": "7 hours ago",
+            "channel": "FOX 32 Chicago",
+            "channel_url": "https://www.youtube.com/@FOX32Chicago",
+            "duration_seconds": 604,
+            "published": "10 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Bears fans see pricey last-minute tickets for Christmas Day showdown against Packers",
-          "url": "https://www.youtube.com/watch?v=U9XRkdZfjFA",
-          "metric": 20,
+          "title": "Jake Paul Gets Knocked Out by Cédric Doumbé",
+          "url": "https://www.youtube.com/watch?v=Ua1EIwhoP98",
+          "metric": 25186,
           "meta": {
-            "channel": "ABC 7 Chicago",
-            "channel_url": "https://www.youtube.com/@ABC7Chicago",
-            "duration_seconds": 55,
+            "channel": "Bleacher Report",
+            "channel_url": "https://www.youtube.com/@BleacherReport",
+            "duration_seconds": 113,
             "published": "1 hour ago",
             "views_approximate": false
           },
@@ -1038,42 +1038,42 @@
         },
         {
           "rank": 10,
-          "title": "Kings center Domantas Sabonis praises Cooper Flagg following 117-111 loss to Mavericks",
-          "url": "https://www.youtube.com/watch?v=Xhkl9wXzTXE",
-          "metric": 597,
+          "title": "Texans at Eagles Christmas Eve Preview | NFL Week 16 Picks & Predictions",
+          "url": "https://www.youtube.com/watch?v=c3Vxp3v1kkM",
+          "metric": 28789,
           "meta": {
-            "channel": "KCRA 3",
-            "channel_url": "https://www.youtube.com/@KCRA",
-            "duration_seconds": 168,
-            "published": "5 hours ago",
+            "channel": null,
+            "channel_url": null,
+            "duration_seconds": 637,
+            "published": "17 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "NFL Week 16 Power Rankings, Bruce Arians to Dallas? & Spurs-Knicks Preview",
-          "url": "https://www.youtube.com/watch?v=1MgI77cY89g",
-          "metric": 229,
+          "title": "Carolina Panthers prep for Pittsburgh Steelers",
+          "url": "https://www.youtube.com/watch?v=JlA1AFJqpOs",
+          "metric": 858,
           "meta": {
-            "channel": "FOX 7 Austin",
-            "channel_url": "https://www.youtube.com/@FOX7Austin",
-            "duration_seconds": 1137,
-            "published": "12 hours ago",
+            "channel": "Queen City News",
+            "channel_url": "https://www.youtube.com/@QueenCityNews",
+            "duration_seconds": 100,
+            "published": "14 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "PLAYOFF CLINCHING SCENARIOS 👀 High stakes in Week 16 + Top head coach candidates | The Insiders",
-          "url": "https://www.youtube.com/watch?v=Dx2Qm2ngnmQ",
-          "metric": 1965,
+          "title": "2026 Images of the Year 📸 Reliving an ICONIC year in sports | ESPN",
+          "url": "https://www.youtube.com/watch?v=pW1JfKzF9Xg",
+          "metric": 132,
           "meta": {
-            "channel": "NFL Network",
-            "channel_url": "https://www.youtube.com/@NFLNetwork",
-            "duration_seconds": 538,
-            "published": "9 hours ago",
+            "channel": "ESPN",
+            "channel_url": "https://www.youtube.com/@espn",
+            "duration_seconds": 176,
+            "published": "59 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
