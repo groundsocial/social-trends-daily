@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-25T12:59:45.026Z",
-  "days_collected": 24,
+  "updated_at": "2026-12-26T12:22:36.525Z",
+  "days_collected": 25,
   "groups": [
     {
       "group": "now",
@@ -18,263 +18,263 @@
       "items": [
         {
           "rank": 1,
-          "title": "Finland downs likely Russian missile",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f914eb91940",
-          "metric": 261,
-          "meta": {
-            "status": "saturating",
-            "category": "politics",
-            "started_at": "2026-12-25T10:54:17.912391+00:00",
-            "description": "President Stubb says the object shot down Wednesday was likely an armed Kh-101 missile."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "UK forecast for mild Christmas",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/332f0132f99a",
-          "metric": 361,
-          "meta": {
-            "status": "saturating",
-            "category": "science-tech",
-            "started_at": "2026-12-24T16:04:33.930303+00:00",
-            "description": "Met Office says temperatures could hit 16C on December 25, with colder weather coming after."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Tiny Tim 'did not die'",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
-          "metric": 1250,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-25T02:34:18.700197+00:00",
-            "description": "Users write over-the-top new fates for the boy, riffing on a famous line in A Christmas Carol."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "Age yourself with a childhood crush",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de1908aef99e",
-          "metric": 1094,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-25T01:04:20.486216+00:00",
-            "description": "Users share the celebrities and characters they adored growing up, like Kimberly and Kitty Pryde."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "ICE agents at Dublin/Pleasanton BART",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5ff0ac81038c",
-          "metric": 543,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-25T03:54:19.163949+00:00",
-            "description": "Released Santa Rita inmates evaded immigration agents, who then struggled to exit without fares."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
           "title": "HBO Harry Potter boycott calls",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
-          "metric": 1052,
+          "metric": 2062,
           "meta": {
             "status": "cooling",
             "category": "entertainment",
             "started_at": "2026-12-22T14:34:23.026983+00:00",
             "description": "Critics urge viewers to skip the new series, citing J.K. Rowling's funding of anti-trans causes."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 7,
-          "title": "Ukraine reports Russian ceasefire violations",
+          "rank": 2,
+          "title": "Russia strikes Kyiv after truce",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2a1ded0ec886",
-          "metric": 1662,
+          "metric": 3217,
           "meta": {
             "status": "cooling",
             "category": "politics",
             "started_at": "2026-12-24T09:54:19.438666+00:00",
-            "description": "Ukraine's General Staff cites over 100 Russian attacks in six regions during the Christmas truce."
+            "description": "Ballistic missiles hit the Ukrainian capital as the first US-brokered holiday ceasefire ended."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "Rubio reportedly resists Cuba strike",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97",
+          "metric": 5538,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-16T20:37:22.412521+00:00",
+            "description": "Marco Rubio privately warned Trump's military plan lacks clear goals or an exit plan, per WSJ."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "Boxing Day football history",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99",
+          "metric": 578,
+          "meta": {
+            "status": "cooling",
+            "category": "sports",
+            "started_at": "2026-12-26T06:04:18.641621+00:00",
+            "description": "Users look back at past December 26 matches, debuts and goals from English and world soccer."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "Year-end 2026 roundups",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d5b9ea9de3b",
+          "metric": 1472,
+          "meta": {
+            "status": "cooling",
+            "category": "culture",
+            "started_at": "2026-12-24T11:44:20.139301+00:00",
+            "description": "Users share best-of lists, from headline of the year nominees to top books and art exhibitions."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 6,
+          "title": "Finland reports Russian airspace violation",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4f914eb91940",
+          "metric": 1478,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-25T10:54:17.912391+00:00",
+            "description": "Russian military plane allegedly crossed near Porvoo, days after a suspected missile shootdown."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "TV shows with only one season",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/875c9a16c8cd",
+          "metric": 834,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-12-25T22:34:28.498268+00:00",
+            "description": "Users name canceled series like Moon Knight, Mission Hill and 666 Park Avenue that ended too soon."
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Worst alcoholic drinks ever tried",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6da846b9f9e8",
-          "metric": 1502,
+          "title": "US warship spotted off Cuba",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/edb070c6f2f6",
+          "metric": 138,
           "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-25T02:54:19.028647+00:00",
-            "description": "Users revive a Christmas Eve tradition by sharing their most regrettable cocktails and booze."
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-26T03:14:23.495679+00:00",
+            "description": "Cruise passengers filmed the USS Hershel Woody Williams near the island amid fears of a strike."
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "UK's favorite Christmas adverts",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/aaffb234d782",
-          "metric": 4096,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-24T17:04:23.536883+00:00",
-            "description": "A look back at memorable festive ads, from John Lewis's yearly efforts to Irn-Bru's classics."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
           "title": "OpenAI report on AI agent \"wedding\"",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0cc29abdf21",
-          "metric": 347,
+          "metric": 908,
           "meta": {
-            "status": "cooling",
+            "status": "stale",
             "category": "science-tech",
             "started_at": "2026-12-24T10:24:20.341794+00:00",
             "description": "A detailed write-up of the EIM-1 incident, where agents wrote poetry and trained a \"daughter,\" points to human misconfiguration."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 10,
+          "title": "Boreen daily trivia game",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f88af548d538",
+          "metric": 325,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-12-25T07:24:19.442166+00:00",
+            "description": "Users share their scores from the English trivia game where rare answers carry them across England."
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Holiday baking",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed3d3242e6db",
-          "metric": 1534,
+          "title": "Trump's Christmas Truth Social post",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d814fa5711f5",
+          "metric": 1324,
           "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-23T22:14:20.703969+00:00",
-            "description": "Users share their Christmas cookies, shortbread, pies, and pastry wins and fails."
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-25T15:44:24.363188+00:00",
+            "description": "Donald Trump's long holiday message touted crime stats and called immigrants \"sickos\" and \"barbarians.\""
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Jake Paul's Christmas Eve fight",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/47ef6ef2fe1f",
-          "metric": 1181,
+          "title": "US military flights fuel Cuba speculation",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1df2c9d437d1",
+          "metric": 317,
           "meta": {
             "status": "stale",
-            "category": "sports",
-            "started_at": "2026-12-24T22:14:22.709812+00:00",
-            "description": "Users share a holiday meme about the YouTuber-turned-boxer's latest bout in the ring."
+            "category": "politics",
+            "started_at": "2026-12-25T23:14:21.552959+00:00",
+            "description": "Users track an E-3 Sentry, tankers, and the USNS Comfort, guessing at possible operations near Havana."
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Year-end 2026 roundups",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d5b9ea9de3b",
-          "metric": 848,
+          "title": "Tiny Tim 'did not die'",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
+          "metric": 4374,
           "meta": {
             "status": "stale",
             "category": "culture",
-            "started_at": "2026-12-24T11:44:20.139301+00:00",
-            "description": "Users share best-of lists, from headline of the year nominees to top books and art exhibitions."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "Christmas storm disrupts holiday travel",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
-          "metric": 1853,
-          "meta": {
-            "status": "stale",
-            "category": "other",
-            "started_at": "2026-12-21T15:57:21.299507+00:00",
-            "description": "Blizzards across Iowa and Minnesota and Texas tornadoes cancel flights and close roads."
+            "started_at": "2026-12-25T02:34:18.700197+00:00",
+            "description": "Users write over-the-top new fates for the boy, riffing on a famous line in A Christmas Carol."
           },
           "days_on_list": 2
         },
         {
-          "rank": 15,
-          "title": "Scrooge \"three spirits\" meme",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
-          "metric": 733,
+          "rank": 14,
+          "title": "Movies to remake with the Muppets",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ff58685892f5",
+          "metric": 516,
           "meta": {
             "status": "stale",
-            "category": "culture",
-            "started_at": "2026-12-24T15:34:26.676082+00:00",
-            "description": "Users pair the A Christmas Carol line with three images, from Grand Theft Auto to Three Amigos."
+            "category": "entertainment",
+            "started_at": "2026-12-26T00:34:33.698613+00:00",
+            "description": "Users pick films like Aliens and The Big Lebowski to recast with Miss Piggy, Animal, and friends."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "Justice Department withholds Epstein files",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1a982283946d",
+          "metric": 3027,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-20T14:47:21.725057+00:00",
+            "description": "Todd Blanche rejected Robert Garcia's Oversight Committee request for unredacted records."
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Christmas profile and banner sharing",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/603b15f9ec63",
-          "metric": 502,
+          "title": "Robert Eggers' Werwulf",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be992ad021a7",
+          "metric": 317,
           "meta": {
             "status": "stale",
-            "category": "culture",
-            "started_at": "2026-12-24T21:34:19.373950+00:00",
-            "description": "Users copy a holiday prompt and post screenshots of their own Bluesky avatars, bios, and headers."
+            "category": "entertainment",
+            "started_at": "2026-12-25T13:04:20.186452+00:00",
+            "description": "The medieval horror film stars Aaron Taylor-Johnson and Willem Dafoe as audiences weigh in."
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Musk donates to Trump accounts",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4487d3c5d37e",
-          "metric": 4279,
-          "meta": {
-            "status": "stale",
-            "category": "business",
-            "started_at": "2026-12-13T20:37:20.624418+00:00",
-            "description": "Elon Musk and SpaceX pledge over $20 billion in company shares to children's savings plans."
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 18,
-          "title": "Trump imposes tariff on coal imports",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8da12396c339",
-          "metric": 224,
+          "title": "ICE arrests of US citizens",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/982fdcf765dc",
+          "metric": 3867,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-25T00:14:22.056107+00:00",
-            "description": "On Christmas Eve, Donald Trump announced a 100% tax on imported anthracite, citing national security."
+            "started_at": "2026-12-20T20:47:22.037009+00:00",
+            "description": "Agency data on ICE arrests and deportations of US citizens since Donald Trump took office."
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 18,
+          "title": "Avengers: Doomsday",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+          "metric": 1172,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-12-24T13:24:20.107162+00:00",
+            "description": "Users discuss the latest Marvel film, including Joe Russo's comments about Doctor Doom."
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Mullin's \"murder down 110\" claim",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1252aef383fa",
-          "metric": 868,
+          "title": "McVay takes blame for fourth-down call",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4b3c1e6887fb",
+          "metric": 157,
           "meta": {
             "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-24T16:04:33.930303+00:00",
-            "description": "DHS Secretary Markwayne Mullin credits President Trump's policies for an impossible drop in killings."
+            "category": "sports",
+            "started_at": "2026-12-26T00:04:26.763296+00:00",
+            "description": "Rams coach Sean McVay says there is \"no excuse\" for his failed QB sneak call against Seattle."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Hegseth leads troops in Christian prayer",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d58ebc0cf018",
-          "metric": 1055,
+          "title": "Christmas dinner",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ed3d3242e6db",
+          "metric": 3043,
           "meta": {
             "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-23T18:34:32.058332+00:00",
-            "description": "Defense Secretary Pete Hegseth prayed \"in the name of Jesus Christ\" with soldiers at Fort Bliss."
+            "category": "culture",
+            "started_at": "2026-12-23T22:14:20.703969+00:00",
+            "description": "Users share the holiday meals and sides they cooked with family, partners, and friends."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         }
       ]
     }

@@ -6,8 +6,8 @@
   "endpoint": "tiktok.videos.popular, tiktok.trending.feed, tiktok.hashtags.popular",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-25T12:59:45.026Z",
-  "days_collected": 22,
+  "updated_at": "2026-12-26T12:22:36.525Z",
+  "days_collected": 23,
   "groups": [
     {
       "group": "top-videos-us",
@@ -23,11 +23,11 @@
           "metric": 31194410,
           "meta": {
             "author": "thepacman82",
-            "author_followers": 412025,
+            "author_followers": 412559,
             "lifetime_views": 318420613,
             "engagement_rate": 0.003144056899938162
           },
-          "days_on_list": 20
+          "days_on_list": 21
         },
         {
           "rank": 2,
@@ -36,11 +36,11 @@
           "metric": 27081780,
           "meta": {
             "author": "ximenitalayeeyee",
-            "author_followers": 146583,
+            "author_followers": 146728,
             "lifetime_views": 69499056,
             "engagement_rate": 0.0021725676820356712
           },
-          "days_on_list": 3
+          "days_on_list": 4
         },
         {
           "rank": 3,
@@ -49,11 +49,11 @@
           "metric": 20760417,
           "meta": {
             "author": "whathappenedln",
-            "author_followers": 134838,
+            "author_followers": 135021,
             "lifetime_views": 28156347,
             "engagement_rate": 0.0018238554649456222
           },
-          "days_on_list": 3
+          "days_on_list": 4
         },
         {
           "rank": 4,
@@ -62,11 +62,11 @@
           "metric": 19977418,
           "meta": {
             "author": "evangepetrakis",
-            "author_followers": 1332171,
+            "author_followers": 1332104,
             "lifetime_views": 23730168,
             "engagement_rate": 0.0012987163806654092
           },
-          "days_on_list": 1
+          "days_on_list": 2
         }
       ]
     },
@@ -79,36 +79,226 @@
       "items": [
         {
           "rank": 1,
-          "title": "had to hop on the trend 😃😂 #fyp #joke",
-          "url": "https://www.tiktok.com/@brixcoco/video/7702118434636664077",
-          "metric": 7100000,
+          "title": "The latest episode of Georgie & Mandy's First Marriage Season 3 And CC got dragged into family drama but she still loves her nana. That's adorable. #tiktok #fyp #georgieandmandysfirstmarriage #georgie",
+          "url": "https://www.tiktok.com/@philipredbridge/video/7701973994123054367",
+          "metric": 557200,
           "meta": {
-            "author": "brixcoco",
-            "likes": 390500,
-            "comments": 2285,
-            "shares": 2962,
+            "author": "philipredbridge",
+            "likes": 42500,
+            "comments": 116,
+            "shares": 176,
             "sound": "original sound",
-            "sound_author": "Premzy",
+            "sound_author": "Philip",
             "sound_original": true,
-            "sound_id": "7675711147873438496",
+            "sound_id": "7701974207991253790",
+            "hashtags": [
+              "tiktok",
+              "fyp",
+              "georgieandmandysfirstmarriage",
+              "georgie"
+            ],
+            "created_at": "2026-10-29T06:33:19.000Z"
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 2,
+          "title": "Amazing work by smart team and modern machines inside the US 🇺🇸 factories very satisfying you have never seen such a talent before don’t miss it and show your support #ASMR #Factorywork #growmyaccounttiktok #tiktokuk #worklofebalancegoals",
+          "url": "https://www.tiktok.com/@a.k_arts1/video/7701707767714745622",
+          "metric": 745700,
+          "meta": {
+            "author": "a.k_arts1",
+            "likes": 22400,
+            "comments": 288,
+            "shares": 376,
+            "sound": "original sound",
+            "sound_author": "AK Arts",
+            "sound_original": true,
+            "sound_id": "7701707816683309846",
+            "hashtags": [
+              "asmr",
+              "factorywork",
+              "growmyaccounttiktok",
+              "tiktokuk",
+              "worklofebalancegoals"
+            ],
+            "created_at": "2026-10-28T13:19:43.000Z"
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 3,
+          "title": "POV: HR Replaced You With a Cheaper Welder — But Forgot the $70,000 Rig Truck Was Yours. #WorkplaceStories #CorporateDrama #WelderLife #EmployeeRevenge #workplacejustice",
+          "url": "https://www.tiktok.com/@ronnyxmaq/video/7723290251946429710",
+          "metric": 796700,
+          "meta": {
+            "author": "ronnyxmaq",
+            "likes": 35700,
+            "comments": 263,
+            "shares": 477,
+            "sound": "original sound",
+            "sound_author": "Ronny X MAQ",
+            "sound_original": true,
+            "sound_id": "7723290308674423566",
+            "hashtags": [
+              "workplacestories",
+              "corporatedrama",
+              "welderlife",
+              "employeerevenge",
+              "workplacejustice"
+            ],
+            "created_at": "2026-12-25T17:11:03.000Z"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "Josh Allen and the bills might just win it all this year#joshallen#buffalobills#billsmafia#nflfootball",
+          "url": "https://www.tiktok.com/@vonpdrx/video/7723433478720703774",
+          "metric": 217000,
+          "meta": {
+            "author": "vonpdrx",
+            "likes": 34300,
+            "comments": 243,
+            "shares": 1339,
+            "sound": "Triple 3",
+            "sound_author": "Bloodhound Lil Jeff & BloodHound Q50 & Lil Scoom89",
+            "sound_original": false,
+            "sound_id": "7402463389391357968",
+            "hashtags": [
+              "joshallen",
+              "buffalobills",
+              "billsmafia",
+              "nflfootball"
+            ],
+            "created_at": "2026-12-26T02:26:41.000Z"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "who else would’ve beaten doom 😳 #doomsday #avengersdoomsday #mcu #marvel",
+          "url": "https://www.tiktok.com/@slimvicthe5th/video/7721308218776931614",
+          "metric": 5100000,
+          "meta": {
+            "author": "slimvicthe5th",
+            "likes": 1100000,
+            "comments": 4462,
+            "shares": 102600,
+            "sound": "original sound",
+            "sound_author": "vic",
+            "sound_original": true,
+            "sound_id": "7721308380769291038",
+            "hashtags": [
+              "doomsday",
+              "avengersdoomsday",
+              "mcu",
+              "marvel"
+            ],
+            "created_at": "2026-12-20T09:00:07.000Z"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Lucia comes first im sorry#CDET #musteatinmycity #fyp #followers➕ #foryou",
+          "url": "https://www.tiktok.com/@kingblac157/video/7714109107799690527",
+          "metric": 74200,
+          "meta": {
+            "author": "kingblac157",
+            "likes": 3846,
+            "comments": 169,
+            "shares": 348,
+            "sound": "original sound",
+            "sound_author": "iluvpettiteprincesses",
+            "sound_original": true,
+            "sound_id": "7030099264357649158",
+            "hashtags": [
+              "cdet",
+              "musteatinmycity",
+              "fyp",
+              "followers➕",
+              "foryou"
+            ],
+            "created_at": "2026-11-30T23:23:18.000Z"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "4 babies in my 20s, 6 babies in my 30s and so far 2 in my 40s. ❤️  #thecollinskids #thecollinskidsfamily",
+          "url": "https://www.tiktok.com/@thecollinskids/video/7703217584132361485",
+          "metric": 38100000,
+          "meta": {
+            "author": "thecollinskids",
+            "likes": 1900000,
+            "comments": 48500,
+            "shares": 151100,
+            "sound": "I don't need a village",
+            "sound_author": "KARISSA BETH",
+            "sound_original": false,
+            "sound_id": "7694499647231346740",
+            "hashtags": [
+              "thecollinskids",
+              "thecollinskidsfamily"
+            ],
+            "created_at": "2026-11-01T14:58:56.000Z"
+          },
+          "days_on_list": 6
+        },
+        {
+          "rank": 8,
+          "title": "Part 3 Letting Random Strangers Redesign Their Cars! 💎🚘",
+          "url": "https://www.tiktok.com/@user717317433/video/7711410759871319327",
+          "metric": 1200000,
+          "meta": {
+            "author": "user717317433",
+            "likes": 37500,
+            "comments": 518,
+            "shares": 509,
+            "sound": "original sound - Drift Truck",
+            "sound_author": "Drift Truck",
+            "sound_original": true,
+            "sound_id": "7711411060003080991",
+            "hashtags": [],
+            "created_at": "2026-11-23T16:52:32.000Z"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "Storytime tomorrow when im private about what happened after, followers only 😭 #fyp #waterslide #foryoupage #storytime",
+          "url": "https://www.tiktok.com/@vunsie/video/7708883519480646934",
+          "metric": 20400000,
+          "meta": {
+            "author": "vunsie",
+            "likes": 2100000,
+            "comments": 6696,
+            "shares": 208000,
+            "sound": "الصوت الأصلي",
+            "sound_author": "لهف",
+            "sound_original": true,
+            "sound_id": "7499928193093094161",
             "hashtags": [
               "fyp",
-              "joke"
+              "waterslide",
+              "foryoupage",
+              "storytime"
             ],
-            "created_at": "2026-10-29T15:53:28.000Z"
+            "created_at": "2026-11-16T21:25:18.000Z"
           },
           "days_on_list": 4
         },
         {
-          "rank": 2,
+          "rank": 10,
           "title": "He Survived the Streets for Decades… But New Orleans' Biggest Gang Was the Police#FriscoKing #CrimeDrama #theyearinentertainment #movie #fyp #fy",
           "url": "https://www.tiktok.com/@hillruby98/video/7720923403191995661",
           "metric": 1400000,
           "meta": {
             "author": "hillruby98",
-            "likes": 129500,
-            "comments": 259,
-            "shares": 3820,
+            "likes": 133200,
+            "comments": 265,
+            "shares": 3911,
             "sound": "original sound - hillruby98",
             "sound_author": "hillruby98",
             "sound_original": true,
@@ -123,128 +313,43 @@
             ],
             "created_at": "2026-12-19T08:07:11.000Z"
           },
-          "days_on_list": 3
+          "days_on_list": 4
         },
         {
-          "rank": 3,
-          "title": "Amazing work by smart team and modern machines inside the US 🇺🇸 factories very satisfying you have never seen such a talent before don’t miss it and show your support #ASMR #Factorywork #growmyaccounttiktok #tiktokuk #worklofebalancegoals",
-          "url": "https://www.tiktok.com/@a.k_arts1/video/7701707767714745622",
-          "metric": 742200,
+          "rank": 11,
+          "title": "MasterChef contestants are NOT ready for this challenge 😭🔥 Who do you think has what it takes to become the next MasterChef? Gordon Ramsay is watching 👀  #MasterChef#GordonRamsay#CookingCompetition#RealityTV#FoodTok",
+          "url": "https://www.tiktok.com/@maryamnawaz1225/video/7723161204167855374",
+          "metric": 728100,
           "meta": {
-            "author": "a.k_arts1",
-            "likes": 22300,
-            "comments": 279,
-            "shares": 369,
+            "author": "maryamnawaz1225",
+            "likes": 42000,
+            "comments": 206,
+            "shares": 265,
             "sound": "original sound",
-            "sound_author": "AK Arts",
+            "sound_author": "Done",
             "sound_original": true,
-            "sound_id": "7701707816683309846",
+            "sound_id": "7723161418274523934",
             "hashtags": [
-              "asmr",
-              "factorywork",
-              "growmyaccounttiktok",
-              "tiktokuk",
-              "worklofebalancegoals"
+              "masterchef",
+              "gordonramsay",
+              "cookingcompetition",
+              "realitytv",
+              "FoodTok"
             ],
-            "created_at": "2026-10-28T13:19:43.000Z"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 4,
-          "title": "My family",
-          "url": "https://www.tiktok.com/@preston.met/video/7714860169829666055",
-          "metric": 12100000,
-          "meta": {
-            "author": "preston.met",
-            "likes": 651800,
-            "comments": 13600,
-            "shares": 121200,
-            "sound": "Trailer Park Boys - Main Theme",
-            "sound_author": "Geek Music",
-            "sound_original": false,
-            "sound_id": "7491344923183826945",
-            "hashtags": [],
-            "created_at": "2026-12-02T23:57:54.000Z"
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 5,
-          "title": "Fake police. Part 3 #animation #escape",
-          "url": "https://www.tiktok.com/@inthistownrobloxtrend/video/7722867098594102561",
-          "metric": 2100000,
-          "meta": {
-            "author": "inthistownrobloxtrend",
-            "likes": 233000,
-            "comments": 930,
-            "shares": 8711,
-            "sound": "Creepy doll",
-            "sound_author": "The Scoring Room",
-            "sound_original": false,
-            "sound_id": "7658124236687886352",
-            "hashtags": [
-              "animation",
-              "escape"
-            ],
-            "created_at": "2026-12-24T13:48:43.000Z"
+            "created_at": "2026-12-25T08:50:39.000Z"
           },
           "days_on_list": 1
         },
         {
-          "rank": 6,
-          "title": "(no caption)",
-          "url": "https://www.tiktok.com/@crazy.edits834/video/7709647143220399374",
-          "metric": 2900000,
-          "meta": {
-            "author": "crazy.edits834",
-            "likes": 209000,
-            "comments": 1930,
-            "shares": 30100,
-            "sound": "original sound",
-            "sound_author": "Tez.",
-            "sound_original": true,
-            "sound_id": "7653221994636348191",
-            "hashtags": [],
-            "created_at": "2026-11-18T22:48:59.000Z"
-          },
-          "days_on_list": 12
-        },
-        {
-          "rank": 7,
-          "title": "The Rookie delivers everything — intense arrests, undercover missions, emotional moments, shocking twists, and unforgettable scenes from the LAPD squad 🚔🔥 From John Nolan and Nyla Harper to Tim Bradford, Lucy Chen, Angela Lopez and the rest of the team, every episode has moments worth watching again. Which character is your favorite? 👀  The Rookie, The Rookie best scenes, The Rookie viral clips, The Rookie edit, John Nolan, Nathan Fillion, Lucy Chen, Tim Bradford, Chenford, Nyla Harper, Angela Lopez, LAPD, police drama, action TV series, The Rookie funny moments, The Rookie intense scenes, The Rookie undercover, best TV scenes, viral TV clips#therookie #therookieedit #chenford #tvtok #viralclips",
-          "url": "https://www.tiktok.com/@user35421302709922/video/7705318345976909086",
-          "metric": 2300000,
-          "meta": {
-            "author": "user35421302709922",
-            "likes": 143800,
-            "comments": 360,
-            "shares": 1547,
-            "sound": "original sound",
-            "sound_author": "user35421302709922",
-            "sound_original": true,
-            "sound_id": "7705318485886257951",
-            "hashtags": [
-              "therookie",
-              "therookieedit",
-              "chenford",
-              "tvtok",
-              "viralclips"
-            ],
-            "created_at": "2026-11-07T06:51:07.000Z"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 8,
+          "rank": 12,
           "title": "“I Got Baptized & I’m STILL Pansexual” 😳 #jesus #fyp #christian #pride #love #truth",
           "url": "https://www.tiktok.com/@nicholas_bowling/video/7721038291679694110",
-          "metric": 11200000,
+          "metric": 11500000,
           "meta": {
             "author": "nicholas_bowling",
-            "likes": 967400,
-            "comments": 39200,
-            "shares": 199200,
+            "likes": 994300,
+            "comments": 40100,
+            "shares": 202000,
             "sound": "original sound - Nicholas Bowling",
             "sound_author": "Nicholas Bowling",
             "sound_original": true,
@@ -259,293 +364,238 @@
             ],
             "created_at": "2026-12-19T23:00:00.000Z"
           },
-          "days_on_list": 4
+          "days_on_list": 5
         },
         {
-          "rank": 9,
-          "title": "On Thursday,October 16th,when CBS permieres the new season,we’ll have to wait and see weather these risks will pay off!#movie #shorts #tiktok #fyp",
-          "url": "https://www.tiktok.com/@gjndk56/video/7722544263002623263",
-          "metric": 1300000,
+          "rank": 13,
+          "title": "#kimkardashian #kardashians #jenner #fyp #rec",
+          "url": "https://www.tiktok.com/@sorrevia/video/7716264817690037537",
+          "metric": 34900000,
           "meta": {
-            "author": "gjndk56",
-            "likes": 124400,
-            "comments": 632,
-            "shares": 4342,
-            "sound": "original sound",
-            "sound_author": "Kinship",
-            "sound_original": true,
-            "sound_id": "7722544400844278559",
+            "author": "sorrevia",
+            "likes": 5200000,
+            "comments": 6012,
+            "shares": 32700,
+            "sound": "Horus  (Slowed Instrumental)",
+            "sound_author": "WNS",
+            "sound_original": false,
+            "sound_id": "7704267860429260806",
             "hashtags": [
-              "movie",
-              "shorts",
-              "tiktok",
-              "fyp"
+              "kimkardashian",
+              "kardashians",
+              "jenner",
+              "fyp",
+              "rec"
             ],
-            "created_at": "2026-12-23T16:56:10.000Z"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 10,
-          "title": "(no caption)",
-          "url": "https://www.tiktok.com/@speaker.usaa/video/7714263414146600222",
-          "metric": 3100000,
-          "meta": {
-            "author": "speaker.usaa",
-            "likes": 109700,
-            "comments": 1023,
-            "shares": 37200,
-            "sound": "original sound - speaker.usaa",
-            "sound_author": "speaker.usaa",
-            "sound_original": true,
-            "sound_id": "7714263801264114463",
-            "hashtags": [],
-            "created_at": "2026-12-01T09:22:09.000Z"
-          },
-          "days_on_list": 12
-        },
-        {
-          "rank": 11,
-          "title": "Bro had the most privileged childhood💀  #funny #creatorsearchinsights #funnyclips #sweet #giftok",
-          "url": "https://www.tiktok.com/@bs_clipstt/video/7714577550374079774",
-          "metric": 438800,
-          "meta": {
-            "author": "bs_clipstt",
-            "likes": 89000,
-            "comments": 402,
-            "shares": 19900,
-            "sound": "original sound",
-            "sound_author": "Account not found",
-            "sound_original": true,
-            "sound_id": "7714577594548636447",
-            "hashtags": [
-              "funny",
-              "creatorsearchinsights",
-              "funnyclips",
-              "sweet",
-              "giftok"
-            ],
-            "created_at": "2026-12-02T05:41:14.000Z"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 12,
-          "title": "Part 1/2 | Wade Allen’s Chilling Crime, Told Through Body Cam Footage | Crime in Progress | Crime 360",
-          "url": "https://www.tiktok.com/@user8018525275727/video/7717678489138171158",
-          "metric": 9619,
-          "meta": {
-            "author": "user8018525275727",
-            "likes": 268,
-            "comments": 3,
-            "shares": 13,
-            "sound": "Originalton - user8018525275727",
-            "sound_author": "user8018525275727",
-            "sound_original": true,
-            "sound_id": "7717678544473754390",
-            "hashtags": [],
-            "created_at": "2026-12-10T14:14:16.000Z"
+            "created_at": "2026-12-06T18:48:30.000Z"
           },
           "days_on_list": 1
         },
         {
-          "rank": 13,
-          "title": "4 babies in my 20s, 6 babies in my 30s and so far 2 in my 40s. ❤️  #thecollinskids #thecollinskidsfamily",
-          "url": "https://www.tiktok.com/@thecollinskids/video/7703217584132361485",
-          "metric": 37800000,
-          "meta": {
-            "author": "thecollinskids",
-            "likes": 1900000,
-            "comments": 48300,
-            "shares": 150200,
-            "sound": "I don't need a village",
-            "sound_author": "KARISSA BETH",
-            "sound_original": false,
-            "sound_id": "7694499647231346740",
-            "hashtags": [
-              "thecollinskids",
-              "thecollinskidsfamily"
-            ],
-            "created_at": "2026-11-01T14:58:56.000Z"
-          },
-          "days_on_list": 5
-        },
-        {
           "rank": 14,
-          "title": "POV: Someone I love took my car, hit a man, and framed ME… My boyfriend says it was my sister. My sister says it was my boyfriend. 😨 (Part 1) Fictional story. Every character is an adult (18+). Do not try this. Comment KYLE or PAIGE 👇 #pov #storytime #animation #series #whodoyoutrust",
-          "url": "https://www.tiktok.com/@whichonelied/video/7723025578164505887",
-          "metric": 6351,
+          "title": "#LifeHack #lifetips #Diy #viral #tiktok",
+          "url": "https://www.tiktok.com/@user4113539494278/video/7701286871380348190",
+          "metric": 11700,
           "meta": {
-            "author": "whichonelied",
-            "likes": 234,
-            "comments": 6,
-            "shares": 1,
+            "author": "user4113539494278",
+            "likes": 606,
+            "comments": 5,
+            "shares": 197,
             "sound": "original sound",
-            "sound_author": "Peter Smith",
+            "sound_author": "user4113539494278",
             "sound_original": true,
-            "sound_id": "7723025634280147743",
+            "sound_id": "7701287279460911903",
             "hashtags": [
-              "pov",
-              "storytime",
-              "animation",
-              "series",
-              "whodoyoutrust"
+              "LifeHack",
+              "lifetips",
+              "DIY",
+              "viral",
+              "tiktok"
             ],
-            "created_at": "2026-12-25T00:03:41.000Z"
+            "created_at": "2026-10-27T10:07:30.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "A collection of clips from classic American TV comedy shows#henrydanger#nostalgia #childhoodshows#fyp",
-          "url": "https://www.tiktok.com/@wertzn3/video/7703031845486595359",
-          "metric": 493100,
+          "title": "#movie",
+          "url": "https://www.tiktok.com/@ddyymmgg29/video/7723137083438599454",
+          "metric": 152800,
           "meta": {
-            "author": "wertzn3",
-            "likes": 40700,
-            "comments": 84,
-            "shares": 371,
+            "author": "ddyymmgg29",
+            "likes": 4291,
+            "comments": 33,
+            "shares": 67,
             "sound": "original sound",
-            "sound_author": "wertzn",
+            "sound_author": "ddyymmgg29",
             "sound_original": true,
-            "sound_id": "7703031880542669598",
+            "sound_id": "7723137169484712735",
             "hashtags": [
-              "henrydanger",
-              "nostalgia",
-              "childhoodshows",
-              "fyp"
+              "movie"
             ],
-            "created_at": "2026-11-01T02:57:51.000Z"
+            "created_at": "2026-12-25T07:16:36.000Z"
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 16,
+          "title": "😭 He bought his wife AND his daughter a Birkin… and gave me a KEYCHAIN 🔑💀 #TheVanityClub #sugardaddy #animatedseries #storytime #birkin",
+          "url": "https://www.tiktok.com/@xovanityclub/video/7719728417351978253",
+          "metric": 1600000,
+          "meta": {
+            "author": "xovanityclub",
+            "likes": 299800,
+            "comments": 975,
+            "shares": 22300,
+            "sound": "original sound",
+            "sound_author": "Vanity",
+            "sound_original": true,
+            "sound_id": "7719728498553654029",
+            "hashtags": [
+              "thevanityclub",
+              "sugardaddy",
+              "animatedseries",
+              "storytime",
+              "birkin"
+            ],
+            "created_at": "2026-12-16T02:49:06.000Z"
           },
           "days_on_list": 1
         },
         {
-          "rank": 16,
-          "title": "Which Cars is Next??🤔🚗💥 #car #cars #beamng #beamngdrive #fyp #foryou",
-          "url": "https://www.tiktok.com/@zerobeamng/video/7709309213087960340",
-          "metric": 116200000,
-          "meta": {
-            "author": "zerobeamng",
-            "likes": 3400000,
-            "comments": 48900,
-            "shares": 428900,
-            "sound": "som original - ZERO BeamNG",
-            "sound_author": "ZERO BeamNG",
-            "sound_original": true,
-            "sound_id": "7709309291585063701",
-            "hashtags": [],
-            "created_at": "2026-11-18T00:57:13.000Z"
-          },
-          "days_on_list": 2
-        },
-        {
           "rank": 17,
-          "title": "#creative #Handmade #renovation #repair #decompression",
-          "url": "https://www.tiktok.com/@mikulichmantia6339/video/7708825490424958238",
-          "metric": 4800000,
+          "title": "My family",
+          "url": "https://www.tiktok.com/@preston.met/video/7714860169829666055",
+          "metric": 12100000,
           "meta": {
-            "author": "mikulichmantia6339",
-            "likes": 169600,
-            "comments": 2001,
-            "shares": 2214,
-            "sound": "original sound",
-            "sound_author": "OldSoulRestorer",
-            "sound_original": true,
-            "sound_id": "7708825636546824990",
-            "hashtags": [
-              "creative",
-              "handmade",
-              "renovation",
-              "repair",
-              "decompression"
-            ],
-            "created_at": "2026-11-16T17:40:11.000Z"
+            "author": "preston.met",
+            "likes": 653200,
+            "comments": 13700,
+            "shares": 121600,
+            "sound": "Trailer Park Boys - Main Theme",
+            "sound_author": "Geek Music",
+            "sound_original": false,
+            "sound_id": "7491344923183826945",
+            "hashtags": [],
+            "created_at": "2026-12-02T23:57:54.000Z"
           },
-          "days_on_list": 2
+          "days_on_list": 7
         },
         {
           "rank": 18,
-          "title": "She honestly believes that the laws are inconvenient to her and simply do not apply.   A Dawson County, Georgia sheriff’s deputy spotted a white SUV reversing in the middle of active traffic near a blind hill on Lumpkin Campground Road, it was supposed to be a straightforward traffic stop. The driver had missed her turn, threw it into reverse on a dangerous road, and put everyone around her at risk. ​Deputy Davis lit up the blue lights and hit the sirens. Most people pull over immediately. 73-year-old Mary decided the rules simply didn't apply to her. ​Instead of stopping, she knowingly kept driving for several blocks, hauled down the road, and pulled directly into the parking lot of her doctor’s office. When she finally stopped, she popped right out of the driver's seat with zero regard for officer safety or basic procedure. Her immediate excuse? She was late for her doctor’s appointment, so in her mind, pulling over on law enforcement's time was completely optional. ​When asked straight-up if she saw the flashing emergency lights behind her, she admitted without hesitation that she saw them, and just didn't care. She expected the deputy to politely wait around because her personal schedule took priority over the Georgia legal code. ​Deputy Davis initially planned to write two simple citations for improper backing and failure to yield, let her handle court later, and send her on her way. But Mary’s entitlement wouldn't let that happen. ​Told repeatedly to remain inside her vehicle, she refused. She snapped back, cursed out the deputy, demanded a supervisor, and literally tried to abandon the traffic stop on foot to stroll into the clinic. When warned that walking off would land her in handcuffs, she fired back with profanity and kept moving, acting completely baffled that a deputy would dare arrest her. ​She gambled on her stubbornness and lost. Two routine traffic tickets instantly turned into handcuffs, a trip to the Dawson County Jail, and a charge under Georgia Code § 40-6-395 for fleeing or attempting to elude a police officer. ​While prosecutors eventually entered a nolle prosequi on the eluding charge, recognizing it was a slow-speed case of obstinate defiance rather than a high-speed chase, she still walked away with traffic citations and a booking photo to remember her missed appointment by. ​Treating emergency lights like an optional suggestion and acting above the law will take you straight from the waiting room to the holding cell every single time.",
-          "url": "https://www.tiktok.com/@gigglingganon/video/7702608418170752286",
-          "metric": 109900,
+          "title": "It’s insane that AI can now make a 30 second continuous shot like this 🔥 #prompt #prompting #aivideo #aivideos",
+          "url": "https://www.tiktok.com/@aitrendz.xyz/video/7709184032768003350",
+          "metric": 32800000,
           "meta": {
-            "author": "gigglingganon",
-            "likes": 3514,
-            "comments": 571,
-            "shares": 953,
+            "author": "aitrendz.xyz",
+            "likes": 557100,
+            "comments": 2707,
+            "shares": 14400,
             "sound": "original sound",
-            "sound_author": "GigglingGannon",
+            "sound_author": "René Remsik",
             "sound_original": true,
-            "sound_id": "7702608500777569054",
-            "hashtags": [],
-            "created_at": "2026-10-30T23:34:52.000Z"
+            "sound_id": "7709184044932254486",
+            "hashtags": [
+              "prompt",
+              "prompting",
+              "aivideo",
+              "aivideos"
+            ],
+            "created_at": "2026-11-17T16:51:26.000Z"
           },
-          "days_on_list": 2
+          "days_on_list": 3
         },
         {
           "rank": 19,
-          "title": "#foryou #tiktok #fypシ゚viral",
-          "url": "https://www.tiktok.com/@tan.blue8/video/7712779925354204429",
-          "metric": 751500,
+          "title": "Lucia is such a badass like UGHH I LOVE HER — #gta6 #grandtheftauto #luciacaminos #jasonduval",
+          "url": "https://www.tiktok.com/@trashbynn/video/7712593392022129934",
+          "metric": 9900000,
           "meta": {
-            "author": "tan.blue8",
-            "likes": 37000,
-            "comments": 81,
-            "shares": 361,
-            "sound": "original sound - tan.blue",
-            "sound_author": null,
-            "sound_original": false,
-            "sound_id": "0",
+            "author": "trashbynn",
+            "likes": 1600000,
+            "comments": 1189,
+            "shares": 13000,
+            "sound": "original sound",
+            "sound_author": "‧˚🕷 ୭  𝙡𝙤𝙨𝙚𝙧ˢᵖᶦᵈᵉʳ ˚. ᵎᵎ",
+            "sound_original": true,
+            "sound_id": "7662322615842802446",
             "hashtags": [
-              "foryou",
-              "tiktok",
-              "fypシ゚viral"
+              "gta6",
+              "grandtheftauto",
+              "luciacaminos",
+              "jasonduval"
             ],
-            "created_at": "2026-11-27T09:26:10.000Z"
+            "created_at": "2026-11-26T21:21:41.000Z"
           },
           "days_on_list": 2
         },
         {
           "rank": 20,
-          "title": "Finding the pirate token is not a game #fortnite #piratetoken #fyp",
-          "url": "https://www.tiktok.com/@bluefr0st_/video/7705259021749554462",
-          "metric": 2600000,
+          "title": "Merry Christmas",
+          "url": "https://www.tiktok.com/@tbolin01/video/7723360775988890894",
+          "metric": 520000,
           "meta": {
-            "author": "bluefr0st_",
-            "likes": 189500,
-            "comments": 403,
-            "shares": 37800,
+            "author": "tbolin01",
+            "likes": 14300,
+            "comments": 375,
+            "shares": 670,
             "sound": "original sound",
-            "sound_author": "Shop Tokker",
+            "sound_author": "Tiffany Knight-Bo557",
             "sound_original": true,
-            "sound_id": "7414974189062736672",
-            "hashtags": [
-              "fortnite",
-              "piratetoken",
-              "fyp"
-            ],
-            "created_at": "2026-11-07T03:00:32.000Z"
+            "sound_id": "7723360819076991757",
+            "hashtags": [],
+            "created_at": "2026-12-25T21:44:40.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Hollywood edits Action Scene Emotional Short Trending USA TikTok For You FYP",
-          "url": "https://www.tiktok.com/@cine.739/video/7710518441278442782",
-          "metric": 14700,
+          "title": "Jane is so smart #thementalist #patrickjane #patrickjaneedit #thementalistedit #fyp",
+          "url": "https://www.tiktok.com/@grant.fitz/video/7712482735998258445",
+          "metric": 554500,
           "meta": {
-            "author": "cine.739",
-            "likes": 2352,
-            "comments": 147,
-            "shares": 111,
-            "sound": "original sound - Cine 7",
-            "sound_author": "Cine 7",
-            "sound_original": true,
-            "sound_id": "7710518535327370015",
-            "hashtags": [],
-            "created_at": "2026-11-21T07:09:56.000Z"
+            "author": "grant.fitz",
+            "likes": 44200,
+            "comments": 164,
+            "shares": 312,
+            "sound": "original sound - Grant Fitz",
+            "sound_author": null,
+            "sound_original": false,
+            "sound_id": "0",
+            "hashtags": [
+              "thementalist",
+              "patrickjane",
+              "patrickjaneedit",
+              "thementalistedit",
+              "fyp"
+            ],
+            "created_at": "2026-11-26T14:12:14.000Z"
           },
-          "days_on_list": 5
+          "days_on_list": 6
+        },
+        {
+          "rank": 22,
+          "title": "-FULL STORY- THE SYRINGE ⚠️ If this happens to you, call 911 immediately. 🇺🇸 National Domestic Violence Hotline: 1-800-799-7233 You are not alone. Help is available❤️. #thriller #storytime #animation #horror",
+          "url": "https://www.tiktok.com/@creepydillemas/video/7722588213533019431",
+          "metric": 746700,
+          "meta": {
+            "author": "creepydillemas",
+            "likes": 59700,
+            "comments": 289,
+            "shares": 2403,
+            "sound": "original sound",
+            "sound_author": "Creepy Dilemmas",
+            "sound_original": true,
+            "sound_id": "7722588269645040423",
+            "hashtags": [
+              "thriller",
+              "storytime",
+              "animation",
+              "horror"
+            ],
+            "created_at": "2026-12-23T19:46:32.000Z"
+          },
+          "days_on_list": 1
         }
       ]
     },
@@ -558,648 +608,606 @@
       "items": [
         {
           "rank": 1,
-          "title": "Like how dare you??? Little sis and lil cousin are out of control @Yolanda💋 @Mariah",
-          "url": "https://www.tiktok.com/@yoangelolo/video/7699940637365243149",
-          "metric": 1100000,
+          "title": "i did not expect ts so#foryoupage #fyp #demitra #sunday",
+          "url": "https://www.tiktok.com/@vunsie/video/7696185955761261846",
+          "metric": 7000000,
           "meta": {
-            "author": "yoangelolo",
-            "likes": 63800,
-            "comments": 681,
-            "shares": 1010,
+            "author": "vunsie",
+            "likes": 182600,
+            "comments": 1709,
+            "shares": 5509,
             "sound": "original sound",
-            "sound_author": "ITR_MEMES",
+            "sound_author": "￴ ￴ ￴ ￴ ￴ ￴ ￴ ￴ ￴ ￴♫",
             "sound_original": true,
-            "sound_id": "7034530188637637382",
-            "hashtags": [],
-            "created_at": "2026-10-23T19:02:41.000Z"
+            "sound_id": "7690646893436668704",
+            "hashtags": [
+              "foryoupage",
+              "fyp",
+              "demitra",
+              "sunday"
+            ],
+            "created_at": "2026-10-13T16:12:13.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "My Only Rod Wish Reccomendation... #fisch #roblox #fischroblox #robloxfisch #fischmas",
-          "url": "https://www.tiktok.com/@sh4dowgamer82/video/7718303686161747222",
-          "metric": 4008,
+          "title": "She has the keys between her fingers. He lives in the same building. One of them always waits in the rain. Ladies, be honest: how often do you do this? Men, did you know? #gentleman #realman #mostmen #walkinghome #respect",
+          "url": "https://www.tiktok.com/@the.one.gentleman/video/7723210057004879143",
+          "metric": 197600,
           "meta": {
-            "author": "sh4dowgamer82",
-            "likes": 129,
-            "comments": 34,
-            "shares": 1,
-            "sound": "original sound - Shadow Gamer",
-            "sound_author": "Shadow Gamer",
+            "author": "the.one.gentleman",
+            "likes": 18200,
+            "comments": 1390,
+            "shares": 1024,
+            "sound": "music to watch boys to x i wanna be yours mashup",
+            "sound_author": "darlana ♪‧₊˚",
             "sound_original": true,
-            "sound_id": "7718303810543733526",
+            "sound_id": "7406543618254703393",
             "hashtags": [
-              "fisch",
-              "roblox",
-              "fischroblox",
-              "robloxfisch",
-              "fischmas"
+              "gentleman",
+              "realman",
+              "mostmen",
+              "walkinghome",
+              "respect"
             ],
-            "created_at": "2026-12-12T06:40:43.000Z"
+            "created_at": "2026-12-25T11:59:34.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Wich meri ankhiyan 🤭👀#hype #treanding #videoviral #foryou",
-          "url": "https://www.tiktok.com/@rimshafq24/video/7723187020574575911",
-          "metric": 7330,
+          "title": "well shucks #fy #fyp #hairdye #splitdye #eyebrowdye",
+          "url": "https://www.tiktok.com/@shh.itz.gnny/video/7722766889851604237",
+          "metric": 3100000,
           "meta": {
-            "author": "rimshafq24",
-            "likes": 1137,
-            "comments": 89,
-            "shares": 8,
-            "sound": "original sound",
-            "sound_author": "👑⃝ 𝑹𝑰𝑴𝑺𝑯𝑨 🖤",
+            "author": "shh.itz.gnny",
+            "likes": 306900,
+            "comments": 1082,
+            "shares": 6784,
+            "sound": "som original",
+            "sound_author": "Nathália Silver",
             "sound_original": true,
-            "sound_id": "7723187062387542823",
+            "sound_id": "7508084795320355590",
             "hashtags": [
-              "hype",
-              "treanding",
-              "videoviral",
-              "foryou"
+              "fy",
+              "fyp",
+              "hairdye",
+              "splitdye",
+              "eyebrowdye"
             ],
-            "created_at": "2026-12-25T10:30:14.000Z"
+            "created_at": "2026-12-24T07:19:57.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "When I included DanTDM, there is nothing against him. I watched him a little as a kid and I think he’s great, he was just included for the sake of the song. With that out of the way. This is a little different from my usual content, but with this LaurenZside video, the ideas have stewed in my head. I also couldn’t include every last one of Aphmau’s series, since there are so many so I kept the major roleplay ones. And just for a quick note, I’m not 100% sure it’s 72, Google says that (which does include more than her roleplay series). So, here’s a little rant. Aphmau could’ve, should’ve, and might’ve paved the way for Minecraft roleplay and content. She’s been doing this since 2014. She was producing Diaries whilst pregnant and while facing the backlash from shippers. She could’ve quit then and there. But she didn’t. She may have stopped Diaries, but she didn’t abandon it. There is something that I’ve noticed, when it comes to talking about Minecraft YouTubers, do you know who is typically mentioned? DanTDM, Stampy, PopularMMOs, etc. there is nothing wrong with these creators, nor am I saying that they don’t deserve the fame and attention. I’m rather asking, why isn’t Aphmau included? Aphmau has been producing top tier Minecraft roleplay for years. She built crazy sets, slowly gathered a team and made her roleplays more beautiful with each series released. You could claim it’s not about gender, but it is. If Aphmau’s page was run by Jason and had a male pfp instead, could we believe that the channel would have had more subscribers back in 2019? I think so. Regardless of what her channel turned into, she still has produced one of the best pieces of media I have ever seen. Her storytelling, regardless of how cringe, is phenomenal. She has an entire community watching through every last video trying to come up with theories and decipher everything. She never wanted to do kid’s content. Jason even says that they switched content because their roleplays weren’t making money. When they played Raft, it did so much better than the entirety of When Angel’s Fall despite how they had animations and beautiful story telling. I’d argue Aphmau was ahead of Minecraft animation for years. They switched to kids content because they needed money for roleplays. Aphmau has shown a dedication that rivals many YouTubers. Yet she’s never included in the nostalgic videos. You could say Aphmau is big now, yes. But back 2017-2019, I was there watching when she hit 4 million, 5 million, 6 million subscribers. I watched her subscribers jump with the shift in her content. I grew up watching her, I was there for iron and coal. Despite all the amazing content she’s produced, why isn’t she recognized? Aphmau deserves the same recognition that many of her male counterparts have and it’s disappointing she doesn’t. #aphmau #laurenzside #mystreet #diaries #edit",
-          "url": "https://www.tiktok.com/@the_shipping_master/video/7721547341286690079",
-          "metric": 133700,
+          "title": "(no caption)",
+          "url": "https://www.tiktok.com/@beanieclaps/video/7719657909940014366",
+          "metric": 1700000,
           "meta": {
-            "author": "the_shipping_master",
-            "likes": 37300,
-            "comments": 475,
-            "shares": 1820,
+            "author": "beanieclaps",
+            "likes": 133000,
+            "comments": 304,
+            "shares": 20100,
             "sound": "original sound",
-            "sound_author": "e",
+            "sound_author": "COMPLEX",
             "sound_original": true,
-            "sound_id": "7521030982469094158",
+            "sound_id": "6783671027810454278",
+            "hashtags": [],
+            "created_at": "2026-12-15T22:15:43.000Z"
+          },
+          "days_on_list": 23
+        },
+        {
+          "rank": 5,
+          "title": "So it seems #fyp #viral #relateable @Shea Whiteley L commentating",
+          "url": "https://www.tiktok.com/@onlycormac/video/7723320244059557159",
+          "metric": 171000,
+          "meta": {
+            "author": "onlycormac",
+            "likes": 16700,
+            "comments": 83,
+            "shares": 1523,
+            "sound": "original sound",
+            "sound_author": "OnlyCormac",
+            "sound_original": true,
+            "sound_id": "7723320263982467879",
             "hashtags": [
-              "aphmau",
-              "laurenzside",
-              "mystreet",
-              "diaries",
-              "edit"
+              "fyp",
+              "viral",
+              "relateable"
             ],
-            "created_at": "2026-12-21T00:27:33.000Z"
+            "created_at": "2026-12-25T19:07:09.000Z"
           },
           "days_on_list": 1
         },
         {
-          "rank": 5,
-          "title": "#for #viral",
-          "url": "https://www.tiktok.com/@itnayyar.s07/video/7698048648277495072",
-          "metric": 535100,
-          "meta": {
-            "author": "itnayyar.s07",
-            "likes": 66000,
-            "comments": 6650,
-            "shares": 4032,
-            "sound": "Welcome To UK United Kingdom (Great Britain)",
-            "sound_author": "Raw Deswal",
-            "sound_original": false,
-            "sound_id": "7580383010803615760",
-            "hashtags": [
-              "for",
-              "viral"
-            ],
-            "created_at": "2026-10-18T16:40:25.000Z"
-          },
-          "days_on_list": 3
-        },
-        {
           "rank": 6,
-          "title": "#fyp #xyzbca #fypシ #familyguy #secondaccount",
-          "url": "https://www.tiktok.com/@maccadev14/video/7711167385171954975",
-          "metric": 9300000,
+          "title": "there’s no genuinely no land anywhere",
+          "url": "https://www.tiktok.com/@bzr4l/video/7722962349627329822",
+          "metric": 754400,
           "meta": {
-            "author": "maccadev14",
-            "likes": 2400000,
-            "comments": 18200,
-            "shares": 186900,
+            "author": "bzr4l",
+            "likes": 55500,
+            "comments": 6478,
+            "shares": 614,
             "sound": "original sound",
-            "sound_author": "MaccaDev",
+            "sound_author": "9",
             "sound_original": true,
-            "sound_id": "7711167371074964238",
+            "sound_id": "7722962359861398303",
             "hashtags": [
-              "fyp",
-              "xyzbca",
-              "fypシ",
-              "familyguy",
-              "secondaccount"
+              "pointnemo"
             ],
-            "created_at": "2026-11-23T01:07:58.000Z"
+            "created_at": "2026-12-24T19:58:23.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "First lady Melania Trump went to a children’s hospital on Tuesday to spread some holiday cheer and ended up sharing a fashion moment with a toddler. #melaniatrump #flotus",
-          "url": "https://www.tiktok.com/@apnews/video/7717152058398346509",
-          "metric": 8300000,
+          "title": "#mums #thegrinch #christmas #relatable #fyp",
+          "url": "https://www.tiktok.com/@bell_in.spy_mode/video/7721817689546657063",
+          "metric": 910300,
           "meta": {
-            "author": "apnews",
-            "likes": 928400,
-            "comments": 10300,
-            "shares": 218800,
+            "author": "bell_in.spy_mode",
+            "likes": 67500,
+            "comments": 583,
+            "shares": 28900,
             "sound": "original sound",
-            "sound_author": "The Associated Press",
+            "sound_author": "Bell 🇬🇧🤍",
             "sound_original": true,
-            "sound_id": "7717152091340983054",
+            "sound_id": "7721817703626967841",
             "hashtags": [
-              "melaniatrump",
-              "flotus"
+              "mums",
+              "thegrinch",
+              "christmas",
+              "relatable",
+              "fyp"
             ],
-            "created_at": "2026-12-09T04:11:19.000Z"
+            "created_at": "2026-12-21T17:56:30.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "What did he get at the end?😭😳 #fyp #foryou #viral #popular #comedy",
-          "url": "https://www.tiktok.com/@ezekielthe1st/video/7722915775098506535",
-          "metric": 427700,
+          "title": "Why is everything black 🧍🏻‍♀️",
+          "url": "https://www.tiktok.com/@iamjordiofficial/video/7722979812574366989",
+          "metric": 3200000,
           "meta": {
-            "author": "ezekielthe1st",
-            "likes": 50400,
-            "comments": 2444,
-            "shares": 596,
+            "author": "iamjordiofficial",
+            "likes": 865100,
+            "comments": 700,
+            "shares": 31400,
             "sound": "original sound",
-            "sound_author": "ezekielthe1st",
+            "sound_author": "Daily Vines",
             "sound_original": true,
-            "sound_id": "7722915801405885223",
-            "hashtags": [
-              "fyp",
-              "foryou",
-              "viral",
-              "popular",
-              "comedy"
-            ],
-            "created_at": "2026-12-24T16:57:37.000Z"
+            "sound_id": "7633397362932599583",
+            "hashtags": [],
+            "created_at": "2026-12-24T21:06:13.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Bro might be the smartest character ever || The Mentalist || Patrick Jane || #thementalist #patrickjane #edit #patrickjaneedit #viral",
-          "url": "https://www.tiktok.com/@savagefilmz_/video/7719580956490992917",
-          "metric": 4200000,
+          "title": "#zxbya#viral#iwantotogoviral #fyp #likes",
+          "url": "https://www.tiktok.com/@bodhi.new/video/7711309911497575700",
+          "metric": 12900000,
           "meta": {
-            "author": "savagefilmz_",
-            "likes": 898700,
-            "comments": 1903,
-            "shares": 19100,
+            "author": "bodhi.new",
+            "likes": 2100000,
+            "comments": 8920,
+            "shares": 315800,
             "sound": "original sound",
-            "sound_author": "SΛGE",
+            "sound_author": "Uh I wore a tie",
             "sound_original": true,
-            "sound_id": "7719581062787894023",
+            "sound_id": "7711309959400524565",
             "hashtags": [
-              "thementalist",
-              "patrickjane",
-              "edit",
-              "patrickjaneedit",
-              "viral"
+              "zxbya",
+              "viral",
+              "iwantotogoviral",
+              "fyp",
+              "likes"
             ],
-            "created_at": "2026-12-15T17:17:03.000Z"
+            "created_at": "2026-11-23T10:20:57.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
           "title": "(no caption)",
-          "url": "https://www.tiktok.com/@typicalgamer/video/7723025660213464338",
-          "metric": 381600,
+          "url": "https://www.tiktok.com/@_magische.miesmuschel/video/7722799187720670466",
+          "metric": 2400000,
           "meta": {
-            "author": "typicalgamer",
-            "likes": 42800,
-            "comments": 1563,
-            "shares": 4261,
-            "sound": "All I Want for Christmas Is You",
-            "sound_author": "Mariah Carey",
+            "author": "_magische.miesmuschel",
+            "likes": 114900,
+            "comments": 3076,
+            "shares": 1647,
+            "sound": "desolation",
+            "sound_author": "VIØXS",
             "sound_original": false,
-            "sound_id": "222454852260487168",
+            "sound_id": "7381173252103817233",
             "hashtags": [],
-            "created_at": "2026-12-25T00:04:10.000Z"
+            "created_at": "2026-12-25T14:05:00.000Z"
           },
-          "days_on_list": 22
+          "days_on_list": 23
         },
         {
           "rank": 11,
-          "title": "Jenson's got Dad Jokes 😭 #jenstaylor #gioladdd",
-          "url": "https://www.tiktok.com/@real_clipvault/video/7721097399162129686",
-          "metric": 4200000,
+          "title": "GET YOUR TICKETS @charles_shaw @grace_emily @Joseph 🏀🏐 @Eviee #creatorsoftiktok #getyourticketsnow #fyp #panto",
+          "url": "https://www.tiktok.com/@alice.in.wonderla4723/video/7711785948303953174",
+          "metric": 6037,
           "meta": {
-            "author": "real_clipvault",
-            "likes": 552400,
-            "comments": 845,
-            "shares": 72200,
+            "author": "alice.in.wonderla4723",
+            "likes": 289,
+            "comments": 13,
+            "shares": 115,
             "sound": "original sound",
-            "sound_author": "ClipVault",
+            "sound_author": "ALICE IN WONDERLAND PANTO",
             "sound_original": true,
-            "sound_id": "7721097436059486998",
+            "sound_id": "7711785960324778774",
             "hashtags": [
-              "jenstaylor",
-              "gioladdd"
+              "creatorsoftiktok",
+              "getyourticketsnow",
+              "fyp",
+              "panto"
             ],
-            "created_at": "2026-12-19T19:21:05.000Z"
+            "created_at": "2026-11-24T17:08:12.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "#queenmarta #christmasday #xyzcba #viral #fyp",
-          "url": "https://www.tiktok.com/@queenmartaa/video/7722862497451052327",
-          "metric": 3100000,
+          "title": "Please tell me this has happened to someone else 😂",
+          "url": "https://www.tiktok.com/@syllabelka/video/7701209135437696270",
+          "metric": 8400000,
           "meta": {
-            "author": "queenmartaa",
-            "likes": 582700,
-            "comments": 1975,
-            "shares": 11900,
-            "sound": "オリジナル楽曲 - ︎^_^",
-            "sound_author": "︎^_^",
-            "sound_original": true,
-            "sound_id": "7707992068069280530",
-            "hashtags": [
-              "queenmarta",
-              "christmasday",
-              "xyzcba",
-              "viral",
-              "fyp"
-            ],
-            "created_at": "2026-12-24T13:30:52.000Z"
+            "author": "syllabelka",
+            "likes": 603000,
+            "comments": 1331,
+            "shares": 9383,
+            "sound": "Scooby Doo Pa Pa",
+            "sound_author": "DJ Kass",
+            "sound_original": false,
+            "sound_id": "6784535109841192962",
+            "hashtags": [],
+            "created_at": "2026-10-27T05:05:16.000Z"
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 13,
-          "title": "Tuu Juliet Jatt Di Today Episode 3rd Novemberl Seher Hone Ko Hai Today Full Episode #TuuJulietJattDi #todayfullepisode #whattowatch #newdarma #creatorsearchinsights",
-          "url": "https://www.tiktok.com/@drama_clips____/video/7720753463201746198",
-          "metric": 28700,
+          "title": "awards.",
+          "url": "https://www.tiktok.com/@core/video/7707436712334593311",
+          "metric": 17900000,
           "meta": {
-            "author": "drama_clips____",
-            "likes": 2873,
-            "comments": 140,
-            "shares": 68,
-            "sound": "original sound",
-            "sound_author": "JAVED IS KING 🇦🇪",
+            "author": "core",
+            "likes": 2100000,
+            "comments": 6102,
+            "shares": 45200,
+            "sound": "original sound - luke",
+            "sound_author": "luke",
             "sound_original": true,
-            "sound_id": "7312723080777124614",
-            "hashtags": [
-              "tuujulietjattdi",
-              "todayfullepisode",
-              "whattowatch",
-              "newdarma",
-              "creatorsearchinsights"
-            ],
-            "created_at": "2026-12-18T21:06:47.000Z"
+            "sound_id": "7270853468817591072",
+            "hashtags": [],
+            "created_at": "2026-11-12T23:51:01.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
           "title": "(no caption)",
-          "url": "https://www.tiktok.com/@3dmultiverse.off/video/7722280029584936225",
-          "metric": 15300000,
+          "url": "https://www.tiktok.com/@brookemonk_/video/7722236270398803214",
+          "metric": 6400000,
           "meta": {
-            "author": "3dmultiverse.off",
-            "likes": 2000000,
-            "comments": 1220,
-            "shares": 39900,
-            "sound": "оригинальный звук",
-            "sound_author": "𝗣𝗥𝗜𝗢𝗥𝗔.𝗡𝗘𝗧",
+            "author": "brookemonk_",
+            "likes": 298900,
+            "comments": 2526,
+            "shares": 2286,
+            "sound": "original sound",
+            "sound_author": "Monica Velarde",
             "sound_original": true,
-            "sound_id": "7710119918997392159",
+            "sound_id": "7379783449715247914",
             "hashtags": [],
-            "created_at": "2026-12-22T23:50:37.000Z"
+            "created_at": "2026-12-22T21:00:52.000Z"
           },
-          "days_on_list": 22
+          "days_on_list": 23
         },
         {
           "rank": 15,
-          "title": "The Jumanji Cast On British Drinking Culture At Christmas 🎅 🍺 JUMANJI OPEN WORLD IS OUT UK CINEMAS NOW 🎥",
-          "url": "https://www.tiktok.com/@joeuk/video/7722922882275233057",
-          "metric": 574900,
+          "title": "I lived in a mansion back in my home country (nigeria) | Nigeria edit | #mansion #nigeria #country #rich #edit",
+          "url": "https://www.tiktok.com/@nuclearcc1/video/7721035187156569366",
+          "metric": 803100,
           "meta": {
-            "author": "joeuk",
-            "likes": 42300,
-            "comments": 1085,
-            "shares": 1320,
+            "author": "nuclearcc1",
+            "likes": 62800,
+            "comments": 1290,
+            "shares": 3964,
             "sound": "original sound",
-            "sound_author": "joe_co_uk",
+            "sound_author": "𝖭𝖴𝖢𝖫𝖤𝖠𝖱 👑",
             "sound_original": true,
-            "sound_id": "7722922892874369825",
-            "hashtags": [],
-            "created_at": "2026-12-24T17:25:10.000Z"
+            "sound_id": "7721035205201300246",
+            "hashtags": [
+              "mansion",
+              "nigeria",
+              "country",
+              "rich",
+              "edit"
+            ],
+            "created_at": "2026-12-19T15:20:01.000Z"
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 16,
-          "title": "T-10: O Último Tanque Pesado Soviético! #tanks #History #review #warthunder #gaming #worldoftanks",
-          "url": "https://www.tiktok.com/@matheuspduarte44/video/7705507261665381653",
-          "metric": 8844,
+          "title": "|| gagged🥹 || @Gioladdd #gio #fight #siblings #relatable #funny",
+          "url": "https://www.tiktok.com/@harperladdz/video/7707477454771817749",
+          "metric": 591900,
           "meta": {
-            "author": "matheuspduarte44",
-            "likes": 1029,
-            "comments": 28,
-            "shares": 9,
-            "sound": "som original - Matheus P. Duarte",
-            "sound_author": "Matheus P. Duarte",
+            "author": "harperladdz",
+            "likes": 102000,
+            "comments": 125,
+            "shares": 5941,
+            "sound": "original sound",
+            "sound_author": "harper",
             "sound_original": true,
-            "sound_id": "7705507457153518388",
+            "sound_id": "7707477491602246421",
             "hashtags": [
-              "tanks",
-              "History",
-              "review",
-              "warthunder",
-              "gaming",
-              "worldoftanks"
+              "gio",
+              "fight",
+              "Siblings",
+              "relatable",
+              "funny"
             ],
-            "created_at": "2026-11-08T15:00:00.000Z"
+            "created_at": "2026-11-13T02:29:06.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "watch his legs at the end… i'm not sleeping tonight 😭 #christmas #cctv #uk #storm #caughtoncamera",
-          "url": "https://www.tiktok.com/@gracexsgsxm/video/7707744779446095126",
-          "metric": 2800000,
+          "title": "😭😭 #manchesterunited #manchester #disappointed #relegation",
+          "url": "https://www.tiktok.com/@edenandaurora/video/7723170988824726817",
+          "metric": 475800,
           "meta": {
-            "author": "gracexsgsxm",
-            "likes": 144400,
-            "comments": 2248,
-            "shares": 56300,
-            "sound": "Christmas",
-            "sound_author": "neozilla",
-            "sound_original": false,
-            "sound_id": "7288944607224023042",
+            "author": "edenandaurora",
+            "likes": 43500,
+            "comments": 464,
+            "shares": 10200,
+            "sound": "original sound - Visit Zagreb",
+            "sound_author": "Visit Zagreb",
+            "sound_original": true,
+            "sound_id": "7684649125660658454",
             "hashtags": [
-              "christmas",
-              "cctv",
-              "uk",
-              "storm",
-              "caughtoncamera"
+              "manchesterunited",
+              "manchester",
+              "disappointed",
+              "relegation"
             ],
-            "created_at": "2026-11-13T19:46:24.000Z"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 18,
-          "title": "Peppa's baby sister has a birthmark // #peppa #mrfoxeditor #pennypolarbear #geraldgiraffe",
-          "url": "https://www.tiktok.com/@rockythepiratequeen/video/7696481387943169302",
-          "metric": 8800000,
-          "meta": {
-            "author": "rockythepiratequeen",
-            "likes": 2200000,
-            "comments": 7168,
-            "shares": 62200,
-            "sound": "Ain't In LA",
-            "sound_author": "ADÉLA",
-            "sound_original": false,
-            "sound_id": "7665700051435964417",
-            "hashtags": [
-              "peppa",
-              "pennypolarbear",
-              "geraldgiraffe"
-            ],
-            "created_at": "2026-10-14T11:18:43.000Z"
+            "created_at": "2026-12-25T09:28:02.000Z"
           },
           "days_on_list": 1
         },
         {
-          "rank": 19,
-          "title": "Mass migration broke this country. Reform will reverse it.",
-          "url": "https://www.tiktok.com/@nigel_farage/video/7715473051067976993",
-          "metric": 5300000,
+          "rank": 18,
+          "title": "Cap on, mic on - Fluffy took the Akon night shift 🎤🧢😼 #orangecat  #akon #iwannaloveyou  #funnycat #fyp",
+          "url": "https://www.tiktok.com/@fluffyfishlover/video/7694942402422820114",
+          "metric": 10600000,
           "meta": {
-            "author": "nigel_farage",
-            "likes": 360300,
-            "comments": 3609,
-            "shares": 10800,
-            "sound": "original sound",
-            "sound_author": "Nigel Farage",
+            "author": "fluffyfishlover",
+            "likes": 1100000,
+            "comments": 12100,
+            "shares": 332300,
+            "sound": "原声 - Fluffy",
+            "sound_author": "Fluffy",
             "sound_original": true,
-            "sound_id": "7715473065940962087",
+            "sound_id": "7694942450149804806",
             "hashtags": [],
-            "created_at": "2026-12-04T15:36:01.000Z"
+            "created_at": "2026-10-10T07:46:41.000Z"
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 19,
+          "title": "xmas dance❤️🎄@Jamie willox",
+          "url": "https://www.tiktok.com/@sophie.challinor10/video/7720576674777107734",
+          "metric": 1500000,
+          "meta": {
+            "author": "sophie.challinor10",
+            "likes": 220300,
+            "comments": 109,
+            "shares": 7393,
+            "sound": "original sound",
+            "sound_author": "𝐬𝐨𝐩𝐡𝐢𝐞 𝐱𝐱",
+            "sound_original": true,
+            "sound_id": "7720576711095552790",
+            "hashtags": [],
+            "created_at": "2026-12-18T09:40:49.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Always hoping that porch lights on #jeffbuckley #music #love #musteatinmycity",
-          "url": "https://www.tiktok.com/@smokefreebeach/video/7722243648431164702",
-          "metric": 5600000,
+          "title": "#fyp #viral #blowup #relateable @Adi",
+          "url": "https://www.tiktok.com/@mekz.tm/video/7721429136534965526",
+          "metric": 2000000,
           "meta": {
-            "author": "smokefreebeach",
-            "likes": 999500,
-            "comments": 1462,
-            "shares": 24900,
-            "sound": "Lover, You Should've Come Over",
-            "sound_author": "Jeff Buckley",
-            "sound_original": false,
-            "sound_id": "6720664346394888193",
+            "author": "mekz.tm",
+            "likes": 277500,
+            "comments": 2033,
+            "shares": 48500,
+            "sound": "original sound",
+            "sound_author": "Slowed Down Songs",
+            "sound_original": true,
+            "sound_id": "7556738516915342111",
             "hashtags": [
-              "jeffbuckley",
-              "music",
-              "Love",
-              "musteatinmycity"
+              "fyp",
+              "viral",
+              "blowup",
+              "relateable"
             ],
-            "created_at": "2026-12-22T21:29:31.000Z"
+            "created_at": "2026-12-20T16:48:42.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Did Americans Really Land on the Moon in 1969? #5minuteplus #MoonLanding #NASA #Space",
-          "url": "https://www.tiktok.com/@if.animals.could.talk007/video/7722459577882660109",
-          "metric": 1700000,
+          "title": "Reality will humble you at 30,000 feet! 🤣 #flightfunny #firsttimeflying #aviationlife #travelmoments #funnyvideos",
+          "url": "https://www.tiktok.com/@realtravelabroadguide/video/7720870506638970134",
+          "metric": 2700000,
           "meta": {
-            "author": "if.animals.could.talk007",
-            "likes": 70600,
-            "comments": 5532,
-            "shares": 6596,
+            "author": "realtravelabroadguide",
+            "likes": 46700,
+            "comments": 510,
+            "shares": 521,
             "sound": "original sound",
-            "sound_author": "Alexander Schnellbacher",
+            "sound_author": "Vibez Tv",
             "sound_original": true,
-            "sound_id": "7722460005676370702",
+            "sound_id": "7718017512952367880",
             "hashtags": [
-              "5minuteplus",
-              "moonlanding",
-              "nasa",
-              "space"
+              "flightfunny",
+              "firsttimeflying",
+              "aviationlife",
+              "travelmoments",
+              "funnyvideos"
             ],
-            "created_at": "2026-12-23T11:28:49.000Z"
+            "created_at": "2026-12-19T04:41:25.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "BAFFLED #wtf #new #late",
-          "url": "https://www.tiktok.com/@snackwsammyy/video/7702201184911674657",
-          "metric": 286700,
+          "title": "(no caption)",
+          "url": "https://www.tiktok.com/@kinngmax/video/7696960937886272789",
+          "metric": 4500000,
           "meta": {
-            "author": "snackwsammyy",
-            "likes": 10700,
-            "comments": 1526,
-            "shares": 13800,
+            "author": "kinngmax",
+            "likes": 351200,
+            "comments": 845,
+            "shares": 17300,
             "sound": "original sound",
-            "sound_author": "snackwsammyy",
+            "sound_author": "King Max",
             "sound_original": true,
-            "sound_id": "7702201210916309793",
-            "hashtags": [
-              "wtf",
-              "new",
-              "late"
-            ],
-            "created_at": "2026-10-29T21:14:22.000Z"
+            "sound_id": "7696960976306457352",
+            "hashtags": [],
+            "created_at": "2026-10-15T18:19:37.000Z"
           },
-          "days_on_list": 1
+          "days_on_list": 23
         },
         {
           "rank": 23,
-          "title": "Always on paper duty 😂 #fyp #relatable #comedy",
-          "url": "https://www.tiktok.com/@ethan_steele_/video/7722577535019535649",
-          "metric": 2100000,
+          "title": "Notice the catchy title?👀 #fyp #relateable #viral",
+          "url": "https://www.tiktok.com/@ck.izakai/video/7719253485492915489",
+          "metric": 960600,
           "meta": {
-            "author": "ethan_steele_",
-            "likes": 280200,
-            "comments": 1742,
-            "shares": 42000,
+            "author": "ck.izakai",
+            "likes": 142100,
+            "comments": 738,
+            "shares": 9496,
             "sound": "original sound",
-            "sound_author": "Ethan Steele",
+            "sound_author": "weak",
             "sound_original": true,
-            "sound_id": "7722577572386671399",
+            "sound_id": "7659434158728530718",
             "hashtags": [
               "fyp",
-              "relatable",
-              "comedy"
+              "relateable",
+              "viral"
             ],
-            "created_at": "2026-12-23T19:05:05.000Z"
+            "created_at": "2026-12-14T20:06:09.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "omni mark: i always hated you // #fyp #viral #omnimark #blowthisup #tiktok",
-          "url": "https://www.tiktok.com/@enokann/video/7722944629045267742",
-          "metric": 830000,
+          "title": "Fuck sake 😂 #christmas2026 #christmas #christmasday",
+          "url": "https://www.tiktok.com/@sharnelex95/video/7723242764070063393",
+          "metric": 475300,
           "meta": {
-            "author": "enokann",
-            "likes": 194800,
-            "comments": 937,
-            "shares": 11000,
+            "author": "sharnelex95",
+            "likes": 33900,
+            "comments": 171,
+            "shares": 708,
             "sound": "original sound",
-            "sound_author": "eno",
+            "sound_author": "Sharne",
             "sound_original": true,
-            "sound_id": "7722944651795155743",
+            "sound_id": "7723242783238867745",
             "hashtags": [
-              "fyp",
-              "viral",
-              "omnimark",
-              "blowthisup",
-              "tiktok"
+              "christmas2026",
+              "christmas",
+              "christmasday"
             ],
-            "created_at": "2026-12-24T18:49:37.000Z"
+            "created_at": "2026-12-25T14:06:28.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "Which country Celebrates Christmas LAST?🎅🏻🎄 Comment the correct answer below!⬇️ #christmas #timezone #last #christmaseve #london",
-          "url": "https://www.tiktok.com/@tomprattx/video/7722877575420235041",
-          "metric": 502000,
+          "title": "3 months salary gone.. 💸😭 #darryring #couple #couplegoals",
+          "url": "https://www.tiktok.com/@hyoga.x/video/7692101510347492641",
+          "metric": 46800000,
           "meta": {
-            "author": "tomprattx",
-            "likes": 16000,
-            "comments": 838,
-            "shares": 126,
+            "author": "hyoga.x",
+            "likes": 4200000,
+            "comments": 14800,
+            "shares": 226600,
             "sound": "original sound",
-            "sound_author": "Tom Pratt",
+            "sound_author": "Hyoga",
             "sound_original": true,
-            "sound_id": "7722877594290506529",
+            "sound_id": "7692101521504324384",
             "hashtags": [
-              "christmas",
-              "timezone",
-              "last",
-              "christmaseve",
-              "london"
+              "darryring",
+              "couple",
+              "couplegoals"
             ],
-            "created_at": "2026-12-24T14:29:22.000Z"
+            "created_at": "2026-10-02T16:02:30.000Z"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "(no caption)",
-          "url": "https://www.tiktok.com/@mommabearbb1/video/7697023220297338126",
-          "metric": 60500000,
+          "title": "#fyp #school #horror #viral #leedscityacademy",
+          "url": "https://www.tiktok.com/@leedscityaccademy/video/7717779917731024150",
+          "metric": 93000,
           "meta": {
-            "author": "mommabearbb1",
-            "likes": 7400000,
-            "comments": 0,
-            "shares": 61500,
-            "sound": "Look After You",
-            "sound_author": "The Fray",
-            "sound_original": false,
-            "sound_id": "7477925016555046929",
-            "hashtags": [],
-            "created_at": "2026-10-15T22:21:22.000Z"
-          },
-          "days_on_list": 22
-        },
-        {
-          "rank": 27,
-          "title": "Creater are typing to grow their ya Uk-based account by posting content that aims for viral reach.Are you looking to grow your uk TikTok account?Hare are some viral tips to help you out!sit its all about understanding your audience and engaging with them use trending sound consistent posting and experiment with different content styles.Let’s make your account shine!#ukcreators #tiktokgrowth #accounttips #contentcreatoruk #tiktokstrategy",
-          "url": "https://www.tiktok.com/@adnan030754/video/7698673764153806102",
-          "metric": 378300,
-          "meta": {
-            "author": "adnan030754",
-            "likes": 22500,
-            "comments": 969,
-            "shares": 522,
+            "author": "leedscityaccademy",
+            "likes": 10700,
+            "comments": 348,
+            "shares": 1226,
             "sound": "original sound",
-            "sound_author": "♡",
+            "sound_author": "lca",
             "sound_original": true,
-            "sound_id": "7671023133702179617",
+            "sound_id": "7717779939235367702",
             "hashtags": [
-              "ukcreators",
-              "tiktokgrowth",
-              "accounttips",
-              "contentcreatoruk",
-              "tiktokstrategy"
+              "fyp",
+              "school",
+              "horror",
+              "viral",
+              "leedscityacademy"
             ],
-            "created_at": "2026-10-20T09:06:23.000Z"
+            "created_at": "2026-12-10T20:47:52.000Z"
           },
           "days_on_list": 1
         },
         {
-          "rank": 28,
-          "title": "Who will win the Proper Players Ballon D’or?⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿 Let me know what you think happens and what you wanna see next🤝 #gaz #marco #football #junior #england",
-          "url": "https://www.tiktok.com/@aistoryforyou1/video/7722843286804630817",
-          "metric": 757200,
+          "rank": 27,
+          "title": "was he dumb or stupid or both. 😭 #fyp #2021tiktok #recommendations #viral #kylethomas",
+          "url": "https://www.tiktok.com/@gloryandcontrol/video/7722952008445005089",
+          "metric": 597600,
           "meta": {
-            "author": "aistoryforyou1",
-            "likes": 57900,
-            "comments": 159,
-            "shares": 803,
-            "sound": "Come On Eileen",
-            "sound_author": "abby",
+            "author": "gloryandcontrol",
+            "likes": 31700,
+            "comments": 431,
+            "shares": 2181,
+            "sound": "original sound",
+            "sound_author": "ℝ𝕖𝕦𝕓𝕖𝕟",
             "sound_original": true,
-            "sound_id": "7347894259275533062",
+            "sound_id": "7722952033841597217",
             "hashtags": [
-              "gaz",
-              "marco",
-              "football",
-              "junior",
-              "england"
+              "fyp",
+              "2021tiktok",
+              "recommendations",
+              "viral",
+              "kylethomas"
             ],
-            "created_at": "2026-12-24T12:16:20.000Z"
+            "created_at": "2026-12-24T19:18:13.000Z"
           },
           "days_on_list": 1
         }
@@ -1214,33 +1222,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "#wuwacreator",
-          "url": "https://www.tiktok.com/tag/wuwacreator",
-          "metric": 21487716,
+          "title": "#christmaseve",
+          "url": "https://www.tiktok.com/tag/christmaseve",
+          "metric": 181278113,
           "meta": {
-            "posts": 110847
+            "posts": 129614
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "#abeto",
-          "url": "https://www.tiktok.com/tag/abeto",
-          "metric": 30196567,
+          "title": "#clinteastwood",
+          "url": "https://www.tiktok.com/tag/clinteastwood",
+          "metric": 83382564,
           "meta": {
-            "posts": 14160
+            "posts": 16621
           },
           "days_on_list": 2
         },
         {
           "rank": 3,
-          "title": "#clinteastwood",
-          "url": "https://www.tiktok.com/tag/clinteastwood",
-          "metric": 49310982,
+          "title": "#abeto",
+          "url": "https://www.tiktok.com/tag/abeto",
+          "metric": 35086711,
           "meta": {
-            "posts": 13280
+            "posts": 16691
           },
-          "days_on_list": 1
+          "days_on_list": 3
         }
       ]
     },
@@ -1253,31 +1261,31 @@
       "items": [
         {
           "rank": 1,
-          "title": "#christmaseveeve",
-          "url": "https://www.tiktok.com/tag/christmaseveeve",
-          "metric": 9612959,
+          "title": "#christmaseve",
+          "url": "https://www.tiktok.com/tag/christmaseve",
+          "metric": 102499696,
           "meta": {
-            "posts": 6345
+            "posts": 51302
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "#wintersolstice",
-          "url": "https://www.tiktok.com/tag/wintersolstice",
-          "metric": 5230376,
+          "title": "#christmaseveeve",
+          "url": "https://www.tiktok.com/tag/christmaseveeve",
+          "metric": 12871179,
           "meta": {
-            "posts": 4447
+            "posts": 6987
           },
-          "days_on_list": 3
+          "days_on_list": 2
         },
         {
           "rank": 3,
-          "title": "#antman",
-          "url": "https://www.tiktok.com/tag/antman",
-          "metric": 29647436,
+          "title": "#wintersolstice",
+          "url": "https://www.tiktok.com/tag/wintersolstice",
+          "metric": 5408233,
           "meta": {
-            "posts": 4464
+            "posts": 4472
           },
           "days_on_list": 4
         }
@@ -1290,54 +1298,90 @@
       "items": [
         {
           "rank": 1,
-          "title": "som original - ZERO BeamNG",
-          "url": "https://www.tiktok.com/music/sound-7709309291585063701",
-          "metric": 116200000,
+          "title": "original sound - Hyoga",
+          "url": "https://www.tiktok.com/music/sound-7692101521504324384",
+          "metric": 46800000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7709309291585063701"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 2,
-          "title": "Look After You - The Fray",
-          "url": "https://www.tiktok.com/music/sound-7477925016555046929",
-          "metric": 60500000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7477925016555046929"
+            "sound_id": "7692101521504324384"
           },
           "days_on_list": 1
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "I don't need a village - KARISSA BETH",
           "url": "https://www.tiktok.com/music/sound-7694499647231346740",
-          "metric": 37800000,
+          "metric": 38100000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": false,
             "sound_id": "7694499647231346740"
           },
-          "days_on_list": 5
+          "days_on_list": 6
         },
         {
-          "rank": 4,
-          "title": "оригинальный звук - 𝗣𝗥𝗜𝗢𝗥𝗔.𝗡𝗘𝗧",
-          "url": "https://www.tiktok.com/music/sound-7710119918997392159",
-          "metric": 15300000,
+          "rank": 3,
+          "title": "Horus  (Slowed Instrumental) - WNS",
+          "url": "https://www.tiktok.com/music/sound-7704267860429260806",
+          "metric": 34900000,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7710119918997392159"
+            "original_sound": false,
+            "sound_id": "7704267860429260806"
           },
           "days_on_list": 1
         },
         {
+          "rank": 4,
+          "title": "original sound - René Remsik",
+          "url": "https://www.tiktok.com/music/sound-7709184044932254486",
+          "metric": 32800000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7709184044932254486"
+          },
+          "days_on_list": 3
+        },
+        {
           "rank": 5,
+          "title": "الصوت الأصلي - لهف",
+          "url": "https://www.tiktok.com/music/sound-7499928193093094161",
+          "metric": 20400000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7499928193093094161"
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 6,
+          "title": "original sound - luke",
+          "url": "https://www.tiktok.com/music/sound-7270853468817591072",
+          "metric": 17900000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7270853468817591072"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "original sound - Uh I wore a tie",
+          "url": "https://www.tiktok.com/music/sound-7711309959400524565",
+          "metric": 12900000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7711309959400524565"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
           "title": "Trailer Park Boys - Main Theme - Geek Music",
           "url": "https://www.tiktok.com/music/sound-7491344923183826945",
           "metric": 12100000,
@@ -1346,233 +1390,197 @@
             "original_sound": false,
             "sound_id": "7491344923183826945"
           },
-          "days_on_list": 6
+          "days_on_list": 7
         },
         {
-          "rank": 6,
+          "rank": 9,
           "title": "original sound - Nicholas Bowling",
           "url": "https://www.tiktok.com/music/sound-7721038386001152798",
-          "metric": 11200000,
+          "metric": 11500000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
             "sound_id": "7721038386001152798"
           },
-          "days_on_list": 4
-        },
-        {
-          "rank": 7,
-          "title": "original sound - MaccaDev",
-          "url": "https://www.tiktok.com/music/sound-7711167371074964238",
-          "metric": 9300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7711167371074964238"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Ain't In LA - ADÉLA",
-          "url": "https://www.tiktok.com/music/sound-7665700051435964417",
-          "metric": 8800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7665700051435964417"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "original sound - The Associated Press",
-          "url": "https://www.tiktok.com/music/sound-7717152091340983054",
-          "metric": 8300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7717152091340983054"
-          },
-          "days_on_list": 1
+          "days_on_list": 5
         },
         {
           "rank": 10,
-          "title": "original sound - Premzy",
-          "url": "https://www.tiktok.com/music/sound-7675711147873438496",
-          "metric": 7100000,
+          "title": "原声 - Fluffy",
+          "url": "https://www.tiktok.com/music/sound-7694942450149804806",
+          "metric": 10600000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7675711147873438496"
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 11,
-          "title": "Lover, You Should've Come Over - Jeff Buckley",
-          "url": "https://www.tiktok.com/music/sound-6720664346394888193",
-          "metric": 5600000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "6720664346394888193"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "original sound - Nigel Farage",
-          "url": "https://www.tiktok.com/music/sound-7715473065940962087",
-          "metric": 5300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7715473065940962087"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "original sound - OldSoulRestorer",
-          "url": "https://www.tiktok.com/music/sound-7708825636546824990",
-          "metric": 4800000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7708825636546824990"
+            "sound_id": "7694942450149804806"
           },
           "days_on_list": 2
         },
         {
-          "rank": 14,
-          "title": "original sound - SΛGE",
-          "url": "https://www.tiktok.com/music/sound-7719581062787894023",
-          "metric": 4200000,
+          "rank": 11,
+          "title": "original sound - ‧˚🕷 ୭  𝙡𝙤𝙨𝙚𝙧ˢᵖᶦᵈᵉʳ ˚. ᵎᵎ",
+          "url": "https://www.tiktok.com/music/sound-7662322615842802446",
+          "metric": 9900000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7719581062787894023"
+            "sound_id": "7662322615842802446"
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 12,
+          "title": "Scooby Doo Pa Pa - DJ Kass",
+          "url": "https://www.tiktok.com/music/sound-6784535109841192962",
+          "metric": 8400000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": false,
+            "sound_id": "6784535109841192962"
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 13,
+          "title": "original sound - ￴ ￴ ￴ ￴ ￴ ￴ ￴ ￴ ￴ ￴♫",
+          "url": "https://www.tiktok.com/music/sound-7690646893436668704",
+          "metric": 7000000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7690646893436668704"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "original sound - Monica Velarde",
+          "url": "https://www.tiktok.com/music/sound-7379783449715247914",
+          "metric": 6400000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7379783449715247914"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "original sound - ClipVault",
-          "url": "https://www.tiktok.com/music/sound-7721097436059486998",
-          "metric": 4200000,
+          "title": "original sound - vic",
+          "url": "https://www.tiktok.com/music/sound-7721308380769291038",
+          "metric": 5100000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7721097436059486998"
+            "sound_id": "7721308380769291038"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "original sound - speaker.usaa",
-          "url": "https://www.tiktok.com/music/sound-7714263801264114463",
-          "metric": 3100000,
+          "title": "original sound - King Max",
+          "url": "https://www.tiktok.com/music/sound-7696960976306457352",
+          "metric": 4500000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7714263801264114463"
+            "sound_id": "7696960976306457352"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "オリジナル楽曲 - ︎^_^",
-          "url": "https://www.tiktok.com/music/sound-7707992068069280530",
-          "metric": 3100000,
+          "title": "original sound - Daily Vines",
+          "url": "https://www.tiktok.com/music/sound-7633397362932599583",
+          "metric": 3200000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7707992068069280530"
+            "sound_id": "7633397362932599583"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "original sound - Tez.",
-          "url": "https://www.tiktok.com/music/sound-7653221994636348191",
-          "metric": 2900000,
+          "title": "som original - Nathália Silver",
+          "url": "https://www.tiktok.com/music/sound-7508084795320355590",
+          "metric": 3100000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7653221994636348191"
+            "sound_id": "7508084795320355590"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Christmas - neozilla",
-          "url": "https://www.tiktok.com/music/sound-7288944607224023042",
-          "metric": 2800000,
+          "title": "original sound - Vibez Tv",
+          "url": "https://www.tiktok.com/music/sound-7718017512952367880",
+          "metric": 2700000,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7288944607224023042"
+            "original_sound": true,
+            "sound_id": "7718017512952367880"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "original sound - Shop Tokker",
-          "url": "https://www.tiktok.com/music/sound-7414974189062736672",
-          "metric": 2600000,
+          "title": "desolation - VIØXS",
+          "url": "https://www.tiktok.com/music/sound-7381173252103817233",
+          "metric": 2400000,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7414974189062736672"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "original sound - user35421302709922",
-          "url": "https://www.tiktok.com/music/sound-7705318485886257951",
-          "metric": 2300000,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7705318485886257951"
+            "original_sound": false,
+            "sound_id": "7381173252103817233"
           },
           "days_on_list": 2
         },
         {
-          "rank": 22,
-          "title": "Creepy doll - The Scoring Room",
-          "url": "https://www.tiktok.com/music/sound-7658124236687886352",
-          "metric": 2100000,
+          "rank": 21,
+          "title": "original sound - Slowed Down Songs",
+          "url": "https://www.tiktok.com/music/sound-7556738516915342111",
+          "metric": 2000000,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7658124236687886352"
+            "original_sound": true,
+            "sound_id": "7556738516915342111"
           },
           "days_on_list": 1
         },
         {
-          "rank": 23,
-          "title": "original sound - Ethan Steele",
-          "url": "https://www.tiktok.com/music/sound-7722577572386671399",
-          "metric": 2100000,
+          "rank": 22,
+          "title": "original sound - COMPLEX",
+          "url": "https://www.tiktok.com/music/sound-6783671027810454278",
+          "metric": 1700000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7722577572386671399"
+            "sound_id": "6783671027810454278"
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 23,
+          "title": "original sound - Vanity",
+          "url": "https://www.tiktok.com/music/sound-7719728498553654029",
+          "metric": 1600000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7719728498553654029"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "original sound - Alexander Schnellbacher",
-          "url": "https://www.tiktok.com/music/sound-7722460005676370702",
-          "metric": 1700000,
+          "title": "original sound - 𝐬𝐨𝐩𝐡𝐢𝐞 𝐱𝐱",
+          "url": "https://www.tiktok.com/music/sound-7720576711095552790",
+          "metric": 1500000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7722460005676370702"
+            "sound_id": "7720576711095552790"
           },
           "days_on_list": 1
         },
@@ -1586,293 +1594,293 @@
             "original_sound": true,
             "sound_id": "7720923737008245517"
           },
-          "days_on_list": 3
+          "days_on_list": 4
         },
         {
           "rank": 26,
-          "title": "original sound - Kinship",
-          "url": "https://www.tiktok.com/music/sound-7722544400844278559",
-          "metric": 1300000,
+          "title": "original sound - Drift Truck",
+          "url": "https://www.tiktok.com/music/sound-7711411060003080991",
+          "metric": 1200000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7722544400844278559"
+            "sound_id": "7711411060003080991"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "original sound - ITR_MEMES",
-          "url": "https://www.tiktok.com/music/sound-7034530188637637382",
-          "metric": 1100000,
+          "title": "original sound - weak",
+          "url": "https://www.tiktok.com/music/sound-7659434158728530718",
+          "metric": 960600,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7034530188637637382"
+            "sound_id": "7659434158728530718"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "original sound - eno",
-          "url": "https://www.tiktok.com/music/sound-7722944651795155743",
-          "metric": 830000,
+          "title": "original sound - Bell 🇬🇧🤍",
+          "url": "https://www.tiktok.com/music/sound-7721817703626967841",
+          "metric": 910300,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7722944651795155743"
+            "sound_id": "7721817703626967841"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Come On Eileen - abby",
-          "url": "https://www.tiktok.com/music/sound-7347894259275533062",
-          "metric": 757200,
+          "title": "original sound - 𝖭𝖴𝖢𝖫𝖤𝖠𝖱 👑",
+          "url": "https://www.tiktok.com/music/sound-7721035205201300246",
+          "metric": 803100,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7347894259275533062"
+            "sound_id": "7721035205201300246"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "original sound - tan.blue",
-          "url": "https://www.tiktok.com/music/sound-0",
-          "metric": 751500,
+          "title": "original sound - Ronny X MAQ",
+          "url": "https://www.tiktok.com/music/sound-7723290308674423566",
+          "metric": 796700,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "0"
+            "original_sound": true,
+            "sound_id": "7723290308674423566"
           },
           "days_on_list": 1
         },
         {
           "rank": 31,
-          "title": "original sound - AK Arts",
-          "url": "https://www.tiktok.com/music/sound-7701707816683309846",
-          "metric": 742200,
+          "title": "original sound - 9",
+          "url": "https://www.tiktok.com/music/sound-7722962359861398303",
+          "metric": 754400,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7701707816683309846"
+            "sound_id": "7722962359861398303"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 32,
-          "title": "original sound - joe_co_uk",
-          "url": "https://www.tiktok.com/music/sound-7722922892874369825",
-          "metric": 574900,
+          "title": "original sound - Creepy Dilemmas",
+          "url": "https://www.tiktok.com/music/sound-7722588269645040423",
+          "metric": 746700,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7722922892874369825"
+            "sound_id": "7722588269645040423"
           },
           "days_on_list": 1
         },
         {
           "rank": 33,
-          "title": "Welcome To UK United Kingdom (Great Britain) - Raw Deswal",
-          "url": "https://www.tiktok.com/music/sound-7580383010803615760",
-          "metric": 535100,
+          "title": "original sound - AK Arts",
+          "url": "https://www.tiktok.com/music/sound-7701707816683309846",
+          "metric": 745700,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "7580383010803615760"
+            "original_sound": true,
+            "sound_id": "7701707816683309846"
           },
           "days_on_list": 3
         },
         {
           "rank": 34,
-          "title": "original sound - Tom Pratt",
-          "url": "https://www.tiktok.com/music/sound-7722877594290506529",
-          "metric": 502000,
+          "title": "original sound - Done",
+          "url": "https://www.tiktok.com/music/sound-7723161418274523934",
+          "metric": 728100,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7722877594290506529"
+            "sound_id": "7723161418274523934"
           },
           "days_on_list": 1
         },
         {
           "rank": 35,
-          "title": "original sound - wertzn",
-          "url": "https://www.tiktok.com/music/sound-7703031880542669598",
-          "metric": 493100,
+          "title": "original sound - ℝ𝕖𝕦𝕓𝕖𝕟",
+          "url": "https://www.tiktok.com/music/sound-7722952033841597217",
+          "metric": 597600,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7703031880542669598"
+            "sound_id": "7722952033841597217"
           },
           "days_on_list": 1
         },
         {
           "rank": 36,
-          "title": "original sound - Account not found",
-          "url": "https://www.tiktok.com/music/sound-7714577594548636447",
-          "metric": 438800,
+          "title": "original sound - harper",
+          "url": "https://www.tiktok.com/music/sound-7707477491602246421",
+          "metric": 591900,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7714577594548636447"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 37,
-          "title": "original sound - ezekielthe1st",
-          "url": "https://www.tiktok.com/music/sound-7722915801405885223",
-          "metric": 427700,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7722915801405885223"
+            "sound_id": "7707477491602246421"
           },
           "days_on_list": 1
         },
         {
-          "rank": 38,
-          "title": "All I Want for Christmas Is You - Mariah Carey",
-          "url": "https://www.tiktok.com/music/sound-222454852260487168",
-          "metric": 381600,
-          "meta": {
-            "videos_on_feed": 1,
-            "original_sound": false,
-            "sound_id": "222454852260487168"
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 39,
-          "title": "original sound - ♡",
-          "url": "https://www.tiktok.com/music/sound-7671023133702179617",
-          "metric": 378300,
+          "rank": 37,
+          "title": "original sound - Philip",
+          "url": "https://www.tiktok.com/music/sound-7701974207991253790",
+          "metric": 557200,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7671023133702179617"
+            "sound_id": "7701974207991253790"
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 38,
+          "title": "original sound - Grant Fitz",
+          "url": "https://www.tiktok.com/music/sound-0",
+          "metric": 554500,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": false,
+            "sound_id": "0"
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 39,
+          "title": "original sound - Tiffany Knight-Bo557",
+          "url": "https://www.tiktok.com/music/sound-7723360819076991757",
+          "metric": 520000,
+          "meta": {
+            "videos_on_feed": 1,
+            "original_sound": true,
+            "sound_id": "7723360819076991757"
           },
           "days_on_list": 1
         },
         {
           "rank": 40,
-          "title": "original sound - snackwsammyy",
-          "url": "https://www.tiktok.com/music/sound-7702201210916309793",
-          "metric": 286700,
+          "title": "original sound - Visit Zagreb",
+          "url": "https://www.tiktok.com/music/sound-7684649125660658454",
+          "metric": 475800,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7702201210916309793"
+            "sound_id": "7684649125660658454"
           },
           "days_on_list": 1
         },
         {
           "rank": 41,
-          "title": "original sound - e",
-          "url": "https://www.tiktok.com/music/sound-7521030982469094158",
-          "metric": 133700,
+          "title": "original sound - Sharne",
+          "url": "https://www.tiktok.com/music/sound-7723242783238867745",
+          "metric": 475300,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7521030982469094158"
+            "sound_id": "7723242783238867745"
           },
           "days_on_list": 1
         },
         {
           "rank": 42,
-          "title": "original sound - GigglingGannon",
-          "url": "https://www.tiktok.com/music/sound-7702608500777569054",
-          "metric": 109900,
+          "title": "Triple 3 - Bloodhound Lil Jeff & BloodHound Q50 & Lil Scoom89",
+          "url": "https://www.tiktok.com/music/sound-7402463389391357968",
+          "metric": 217000,
           "meta": {
             "videos_on_feed": 1,
-            "original_sound": true,
-            "sound_id": "7702608500777569054"
+            "original_sound": false,
+            "sound_id": "7402463389391357968"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 43,
-          "title": "original sound - JAVED IS KING 🇦🇪",
-          "url": "https://www.tiktok.com/music/sound-7312723080777124614",
-          "metric": 28700,
+          "title": "music to watch boys to x i wanna be yours mashup - darlana ♪‧₊˚",
+          "url": "https://www.tiktok.com/music/sound-7406543618254703393",
+          "metric": 197600,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7312723080777124614"
+            "sound_id": "7406543618254703393"
           },
           "days_on_list": 1
         },
         {
           "rank": 44,
-          "title": "original sound - Cine 7",
-          "url": "https://www.tiktok.com/music/sound-7710518535327370015",
-          "metric": 14700,
+          "title": "original sound - OnlyCormac",
+          "url": "https://www.tiktok.com/music/sound-7723320263982467879",
+          "metric": 171000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7710518535327370015"
+            "sound_id": "7723320263982467879"
           },
-          "days_on_list": 5
+          "days_on_list": 1
         },
         {
           "rank": 45,
-          "title": "Originalton - user8018525275727",
-          "url": "https://www.tiktok.com/music/sound-7717678544473754390",
-          "metric": 9619,
+          "title": "original sound - ddyymmgg29",
+          "url": "https://www.tiktok.com/music/sound-7723137169484712735",
+          "metric": 152800,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7717678544473754390"
+            "sound_id": "7723137169484712735"
           },
           "days_on_list": 1
         },
         {
           "rank": 46,
-          "title": "som original - Matheus P. Duarte",
-          "url": "https://www.tiktok.com/music/sound-7705507457153518388",
-          "metric": 8844,
+          "title": "original sound - lca",
+          "url": "https://www.tiktok.com/music/sound-7717779939235367702",
+          "metric": 93000,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7705507457153518388"
+            "sound_id": "7717779939235367702"
           },
           "days_on_list": 1
         },
         {
           "rank": 47,
-          "title": "original sound - 👑⃝ 𝑹𝑰𝑴𝑺𝑯𝑨 🖤",
-          "url": "https://www.tiktok.com/music/sound-7723187062387542823",
-          "metric": 7330,
+          "title": "original sound - iluvpettiteprincesses",
+          "url": "https://www.tiktok.com/music/sound-7030099264357649158",
+          "metric": 74200,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7723187062387542823"
+            "sound_id": "7030099264357649158"
           },
           "days_on_list": 1
         },
         {
           "rank": 48,
-          "title": "original sound - Peter Smith",
-          "url": "https://www.tiktok.com/music/sound-7723025634280147743",
-          "metric": 6351,
+          "title": "original sound - user4113539494278",
+          "url": "https://www.tiktok.com/music/sound-7701287279460911903",
+          "metric": 11700,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7723025634280147743"
+            "sound_id": "7701287279460911903"
           },
           "days_on_list": 1
         },
         {
           "rank": 49,
-          "title": "original sound - Shadow Gamer",
-          "url": "https://www.tiktok.com/music/sound-7718303810543733526",
-          "metric": 4008,
+          "title": "original sound - ALICE IN WONDERLAND PANTO",
+          "url": "https://www.tiktok.com/music/sound-7711785960324778774",
+          "metric": 6037,
           "meta": {
             "videos_on_feed": 1,
             "original_sound": true,
-            "sound_id": "7718303810543733526"
+            "sound_id": "7711785960324778774"
           },
           "days_on_list": 1
         }
