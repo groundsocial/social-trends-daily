@@ -24,7 +24,7 @@ jobs:
       - name: Collect today's lists
         env:
           GROUNDSOCIAL_API_KEY: ${{ secrets.GROUNDSOCIAL_API_KEY }}
-          MAX_CREDITS: 60
+          MAX_CREDITS: 50
         run: node scripts/update.mjs
       - name: Commit
         run: |

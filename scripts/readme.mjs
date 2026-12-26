@@ -40,7 +40,7 @@ export async function renderReadme(root, { index, docs }) {
     '|---|---|---|---|---|',
     ...docs.map(
       (d) =>
-        `| **${md(d.title)}** | ${md(d.description)} | [JSON](data/latest/${d.id}.json) | [CSV](data/history/${d.id}.csv) | [groundsocial.dev/data/${d.id}](${SITE}/data/${d.id}) |`,
+        `| **${md(d.title)}** | ${md(d.description)} | [JSON](data/latest/${d.id}.json) | [CSV](data/history/${d.id}.csv) | [groundsocial.dev${d.page ?? `/data/${d.id}`}](${SITE}${d.page ?? `/data/${d.id}`}) |`,
     ),
   ].join('\n')
 
