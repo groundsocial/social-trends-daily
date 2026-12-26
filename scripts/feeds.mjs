@@ -10,6 +10,20 @@ const num = (v) => {
   return Number.isFinite(n) ? n : null
 }
 
+// Hashtags written in a caption, title or description: lower-cased, de-duplicated, in order.
+const hashtagsIn = (...texts) => [
+  ...new Set(
+    texts
+      .filter(Boolean)
+      .flatMap((t) => [...String(t).matchAll(/#([\p{L}\p{N}_]+)/gu)].map((m) => m[1].toLowerCase())),
+  ),
+]
+
+// Two hashtag sources share one slot in the budget: Instagram reels on even UTC days, YouTube
+// Shorts on odd ones. Each weekly page on groundsocial.dev reads the last 7 days of its feed.
+const dayNumber = (d) => Math.floor(d.getTime() / 86_400_000)
+const evenDay = (d) => dayNumber(d) % 2 === 0
+
 const COUNTRY_NAMES = {
   US: 'United States',
   GB: 'United Kingdom',
@@ -43,6 +57,9 @@ const youtube = (category) => ({
   label: `${category[0].toUpperCase()}${category.slice(1)} (US)`,
   path: `/v1/youtube/trending/videos?category=${category}&region=US`,
   credits: 2,
+  // A shelf YouTube has emptied is retried every other day (the Instagram days), not paid for
+  // daily: that keeps the YouTube Shorts days inside the 50-credit budget.
+  skipWhenEmpty: (d) => !evenDay(d),
   parse: (d) =>
     (d.items ?? []).map((v, i) => ({
       rank: i + 1,
@@ -341,6 +358,71 @@ const FEEDS = [
               category: t.category ?? null,
               started_at: t.startedAt ?? null,
               description: t.description ?? null,
+            },
+          })),
+      },
+    ],
+  },
+  {
+    id: 'instagram-reels-trending',
+    title: 'Instagram trending reels',
+    description:
+      "The reels Instagram's public reels feed shows a logged-out visitor, with the hashtags in their captions. Collected every other day.",
+    source: 'Instagram reels feed',
+    endpoint: 'instagram.trending.reels',
+    metric_label: 'likes',
+    page: '/data/trending-instagram-hashtags-this-week',
+    calls: [
+      {
+        group: 'reels',
+        label: 'Reels feed, logged out',
+        path: '/v1/instagram/reels/trending?max_pages=2',
+        credits: 4,
+        when: evenDay,
+        parse: (d) =>
+          (d.items ?? []).map((r, i) => ({
+            rank: i + 1,
+            title: (r.caption?.text ?? '').trim() || '(no caption)',
+            url: r.code ? `https://www.instagram.com/reel/${r.code}/` : (r.url ?? null),
+            metric: r.like_and_view_counts_disabled ? null : num(r.like_count),
+            meta: {
+              author: r.user?.username ?? null,
+              comments: num(r.comment_count),
+              hashtags: hashtagsIn(r.caption?.text),
+              created_at: r.taken_at ? new Date(Number(r.taken_at) * 1000).toISOString() : null,
+            },
+          })),
+      },
+    ],
+  },
+  {
+    id: 'youtube-shorts-trending',
+    title: 'YouTube trending Shorts',
+    description:
+      'About 30 popular YouTube Shorts in the US, with views and the hashtags in their titles and descriptions. Collected every other day.',
+    source: 'YouTube Shorts',
+    endpoint: 'youtube.shorts.trending',
+    metric_label: 'views',
+    page: '/data/trending-youtube-hashtags-this-week',
+    calls: [
+      {
+        group: 'us',
+        label: 'Popular Shorts (US)',
+        path: '/v1/youtube/trending/shorts?region=US',
+        credits: 5,
+        when: (d) => !evenDay(d),
+        parse: (d) =>
+          (d.items ?? []).map((v, i) => ({
+            rank: i + 1,
+            title: (v.snippet?.title ?? '').trim() || '(no title)',
+            url: `https://www.youtube.com/shorts/${v.id}`,
+            metric: num(v.statistics?.viewCount),
+            meta: {
+              channel: v.snippet?.channelTitle ?? null,
+              likes: num(v.statistics?.likeCount),
+              duration_seconds: num(v.contentDetails?.durationSeconds),
+              hashtags: hashtagsIn(v.snippet?.title, v.snippet?.description),
+              created_at: v.snippet?.publishedAt ?? null,
             },
           })),
       },

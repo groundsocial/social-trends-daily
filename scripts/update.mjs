@@ -107,6 +107,14 @@ for (const feed of FEEDS) {
   const groups = []
   const errors = []
   for (const c of feed.calls) {
+    // Calls that run on some days only (two sources take turns in the budget).
+    if (c.when && !c.when(now)) continue
+    const last = previous?.groups?.find((g) => g.group === c.group)
+    if (c.skipWhenEmpty?.(now) && last && last.items.length === 0) {
+      errors.push({ group: c.group, error: 'skipped: empty on the last run, retried tomorrow' })
+      groups.push(last)
+      continue
+    }
     if (planned + c.credits > MAX_CREDITS) {
       errors.push({ group: c.group, error: 'skipped: daily credit budget reached' })
       continue
@@ -142,6 +150,7 @@ for (const feed of FEEDS) {
     source: feed.source,
     endpoint: feed.endpoint,
     collected_with: 'https://groundsocial.dev',
+    ...(feed.page ? { page: feed.page } : {}),
     license: 'CC BY 4.0',
     updated_at: fresh.length ? now.toISOString() : (previous?.updated_at ?? null),
     days_collected: days,
