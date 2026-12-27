@@ -6,8 +6,8 @@
   "endpoint": "reddit.subreddit.posts",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-26T12:22:36.525Z",
-  "days_collected": 25,
+  "updated_at": "2026-12-27T12:37:26.758Z",
+  "days_collected": 26,
   "groups": [
     {
       "group": "programming",
@@ -18,52 +18,52 @@
       "items": [
         {
           "rank": 1,
-          "title": "Announcing Freenet 1.0",
-          "url": "https://www.reddit.com/r/programming/comments/1ytfpw6/announcing_freenet_10/",
-          "metric": 579,
+          "title": "Glibc cbrt is not monotonic",
+          "url": "https://www.reddit.com/r/programming/comments/1yulzwx/glibc_cbrt_is_not_monotonic/",
+          "metric": 96,
           "meta": {
-            "comments": 118,
-            "link": "https://freenet.org/about/news/freenet-1-0/",
-            "domain": "freenet.org",
+            "comments": 5,
+            "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+            "domain": "nick-black.com",
             "flair": null
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Project Skymetal: Google is incrementally porting Bazel from Java to Rust",
-          "url": "https://www.reddit.com/r/programming/comments/1ytospn/project_skymetal_google_is_incrementally_porting/",
-          "metric": 27,
+          "title": "Task scheduling without concurrency",
+          "url": "https://www.reddit.com/r/programming/comments/1yu0uyh/task_scheduling_without_concurrency/",
+          "metric": 23,
           "meta": {
-            "comments": 6,
-            "link": "https://github.com/bazelbuild/bazel/issues/32824",
-            "domain": "github.com",
+            "comments": 5,
+            "link": "https://nfrechette.github.io/2026/12/26/task_scheduling_no_concurrency/",
+            "domain": "nfrechette.github.io",
             "flair": null
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Ruby 4.1.0 Released",
-          "url": "https://www.reddit.com/r/programming/comments/1ytxlxm/ruby_410_released/",
-          "metric": 15,
+          "title": "What's happening with OpenJDK's Project Amber?",
+          "url": "https://www.reddit.com/r/programming/comments/1yu03cl/whats_happening_with_openjdks_project_amber/",
+          "metric": 22,
           "meta": {
-            "comments": 0,
-            "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-            "domain": "ruby-lang.org",
+            "comments": 9,
+            "link": "https://www.youtube.com/watch?v=ApnDoJhULxI",
+            "domain": "youtube.com",
             "flair": null
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Here's a cool trick you can do with Java 27's new Example Generator feature",
-          "url": "https://www.reddit.com/r/programming/comments/1ytyt76/heres_a_cool_trick_you_can_do_with_java_27s_new/",
-          "metric": 2,
+          "title": "More Memory-Safe Than Rust - with Fil-C creator Fil Pizło",
+          "url": "https://www.reddit.com/r/programming/comments/1yues13/more_memorysafe_than_rust_with_filc_creator_fil/",
+          "metric": 0,
           "meta": {
-            "comments": 1,
-            "link": "https://reddit.com/r/java/comments/1ytxszv/heres_a_cool_trick_you_can_do_with_java_27s_new/",
-            "domain": "reddit.com",
+            "comments": 5,
+            "link": "https://www.youtube.com/watch?v=aoynwQ58o7o",
+            "domain": "youtube.com",
             "flair": null
           },
           "days_on_list": 1
@@ -79,113 +79,113 @@
       "items": [
         {
           "rank": 1,
-          "title": "I made a middleware that logs attackers out of your site without telling them, instead of blocking them",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytm2rg/i_made_a_middleware_that_logs_attackers_out_of/",
-          "metric": 207,
+          "title": "[Showoff Saturday] Modeled my real cat sleeping on my Three.js desk — she curls off the mat when you inspect it",
+          "url": "https://www.reddit.com/r/webdev/comments/1yu0rsk/showoff_saturday_modeled_my_real_cat_sleeping_on/",
+          "metric": 28,
           "meta": {
-            "comments": 54,
-            "link": null,
-            "domain": "self.webdev",
-            "flair": "Showoff Saturday"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "Do you still build silly little web things just for fun, or has everything become portfolio / product?",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytm3fp/do_you_still_build_silly_little_web_things_just/",
-          "metric": 49,
-          "meta": {
-            "comments": 93,
-            "link": null,
-            "domain": "self.webdev",
-            "flair": "Discussion"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "Craft One Website Every Week",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytmkn9/craft_one_website_every_week/",
-          "metric": 5,
-          "meta": {
-            "comments": 25,
-            "link": null,
-            "domain": "self.webdev",
-            "flair": "Showoff Saturday"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "The Mended Year - Kintsugi Bowl - Web Worker JavaScript UI Demo",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytx77v/the_mended_year_kintsugi_bowl_web_worker/",
-          "metric": 1,
-          "meta": {
-            "comments": 0,
-            "link": "https://neomjs.com/dist/production/examples/worker/mendedYear/index.html?theme=neo-theme-vega-dark",
-            "domain": "neomjs.com",
-            "flair": "Showoff Saturday"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "[Showoff Saturday] Built a lightweight 4GB resumable Filebin clone with PHP 8.4 + SQLite WAL + 10MB chunked stream",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytwl3w/showoff_saturday_built_a_lightweight_4gb/",
-          "metric": 1,
-          "meta": {
-            "comments": 1,
-            "link": null,
-            "domain": "self.webdev",
-            "flair": null
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "[Showoff Saturday] I built FluxFX — 25 WebGL2 & DOM physics effects you add with one HTML data-fx attribute (0 deps, 0% idle CPU, works in HTML/React/Next.js/Astro/WordPress)",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytyc3q/showoff_saturday_i_built_fluxfx_25_webgl2_dom/",
-          "metric": 0,
-          "meta": {
-            "comments": 1,
-            "link": null,
-            "domain": "self.webdev",
-            "flair": "Showoff Saturday"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Letting untrusted clients write their own access rules",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytx7ig/letting_untrusted_clients_write_their_own_access/",
-          "metric": 0,
-          "meta": {
-            "comments": 0,
-            "link": "https://linkedrecords.com/whitepaper/",
-            "domain": "linkedrecords.com",
-            "flair": null
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Kokoro Read: A local TTS reader inspired by Google Reading Mode and ElevenReader, powered by Kokoro-FastAPI.",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytoyfo/kokoro_read_a_local_tts_reader_inspired_by_google/",
-          "metric": 0,
-          "meta": {
-            "comments": 8,
-            "link": "https://www.reddit.com/gallery/1ytoyfo",
+            "comments": 16,
+            "link": "https://www.reddit.com/gallery/1yu0rsk",
             "domain": "reddit.com",
             "flair": "Showoff Saturday"
           },
           "days_on_list": 1
         },
         {
+          "rank": 2,
+          "title": "Hanging holiday lights with CSS offset-path",
+          "url": "https://www.reddit.com/r/webdev/comments/1yu2m2i/hanging_holiday_lights_with_css_offsetpath/",
+          "metric": 18,
+          "meta": {
+            "comments": 3,
+            "link": "https://allthingssmitty.com/2026/12/21/hanging-holiday-lights-with-css-offset-path/",
+            "domain": "allthingssmitty.com",
+            "flair": "Showoff Saturday"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "I turned UN population data into a 3-minute 3D globe where everyone born on your birthday grows old together",
+          "url": "https://www.reddit.com/r/webdev/comments/1yulst0/i_turned_un_population_data_into_a_3minute_3d/",
+          "metric": 8,
+          "meta": {
+            "comments": 7,
+            "link": null,
+            "domain": "self.webdev",
+            "flair": null
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "worked on building my personal cozy website",
+          "url": "https://www.reddit.com/r/webdev/comments/1yuhwbf/worked_on_building_my_personal_cozy_website/",
+          "metric": 6,
+          "meta": {
+            "comments": 13,
+            "link": "https://i.redd.it/16jfcadsq0ai1.jpeg",
+            "domain": "i.redd.it",
+            "flair": "Showoff Saturday"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "Showoff Saturday: i built a free F1 timing tower that delays itself to match your TV broadcast",
+          "url": "https://www.reddit.com/r/webdev/comments/1yud8u2/showoff_saturday_i_built_a_free_f1_timing_tower/",
+          "metric": 4,
+          "meta": {
+            "comments": 4,
+            "link": null,
+            "domain": "self.webdev",
+            "flair": "Showoff Saturday"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "I built a browser speed reader and had to sync word highlights to Web Audio outputLatency",
+          "url": "https://www.reddit.com/r/webdev/comments/1yu8m4s/i_built_a_browser_speed_reader_and_had_to_sync/",
+          "metric": 4,
+          "meta": {
+            "comments": 2,
+            "link": "https://i.redd.it/8r4rnsqjiy9i1.gif",
+            "domain": "i.redd.it",
+            "flair": "Showoff Saturday"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "Ricochet Rally: single self-contained HTML file, 120Hz shared physics, Python-verified aim windows",
+          "url": "https://www.reddit.com/r/webdev/comments/1yu6trg/ricochet_rally_single_selfcontained_html_file/",
+          "metric": 3,
+          "meta": {
+            "comments": 1,
+            "link": "https://essarp.itch.io/ricochet-rally",
+            "domain": "essarp.itch.io",
+            "flair": null
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "[Showoff Saturday] I created a website for making parametric 3D printed models.",
+          "url": "https://www.reddit.com/r/webdev/comments/1yuj127/showoff_saturday_i_created_a_website_for_making/",
+          "metric": 2,
+          "meta": {
+            "comments": 1,
+            "link": "https://i.redd.it/i985sulq11ai1.jpeg",
+            "domain": "i.redd.it",
+            "flair": "Showoff Saturday"
+          },
+          "days_on_list": 1
+        },
+        {
           "rank": 9,
-          "title": "I built a free Digital SAT practice client in vanilla JS because my 15-year-old PC chokes on normal prep sites",
-          "url": "https://www.reddit.com/r/webdev/comments/1yty49j/i_built_a_free_digital_sat_practice_client_in/",
-          "metric": 0,
+          "title": "Showoff Saturday: I built a phone-first coding agent and the hard part was live preview on a small screen",
+          "url": "https://www.reddit.com/r/webdev/comments/1yudodg/showoff_saturday_i_built_a_phonefirst_coding/",
+          "metric": 2,
           "meta": {
             "comments": 1,
             "link": null,
@@ -196,13 +196,13 @@
         },
         {
           "rank": 10,
-          "title": "[Showoff Saturday] Built a Lemmy web frontend with Next.js 16 + OpenNext on Cloudflare, which functions similar to Reddit",
-          "url": "https://www.reddit.com/r/webdev/comments/1ytxip1/showoff_saturday_built_a_lemmy_web_frontend_with/",
-          "metric": 0,
+          "title": "Quillmark: an open-source document framework that generates memos for thousands of Airmen",
+          "url": "https://www.reddit.com/r/webdev/comments/1yu7ac9/quillmark_an_opensource_document_framework_that/",
+          "metric": 1,
           "meta": {
-            "comments": 2,
-            "link": "https://i.redd.it/tig1temnmv9i1.png",
-            "domain": "i.redd.it",
+            "comments": 0,
+            "link": "https://quillmark.dev",
+            "domain": "quillmark.dev",
             "flair": "Showoff Saturday"
           },
           "days_on_list": 1
@@ -218,37 +218,63 @@
       "items": [
         {
           "rank": 1,
-          "title": "Academic positions in machine learning [D]",
-          "url": "https://www.reddit.com/r/MachineLearning/comments/1ytja64/academic_positions_in_machine_learning_d/",
-          "metric": 25,
+          "title": "I taught 188,000 blobs to see in the dark: unsupervised low-light 3D Gaussian Splatting in PyTorch [R]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yugibs/i_taught_188000_blobs_to_see_in_the_dark/",
+          "metric": 75,
           "meta": {
-            "comments": 6,
-            "link": null,
-            "domain": "self.MachineLearning",
-            "flair": "Discussion"
+            "comments": 2,
+            "link": "https://www.reddit.com/gallery/1yugibs",
+            "domain": "reddit.com",
+            "flair": "Research"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "NrPong - an arcade game as a neural network [R]",
-          "url": "https://www.reddit.com/r/MachineLearning/comments/1ytx0sx/nrpong_an_arcade_game_as_a_neural_network_r/",
-          "metric": 3,
+          "title": "I trained a 885K-param 1.58-bit ternary LoopLM + 240 MiB O(1) Engram memory table from scratch, gets close to models that are more than 30x its active weights! [R]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yu10p3/i_trained_a_885kparam_158bit_ternary_looplm_240/",
+          "metric": 53,
           "meta": {
-            "comments": 0,
-            "link": "https://i.redd.it/r932ffj3mv9i1.gif",
-            "domain": "i.redd.it",
+            "comments": 8,
+            "link": null,
+            "domain": "self.MachineLearning",
             "flair": "Research"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Anyone here with experience submitting to Nature Machine Intelligence as a Comment [R]",
-          "url": "https://www.reddit.com/r/MachineLearning/comments/1ytitpx/anyone_here_with_experience_submitting_to_nature/",
-          "metric": 2,
+          "title": "Mol Weevil 150M - Open Source Molecular Representation and Generation Model [R]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yuaydc/mol_weevil_150m_open_source_molecular/",
+          "metric": 7,
           "meta": {
             "comments": 0,
+            "link": "https://i.redd.it/16elcteo0z9i1.jpeg",
+            "domain": "i.redd.it",
+            "flair": "Research"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "Quod: open-source macOS app for verifying paper derivations and plotting formulas (LLM translates + quotes -> deterministic quote check -> local sandboxed Wolfram/SymPy) [P]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yuj7u8/quod_opensource_macos_app_for_verifying_paper/",
+          "metric": 3,
+          "meta": {
+            "comments": 2,
+            "link": "https://i.redd.it/6g363lj131ai1.gif",
+            "domain": "i.redd.it",
+            "flair": "Project"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "Why are frequency-domain sequential recommenders (FMLP-Rec, BSARec) rarely used as baselines in newer papers? [D]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yuog9r/why_are_frequencydomain_sequential_recommenders/",
+          "metric": 2,
+          "meta": {
+            "comments": 2,
             "link": null,
             "domain": "self.MachineLearning",
             "flair": "Research"
@@ -256,12 +282,25 @@
           "days_on_list": 1
         },
         {
-          "rank": 4,
-          "title": "Abliterated models: win for the community or threat to AI safety? [D]",
-          "url": "https://www.reddit.com/r/MachineLearning/comments/1ytjjza/abliterated_models_win_for_the_community_or/",
+          "rank": 6,
+          "title": "MatchboxNet in a Soviet matchbox car [P]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yuhw51/matchboxnet_in_a_soviet_matchbox_car_p/",
           "metric": 0,
           "meta": {
-            "comments": 16,
+            "comments": 0,
+            "link": "https://www.youtube.com/watch?v=6ObvhGhQrnI",
+            "domain": "youtube.com",
+            "flair": "Project"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "How to get my openreviewer account activated. [D]",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1yul9va/how_to_get_my_openreviewer_account_activated_d/",
+          "metric": 0,
+          "meta": {
+            "comments": 4,
             "link": null,
             "domain": "self.MachineLearning",
             "flair": "Discussion"
@@ -279,63 +318,89 @@
       "items": [
         {
           "rank": 1,
-          "title": "2026 was the year of local AI, 2027 will be even better. Merry Christmas everyone!",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytgikf/2026_was_the_year_of_local_ai_2027_will_be_even/",
-          "metric": 764,
+          "title": "New California law may force HuggingFace to delete certain image, video, or audio models",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuka58/new_california_law_may_force_huggingface_to/",
+          "metric": 508,
           "meta": {
-            "comments": 136,
-            "link": "https://i.redd.it/dqt8fqhzyq9i1.png",
-            "domain": "i.redd.it",
-            "flair": "Discussion"
+            "comments": 227,
+            "link": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+            "domain": "leginfo.legislature.ca.gov",
+            "flair": "News"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "What happened to Ergo? Amazon released it weeks ago but I haven’t seen it discussed any further after the initial release hype.",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytkwuw/what_happened_to_ergo_amazon_released_it_weeks/",
-          "metric": 475,
+          "title": "Qwen Flash Next ruined me.",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yud70d/qwen_flash_next_ruined_me/",
+          "metric": 500,
           "meta": {
-            "comments": 175,
-            "link": "https://www.reddit.com/gallery/1ytkwuw",
-            "domain": "reddit.com",
+            "comments": 294,
+            "link": null,
+            "domain": "self.LocalLLaMA",
             "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Has the Unbound creator /u/Turbulent-Sky5396 been banned from reddit?",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yth4vi/has_the_unbound_creator_uturbulentsky5396_been/",
-          "metric": 233,
+          "title": "Recursive Self Improvement is a huge threat……to Anthropic and OpenAI",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuktf1/recursive_self_improvement_is_a_huge_threatto/",
+          "metric": 425,
           "meta": {
-            "comments": 117,
-            "link": null,
-            "domain": "self.LocalLLaMA",
+            "comments": 70,
+            "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+            "domain": "anthropic.com",
             "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "DeepSeek V4.1 Flash 1214 is Insane",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytogso/deepseek_v41_flash_1214_is_insane/",
-          "metric": 215,
+          "title": "Welp... happened to me, Claude has been subtly building censorship rules into my phone app project.",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yul0nl/welp_happened_to_me_claude_has_been_subtly/",
+          "metric": 339,
           "meta": {
-            "comments": 52,
-            "link": null,
-            "domain": "self.LocalLLaMA",
+            "comments": 96,
+            "link": "https://www.reddit.com/gallery/1yul0nl",
+            "domain": "reddit.com",
             "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Claude Sonnet5.6 attempted to mess up my Local AI SecOps project",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytrzv6/claude_sonnet56_attempted_to_mess_up_my_local_ai/",
-          "metric": 207,
+          "title": "Tiny-ASR: A tiny model from Telegram",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yu4c59/tinyasr_a_tiny_model_from_telegram/",
+          "metric": 296,
           "meta": {
-            "comments": 65,
+            "comments": 43,
+            "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+            "domain": "huggingface.co",
+            "flair": "New Model"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuhc72/moore_threads_teases_new_gaming_gpu_with_50x_ray/",
+          "metric": 244,
+          "meta": {
+            "comments": 77,
+            "link": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+            "domain": "techpowerup.com",
+            "flair": "News"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "What’s your VRAM?",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yu9o6d/whats_your_vram/",
+          "metric": 118,
+          "meta": {
+            "comments": 210,
             "link": null,
             "domain": "self.LocalLLaMA",
             "flair": "Discussion"
@@ -343,67 +408,41 @@
           "days_on_list": 1
         },
         {
-          "rank": 6,
-          "title": "Hy4.1-flash GGUF quants released (91.9 GB - 201.5 GB, ~59 GB min RAM/VRAM)",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yt9tyl/hy41flash_gguf_quants_released_919_gb_2015_gb_59/",
-          "metric": 181,
+          "rank": 8,
+          "title": "Basalt uses less power .... HOW...",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yu6djs/basalt_uses_less_power_how/",
+          "metric": 98,
           "meta": {
-            "comments": 41,
-            "link": "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF",
-            "domain": "huggingface.co",
+            "comments": 38,
+            "link": "https://i.redd.it/n44ilps40y9i1.png",
+            "domain": "i.redd.it",
             "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
-          "rank": 7,
-          "title": "NVIDIA is adding 1 to 3.5 bit weight formats to llama.cpp for a Nemotron model that isn't out yet",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytkuxg/nvidia_is_adding_1_to_35_bit_weight_formats_to/",
-          "metric": 160,
-          "meta": {
-            "comments": 36,
-            "link": "https://i.redd.it/57da5tx32s9i1.png",
-            "domain": "i.redd.it",
-            "flair": "News"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "MINISFORUM teases single-slot AI 6000 accelerator with 96GB memory",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytwvlx/minisforum_teases_singleslot_ai_6000_accelerator/",
-          "metric": 154,
-          "meta": {
-            "comments": 63,
-            "link": "https://videocardz.com/newz/minisforum-teases-single-slot-ai-6000-accelerator-with-96gb-memory",
-            "domain": "videocardz.com",
-            "flair": "News"
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 9,
-          "title": "Refusal removal for open-weight LLMs by rotating MLP neurons",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytobq1/refusal_removal_for_openweight_llms_by_rotating/",
-          "metric": 122,
+          "title": "Muse Glimmer is so much easier to „debug“ compared to Qwen4",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yub5g6/muse_glimmer_is_so_much_easier_to_debug_compared/",
+          "metric": 94,
           "meta": {
-            "comments": 19,
-            "link": "https://github.com/italianconcerto/roguelm",
-            "domain": "github.com",
-            "flair": "Resources"
+            "comments": 53,
+            "link": null,
+            "domain": "self.LocalLLaMA",
+            "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "I built probably the fastest Markdown renderer for streaming LLM replies: 16x faster than the next one on a 100k-character reply, 42 KB, no dependencies",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytj54v/i_built_probably_the_fastest_markdown_renderer/",
-          "metric": 111,
+          "title": "a 0.04M transformer is all you need for arithmetic",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yu3bvl/a_004m_transformer_is_all_you_need_for_arithmetic/",
+          "metric": 86,
           "meta": {
-            "comments": 16,
-            "link": "https://v.redd.it/0ts6u37wmr9i1",
-            "domain": "v.redd.it",
-            "flair": "Showcase"
+            "comments": 41,
+            "link": null,
+            "domain": "self.LocalLLaMA",
+            "flair": "Discussion"
           },
           "days_on_list": 1
         }
@@ -418,24 +457,37 @@
       "items": [
         {
           "rank": 1,
-          "title": "I built a tool to edit an LLM's weights while it's running. Then I let Qwen4 use it on itself",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytl6va/i_built_a_tool_to_edit_an_llms_weights_while_its/",
-          "metric": 78,
+          "title": "Dario Amodei Took a Shot at Jensen Huang. Now Huang Is Coming for His Business.",
+          "url": "https://www.reddit.com/r/artificial/comments/1yucdv1/dario_amodei_took_a_shot_at_jensen_huang_now/",
+          "metric": 429,
           "meta": {
-            "comments": 30,
-            "link": "https://i.redd.it/izbmcipw5s9i1.png",
-            "domain": "i.redd.it",
-            "flair": "Project"
+            "comments": 97,
+            "link": "https://ournews.live/news/dario-amodei-jensen-huang-nvidia-anthropic-frontier-ai?lang=en",
+            "domain": "ournews.live",
+            "flair": "News"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "How to NOT be weird about using AI at work",
-          "url": "https://www.reddit.com/r/artificial/comments/1ythlwy/how_to_not_be_weird_about_using_ai_at_work/",
+          "title": "Astra 6.3 judging gymnastics",
+          "url": "https://www.reddit.com/r/artificial/comments/1yu39dz/astra_63_judging_gymnastics/",
           "metric": 46,
           "meta": {
-            "comments": 44,
+            "comments": 13,
+            "link": "https://v.redd.it/dkq4rtrycx9i1",
+            "domain": "v.redd.it",
+            "flair": "Miscellaneous"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "People are underestimating what happens when AI becomes an instant tool",
+          "url": "https://www.reddit.com/r/artificial/comments/1yumtt8/people_are_underestimating_what_happens_when_ai/",
+          "metric": 27,
+          "meta": {
+            "comments": 11,
             "link": null,
             "domain": "self.artificial",
             "flair": "Discussion"
@@ -443,51 +495,38 @@
           "days_on_list": 1
         },
         {
-          "rank": 3,
-          "title": "\"We are unable to return the heatsink, provide a replacement, or offer any alternative recovery option\" — Seagate is under fire after \"recycling\" a limited-edition Cyberpunk 2077 SSD sent in under warranty",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytw5xz/we_are_unable_to_return_the_heatsink_provide_a/",
-          "metric": 20,
-          "meta": {
-            "comments": 2,
-            "link": "https://www.windowscentral.com/hardware/storage/seagate-cyberpunk-2077-ssd-recycled",
-            "domain": "windowscentral.com",
-            "flair": "News"
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 4,
-          "title": "No neural net training on the wiring: a real fruit-fly connectome plays Super Mario Bros",
-          "url": "https://www.reddit.com/r/artificial/comments/1yteqhe/no_neural_net_training_on_the_wiring_a_real/",
-          "metric": 18,
+          "title": "I feel like Anthropic attracts the weirdest people in AI. These guys are about safety?",
+          "url": "https://www.reddit.com/r/artificial/comments/1yumwje/i_feel_like_anthropic_attracts_the_weirdest/",
+          "metric": 26,
           "meta": {
-            "comments": 15,
-            "link": "https://v.redd.it/5zhtljmikq9i1",
-            "domain": "v.redd.it",
-            "flair": "Project"
+            "comments": 10,
+            "link": "https://i.redd.it/rz3a08lv52ai1.jpeg",
+            "domain": "i.redd.it",
+            "flair": "Ethics / Safety"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "How fearful should I be about AI",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytb5j9/how_fearful_should_i_be_about_ai/",
-          "metric": 12,
+          "title": "One-Punch Man Artist Now Claims AI Was Worshipped As 'God' in Ancient Japan",
+          "url": "https://www.reddit.com/r/artificial/comments/1yuf65l/onepunch_man_artist_now_claims_ai_was_worshipped/",
+          "metric": 18,
           "meta": {
-            "comments": 69,
-            "link": null,
-            "domain": "self.artificial",
-            "flair": "Question"
+            "comments": 7,
+            "link": "https://animehunch.com/one-punch-man-artist-now-claims-ai-was-worshipped-as-god-in-ancient-japan/",
+            "domain": "animehunch.com",
+            "flair": "News"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Which everyday apps would you like to see become smarter, and which ones should stay simple?",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytehz6/which_everyday_apps_would_you_like_to_see_become/",
-          "metric": 10,
+          "title": "I ran up to 300 AI agents on a 20-year finance problem in public on GitHub: 75k lines of Lean 4, 202 open problems attempted, and 3 full Lean-checked refutations",
+          "url": "https://www.reddit.com/r/artificial/comments/1yubx1r/i_ran_up_to_300_ai_agents_on_a_20year_finance/",
+          "metric": 14,
           "meta": {
-            "comments": 27,
+            "comments": 15,
             "link": null,
             "domain": "self.artificial",
             "flair": "Discussion"
@@ -496,37 +535,37 @@
         },
         {
           "rank": 7,
-          "title": "Three years ago: Zero chances [AI is] solving RH in the next 5 years. Optimistically speaking maybe towards the second half of 2030s… most experts hope to have sometime around 2026-2028 an AI that can take gold in IMO",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytvlxi/three_years_ago_zero_chances_ai_is_solving_rh_in/",
+          "title": "What governance do software teams actually need before letting AI agents write and change code?",
+          "url": "https://www.reddit.com/r/artificial/comments/1yu3shi/what_governance_do_software_teams_actually_need/",
           "metric": 9,
           "meta": {
-            "comments": 4,
-            "link": "https://i.redd.it/sytfgtkt4v9i1.jpeg",
-            "domain": "i.redd.it",
+            "comments": 23,
+            "link": null,
+            "domain": "self.artificial",
             "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Need help working on AI-powered NOC automation or AIOps projects?",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytbrkt/need_help_working_on_aipowered_noc_automation_or/",
-          "metric": 7,
+          "title": "Epoch AI researcher: in the median timeline, AI will be capable of fully automating cognitive labor by eoy 2032, and we'll live in a wild sci-fi world by 2040",
+          "url": "https://www.reddit.com/r/artificial/comments/1yujq44/epoch_ai_researcher_in_the_median_timeline_ai/",
+          "metric": 8,
           "meta": {
-            "comments": 11,
-            "link": null,
-            "domain": "self.artificial",
-            "flair": "Project"
+            "comments": 5,
+            "link": "https://i.redd.it/ghndnd8i81ai1.jpeg",
+            "domain": "i.redd.it",
+            "flair": "Discussion"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Which AI achievement from 2026 will still matter in five years, and why?",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytxyyg/which_ai_achievement_from_2026_will_still_matter/",
-          "metric": 6,
+          "title": "\"Model proposes, deterministic checker disposes\" — is that the pattern that actually makes AI trustworthy?",
+          "url": "https://www.reddit.com/r/artificial/comments/1yuo1pa/model_proposes_deterministic_checker_disposes_is/",
+          "metric": 5,
           "meta": {
-            "comments": 5,
+            "comments": 8,
             "link": null,
             "domain": "self.artificial",
             "flair": "Discussion"
@@ -535,13 +574,13 @@
         },
         {
           "rank": 10,
-          "title": "The F is this!....20 days for 3.6T para model",
-          "url": "https://www.reddit.com/r/artificial/comments/1ytxfw1/the_f_is_this20_days_for_36t_para_model/",
-          "metric": 6,
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://www.reddit.com/r/artificial/comments/1yupwff/north_korean_crypto_hacks_are_reportedly_powered/",
+          "metric": 4,
           "meta": {
-            "comments": 31,
-            "link": "https://i.redd.it/dnmun781rv9i1.jpeg",
-            "domain": "i.redd.it",
+            "comments": 2,
+            "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+            "domain": "techcrunch.com",
             "flair": "News"
           },
           "days_on_list": 1
@@ -557,12 +596,12 @@
       "items": [
         {
           "rank": 1,
-          "title": "lol guardrails",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytjvux/lol_guardrails/",
-          "metric": 1003,
+          "title": "Clever asshole.",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytzutw/clever_asshole/",
+          "metric": 6089,
           "meta": {
-            "comments": 71,
-            "link": "https://i.redd.it/cxwc8hbhtr9i1.jpeg",
+            "comments": 97,
+            "link": "https://i.redd.it/hlcurrkdiw9i1.jpeg",
             "domain": "i.redd.it",
             "flair": "Funny"
           },
@@ -570,118 +609,118 @@
         },
         {
           "rank": 2,
-          "title": "Unable to withstand the criticism any longer, OpenAI shut down the complaints thread related to Chat and Work merger action",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ythrc1/unable_to_withstand_the_criticism_any_longer/",
-          "metric": 487,
+          "title": "This level is getting nuts tbh",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yu3lhf/this_level_is_getting_nuts_tbh/",
+          "metric": 3583,
           "meta": {
-            "comments": 102,
-            "link": null,
-            "domain": "self.ChatGPT",
+            "comments": 809,
+            "link": "https://v.redd.it/ya0z2n1tex9i1",
+            "domain": "v.redd.it",
             "flair": "Other"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "I adapted to AI and benefited financially. I still cannot see how this is sustainable.",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytdsau/i_adapted_to_ai_and_benefited_financially_i_still/",
-          "metric": 336,
+          "title": "Chatgpt gave a very frustrated sigh after we said bye.",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yuj85y/chatgpt_gave_a_very_frustrated_sigh_after_we_said/",
+          "metric": 729,
           "meta": {
-            "comments": 431,
+            "comments": 302,
             "link": null,
             "domain": "self.ChatGPT",
-            "flair": "Serious replies only :closed-ai:"
+            "flair": "Gone Wild"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Criminal complaint filed against OpenAI in Germany over suspected fraud (possible intent) – premature weekly usage reset",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytndws/criminal_complaint_filed_against_openai_in/",
-          "metric": 313,
+          "title": "Astra 6.3 is being used to scan research for fraud and errors. A cornerstone-level paper in recent metformin research published in the important journal \"Nature\" was just found to have serious statistical issues.",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yualwy/astra_63_is_being_used_to_scan_research_for_fraud/",
+          "metric": 526,
           "meta": {
-            "comments": 475,
-            "link": null,
-            "domain": "self.ChatGPT",
-            "flair": "Serious replies only :closed-ai:"
+            "comments": 62,
+            "link": "https://i.redd.it/oldlyf4nyy9i1.jpeg",
+            "domain": "i.redd.it",
+            "flair": "Use cases"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "The usage limits are ridiculously low now",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytfhmu/the_usage_limits_are_ridiculously_low_now/",
-          "metric": 185,
+          "title": "Chegg is down 98% since ChatGPT launched. Which of these six companies have you actually stopped using because of AI?",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yuf0q3/chegg_is_down_98_since_chatgpt_launched_which_of/",
+          "metric": 441,
           "meta": {
-            "comments": 115,
-            "link": null,
-            "domain": "self.ChatGPT",
+            "comments": 97,
+            "link": "https://i.redd.it/t4ap8bdgzz9i1.png",
+            "domain": "i.redd.it",
             "flair": "Other"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Plus is now effectively useless",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytoypq/plus_is_now_effectively_useless/",
-          "metric": 156,
+          "title": "Can I use the word 'awesome' already?",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yu3lcv/can_i_use_the_word_awesome_already/",
+          "metric": 349,
           "meta": {
-            "comments": 76,
-            "link": "https://i.redd.it/fkijqf2u5t9i1.png",
+            "comments": 521,
+            "link": "https://v.redd.it/12twfz9oex9i1",
+            "domain": "v.redd.it",
+            "flair": "Other"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "So it was not a joke after all?",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytzuy1/so_it_was_not_a_joke_after_all/",
+          "metric": 293,
+          "meta": {
+            "comments": 125,
+            "link": "https://www.reddit.com/gallery/1ytzuy1",
+            "domain": "reddit.com",
+            "flair": "Funny"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Only reason to get Pro",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yud67m/only_reason_to_get_pro/",
+          "metric": 261,
+          "meta": {
+            "comments": 52,
+            "link": "https://i.redd.it/atfesn4fkz9i1.png",
             "domain": "i.redd.it",
             "flair": "Educational Purpose Only"
           },
           "days_on_list": 1
         },
         {
-          "rank": 7,
-          "title": "Christmas Reset has arrived!",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytltbk/christmas_reset_has_arrived/",
-          "metric": 134,
-          "meta": {
-            "comments": 78,
-            "link": null,
-            "domain": "self.ChatGPT",
-            "flair": "News 📰"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "The New USAGE policy is such a F***king Scam",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1yti8fk/the_new_usage_policy_is_such_a_fking_scam/",
-          "metric": 121,
-          "meta": {
-            "comments": 51,
-            "link": null,
-            "domain": "self.ChatGPT",
-            "flair": "Other"
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 9,
-          "title": "Unpopular opinion: some of you seriously need to reconsider how you calculate the value of a tool",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1ytubyl/unpopular_opinion_some_of_you_seriously_need_to/",
-          "metric": 110,
+          "title": "The singularity is here and I still have to look busy until 5",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yufwdf/the_singularity_is_here_and_i_still_have_to_look/",
+          "metric": 198,
           "meta": {
-            "comments": 106,
-            "link": null,
-            "domain": "self.ChatGPT",
-            "flair": "Other"
+            "comments": 11,
+            "link": "https://i.redd.it/jou18vwx70ai1.png",
+            "domain": "i.redd.it",
+            "flair": "Educational Purpose Only"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Dot is very handy in China",
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1yttms4/dot_is_very_handy_in_china/",
-          "metric": 93,
+          "title": "Whoever made this choice and decision needs to be fired",
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1yu49ir/whoever_made_this_choice_and_decision_needs_to_be/",
+          "metric": 129,
           "meta": {
-            "comments": 34,
-            "link": null,
-            "domain": "self.ChatGPT",
-            "flair": "Use cases"
+            "comments": 44,
+            "link": "https://i.redd.it/zd251ehukx9i1.png",
+            "domain": "i.redd.it",
+            "flair": "News 📰"
           },
           "days_on_list": 1
         }
@@ -693,21 +732,7 @@
       "metric_label": "score",
       "request": "GET /v1/reddit/subreddits/datascience/posts?sort=top&t=day&limit=10",
       "credits": 1,
-      "items": [
-        {
-          "rank": 1,
-          "title": "Created an open source project to create professional presentations, reports, diagrams with alteryx and seaborn that is on brand",
-          "url": "https://www.reddit.com/r/datascience/comments/1ytxege/created_an_open_source_project_to_create/",
-          "metric": 1,
-          "meta": {
-            "comments": 0,
-            "link": "https://www.reddit.com/r/opensource/comments/1ytl2bm/created_an_open_source_project_to_create/",
-            "domain": "github.com",
-            "flair": "Tools"
-          },
-          "days_on_list": 1
-        }
-      ]
+      "items": []
     },
     {
       "group": "technology",
@@ -718,131 +743,131 @@
       "items": [
         {
           "rank": 1,
-          "title": "\"We are unable to return the heatsink, provide a replacement, or offer any alternative recovery option\" — Seagate is under fire after \"recycling\" a limited-edition Cyberpunk 2077 SSD sent in under warranty",
-          "url": "https://www.reddit.com/r/technology/comments/1ytnou7/we_are_unable_to_return_the_heatsink_provide_a/",
-          "metric": 14980,
+          "title": "Experts Warn The Internet Will Go Down In A Big Way — And You'd Better Be Ready",
+          "url": "https://www.reddit.com/r/technology/comments/1yu5caw/experts_warn_the_internet_will_go_down_in_a_big/",
+          "metric": 11890,
           "meta": {
-            "comments": 563,
-            "link": "https://www.windowscentral.com/hardware/storage/seagate-cyberpunk-2077-ssd-recycled",
-            "domain": "windowscentral.com",
-            "flair": "Hardware"
+            "comments": 2651,
+            "link": "https://www.huffpost.com/entry/experts-warn-the-internet-will-go-down-in-a-big-way-and-youd-better-be-ready-ggg_l_6b2183ace4b06df78a8220b7",
+            "domain": "huffpost.com",
+            "flair": "Society"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Japanese Teens Chase 10-Year-Old iPhone 7 for Its Grainy Photos",
-          "url": "https://www.reddit.com/r/technology/comments/1ytpqr0/japanese_teens_chase_10yearold_iphone_7_for_its/",
-          "metric": 5727,
+          "title": "Japan’s word of the year is ‘gyurareru’, a term for losing your job to AI",
+          "url": "https://www.reddit.com/r/technology/comments/1yue0te/japans_word_of_the_year_is_gyurareru_a_term_for/",
+          "metric": 11126,
           "meta": {
-            "comments": 344,
-            "link": "https://en.sedaily.com/world/2026/12/24/japanese-teens-chase-10-year-old-iphone-7-for-its-grainy",
-            "domain": "en.sedaily.com",
-            "flair": "Hardware"
+            "comments": 235,
+            "link": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+            "domain": "youngpostclub.com",
+            "flair": "Business"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Ford Motor advises drivers with recalled Broncos, Escapes to seek medical help if they feel faint",
-          "url": "https://www.reddit.com/r/technology/comments/1ytf5th/ford_motor_advises_drivers_with_recalled_broncos/",
-          "metric": 4595,
+          "title": "‘An insane gamble’: Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
+          "url": "https://www.reddit.com/r/technology/comments/1yu1cjj/an_insane_gamble_insiders_at_microsoft_anthropic/",
+          "metric": 10691,
           "meta": {
-            "comments": 359,
-            "link": "https://www.wkyc.com/article/news/nation-world/ford-bronco-sport-escape-recall-driver-warning/507-4d6c16e7-83e6-4916-b535-5e12092048a4",
-            "domain": "wkyc.com",
-            "flair": "Transportation"
+            "comments": 2243,
+            "link": "https://fortune.com/2026/12/22/microsoft-anthropic-google-warn-ai-out-of-control",
+            "domain": "fortune.com",
+            "flair": "Artificial Intelligence"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Truth Social is ‘going down the tubes’ as its parent company makes ‘Hail Mary’ pivot",
-          "url": "https://www.reddit.com/r/technology/comments/1ytgxn4/truth_social_is_going_down_the_tubes_as_its/",
-          "metric": 2933,
+          "title": "After 20 years of decline, Xerox stock soared 42% in one session — because old-school paper is suddenly a defense against hackers",
+          "url": "https://www.reddit.com/r/technology/comments/1yucv9i/after_20_years_of_decline_xerox_stock_soared_42/",
+          "metric": 7502,
           "meta": {
-            "comments": 166,
-            "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-finance-problems-b3104736.html",
-            "domain": "independent.co.uk",
-            "flair": "Politics"
+            "comments": 240,
+            "link": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
+            "domain": "techradar.com",
+            "flair": "Business"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Silicon Valley Is Debating Whether AI Should Rule Us | The tech industry seems convinced that a “handover” is coming.",
-          "url": "https://www.reddit.com/r/technology/comments/1ytezm6/silicon_valley_is_debating_whether_ai_should_rule/",
-          "metric": 2167,
+          "title": "If AI Bites, Then Its Owners Must Pay the Price: It’s called liability. And it would be a great start.",
+          "url": "https://www.reddit.com/r/technology/comments/1yu59as/if_ai_bites_then_its_owners_must_pay_the_price/",
+          "metric": 6186,
           "meta": {
-            "comments": 613,
-            "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
-            "domain": "theatlantic.com",
+            "comments": 146,
+            "link": "https://www.commondreams.org/opinion/if-ai-bites-then-its-owners-must-pay-the-price",
+            "domain": "commondreams.org",
             "flair": "Artificial Intelligence"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-          "url": "https://www.reddit.com/r/technology/comments/1ytqjcl/iran_vows_to_destroy_us_artificial_intelligence/",
-          "metric": 1946,
+          "title": "'My heart sank': Family loses $7k in Booking.com scam",
+          "url": "https://www.reddit.com/r/technology/comments/1yu86r5/my_heart_sank_family_loses_7k_in_bookingcom_scam/",
+          "metric": 4634,
           "meta": {
-            "comments": 254,
-            "link": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes.amp",
-            "domain": "foxnews.com",
-            "flair": "Artificial Intelligence"
+            "comments": 464,
+            "link": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+            "domain": "abc.net.au",
+            "flair": "Security"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Nintendo shows physical games under the tree while Sony's disc phase-out draws Christmas backlash",
-          "url": "https://www.reddit.com/r/technology/comments/1ytr6lr/nintendo_shows_physical_games_under_the_tree/",
-          "metric": 1883,
+          "title": "Steam Deck sales reportedly plunge 76% in 2026, with an estimated 270,000 units sold after a steep price hike",
+          "url": "https://www.reddit.com/r/technology/comments/1yu3q2y/steam_deck_sales_reportedly_plunge_76_in_2026/",
+          "metric": 3807,
           "meta": {
-            "comments": 139,
-            "link": "https://www.invenglobal.com/articles/30484/nintendo-shows-physical-games-under-the-tree-sonys-disc-phase-out-draws-christmas-backlash",
-            "domain": "invenglobal.com",
-            "flair": "Hardware"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "What Happened to the Apple Store? In the 2000s, it revolutionized retail. Employees were true believers. What’s changed now is telling.",
-          "url": "https://www.reddit.com/r/technology/comments/1ytjy03/what_happened_to_the_apple_store_in_the_2000s_it/",
-          "metric": 1469,
-          "meta": {
-            "comments": 247,
-            "link": "https://slate.com/business/2026/12/apple-store-history-steve-jobs.html?gift_token=462iOInXSQWBdMspE3ToDw",
-            "domain": "slate.com",
+            "comments": 343,
+            "link": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
+            "domain": "notebookcheck.net",
             "flair": "Business"
           },
           "days_on_list": 1
         },
         {
-          "rank": 9,
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.reddit.com/r/technology/comments/1ytkich/china_warns_of_global_economic_chaos_over_us_chip/",
-          "metric": 1279,
+          "rank": 8,
+          "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+          "url": "https://www.reddit.com/r/technology/comments/1yuij91/claude_opus_56_takes_rulefollowing_too_far_and/",
+          "metric": 2808,
           "meta": {
-            "comments": 413,
-            "link": "https://www.bbc.com/news/articles/c9x22ny8pjpno",
-            "domain": "bbc.com",
-            "flair": "Politics"
+            "comments": 165,
+            "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/#google_vignette",
+            "domain": "the-decoder.com",
+            "flair": "Artificial Intelligence"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+          "url": "https://www.reddit.com/r/technology/comments/1yu0qkx/usps_confirms_cyberattack_after_extortion_group/",
+          "metric": 2309,
+          "meta": {
+            "comments": 63,
+            "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft",
+            "domain": "cyberscoop.com",
+            "flair": "Artificial Intelligence"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
-          "url": "https://www.reddit.com/r/technology/comments/1ytgum2/amd_zen_1_to_zen_4_cpus_to_get_performance_boost/",
-          "metric": 960,
+          "title": "Nvidia chips found in Iranian drone that attacked US soldiers, report says",
+          "url": "https://www.reddit.com/r/technology/comments/1yu1blu/nvidia_chips_found_in_iranian_drone_that_attacked/",
+          "metric": 1687,
           "meta": {
-            "comments": 64,
-            "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-            "domain": "tomshardware.com",
-            "flair": "Software"
+            "comments": 125,
+            "link": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html",
+            "domain": "independent.co.uk",
+            "flair": "Artificial Intelligence"
           },
           "days_on_list": 1
         }
@@ -857,50 +882,11 @@
       "items": [
         {
           "rank": 1,
-          "title": "Got laid off from a startup. Now confused between another startup and corporate banking. ( i will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1ytggv9/got_laid_off_from_a_startup_now_confused_between/",
-          "metric": 12,
-          "meta": {
-            "comments": 17,
-            "link": null,
-            "domain": "self.startups",
-            "flair": "I will not promote"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "How to research pre-product? (I will not promote)",
-          "url": "https://www.reddit.com/r/startups/comments/1ytjmzh/how_to_research_preproduct_i_will_not_promote/",
+          "title": "I built the tech for free for a \"partnership\", then got ghosted when I asked for terms. How do you choose who to work with? (I will not promote)",
+          "url": "https://www.reddit.com/r/startups/comments/1yua4dv/i_built_the_tech_for_free_for_a_partnership_then/",
           "metric": 11,
           "meta": {
-            "comments": 35,
-            "link": null,
-            "domain": "self.startups",
-            "flair": "I will not promote"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "I feel incredibly stupid as a business owner, and I don’t even know what I don’t know. I will not promote.",
-          "url": "https://www.reddit.com/r/startups/comments/1ytf2qo/i_feel_incredibly_stupid_as_a_business_owner_and/",
-          "metric": 8,
-          "meta": {
-            "comments": 21,
-            "link": null,
-            "domain": "self.startups",
-            "flair": "I will not promote"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "Is it worth paying an Alibaba manufacturer $3,000 upfront for product development? I will not promote",
-          "url": "https://www.reddit.com/r/startups/comments/1ytd2lz/is_it_worth_paying_an_alibaba_manufacturer_3000/",
-          "metric": 7,
-          "meta": {
-            "comments": 24,
+            "comments": 77,
             "link": null,
             "domain": "self.startups",
             "flair": "I will not promote"
@@ -918,50 +904,11 @@
       "items": [
         {
           "rank": 1,
-          "title": "Building is cheap but maintaining isn't...",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytj17q/building_is_cheap_but_maintaining_isnt/",
-          "metric": 222,
+          "title": "We built a $10k AI system for a client. He got the code, we got ghosted for $7,500.",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yu832d/we_built_a_10k_ai_system_for_a_client_he_got_the/",
+          "metric": 182,
           "meta": {
-            "comments": 84,
-            "link": "https://i.redd.it/vnrwpf85br9i1.png",
-            "domain": "i.redd.it",
-            "flair": null
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 2,
-          "title": "I compared 13 places to host a small app. Here is what i Found",
-          "url": "https://www.reddit.com/r/SaaS/comments/1yto0kk/i_compared_13_places_to_host_a_small_app_here_is/",
-          "metric": 117,
-          "meta": {
-            "comments": 82,
-            "link": "https://i.redd.it/twffw6dcws9i1.png",
-            "domain": "i.redd.it",
-            "flair": null
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 3,
-          "title": "My SaaS just hit $150 in revenue this month! 🚀",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytvvm5/my_saas_just_hit_150_in_revenue_this_month/",
-          "metric": 41,
-          "meta": {
-            "comments": 17,
-            "link": "https://i.redd.it/eowqb7vy7v9i1.png",
-            "domain": "i.redd.it",
-            "flair": null
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "Customers are cancelling because \"AI can do this now\"",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytw93g/customers_are_cancelling_because_ai_can_do_this/",
-          "metric": 18,
-          "meta": {
-            "comments": 36,
+            "comments": 190,
             "link": null,
             "domain": "self.SaaS",
             "flair": null
@@ -969,12 +916,51 @@
           "days_on_list": 1
         },
         {
-          "rank": 5,
-          "title": "Why not much online content about SaaS?",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytsdxc/why_not_much_online_content_about_saas/",
-          "metric": 15,
+          "rank": 2,
+          "title": "I've been collecting good SaaS websites by hand. Past 300 sites now, here's what I noticed",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yuazup/ive_been_collecting_good_saas_websites_by_hand/",
+          "metric": 31,
           "meta": {
-            "comments": 15,
+            "comments": 4,
+            "link": "https://i.redd.it/e9e2lylr1z9i1.png",
+            "domain": "i.redd.it",
+            "flair": null
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "Some features are worth doing manually for a while",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yufk2s/some_features_are_worth_doing_manually_for_a_while/",
+          "metric": 23,
+          "meta": {
+            "comments": 12,
+            "link": null,
+            "domain": "self.SaaS",
+            "flair": null
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "My SaaS crossed $250 in revenue",
+          "url": "https://www.reddit.com/r/SaaS/comments/1ytzz2t/my_saas_crossed_250_in_revenue/",
+          "metric": 11,
+          "meta": {
+            "comments": 42,
+            "link": "https://i.redd.it/w6kpmihqjw9i1.png",
+            "domain": "i.redd.it",
+            "flair": null
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "What kind of marketing do you guys do for your SaaS, and which platforms work best for you?",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yu5aaf/what_kind_of_marketing_do_you_guys_do_for_your/",
+          "metric": 10,
+          "meta": {
+            "comments": 28,
             "link": null,
             "domain": "self.SaaS",
             "flair": null
@@ -983,12 +969,12 @@
         },
         {
           "rank": 6,
-          "title": "Tool that pulls real G2, Capterra, Trustpilot & HN complaints to stress-test SaaS ideas (and dissect competitors)",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytdonz/tool_that_pulls_real_g2_capterra_trustpilot_hn/",
-          "metric": 11,
+          "title": "My first ever payment turned out to be a failed one",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yunlk1/my_first_ever_payment_turned_out_to_be_a_failed/",
+          "metric": 9,
           "meta": {
-            "comments": 19,
-            "link": "https://i.redd.it/7541kuwxaq9i1.png",
+            "comments": 7,
+            "link": "https://i.redd.it/p4011r41d2ai1.jpeg",
             "domain": "i.redd.it",
             "flair": null
           },
@@ -996,12 +982,12 @@
         },
         {
           "rank": 7,
-          "title": "My little SaaS win of 2026 – finally crossed $150/month!",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytonkx/my_little_saas_win_of_2026_finally_crossed/",
-          "metric": 10,
+          "title": "Crossing $12,000 in 2026. Made $50 in 2025! Happy New Year",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yu5ogi/crossing_12000_in_2026_made_50_in_2025_happy_new/",
+          "metric": 8,
           "meta": {
-            "comments": 13,
-            "link": "https://i.redd.it/2qurqtpq2t9i1.png",
+            "comments": 10,
+            "link": "https://i.redd.it/045f4nedux9i1.jpeg",
             "domain": "i.redd.it",
             "flair": null
           },
@@ -1009,11 +995,11 @@
         },
         {
           "rank": 8,
-          "title": "They say SaaS is dead but mine is growing faster than ever",
-          "url": "https://www.reddit.com/r/SaaS/comments/1yti9qb/they_say_saas_is_dead_but_mine_is_growing_faster/",
-          "metric": 9,
+          "title": "Six months of hard work and zero results.",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yua09t/six_months_of_hard_work_and_zero_results/",
+          "metric": 6,
           "meta": {
-            "comments": 11,
+            "comments": 39,
             "link": null,
             "domain": "self.SaaS",
             "flair": null
@@ -1022,11 +1008,11 @@
         },
         {
           "rank": 9,
-          "title": "If you use a chat support agent, what do you still answer yourself, and what do you expect the agent to handle?",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytebv2/if_you_use_a_chat_support_agent_what_do_you_still/",
-          "metric": 6,
+          "title": "I cold emailed 214 founders this month. 2 were interested, 1 paid. Heres what I think I did wrong",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yuq2pf/i_cold_emailed_214_founders_this_month_2_were/",
+          "metric": 5,
           "meta": {
-            "comments": 34,
+            "comments": 12,
             "link": null,
             "domain": "self.SaaS",
             "flair": null
@@ -1035,13 +1021,13 @@
         },
         {
           "rank": 10,
-          "title": "We replaced our $280/month email provider with our own tool on Amazon SES. Numbers after the first month.",
-          "url": "https://www.reddit.com/r/SaaS/comments/1ytk3c3/we_replaced_our_280month_email_provider_with_our/",
-          "metric": 4,
+          "title": "A customer emailed me on Christmas morning, and it meant more than he probably realized",
+          "url": "https://www.reddit.com/r/SaaS/comments/1yummzq/a_customer_emailed_me_on_christmas_morning_and_it/",
+          "metric": 5,
           "meta": {
-            "comments": 14,
-            "link": "https://i.redd.it/3hxx1uhvtr9i1.png",
-            "domain": "i.redd.it",
+            "comments": 6,
+            "link": null,
+            "domain": "self.SaaS",
             "flair": null
           },
           "days_on_list": 1

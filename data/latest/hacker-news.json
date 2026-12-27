@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-26T12:22:36.525Z",
-  "days_collected": 25,
+  "updated_at": "2026-12-27T12:37:26.758Z",
+  "days_collected": 26,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-          "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-          "metric": 40,
+          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "url": "https://eprint.iacr.org/2026/3595",
+          "metric": 89,
           "meta": {
-            "comments": 6,
-            "discussion": "https://news.ycombinator.com/item?id=51059526",
-            "by": "tuct"
+            "comments": 22,
+            "discussion": "https://news.ycombinator.com/item?id=51072633",
+            "by": "quantumauditlab"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Freenet 1.0",
-          "url": "https://freenet.org/about/news/freenet-1-0/",
-          "metric": 1215,
+          "title": "Dav1d 1.6.0 Concorde",
+          "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+          "metric": 163,
           "meta": {
-            "comments": 422,
-            "discussion": "https://news.ycombinator.com/item?id=51052051",
-            "by": "theanonymousone"
+            "comments": 34,
+            "discussion": "https://news.ycombinator.com/item?id=51071146",
+            "by": "ksec"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Ask HN: What fiction books have you been reading in 2026?",
-          "url": "https://news.ycombinator.com/item?id=51053147",
-          "metric": 463,
+          "title": "Asahi Linux Progress Linux 7.4",
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+          "metric": 90,
           "meta": {
-            "comments": 707,
-            "discussion": "https://news.ycombinator.com/item?id=51053147",
-            "by": "floweronthehill"
+            "comments": 42,
+            "discussion": "https://news.ycombinator.com/item?id=51072336",
+            "by": "hjun1052"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "End of an Era",
-          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-          "metric": 523,
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "metric": 1075,
           "meta": {
-            "comments": 463,
-            "discussion": "https://news.ycombinator.com/item?id=51054158",
-            "by": "czottmann"
+            "comments": 420,
+            "discussion": "https://news.ycombinator.com/item?id=51062875",
+            "by": "ksec"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Happy Eyeballs v3 in Firefox",
-          "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-          "metric": 85,
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "metric": 376,
           "meta": {
-            "comments": 44,
-            "discussion": "https://news.ycombinator.com/item?id=51058181",
-            "by": "doodlesdev"
+            "comments": 30,
+            "discussion": "https://news.ycombinator.com/item?id=51065904",
+            "by": "ndr"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "London's facial recognition cameras blur the lines between security and privacy",
-          "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-          "metric": 34,
+          "title": "I spent 4 days trying to fake a human mouse",
+          "url": "https://sylvestre.dev/blog/human-mouse-movement",
+          "metric": 48,
           "meta": {
-            "comments": 10,
-            "discussion": "https://news.ycombinator.com/item?id=51059804",
-            "by": "cisc"
+            "comments": 16,
+            "discussion": "https://news.ycombinator.com/item?id=51035710",
+            "by": "kugurerdem"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-          "url": "https://9mothers.com/careers",
-          "metric": 1,
+          "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+          "metric": 119,
           "meta": {
-            "comments": null,
-            "discussion": "https://news.ycombinator.com/item?id=51060154",
-            "by": "ukd1"
+            "comments": 151,
+            "discussion": "https://news.ycombinator.com/item?id=51070087",
+            "by": "gmays"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "Thin NbP wires outperform copper in computer chips",
-          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-          "metric": 96,
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "metric": 153,
           "meta": {
-            "comments": 59,
-            "discussion": "https://news.ycombinator.com/item?id=51055742",
-            "by": "rbanffy"
+            "comments": 105,
+            "discussion": "https://news.ycombinator.com/item?id=51072023",
+            "by": "DeepLogin"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "metric": 84,
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+          "metric": 75,
           "meta": {
-            "comments": 90,
-            "discussion": "https://news.ycombinator.com/item?id=51058031",
-            "by": "surprisetalk"
+            "comments": 30,
+            "discussion": "https://news.ycombinator.com/item?id=51035138",
+            "by": "luu"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Inference Cooperative",
-          "url": "https://docs.inference.coop/",
-          "metric": 388,
+          "title": "Dither is a programming language for creative coding",
+          "url": "https://dither-lang.netlify.app/",
+          "metric": 108,
           "meta": {
-            "comments": 131,
-            "discussion": "https://news.ycombinator.com/item?id=51050669",
-            "by": "ntnsndr"
+            "comments": 24,
+            "discussion": "https://news.ycombinator.com/item?id=51070142",
+            "by": "droidjj"
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-          "metric": 189,
+          "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+          "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+          "metric": 29,
           "meta": {
-            "comments": 23,
-            "discussion": "https://news.ycombinator.com/item?id=51052363",
-            "by": "tosh"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=51023882",
+            "by": "NordStreamYacht"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "A proposal for a new KDE design system",
-          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-          "metric": 253,
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "metric": 69,
           "meta": {
-            "comments": 123,
-            "discussion": "https://news.ycombinator.com/item?id=51046184",
-            "by": "luyu_wu"
+            "comments": 29,
+            "discussion": "https://news.ycombinator.com/item?id=51070459",
+            "by": "peter_d_sherman"
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "The Grug Brained Developer (2022)",
-          "url": "https://grugbrain.dev/",
-          "metric": 680,
+          "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+          "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+          "metric": 84,
           "meta": {
-            "comments": 209,
-            "discussion": "https://news.ycombinator.com/item?id=51049398",
-            "by": "tosh"
+            "comments": 7,
+            "discussion": "https://news.ycombinator.com/item?id=51070392",
+            "by": "JDDunn9"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "150 Years of the Telephone",
-          "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-          "metric": 112,
+          "title": "Stryker – What is mutation testing?",
+          "url": "https://stryker-mutator.io/docs/",
+          "metric": 57,
           "meta": {
-            "comments": 35,
-            "discussion": "https://news.ycombinator.com/item?id=51054657",
-            "by": "sohkamyung"
+            "comments": 32,
+            "discussion": "https://news.ycombinator.com/item?id=51071138",
+            "by": "doodlesdev"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "C-Portify: USB-B to USB-C conversion kit",
-          "url": "https://github.com/1c3d1v3r/C-Portify",
-          "metric": 230,
+          "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+          "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+          "metric": 330,
           "meta": {
-            "comments": 72,
-            "discussion": "https://news.ycombinator.com/item?id=51047663",
-            "by": "CTOSian"
+            "comments": 77,
+            "discussion": "https://news.ycombinator.com/item?id=51055663",
+            "by": "geox"
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "I Built a Ruby Compiler",
-          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-          "metric": 162,
+          "title": "Revisiting Windows NT circa April 1991",
+          "url": "https://www.pcjs.org/blog/2026/12/21/",
+          "metric": 75,
           "meta": {
-            "comments": 95,
-            "discussion": "https://news.ycombinator.com/item?id=51053272",
-            "by": "azhenley"
+            "comments": 21,
+            "discussion": "https://news.ycombinator.com/item?id=51033495",
+            "by": "wewewedxfgdf"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Bookworm is a 3D PDF reader",
-          "url": "https://github.com/resarytrew/bookworm",
-          "metric": 37,
+          "title": "UK Pirate Radio – Archive of British pirate radio stations",
+          "url": "https://ukpirateradio.co.uk/",
+          "metric": 204,
           "meta": {
-            "comments": 6,
-            "discussion": "https://news.ycombinator.com/item?id=51058093",
-            "by": "resarytrew"
+            "comments": 62,
+            "discussion": "https://news.ycombinator.com/item?id=51066416",
+            "by": "rdmuser"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "World's largest telescope dome perform its first half-turn",
-          "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-          "metric": 135,
+          "title": "ClassicTraffic – traffic camera timelapses from across the United States",
+          "url": "https://classictraffic.fyi/",
+          "metric": 8,
           "meta": {
-            "comments": 64,
-            "discussion": "https://news.ycombinator.com/item?id=51051998",
-            "by": "Tomte"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51044613",
+            "by": "classictraffic"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "In-browser STM32 bare metal Arduino-like IDE",
-          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-          "metric": 57,
+          "title": "Unraveling the Iridescence of Bird Feathers",
+          "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+          "metric": 3,
           "meta": {
-            "comments": 7,
-            "discussion": "https://news.ycombinator.com/item?id=51056331",
-            "by": "drozd"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51034370",
+            "by": "1659447091"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Leonard Bernstein – What is a Melody? [video]",
-          "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-          "metric": 135,
+          "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+          "url": "https://github.com/yuvadm/shrincs",
+          "metric": 17,
           "meta": {
-            "comments": 16,
-            "discussion": "https://news.ycombinator.com/item?id=51051835",
-            "by": "thunderbong"
+            "comments": 1,
+            "discussion": "https://news.ycombinator.com/item?id=51027089",
+            "by": "znano"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "Glibc cbrt is not monotonic",
-          "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-          "metric": 4,
+          "title": "The bitter lesson of biology: Compute doesn’t always win",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "metric": 413,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=51058956",
-            "by": "dankamongmen"
+            "comments": 418,
+            "discussion": "https://news.ycombinator.com/item?id=51061657",
+            "by": "JohnHammersley"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "Challenging projects every programmer should try (2019)",
-          "url": "https://austinhenley.com/blog/challengingprojects.html",
-          "metric": 213,
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "metric": 179,
           "meta": {
-            "comments": 99,
-            "discussion": "https://news.ycombinator.com/item?id=51052301",
-            "by": "azhenley"
+            "comments": 42,
+            "discussion": "https://news.ycombinator.com/item?id=51066798",
+            "by": "dguard"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "Post-Millennium Problem 1",
-          "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-          "metric": 156,
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+          "metric": 240,
           "meta": {
-            "comments": 64,
-            "discussion": "https://news.ycombinator.com/item?id=51049767",
-            "by": "lokicik"
+            "comments": 71,
+            "discussion": "https://news.ycombinator.com/item?id=51057952",
+            "by": "geox"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-          "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
-          "metric": 34,
+          "title": "He was one of the World's most wanted men. So he bought a west African country",
+          "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+          "metric": 3,
           "meta": {
             "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=51058253",
-            "by": "nalaginrut"
+            "discussion": "https://news.ycombinator.com/item?id=51072509",
+            "by": "bryanrasmussen"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "metric": 324,
+          "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+          "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
+          "metric": 42,
           "meta": {
-            "comments": 218,
-            "discussion": "https://news.ycombinator.com/item?id=51050528",
-            "by": "dmitriisn"
+            "comments": 6,
+            "discussion": "https://news.ycombinator.com/item?id=51036435",
+            "by": "giuliomagnifico"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Open-source AI backers are organizing for a Washington fight",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "metric": 1951,
+          "title": "Roughly Here: Finds where you are from network delay alone",
+          "url": "https://roughlyhere.com/",
+          "metric": 325,
           "meta": {
-            "comments": 702,
-            "discussion": "https://news.ycombinator.com/item?id=51027595",
-            "by": "jorispeeters"
+            "comments": 136,
+            "discussion": "https://news.ycombinator.com/item?id=51053815",
+            "by": "theanonymousone"
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "Shellvetica",
-          "url": "https://eieio.games/shellvetica/",
-          "metric": 1461,
+          "title": "State of Obsidian 2026",
+          "url": "https://obsidian.md/2026/",
+          "metric": 174,
           "meta": {
-            "comments": 168,
-            "discussion": "https://news.ycombinator.com/item?id=51025885",
-            "by": "samwho"
+            "comments": 96,
+            "discussion": "https://news.ycombinator.com/item?id=51067212",
+            "by": "kepano"
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-          "url": "https://github.com/daedlock/hyperbox",
-          "metric": 192,
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "metric": 206,
           "meta": {
-            "comments": 121,
-            "discussion": "https://news.ycombinator.com/item?id=51053511",
-            "by": "aiNohY6g"
+            "comments": 86,
+            "discussion": "https://news.ycombinator.com/item?id=51063954",
+            "by": "acossta"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "The Teletext Museum",
-          "url": "https://teletext.mb21.co.uk/",
-          "metric": 77,
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "metric": 68,
           "meta": {
-            "comments": 23,
-            "discussion": "https://news.ycombinator.com/item?id=51048642",
-            "by": "reqo"
+            "comments": 15,
+            "discussion": "https://news.ycombinator.com/item?id=51069516",
+            "by": "fivebuckshop"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "Evil Attractor States in LLMs",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "metric": 220,
+          "title": "We Built the Saturn V",
+          "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+          "metric": 181,
           "meta": {
-            "comments": 135,
-            "discussion": "https://news.ycombinator.com/item?id=51054983",
-            "by": "crab2"
+            "comments": 61,
+            "discussion": "https://news.ycombinator.com/item?id=51032454",
+            "by": "johnnyballgame"
           },
           "days_on_list": 1
         }
