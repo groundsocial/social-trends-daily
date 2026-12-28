@@ -6,8 +6,8 @@
   "endpoint": "applemusic.charts.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-27T12:37:26.758Z",
-  "days_collected": 26,
+  "updated_at": "2026-12-28T15:29:57.729Z",
+  "days_collected": 27,
   "groups": [
     {
       "group": "us",
@@ -29,10 +29,115 @@
               "Holiday"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 2,
+          "title": "Choosin' Texas - Ella Langley",
+          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+          "metric": null,
+          "meta": {
+            "song": "Choosin' Texas",
+            "artist": "Ella Langley",
+            "release_date": "2025-10-17",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 3,
+          "title": "In A Minute - Lil Baby",
+          "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+          "metric": null,
+          "meta": {
+            "song": "In A Minute",
+            "artist": "Lil Baby",
+            "release_date": "2022-04-08",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 4,
+          "title": "Janice STFU - Drake",
+          "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+          "metric": null,
+          "meta": {
+            "song": "Janice STFU",
+            "artist": "Drake",
+            "release_date": "2026-05-15",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 5,
+          "title": "Freestyle - Lil Baby",
+          "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+          "metric": null,
+          "meta": {
+            "song": "Freestyle",
+            "artist": "Lil Baby",
+            "release_date": "2017-12-01",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 6,
+          "title": "VOGUE (feat. Tame Impala & FKA twigs) - Don Toliver",
+          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+          "metric": null,
+          "meta": {
+            "song": "VOGUE (feat. Tame Impala & FKA twigs)",
+            "artist": "Don Toliver",
+            "release_date": "2026-12-03",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 18
+        },
+        {
+          "rank": 7,
+          "title": "WAIT FOR U (feat. Drake & Tems) - Future",
+          "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
+          "metric": null,
+          "meta": {
+            "song": "WAIT FOR U (feat. Drake & Tems)",
+            "artist": "Future",
+            "release_date": "2022-04-29",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 8,
+          "title": "the cure - Olivia Rodrigo",
+          "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+          "metric": null,
+          "meta": {
+            "song": "the cure",
+            "artist": "Olivia Rodrigo",
+            "release_date": "2026-05-22",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 20
+        },
+        {
+          "rank": 9,
           "title": "Jingle Bell Rock - Bobby Helms",
           "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
           "metric": null,
@@ -44,10 +149,115 @@
               "Holiday"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 3,
+          "rank": 10,
+          "title": "BbY WOW - KAROL G, Judeline & rusowsky",
+          "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+          "metric": null,
+          "meta": {
+            "song": "BbY WOW",
+            "artist": "KAROL G, Judeline & rusowsky",
+            "release_date": "2026-08-05",
+            "genres": [
+              "Latin"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 11,
+          "title": "Been By Now - Morgan Wallen",
+          "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+          "metric": null,
+          "meta": {
+            "song": "Been By Now",
+            "artist": "Morgan Wallen",
+            "release_date": "2026-07-24",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 23
+        },
+        {
+          "rank": 12,
+          "title": "LIKE ME (feat. 42 Dugg & Lil Baby) - Future",
+          "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
+          "metric": null,
+          "meta": {
+            "song": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+            "artist": "Future",
+            "release_date": "2022-05-02",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 24
+        },
+        {
+          "rank": 13,
+          "title": "Last Thing You Need - Morgan Wallen",
+          "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+          "metric": null,
+          "meta": {
+            "song": "Last Thing You Need",
+            "artist": "Morgan Wallen",
+            "release_date": "2026-09-17",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 14,
+          "title": "Best I Ever Had - Drake",
+          "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+          "metric": null,
+          "meta": {
+            "song": "Best I Ever Had",
+            "artist": "Drake",
+            "release_date": "2009-02-13",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 24
+        },
+        {
+          "rank": 15,
+          "title": "Marvins Room - Drake",
+          "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
+          "metric": null,
+          "meta": {
+            "song": "Marvins Room",
+            "artist": "Drake",
+            "release_date": "2011-06-28",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 18
+        },
+        {
+          "rank": 16,
+          "title": "Wicked Games - The Weeknd",
+          "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
+          "metric": null,
+          "meta": {
+            "song": "Wicked Games",
+            "artist": "The Weeknd",
+            "release_date": "2011-03-21",
+            "genres": [
+              "R&B/Soul"
+            ]
+          },
+          "days_on_list": 11
+        },
+        {
+          "rank": 17,
           "title": "Underneath the Tree - Kelly Clarkson",
           "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
           "metric": null,
@@ -59,10 +269,85 @@
               "Holiday"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 4,
+          "rank": 18,
+          "title": "stupid song - Olivia Rodrigo",
+          "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+          "metric": null,
+          "meta": {
+            "song": "stupid song",
+            "artist": "Olivia Rodrigo",
+            "release_date": "2026-06-12",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 15
+        },
+        {
+          "rank": 19,
+          "title": "deja vu - Olivia Rodrigo",
+          "url": "https://music.apple.com/us/album/deja-vu/1560735414?i=1560735548",
+          "metric": null,
+          "meta": {
+            "song": "deja vu",
+            "artist": "Olivia Rodrigo",
+            "release_date": "2021-04-01",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 20,
+          "title": "Power Trip (feat. Miguel) - J. Cole",
+          "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
+          "metric": null,
+          "meta": {
+            "song": "Power Trip (feat. Miguel)",
+            "artist": "J. Cole",
+            "release_date": "2013-02-14",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 21,
+          "title": "Housewife - Tate McRae",
+          "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
+          "metric": null,
+          "meta": {
+            "song": "Housewife",
+            "artist": "Tate McRae",
+            "release_date": "2026-10-15",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 18
+        },
+        {
+          "rank": 22,
+          "title": "Frozen - Lil Baby",
+          "url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921",
+          "metric": null,
+          "meta": {
+            "song": "Frozen",
+            "artist": "Lil Baby",
+            "release_date": "2022-04-29",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 15
+        },
+        {
+          "rank": 23,
           "title": "It's the Most Wonderful Time of the Year - Andy Williams",
           "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
           "metric": null,
@@ -74,10 +359,40 @@
               "Holiday"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 5,
+          "rank": 24,
+          "title": "March Madness - Future",
+          "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
+          "metric": null,
+          "meta": {
+            "song": "March Madness",
+            "artist": "Future",
+            "release_date": "2015-03-21",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 11
+        },
+        {
+          "rank": 25,
+          "title": "A Couple Minutes - Olivia Dean",
+          "url": "https://music.apple.com/us/album/a-couple-minutes/1817609404?i=1817609514",
+          "metric": null,
+          "meta": {
+            "song": "A Couple Minutes",
+            "artist": "Olivia Dean",
+            "release_date": "2025-09-26",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 26,
           "title": "Rockin' Around the Christmas Tree (Single) - Brenda Lee",
           "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
           "metric": null,
@@ -90,10 +405,280 @@
               "Country"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 6,
+          "rank": 27,
+          "title": "MSG (feat. SZA) - Don Toliver",
+          "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
+          "metric": null,
+          "meta": {
+            "song": "MSG (feat. SZA)",
+            "artist": "Don Toliver",
+            "release_date": "2026-12-03",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 20
+        },
+        {
+          "rank": 28,
+          "title": "Wants and Needs (feat. Lil Baby) - Drake",
+          "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
+          "metric": null,
+          "meta": {
+            "song": "Wants and Needs (feat. Lil Baby)",
+            "artist": "Drake",
+            "release_date": "2021-03-05",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 14
+        },
+        {
+          "rank": 29,
+          "title": "Kacey Talk - YoungBoy Never Broke Again",
+          "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
+          "metric": null,
+          "meta": {
+            "song": "Kacey Talk",
+            "artist": "YoungBoy Never Broke Again",
+            "release_date": "2020-08-13",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 8
+        },
+        {
+          "rank": 30,
+          "title": "Girls Need Love - Summer Walker",
+          "url": "https://music.apple.com/us/album/girls-need-love/1438765128?i=1438765134",
+          "metric": null,
+          "meta": {
+            "song": "Girls Need Love",
+            "artist": "Summer Walker",
+            "release_date": "2018-07-26",
+            "genres": [
+              "R&B/Soul"
+            ]
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 31,
+          "title": "I'M DAT N***A - Future",
+          "url": "https://music.apple.com/us/album/im-dat-n-a/1621119097?i=1621119426",
+          "metric": null,
+          "meta": {
+            "song": "I'M DAT N***A",
+            "artist": "Future",
+            "release_date": "2022-04-29",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 32,
+          "title": "Snooze - SZA",
+          "url": "https://music.apple.com/us/album/snooze/1657869377?i=1657869492",
+          "metric": null,
+          "meta": {
+            "song": "Snooze",
+            "artist": "SZA",
+            "release_date": "2022-12-08",
+            "genres": [
+              "R&B/Soul"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 33,
+          "title": "Be Her - Ella Langley",
+          "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+          "metric": null,
+          "meta": {
+            "song": "Be Her",
+            "artist": "Ella Langley",
+            "release_date": "2026-02-13",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 6
+        },
+        {
+          "rank": 34,
+          "title": "I Can't Love You Anymore - Ella Langley & Morgan Wallen",
+          "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
+          "metric": null,
+          "meta": {
+            "song": "I Can't Love You Anymore",
+            "artist": "Ella Langley & Morgan Wallen",
+            "release_date": "2026-04-24",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 35,
+          "title": "Stick Talk - Future",
+          "url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092",
+          "metric": null,
+          "meta": {
+            "song": "Stick Talk",
+            "artist": "Future",
+            "release_date": "2015-07-17",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 36,
+          "title": "Sum 2 Prove - Lil Baby",
+          "url": "https://music.apple.com/us/album/sum-2-prove/1534816297?i=1534816484",
+          "metric": null,
+          "meta": {
+            "song": "Sum 2 Prove",
+            "artist": "Lil Baby",
+            "release_date": "2020-01-10",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 37,
+          "title": "Right On - Lil Baby",
+          "url": "https://music.apple.com/us/album/right-on/1618153462?i=1618153473",
+          "metric": null,
+          "meta": {
+            "song": "Right On",
+            "artist": "Lil Baby",
+            "release_date": "2022-04-08",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 38,
+          "title": "I'm The Problem - Morgan Wallen",
+          "url": "https://music.apple.com/us/album/im-the-problem/1802103958?i=1802103970",
+          "metric": null,
+          "meta": {
+            "song": "I'm The Problem",
+            "artist": "Morgan Wallen",
+            "release_date": "2025-01-31",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 39,
+          "title": "The Christmas Song (Merry Christmas to You) - Nat \"King\" Cole",
+          "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+          "metric": null,
+          "meta": {
+            "song": "The Christmas Song (Merry Christmas to You)",
+            "artist": "Nat \"King\" Cole",
+            "release_date": "1955-11-15",
+            "genres": [
+              "Holiday"
+            ]
+          },
+          "days_on_list": 27
+        },
+        {
+          "rank": 40,
+          "title": "Solar Eclipse - Drake & Don Toliver",
+          "url": "https://music.apple.com/us/album/solar-eclipse/6818209777?i=6818209989",
+          "metric": null,
+          "meta": {
+            "song": "Solar Eclipse",
+            "artist": "Drake & Don Toliver",
+            "release_date": "2026-10-02",
+            "genres": [
+              "R&B/Soul"
+            ]
+          },
+          "days_on_list": 9
+        },
+        {
+          "rank": 41,
+          "title": "Broken Window Serenade - Whiskey Myers",
+          "url": "https://music.apple.com/us/album/broken-window-serenade/1813021356?i=1813021660",
+          "metric": null,
+          "meta": {
+            "song": "Broken Window Serenade",
+            "artist": "Whiskey Myers",
+            "release_date": "2011-04-26",
+            "genres": [
+              "Country"
+            ]
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 42,
+          "title": "Now Who - YoungBoy Never Broke Again",
+          "url": "https://music.apple.com/us/album/now-who/1713814104?i=1713814120",
+          "metric": null,
+          "meta": {
+            "song": "Now Who",
+            "artist": "YoungBoy Never Broke Again",
+            "release_date": "2023-10-26",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 43,
+          "title": "Knife Talk (feat. 21 Savage & Project Pat) - Drake",
+          "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
+          "metric": null,
+          "meta": {
+            "song": "Knife Talk (feat. 21 Savage & Project Pat)",
+            "artist": "Drake",
+            "release_date": "2021-09-03",
+            "genres": [
+              "Hip-Hop/Rap"
+            ]
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 44,
+          "title": "Broken Clocks - SZA",
+          "url": "https://music.apple.com/us/album/broken-clocks/1239976329?i=1239976610",
+          "metric": null,
+          "meta": {
+            "song": "Broken Clocks",
+            "artist": "SZA",
+            "release_date": "2017-06-02",
+            "genres": [
+              "R&B/Soul"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 45,
           "title": "Sleigh Ride - The Ronettes",
           "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
           "metric": null,
@@ -106,40 +691,25 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 7,
-          "title": "The Christmas Song (Merry Christmas to You) - Nat \"King\" Cole",
-          "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+          "rank": 46,
+          "title": "30 For 30 (with Kendrick Lamar) - SZA",
+          "url": "https://music.apple.com/us/album/30-for-30-with-kendrick-lamar/1796270264?i=1796270267",
           "metric": null,
           "meta": {
-            "song": "The Christmas Song (Merry Christmas to You)",
-            "artist": "Nat \"King\" Cole",
-            "release_date": "1955-11-15",
+            "song": "30 For 30 (with Kendrick Lamar)",
+            "artist": "SZA",
+            "release_date": "2025-02-08",
             "genres": [
-              "Holiday"
+              "R&B/Soul"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 1
         },
         {
-          "rank": 8,
-          "title": "Rudolph the Red-Nosed Reindeer - Gene Autry",
-          "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
-          "metric": null,
-          "meta": {
-            "song": "Rudolph the Red-Nosed Reindeer",
-            "artist": "Gene Autry",
-            "release_date": "1949-09-01",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 22
-        },
-        {
-          "rank": 9,
+          "rank": 47,
           "title": "Santa Tell Me - Ariana Grande",
           "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
           "metric": null,
@@ -151,631 +721,52 @@
               "Holiday"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 10,
-          "title": "A Holly Jolly Christmas (Single Version) - Burl Ives",
-          "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
+          "rank": 48,
+          "title": "Don't - Bryson Tiller",
+          "url": "https://music.apple.com/us/album/dont/1031354875?i=1031354882",
           "metric": null,
           "meta": {
-            "song": "A Holly Jolly Christmas (Single Version)",
-            "artist": "Burl Ives",
-            "release_date": "1964-11-01",
+            "song": "Don't",
+            "artist": "Bryson Tiller",
+            "release_date": "2015-05-20",
             "genres": [
-              "Holiday",
-              "Soundtrack",
-              "Singer/Songwriter"
+              "R&B/Soul"
             ]
           },
-          "days_on_list": 24
+          "days_on_list": 1
         },
         {
-          "rank": 11,
-          "title": "Let It Snow! Let It Snow! Let It Snow! - Dean Martin",
-          "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+          "rank": 49,
+          "title": "Lies (feat. Lana Del Rey) - Zach Bryan & Lana Del Rey",
+          "url": "https://music.apple.com/us/album/lies-feat-lana-del-rey/6822944288?i=6822944296",
           "metric": null,
           "meta": {
-            "song": "Let It Snow! Let It Snow! Let It Snow!",
-            "artist": "Dean Martin",
-            "release_date": "1959-11-16",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 12,
-          "title": "Last Christmas (Single Version) - Wham!",
-          "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-          "metric": null,
-          "meta": {
-            "song": "Last Christmas (Single Version)",
-            "artist": "Wham!",
-            "release_date": "1984-12-01",
-            "genres": [
-              "Holiday",
-              "Pop",
-              "Alternative"
-            ]
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 13,
-          "title": "Christmas (Baby Please Come Home) - Darlene Love",
-          "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
-          "metric": null,
-          "meta": {
-            "song": "Christmas (Baby Please Come Home)",
-            "artist": "Darlene Love",
-            "release_date": "1963-11-22",
-            "genres": [
-              "Holiday",
-              "Pop"
-            ]
-          },
-          "days_on_list": 25
-        },
-        {
-          "rank": 14,
-          "title": "Choosin' Texas - Ella Langley",
-          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-          "metric": null,
-          "meta": {
-            "song": "Choosin' Texas",
-            "artist": "Ella Langley",
-            "release_date": "2025-10-17",
+            "song": "Lies (feat. Lana Del Rey)",
+            "artist": "Zach Bryan & Lana Del Rey",
+            "release_date": "2026-10-15",
             "genres": [
               "Country"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 15,
-          "title": "Step into Christmas - Elton John",
-          "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-          "metric": null,
-          "meta": {
-            "song": "Step into Christmas",
-            "artist": "Elton John",
-            "release_date": "1973-10-05",
-            "genres": [
-              "Pop"
-            ]
-          },
-          "days_on_list": 17
-        },
-        {
-          "rank": 16,
-          "title": "Mistletoe - Justin Bieber",
-          "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
-          "metric": null,
-          "meta": {
-            "song": "Mistletoe",
-            "artist": "Justin Bieber",
-            "release_date": "2011-10-17",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 17,
-          "title": "It's Beginning to Look a Lot like Christmas - Michael Bublé",
-          "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211",
-          "metric": null,
-          "meta": {
-            "song": "It's Beginning to Look a Lot like Christmas",
-            "artist": "Michael Bublé",
-            "release_date": "2011-10-14",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 6
-        },
-        {
-          "rank": 18,
-          "title": "Please Come Home for Christmas - Eagles",
-          "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-          "metric": null,
-          "meta": {
-            "song": "Please Come Home for Christmas",
-            "artist": "Eagles",
-            "release_date": "1978-11-27",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 17
-        },
-        {
-          "rank": 19,
-          "title": "Run Rudolph Run - Chuck Berry",
-          "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
-          "metric": null,
-          "meta": {
-            "song": "Run Rudolph Run",
-            "artist": "Chuck Berry",
-            "release_date": "1958-01-01",
-            "genres": [
-              "Rock"
-            ]
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 20,
-          "title": "Like It's Christmas - Jonas Brothers",
-          "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-          "metric": null,
-          "meta": {
-            "song": "Like It's Christmas",
-            "artist": "Jonas Brothers",
-            "release_date": "2019-11-08",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 21,
-          "title": "Feliz Navidad - José Feliciano",
-          "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
-          "metric": null,
-          "meta": {
-            "song": "Feliz Navidad",
-            "artist": "José Feliciano",
-            "release_date": "1970-11-01",
-            "genres": [
-              "Holiday",
-              "Latin"
-            ]
-          },
-          "days_on_list": 16
-        },
-        {
-          "rank": 22,
-          "title": "What Christmas Means To Me - Stevie Wonder",
-          "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
-          "metric": null,
-          "meta": {
-            "song": "What Christmas Means To Me",
-            "artist": "Stevie Wonder",
-            "release_date": "1967-11-27",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 23,
-          "title": "Last Christmas - Wham!",
-          "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
-          "metric": null,
-          "meta": {
-            "song": "Last Christmas",
-            "artist": "Wham!",
-            "release_date": "1984-01-01",
-            "genres": [
-              "Pop",
-              "Dance"
-            ]
-          },
-          "days_on_list": 15
-        },
-        {
-          "rank": 24,
-          "title": "White Christmas - Bing Crosby",
-          "url": "https://music.apple.com/us/album/white-christmas/1425234668?i=1425235073",
-          "metric": null,
-          "meta": {
-            "song": "White Christmas",
-            "artist": "Bing Crosby",
-            "release_date": "1945-12-01",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 12
-        },
-        {
-          "rank": 25,
-          "title": "This Christmas - Donny Hathaway",
-          "url": "https://music.apple.com/us/album/this-christmas/281714087?i=281714391",
-          "metric": null,
-          "meta": {
-            "song": "This Christmas",
-            "artist": "Donny Hathaway",
-            "release_date": "1971-04-02",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 12
-        },
-        {
-          "rank": 26,
-          "title": "Janice STFU - Drake",
-          "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-          "metric": null,
-          "meta": {
-            "song": "Janice STFU",
-            "artist": "Drake",
-            "release_date": "2026-05-15",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 27,
-          "title": "Santa Claus Is Coming To Town - Jackson 5",
-          "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
-          "metric": null,
-          "meta": {
-            "song": "Santa Claus Is Coming To Town",
-            "artist": "Jackson 5",
-            "release_date": "1970-10-01",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 13
-        },
-        {
-          "rank": 28,
-          "title": "VOGUE (feat. Tame Impala & FKA twigs) - Don Toliver",
-          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-          "metric": null,
-          "meta": {
-            "song": "VOGUE (feat. Tame Impala & FKA twigs)",
-            "artist": "Don Toliver",
-            "release_date": "2026-12-03",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 17
-        },
-        {
-          "rank": 29,
-          "title": "In A Minute - Lil Baby",
-          "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-          "metric": null,
-          "meta": {
-            "song": "In A Minute",
-            "artist": "Lil Baby",
-            "release_date": "2022-04-08",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 30,
-          "title": "Freestyle - Lil Baby",
-          "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-          "metric": null,
-          "meta": {
-            "song": "Freestyle",
-            "artist": "Lil Baby",
-            "release_date": "2017-12-01",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 31,
-          "title": "Santa Baby (Remastered 2001) - Eartha Kitt",
-          "url": "https://music.apple.com/us/album/santa-baby-remastered-2001/348905957?i=348906128",
-          "metric": null,
-          "meta": {
-            "song": "Santa Baby (Remastered 2001)",
-            "artist": "Eartha Kitt",
-            "release_date": "1953-01-01",
-            "genres": [
-              "Jazz",
-              "Rock"
             ]
           },
           "days_on_list": 5
         },
         {
-          "rank": 32,
-          "title": "BbY WOW - KAROL G, Judeline & rusowsky",
-          "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-          "metric": null,
-          "meta": {
-            "song": "BbY WOW",
-            "artist": "KAROL G, Judeline & rusowsky",
-            "release_date": "2026-08-05",
-            "genres": [
-              "Latin"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 33,
-          "title": "Been By Now - Morgan Wallen",
-          "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-          "metric": null,
-          "meta": {
-            "song": "Been By Now",
-            "artist": "Morgan Wallen",
-            "release_date": "2026-07-24",
-            "genres": [
-              "Country"
-            ]
-          },
-          "days_on_list": 22
-        },
-        {
-          "rank": 34,
-          "title": "Officially Christmas - Dan + Shay",
-          "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
-          "metric": null,
-          "meta": {
-            "song": "Officially Christmas",
-            "artist": "Dan + Shay",
-            "release_date": "2021-07-16",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 17
-        },
-        {
-          "rank": 35,
-          "title": "Snowman - Sia",
-          "url": "https://music.apple.com/us/album/snowman/1440098012?i=1440098017",
-          "metric": null,
-          "meta": {
-            "song": "Snowman",
-            "artist": "Sia",
-            "release_date": "2017-11-09",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 36,
-          "title": "Last Thing You Need - Morgan Wallen",
-          "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-          "metric": null,
-          "meta": {
-            "song": "Last Thing You Need",
-            "artist": "Morgan Wallen",
-            "release_date": "2026-09-17",
-            "genres": [
-              "Country"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 37,
-          "title": "WAIT FOR U (feat. Drake & Tems) - Future",
-          "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
-          "metric": null,
-          "meta": {
-            "song": "WAIT FOR U (feat. Drake & Tems)",
-            "artist": "Future",
-            "release_date": "2022-04-29",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 38,
-          "title": "You Make It Feel Like Christmas (feat. Blake Shelton) - Gwen Stefani",
-          "url": "https://music.apple.com/us/album/you-make-it-feel-like-christmas-feat-blake-shelton/1536494800?i=1536494812",
-          "metric": null,
-          "meta": {
-            "song": "You Make It Feel Like Christmas (feat. Blake Shelton)",
-            "artist": "Gwen Stefani",
-            "release_date": "2017-09-22",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 9
-        },
-        {
-          "rank": 39,
-          "title": "Here Comes Santa Claus (Down Santa Claus Lane) - Doris Day",
-          "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
-          "metric": null,
-          "meta": {
-            "song": "Here Comes Santa Claus (Down Santa Claus Lane)",
-            "artist": "Doris Day",
-            "release_date": "1949-01-01",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 13
-        },
-        {
-          "rank": 40,
-          "title": "LIKE ME (feat. 42 Dugg & Lil Baby) - Future",
-          "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
-          "metric": null,
-          "meta": {
-            "song": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-            "artist": "Future",
-            "release_date": "2022-05-02",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 23
-        },
-        {
-          "rank": 41,
-          "title": "Best I Ever Had - Drake",
-          "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
-          "metric": null,
-          "meta": {
-            "song": "Best I Ever Had",
-            "artist": "Drake",
-            "release_date": "2009-02-13",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 23
-        },
-        {
-          "rank": 42,
-          "title": "Cozy Little Christmas - Katy Perry",
-          "url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636",
-          "metric": null,
-          "meta": {
-            "song": "Cozy Little Christmas",
-            "artist": "Katy Perry",
-            "release_date": "2018-11-15",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 16
-        },
-        {
-          "rank": 43,
-          "title": "Merry Christmas - Ed Sheeran & Elton John",
-          "url": "https://music.apple.com/us/album/merry-christmas/1597450880?i=1597450885",
-          "metric": null,
-          "meta": {
-            "song": "Merry Christmas",
-            "artist": "Ed Sheeran & Elton John",
-            "release_date": "2021-12-03",
-            "genres": [
-              "Holiday",
-              "Pop"
-            ]
-          },
-          "days_on_list": 9
-        },
-        {
-          "rank": 44,
-          "title": "the cure - Olivia Rodrigo",
-          "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-          "metric": null,
-          "meta": {
-            "song": "the cure",
-            "artist": "Olivia Rodrigo",
-            "release_date": "2026-05-22",
-            "genres": [
-              "Pop"
-            ]
-          },
-          "days_on_list": 19
-        },
-        {
-          "rank": 45,
-          "title": "Wicked Games - The Weeknd",
-          "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
-          "metric": null,
-          "meta": {
-            "song": "Wicked Games",
-            "artist": "The Weeknd",
-            "release_date": "2011-03-21",
-            "genres": [
-              "R&B/Soul"
-            ]
-          },
-          "days_on_list": 10
-        },
-        {
-          "rank": 46,
-          "title": "MSG (feat. SZA) - Don Toliver",
-          "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
-          "metric": null,
-          "meta": {
-            "song": "MSG (feat. SZA)",
-            "artist": "Don Toliver",
-            "release_date": "2026-12-03",
-            "genres": [
-              "Hip-Hop/Rap"
-            ]
-          },
-          "days_on_list": 19
-        },
-        {
-          "rank": 47,
-          "title": "Christmas Tree Farm - Taylor Swift",
-          "url": "https://music.apple.com/us/album/christmas-tree-farm/1490369893?i=1490369895",
-          "metric": null,
-          "meta": {
-            "song": "Christmas Tree Farm",
-            "artist": "Taylor Swift",
-            "release_date": "2019-12-06",
-            "genres": [
-              "Pop"
-            ]
-          },
-          "days_on_list": 10
-        },
-        {
-          "rank": 48,
-          "title": "Someday At Christmas - Stevie Wonder",
-          "url": "https://music.apple.com/us/album/someday-at-christmas/1749926249?i=1749926250",
-          "metric": null,
-          "meta": {
-            "song": "Someday At Christmas",
-            "artist": "Stevie Wonder",
-            "release_date": "1967-11-27",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 49,
-          "title": "I Saw Mommy Kissing Santa Claus - Jackson 5",
-          "url": "https://music.apple.com/us/album/i-saw-mommy-kissing-santa-claus/1452949481?i=1452949759",
-          "metric": null,
-          "meta": {
-            "song": "I Saw Mommy Kissing Santa Claus",
-            "artist": "Jackson 5",
-            "release_date": "1970-10-01",
-            "genres": [
-              "Holiday"
-            ]
-          },
-          "days_on_list": 4
-        },
-        {
           "rank": 50,
-          "title": "Santa, Can't You Hear Me - Kelly Clarkson & Ariana Grande",
-          "url": "https://music.apple.com/us/album/santa-cant-you-hear-me/1586039341?i=1586039529",
+          "title": "God's Plan - Drake",
+          "url": "https://music.apple.com/us/album/gods-plan/1418213110?i=1418213269",
           "metric": null,
           "meta": {
-            "song": "Santa, Can't You Hear Me",
-            "artist": "Kelly Clarkson & Ariana Grande",
-            "release_date": "2021-10-15",
+            "song": "God's Plan",
+            "artist": "Drake",
+            "release_date": "2018-01-19",
             "genres": [
-              "Holiday"
+              "Hip-Hop/Rap"
             ]
           },
-          "days_on_list": 9
+          "days_on_list": 1
         }
       ]
     },
@@ -788,6 +779,21 @@
       "items": [
         {
           "rank": 1,
+          "title": "Babydoll - Jamie Miller",
+          "url": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373",
+          "metric": null,
+          "meta": {
+            "song": "Babydoll",
+            "artist": "Jamie Miller",
+            "release_date": "2026-08-07",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 26
+        },
+        {
+          "rank": 2,
           "title": "Last Christmas (Single Version) - Wham!",
           "url": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984",
           "metric": null,
@@ -800,10 +806,10 @@
               "Alternative"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "All I Want for Christmas Is You - Mariah Carey",
           "url": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
           "metric": null,
@@ -813,10 +819,10 @@
             "release_date": "1994-10-28",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Merry Christmas Everyone - Shakin' Stevens",
           "url": "https://music.apple.com/gb/album/merry-christmas-everyone/347010666?i=347010852",
           "metric": null,
@@ -829,10 +835,10 @@
               "Rock"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Step into Christmas - Elton John",
           "url": "https://music.apple.com/gb/album/step-into-christmas/1484997755?i=1484999360",
           "metric": null,
@@ -844,10 +850,10 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Fairytale of New York (feat. Kirsty MacColl) - The Pogues",
           "url": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042",
           "metric": null,
@@ -857,10 +863,10 @@
             "release_date": "1987-11-23",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Underneath the Tree - Kelly Clarkson",
           "url": "https://music.apple.com/gb/album/underneath-the-tree/1537216364?i=1537216368",
           "metric": null,
@@ -870,10 +876,10 @@
             "release_date": "2013-10-25",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "It's the Most Wonderful Time of the Year - Andy Williams",
           "url": "https://music.apple.com/gb/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
           "metric": null,
@@ -883,10 +889,38 @@
             "release_date": "1963-10-14",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "Stop The Wedding! - Ashe",
+          "url": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687",
+          "metric": null,
+          "meta": {
+            "song": "Stop The Wedding!",
+            "artist": "Ashe",
+            "release_date": "2026-08-07",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 24
+        },
+        {
+          "rank": 10,
+          "title": "It's Beginning To Look a Lot Like Christmas - Michael Bublé",
+          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+          "metric": null,
+          "meta": {
+            "song": "It's Beginning To Look a Lot Like Christmas",
+            "artist": "Michael Bublé",
+            "release_date": "2011-10-14",
+            "genres": []
+          },
+          "days_on_list": 21
+        },
+        {
+          "rank": 11,
           "title": "One More Sleep - Leona Lewis",
           "url": "https://music.apple.com/gb/album/one-more-sleep/731437243?i=731437256",
           "metric": null,
@@ -896,23 +930,23 @@
             "release_date": "2013-11-29",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 9,
-          "title": "It's Beginning to Look a Lot like Christmas - Michael Bublé",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211",
+          "rank": 12,
+          "title": "Santa Tell Me - Ariana Grande",
+          "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982",
           "metric": null,
           "meta": {
-            "song": "It's Beginning to Look a Lot like Christmas",
-            "artist": "Michael Bublé",
-            "release_date": "2011-10-14",
+            "song": "Santa Tell Me",
+            "artist": "Ariana Grande",
+            "release_date": "2013-12-13",
             "genres": []
           },
-          "days_on_list": 6
+          "days_on_list": 27
         },
         {
-          "rank": 10,
+          "rank": 13,
           "title": "Driving Home for Christmas - Chris Rea",
           "url": "https://music.apple.com/gb/album/driving-home-for-christmas/1309541739?i=1309544023",
           "metric": null,
@@ -924,23 +958,25 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 11,
-          "title": "Santa Tell Me - Ariana Grande",
-          "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982",
+          "rank": 14,
+          "title": "Man I Need - Olivia Dean",
+          "url": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509",
           "metric": null,
           "meta": {
-            "song": "Santa Tell Me",
-            "artist": "Ariana Grande",
-            "release_date": "2013-12-13",
-            "genres": []
+            "song": "Man I Need",
+            "artist": "Olivia Dean",
+            "release_date": "2025-09-26",
+            "genres": [
+              "Pop"
+            ]
           },
-          "days_on_list": 26
+          "days_on_list": 24
         },
         {
-          "rank": 12,
+          "rank": 15,
           "title": "Do They Know It's Christmas? (1984 Version) - Band Aid",
           "url": "https://music.apple.com/gb/album/do-they-know-its-christmas-1984-version/1444400806?i=1444400808",
           "metric": null,
@@ -954,10 +990,38 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 13,
+          "rank": 16,
+          "title": "Snowman - Sia",
+          "url": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017",
+          "metric": null,
+          "meta": {
+            "song": "Snowman",
+            "artist": "Sia",
+            "release_date": "2017-11-09",
+            "genres": []
+          },
+          "days_on_list": 27
+        },
+        {
+          "rank": 17,
+          "title": "Rein Me In - Sam Fender & Olivia Dean",
+          "url": "https://music.apple.com/gb/album/rein-me-in/1820918466?i=1820918468",
+          "metric": null,
+          "meta": {
+            "song": "Rein Me In",
+            "artist": "Sam Fender & Olivia Dean",
+            "release_date": "2025-10-17",
+            "genres": [
+              "Alternative"
+            ]
+          },
+          "days_on_list": 24
+        },
+        {
+          "rank": 18,
           "title": "Merry Christmas - Ed Sheeran & Elton John",
           "url": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885",
           "metric": null,
@@ -969,10 +1033,41 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 14,
+          "rank": 19,
+          "title": "Flower In A Hurricane - Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
+          "metric": null,
+          "meta": {
+            "song": "Flower In A Hurricane",
+            "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+            "release_date": "2026-11-20",
+            "genres": [
+              "Alternative",
+              "Pop"
+            ]
+          },
+          "days_on_list": 21
+        },
+        {
+          "rank": 20,
+          "title": "Housewife - Tate McRae",
+          "url": "https://music.apple.com/gb/album/housewife/6822497770?i=6822497774",
+          "metric": null,
+          "meta": {
+            "song": "Housewife",
+            "artist": "Tate McRae",
+            "release_date": "2026-10-15",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 23
+        },
+        {
+          "rank": 21,
           "title": "Let It Snow! Let It Snow! Let It Snow! - Dean Martin",
           "url": "https://music.apple.com/gb/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
           "metric": null,
@@ -982,10 +1077,10 @@
             "release_date": "1959-11-16",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 15,
+          "rank": 22,
           "title": "Merry Xmas Everybody - Slade",
           "url": "https://music.apple.com/gb/album/merry-xmas-everybody/6781238588?i=6781238591",
           "metric": null,
@@ -997,10 +1092,26 @@
               "Rock"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 16,
+          "rank": 23,
+          "title": "Movin' To The Sun - HUGEL, Imael Angel & Ultra Naté",
+          "url": "https://music.apple.com/gb/album/movin-to-the-sun/6769069923?i=6769070199",
+          "metric": null,
+          "meta": {
+            "song": "Movin' To The Sun",
+            "artist": "HUGEL, Imael Angel & Ultra Naté",
+            "release_date": "2026-05-22",
+            "genres": [
+              "Electronic",
+              "Dance"
+            ]
+          },
+          "days_on_list": 22
+        },
+        {
+          "rank": 24,
           "title": "Sleigh Ride - The Ronettes",
           "url": "https://music.apple.com/gb/album/sleigh-ride/336036941?i=336037282",
           "metric": null,
@@ -1012,10 +1123,10 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 17,
+          "rank": 25,
           "title": "Christmas (Baby Please Come Home) - Darlene Love",
           "url": "https://music.apple.com/gb/album/christmas-baby-please-come-home/336036941?i=336037344",
           "metric": null,
@@ -1027,23 +1138,25 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 18,
-          "title": "Snowman - Sia",
-          "url": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017",
+          "rank": 26,
+          "title": "Great Expectation - SIENNA SPIRO",
+          "url": "https://music.apple.com/gb/album/great-expectation/6769552402?i=6769552411",
           "metric": null,
           "meta": {
-            "song": "Snowman",
-            "artist": "Sia",
-            "release_date": "2017-11-09",
-            "genres": []
+            "song": "Great Expectation",
+            "artist": "SIENNA SPIRO",
+            "release_date": "2026-07-02",
+            "genres": [
+              "Pop"
+            ]
           },
-          "days_on_list": 26
+          "days_on_list": 23
         },
         {
-          "rank": 19,
+          "rank": 27,
           "title": "Mistletoe - Justin Bieber",
           "url": "https://music.apple.com/gb/album/mistletoe/1440667793?i=1440667795",
           "metric": null,
@@ -1056,10 +1169,38 @@
               "Rock"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 20,
+          "rank": 28,
+          "title": "My Body Isn't Ready - sombr",
+          "url": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080",
+          "metric": null,
+          "meta": {
+            "song": "My Body Isn't Ready",
+            "artist": "sombr",
+            "release_date": "2026-06-25",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 23
+        },
+        {
+          "rank": 29,
+          "title": "Feliz Navidad - José Feliciano",
+          "url": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558",
+          "metric": null,
+          "meta": {
+            "song": "Feliz Navidad",
+            "artist": "José Feliciano",
+            "release_date": "1970-11-01",
+            "genres": []
+          },
+          "days_on_list": 27
+        },
+        {
+          "rank": 30,
           "title": "Stop the Cavalry - Jona Lewie",
           "url": "https://music.apple.com/gb/album/stop-the-cavalry/1365039535?i=1365040125",
           "metric": null,
@@ -1071,10 +1212,40 @@
               "Rock"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 21,
+          "rank": 31,
+          "title": "Music All Over Her Body - Finn Askew",
+          "url": "https://music.apple.com/gb/album/music-all-over-her-body/6831576064?i=6831576247",
+          "metric": null,
+          "meta": {
+            "song": "Music All Over Her Body",
+            "artist": "Finn Askew",
+            "release_date": "2026-09-16",
+            "genres": [
+              "Alternative"
+            ]
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 32,
+          "title": "stupid song - Olivia Rodrigo",
+          "url": "https://music.apple.com/gb/album/stupid-song/1889992111?i=1889992115",
+          "metric": null,
+          "meta": {
+            "song": "stupid song",
+            "artist": "Olivia Rodrigo",
+            "release_date": "2026-06-12",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 18
+        },
+        {
+          "rank": 33,
           "title": "Jingle Bell Rock - Bobby Helms",
           "url": "https://music.apple.com/gb/album/jingle-bell-rock/1358462130?i=1358462132",
           "metric": null,
@@ -1084,23 +1255,25 @@
             "release_date": "1957-12-02",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 22,
-          "title": "Feliz Navidad - José Feliciano",
-          "url": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558",
+          "rank": 34,
+          "title": "Choosin' Texas - Ella Langley",
+          "url": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150",
           "metric": null,
           "meta": {
-            "song": "Feliz Navidad",
-            "artist": "José Feliciano",
-            "release_date": "1970-11-01",
-            "genres": []
+            "song": "Choosin' Texas",
+            "artist": "Ella Langley",
+            "release_date": "2025-10-17",
+            "genres": [
+              "Country"
+            ]
           },
-          "days_on_list": 26
+          "days_on_list": 19
         },
         {
-          "rank": 23,
+          "rank": 35,
           "title": "Rockin' Around the Christmas Tree (Single Version) - Brenda Lee",
           "url": "https://music.apple.com/gb/album/rockin-around-the-christmas-tree-single-version/1434774684?i=1434774881",
           "metric": null,
@@ -1110,10 +1283,25 @@
             "release_date": "1991-01-01",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 24,
+          "rank": 36,
+          "title": "the cure - Olivia Rodrigo",
+          "url": "https://music.apple.com/gb/album/the-cure/1889992111?i=1889992123",
+          "metric": null,
+          "meta": {
+            "song": "the cure",
+            "artist": "Olivia Rodrigo",
+            "release_date": "2026-05-22",
+            "genres": [
+              "Pop"
+            ]
+          },
+          "days_on_list": 17
+        },
+        {
+          "rank": 37,
           "title": "Wonderful Christmastime (Edited Version) - Paul McCartney",
           "url": "https://music.apple.com/gb/album/wonderful-christmastime-edited-version/1440953750?i=1440953981",
           "metric": null,
@@ -1125,10 +1313,25 @@
               "Rock"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 25,
+          "rank": 38,
+          "title": "The Sun Will Never Settle - Kingfishr",
+          "url": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564",
+          "metric": null,
+          "meta": {
+            "song": "The Sun Will Never Settle",
+            "artist": "Kingfishr",
+            "release_date": "2026-05-26",
+            "genres": [
+              "Alternative"
+            ]
+          },
+          "days_on_list": 12
+        },
+        {
+          "rank": 39,
           "title": "I Wish It Could Be Christmas Everyday (2006 Remastered Version) - Wizzard",
           "url": "https://music.apple.com/gb/album/i-wish-it-could-be-christmas-everyday-2006-remastered/696352088?i=696354552",
           "metric": null,
@@ -1140,38 +1343,10 @@
               "Pop"
             ]
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 26,
-          "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra) - Perry Como & The Fontane Sisters",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas-with/268456140?i=268456213",
-          "metric": null,
-          "meta": {
-            "song": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
-            "artist": "Perry Como & The Fontane Sisters",
-            "release_date": "2004-11-02",
-            "genres": []
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 27,
-          "title": "Carol of the Bells - John Williams",
-          "url": "https://music.apple.com/gb/album/carol-of-the-bells/1049526462?i=1049529730",
-          "metric": null,
-          "meta": {
-            "song": "Carol of the Bells",
-            "artist": "John Williams",
-            "release_date": "1990-12-04",
-            "genres": [
-              "Soundtrack"
-            ]
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 28,
+          "rank": 40,
           "title": "Christmas Lights - Coldplay",
           "url": "https://music.apple.com/gb/album/christmas-lights/693525980?i=693526009",
           "metric": null,
@@ -1184,10 +1359,10 @@
               "Alternative"
             ]
           },
-          "days_on_list": 23
+          "days_on_list": 24
         },
         {
-          "rank": 29,
+          "rank": 41,
           "title": "Holly Jolly Christmas - Michael Bublé",
           "url": "https://music.apple.com/gb/album/holly-jolly-christmas/1831874210?i=1831874220",
           "metric": null,
@@ -1197,10 +1372,68 @@
             "release_date": "2011-10-14",
             "genres": []
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
-          "rank": 30,
+          "rank": 42,
+          "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra) - Perry Como & The Fontane Sisters",
+          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas-with/268456140?i=268456213",
+          "metric": null,
+          "meta": {
+            "song": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+            "artist": "Perry Como & The Fontane Sisters",
+            "release_date": "2004-11-02",
+            "genres": []
+          },
+          "days_on_list": 27
+        },
+        {
+          "rank": 43,
+          "title": "Carol of the Bells - John Williams",
+          "url": "https://music.apple.com/gb/album/carol-of-the-bells/1049526462?i=1049529730",
+          "metric": null,
+          "meta": {
+            "song": "Carol of the Bells",
+            "artist": "John Williams",
+            "release_date": "1990-12-04",
+            "genres": [
+              "Soundtrack"
+            ]
+          },
+          "days_on_list": 27
+        },
+        {
+          "rank": 44,
+          "title": "White Noise For Babies - White Noise",
+          "url": "https://music.apple.com/gb/album/white-noise-for-babies/370852463?i=370852475",
+          "metric": null,
+          "meta": {
+            "song": "White Noise For Babies",
+            "artist": "White Noise",
+            "release_date": "2010-06-01",
+            "genres": [
+              "Rock"
+            ]
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 45,
+          "title": "Mr. Brightside - The Killers",
+          "url": "https://music.apple.com/gb/album/mr-brightside/1526194184?i=1526194192",
+          "metric": null,
+          "meta": {
+            "song": "Mr. Brightside",
+            "artist": "The Killers",
+            "release_date": "2003-09-29",
+            "genres": [
+              "Rock"
+            ]
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 46,
           "title": "Santa Claus Is Coming To Town - Jackson 5",
           "url": "https://music.apple.com/gb/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
           "metric": null,
@@ -1210,23 +1443,26 @@
             "release_date": "1970-10-01",
             "genres": []
           },
-          "days_on_list": 25
-        },
-        {
-          "rank": 31,
-          "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet) - Frank Sinatra",
-          "url": "https://music.apple.com/gb/album/let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet/923608491?i=923608498",
-          "metric": null,
-          "meta": {
-            "song": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
-            "artist": "Frank Sinatra",
-            "release_date": "1950-01-01",
-            "genres": []
-          },
           "days_on_list": 26
         },
         {
-          "rank": 32,
+          "rank": 47,
+          "title": "Boston - STELLA LEFTY",
+          "url": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093",
+          "metric": null,
+          "meta": {
+            "song": "Boston",
+            "artist": "STELLA LEFTY",
+            "release_date": "2026-03-27",
+            "genres": [
+              "Country",
+              "Pop"
+            ]
+          },
+          "days_on_list": 10
+        },
+        {
+          "rank": 48,
           "title": "Christmas (Baby Please Come Home) - Mariah Carey",
           "url": "https://music.apple.com/gb/album/christmas-baby-please-come-home/585972750?i=585972807",
           "metric": null,
@@ -1236,263 +1472,35 @@
             "release_date": "1994-10-28",
             "genres": []
           },
-          "days_on_list": 22
-        },
-        {
-          "rank": 33,
-          "title": "Babydoll - Jamie Miller",
-          "url": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373",
-          "metric": null,
-          "meta": {
-            "song": "Babydoll",
-            "artist": "Jamie Miller",
-            "release_date": "2026-08-07",
-            "genres": [
-              "Pop"
-            ]
-          },
-          "days_on_list": 25
-        },
-        {
-          "rank": 34,
-          "title": "What Christmas Means To Me - Stevie Wonder",
-          "url": "https://music.apple.com/gb/album/what-christmas-means-to-me/1749926249?i=1749926433",
-          "metric": null,
-          "meta": {
-            "song": "What Christmas Means To Me",
-            "artist": "Stevie Wonder",
-            "release_date": "1967-11-27",
-            "genres": []
-          },
-          "days_on_list": 18
-        },
-        {
-          "rank": 35,
-          "title": "My Only Wish (This Year) - Britney Spears",
-          "url": "https://music.apple.com/gb/album/my-only-wish-this-year/1537659108?i=1537659110",
-          "metric": null,
-          "meta": {
-            "song": "My Only Wish (This Year)",
-            "artist": "Britney Spears",
-            "release_date": "2000-11-14",
-            "genres": []
-          },
-          "days_on_list": 14
-        },
-        {
-          "rank": 36,
-          "title": "Santa, Can't You Hear Me - Kelly Clarkson & Ariana Grande",
-          "url": "https://music.apple.com/gb/album/santa-cant-you-hear-me/1586039341?i=1586039529",
-          "metric": null,
-          "meta": {
-            "song": "Santa, Can't You Hear Me",
-            "artist": "Kelly Clarkson & Ariana Grande",
-            "release_date": "2021-10-15",
-            "genres": []
-          },
-          "days_on_list": 20
-        },
-        {
-          "rank": 37,
-          "title": "2000 Miles - Pretenders",
-          "url": "https://music.apple.com/gb/album/2000-miles/255900086?i=255902643",
-          "metric": null,
-          "meta": {
-            "song": "2000 Miles",
-            "artist": "Pretenders",
-            "release_date": "1984-01-21",
-            "genres": [
-              "Pop",
-              "Alternative",
-              "Rock"
-            ]
-          },
-          "days_on_list": 13
-        },
-        {
-          "rank": 38,
-          "title": "take me home (4 christmas) - Olivia Rodrigo",
-          "url": "https://music.apple.com/gb/album/take-me-home-4-christmas/6829976175?i=6829976181",
-          "metric": null,
-          "meta": {
-            "song": "take me home (4 christmas)",
-            "artist": "Olivia Rodrigo",
-            "release_date": "2026-11-05",
-            "genres": [
-              "Pop"
-            ]
-          },
-          "days_on_list": 26
-        },
-        {
-          "rank": 39,
-          "title": "Mary's Boy Child / Oh My Lord - Boney M.",
-          "url": "https://music.apple.com/gb/album/marys-boy-child-oh-my-lord/1439640317?i=1439640326",
-          "metric": null,
-          "meta": {
-            "song": "Mary's Boy Child / Oh My Lord",
-            "artist": "Boney M.",
-            "release_date": "1978-11-01",
-            "genres": []
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 40,
-          "title": "Stay Another Day - East 17",
-          "url": "https://music.apple.com/gb/album/stay-another-day/1313406909?i=1313407184",
-          "metric": null,
-          "meta": {
-            "song": "Stay Another Day",
-            "artist": "East 17",
-            "release_date": "1994-10-13",
-            "genres": [
-              "Pop"
-            ]
-          },
-          "days_on_list": 10
-        },
-        {
-          "rank": 41,
-          "title": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975) - Bruce Springsteen",
-          "url": "https://music.apple.com/gb/album/santa-claus-is-comin-to-town-live-at-c-w-post-college/299701857?i=299701862",
-          "metric": null,
-          "meta": {
-            "song": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
-            "artist": "Bruce Springsteen",
-            "release_date": "1985-01-01",
-            "genres": [
-              "Rock"
-            ]
-          },
-          "days_on_list": 12
-        },
-        {
-          "rank": 42,
-          "title": "All Alone on Christmas - Darlene Love",
-          "url": "https://music.apple.com/gb/album/all-alone-on-christmas/1541405777?i=1541406007",
-          "metric": null,
-          "meta": {
-            "song": "All Alone on Christmas",
-            "artist": "Darlene Love",
-            "release_date": "1992-02-12",
-            "genres": []
-          },
-          "days_on_list": 8
-        },
-        {
-          "rank": 43,
-          "title": "Santa Baby (Remastered 2001) - Eartha Kitt",
-          "url": "https://music.apple.com/gb/album/santa-baby-remastered-2001/348905957?i=348906128",
-          "metric": null,
-          "meta": {
-            "song": "Santa Baby (Remastered 2001)",
-            "artist": "Eartha Kitt",
-            "release_date": "1953-01-01",
-            "genres": [
-              "Jazz",
-              "Rock"
-            ]
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 44,
-          "title": "Deck the Hall - Nat \"King\" Cole",
-          "url": "https://music.apple.com/gb/album/deck-the-hall/1435551048?i=1435551063",
-          "metric": null,
-          "meta": {
-            "song": "Deck the Hall",
-            "artist": "Nat \"King\" Cole",
-            "release_date": "1959-01-01",
-            "genres": []
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 45,
-          "title": "Lonely This Christmas - Mud",
-          "url": "https://music.apple.com/gb/album/lonely-this-christmas/697229709?i=697229920",
-          "metric": null,
-          "meta": {
-            "song": "Lonely This Christmas",
-            "artist": "Mud",
-            "release_date": "1974-01-01",
-            "genres": [
-              "Pop",
-              "Rock"
-            ]
-          },
-          "days_on_list": 5
-        },
-        {
-          "rank": 46,
-          "title": "The Christmas Song (Merry Christmas to You) - Nat \"King\" Cole",
-          "url": "https://music.apple.com/gb/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-          "metric": null,
-          "meta": {
-            "song": "The Christmas Song (Merry Christmas to You)",
-            "artist": "Nat \"King\" Cole",
-            "release_date": "1955-11-15",
-            "genres": []
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 47,
-          "title": "Happy Xmas (War Is Over) [The Ultimate Mix] - John Lennon & Yoko Ono",
-          "url": "https://music.apple.com/gb/album/happy-xmas-war-is-over-the-ultimate-mix/1527740882?i=1527742022",
-          "metric": null,
-          "meta": {
-            "song": "Happy Xmas (War Is Over) [The Ultimate Mix]",
-            "artist": "John Lennon & Yoko Ono",
-            "release_date": "1971-11-24",
-            "genres": [
-              "Rock"
-            ]
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 48,
-          "title": "White Christmas - Bing Crosby",
-          "url": "https://music.apple.com/gb/album/white-christmas/1425234668?i=1425235073",
-          "metric": null,
-          "meta": {
-            "song": "White Christmas",
-            "artist": "Bing Crosby",
-            "release_date": "1945-12-01",
-            "genres": []
-          },
-          "days_on_list": 2
+          "days_on_list": 23
         },
         {
           "rank": 49,
-          "title": "Winter Wonderland (Remastered 2006) - Bing Crosby",
-          "url": "https://music.apple.com/gb/album/winter-wonderland-remastered-2006/1438300774?i=1438301150",
+          "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet) - Frank Sinatra",
+          "url": "https://music.apple.com/gb/album/let-it-snow-let-it-snow-let-it-snow-with-the-b-swanson-quartet/923608491?i=923608498",
           "metric": null,
           "meta": {
-            "song": "Winter Wonderland (Remastered 2006)",
-            "artist": "Bing Crosby",
-            "release_date": "1962-01-01",
+            "song": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+            "artist": "Frank Sinatra",
+            "release_date": "1950-01-01",
             "genres": []
           },
-          "days_on_list": 3
+          "days_on_list": 27
         },
         {
           "rank": 50,
-          "title": "Christmas Wrapping (Single Edit) - The Waitresses",
-          "url": "https://music.apple.com/gb/album/christmas-wrapping-single-edit/793046404?i=793046501",
+          "title": "Ordinary - Alex Warren",
+          "url": "https://music.apple.com/gb/album/ordinary/1793663382?i=1793663645",
           "metric": null,
           "meta": {
-            "song": "Christmas Wrapping (Single Edit)",
-            "artist": "The Waitresses",
-            "release_date": "1981-01-01",
+            "song": "Ordinary",
+            "artist": "Alex Warren",
+            "release_date": "2024-09-26",
             "genres": [
               "Pop"
             ]
           },
-          "days_on_list": 3
+          "days_on_list": 6
         }
       ]
     }

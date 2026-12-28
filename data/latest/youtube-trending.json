@@ -6,8 +6,8 @@
   "endpoint": "youtube.videos.trending",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-27T12:37:26.758Z",
-  "days_collected": 26,
+  "updated_at": "2026-12-28T15:29:57.729Z",
+  "days_collected": 27,
   "groups": [
     {
       "group": "music",
@@ -20,7 +20,7 @@
           "rank": 1,
           "title": "vintage vuitton - earfzilla",
           "url": "https://www.youtube.com/watch?v=oR30PyN0CPg",
-          "metric": 3900000,
+          "metric": 4000000,
           "meta": {
             "channel": "earfzilla",
             "channel_url": "https://www.youtube.com/channel/UCa4ifokNFQ34uIeR8QooUlQ",
@@ -28,13 +28,13 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 10
+          "days_on_list": 11
         },
         {
           "rank": 2,
           "title": "Emi Blue - LOBA (Video Oficial)",
           "url": "https://www.youtube.com/watch?v=ZOfbixoufTU",
-          "metric": 22000000,
+          "metric": 23000000,
           "meta": {
             "channel": null,
             "channel_url": null,
@@ -42,13 +42,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 18
+          "days_on_list": 19
         },
         {
           "rank": 3,
           "title": "Mack Geiger - Dying In This House (Official Video)",
           "url": "https://www.youtube.com/watch?v=9A3HjZGbu38",
-          "metric": 1300000,
+          "metric": 1400000,
           "meta": {
             "channel": "Mack Geiger",
             "channel_url": "https://www.youtube.com/channel/UC7A7--erNREgWtzUAchP4_w",
@@ -56,7 +56,7 @@
             "published": "1 month ago",
             "views_approximate": true
           },
-          "days_on_list": 25
+          "days_on_list": 26
         },
         {
           "rank": 4,
@@ -70,7 +70,7 @@
             "published": "4 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 5,
@@ -84,13 +84,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 6,
           "title": "Haute & Freddy - Film Noir (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=FeBhLqueQKY",
-          "metric": 670000,
+          "metric": 672000,
           "meta": {
             "channel": "Haute & Freddy",
             "channel_url": "https://www.youtube.com/channel/UCLziWUVJ651AEYKkZ8_unfw",
@@ -98,13 +98,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 7,
           "title": "THEKIDSZN - IMPULSIVE (OFFICIAL LYRIC VIDEO)",
           "url": "https://www.youtube.com/watch?v=gpverHkcoOY",
-          "metric": 843000,
+          "metric": 846000,
           "meta": {
             "channel": "thekidszn",
             "channel_url": "https://www.youtube.com/channel/UCN56BliYkXPkIaE8n5PhSaQ",
@@ -112,13 +112,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 8,
           "title": "ionglitch - Dr. Souse (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=Xw9KWCg_tEw",
-          "metric": 384000,
+          "metric": 388000,
           "meta": {
             "channel": "ionglitch",
             "channel_url": "https://www.youtube.com/channel/UCb1y0kj232qOIJWSfeJAE3g",
@@ -126,13 +126,13 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 9,
           "title": "Overgrown - Lay Cold (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=j8Xmnt8YESo",
-          "metric": 546000,
+          "metric": 550000,
           "meta": {
             "channel": "Overgrown",
             "channel_url": "https://www.youtube.com/channel/UCyAU0f2Zh2DbPSbdYKbgwqQ",
@@ -140,7 +140,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 10,
@@ -154,7 +154,7 @@
             "published": "2 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 11,
@@ -168,13 +168,13 @@
             "published": "5 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         },
         {
           "rank": 12,
           "title": "comehelpglo - onsra (official music video)",
           "url": "https://www.youtube.com/watch?v=9UQGXUlMYFU",
-          "metric": 1600000,
+          "metric": 1700000,
           "meta": {
             "channel": "comehelpglo",
             "channel_url": "https://www.youtube.com/channel/UCHGhHAyC4z9kU5v_P7s9w0Q",
@@ -182,7 +182,7 @@
             "published": "3 months ago",
             "views_approximate": true
           },
-          "days_on_list": 26
+          "days_on_list": 27
         }
       ]
     },
@@ -203,261 +203,177 @@
       "items": [
         {
           "rank": 1,
-          "title": "Could the U.S. Intervene in Cuba? And What's Happening on Capitol Hill",
-          "url": "https://www.youtube.com/watch?v=59H945wVKo0",
-          "metric": 1567,
+          "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be ‘foolish’ to retaliate",
+          "url": "https://www.youtube.com/watch?v=znBmEVqICtE",
+          "metric": 8660,
           "meta": {
-            "channel": "The National Desk",
-            "channel_url": "https://www.youtube.com/@TheNationalDesk",
-            "duration_seconds": 698,
-            "published": "2 hours ago",
+            "channel": "PBS NewsHour",
+            "channel_url": "https://www.youtube.com/@PBSNewsHour",
+            "duration_seconds": 184,
+            "published": "18 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "U.S. Forces spotted around Floria as tensions rise with Cuba",
-          "url": "https://www.youtube.com/watch?v=f6F3efw3sYI",
-          "metric": 10731,
+          "title": "Trump delivers remarks after US strike on Cuba.",
+          "url": "https://www.youtube.com/watch?v=TZUgJszIhcQ",
+          "metric": 27610,
           "meta": {
-            "channel": "KTVN 2 News Nevada",
-            "channel_url": "https://www.youtube.com/@KTVN2NewsNevada",
-            "duration_seconds": 102,
-            "published": "5 hours ago",
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
+            "duration_seconds": 169,
+            "published": "27 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Tensions escalate between US and Cuba; US conducts training exercises in Caribbean",
-          "url": "https://www.youtube.com/watch?v=HmR-3fJ00uE",
-          "metric": 31115,
+          "title": "U.S. military launches strike against Cuba | WESH 2 News coverage",
+          "url": "https://www.youtube.com/watch?v=i6sD7_mE1L0",
+          "metric": 3025,
           "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
-            "duration_seconds": 118,
-            "published": "6 hours ago",
+            "channel": "WESH 2 News",
+            "channel_url": "https://www.youtube.com/@WESH",
+            "duration_seconds": 585,
+            "published": "25 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "President Trump is turning up the PRESSURE on Cuba",
-          "url": "https://www.youtube.com/watch?v=p32a7jsB_U0",
-          "metric": 4653,
+          "title": "Full Trump speech at Cuba strike press conference explains why US attacked Port of Havana",
+          "url": "https://www.youtube.com/watch?v=PZflsFgS9ck",
+          "metric": 2525,
           "meta": {
-            "channel": "WLOS News 13",
-            "channel_url": "https://www.youtube.com/@ABC13Channel",
-            "duration_seconds": 111,
-            "published": "6 hours ago",
+            "channel": "USA TODAY",
+            "channel_url": "https://www.youtube.com/@USATODAY",
+            "duration_seconds": 637,
+            "published": "19 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Cuban Americans in Little Havana express renewed hope for a free Cuba",
-          "url": "https://www.youtube.com/watch?v=QWjzdjGaOrk",
-          "metric": 16008,
+          "title": "Strike on Cuba: Celebrations in Miami, world leaders react",
+          "url": "https://www.youtube.com/watch?v=22hz1DULxWA",
+          "metric": 108029,
           "meta": {
-            "channel": "CBS Miami",
-            "channel_url": "https://www.youtube.com/@CBSMiami",
-            "duration_seconds": 111,
-            "published": "7 hours ago",
+            "channel": "ABC7",
+            "channel_url": "https://www.youtube.com/@ABC7",
+            "duration_seconds": 254,
+            "published": "45 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Cubans on edge after U.S. warships spotted",
-          "url": "https://www.youtube.com/watch?v=dkK0Xkp3Dbk",
-          "metric": 43995,
+          "title": "Trump explains 'precision' strike on drone-armed Cuba",
+          "url": "https://www.youtube.com/watch?v=XCgwi3QXAFI",
+          "metric": 2536,
           "meta": {
-            "channel": "NBC News",
-            "channel_url": "https://www.youtube.com/@NBCNews",
-            "duration_seconds": 65,
-            "published": "8 hours ago",
+            "channel": "WPLG Local 10",
+            "channel_url": "https://www.youtube.com/@WPLGLocal10",
+            "duration_seconds": 648,
+            "published": "19 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "U.S. military activity draws attention near Cuba",
-          "url": "https://www.youtube.com/watch?v=nj2qrTYvMyo",
-          "metric": 5580,
+          "title": "US launches strikes on Cuba, here's what to know",
+          "url": "https://www.youtube.com/watch?v=O7KlNilO9HU",
+          "metric": 2924,
           "meta": {
-            "channel": "THV11",
-            "channel_url": "https://www.youtube.com/@thv11",
-            "duration_seconds": 106,
-            "published": "8 hours ago",
+            "channel": "KREM 2 News",
+            "channel_url": "https://www.youtube.com/@KREM2NewsSpokane",
+            "duration_seconds": 101,
+            "published": "23 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "WATCH: Cruise ship passenger captures video of US warship seen off Cuba’s coast amid economic war",
-          "url": "https://www.youtube.com/watch?v=yD222LtpIs8",
-          "metric": 26238,
+          "title": "Markets react to U.S. strikes against Cuba",
+          "url": "https://www.youtube.com/watch?v=2Bq7wrh7Q9A",
+          "metric": 3501,
           "meta": {
-            "channel": "KENS 5: Your San Antonio News Source",
-            "channel_url": "https://www.youtube.com/@kens5",
-            "duration_seconds": 114,
-            "published": "8 hours ago",
+            "channel": "CBS News",
+            "channel_url": "https://www.youtube.com/@CBSNews",
+            "duration_seconds": 178,
+            "published": "26 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "U.S. military movements near Cuba raise concerns over possible action",
-          "url": "https://www.youtube.com/watch?v=hh5-v4WM0oE",
-          "metric": 59926,
+          "title": "US launches strike against Cuba",
+          "url": "https://www.youtube.com/watch?v=B9YF7ejRxLo",
+          "metric": 1611,
           "meta": {
-            "channel": "WPLG Local 10",
-            "channel_url": "https://www.youtube.com/@WPLGLocal10",
-            "duration_seconds": 171,
-            "published": "9 hours ago",
+            "channel": "FOX 11 Los Angeles",
+            "channel_url": "https://www.youtube.com/@Foxla",
+            "duration_seconds": 132,
+            "published": "20 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Tensions between U.S., Cuba continue to rise",
-          "url": "https://www.youtube.com/watch?v=a0Xbbx65ReQ",
-          "metric": 72155,
+          "title": "Cuban Military Facility Reduced to Rubble After Trump’s Overnight US Airstrikes on Havana",
+          "url": "https://www.youtube.com/watch?v=8smZexo-vCY",
+          "metric": 26171,
           "meta": {
-            "channel": "CBS Evening News",
-            "channel_url": "https://www.youtube.com/@CBSEveningNews",
-            "duration_seconds": 138,
-            "published": "10 hours ago",
+            "channel": "New York Post",
+            "channel_url": "https://www.youtube.com/@nypost",
+            "duration_seconds": 149,
+            "published": "45 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "US warship spotted near Cuba amid rising tensions",
-          "url": "https://www.youtube.com/watch?v=r5YfBP3BiPc",
-          "metric": 13040,
+          "title": "'DESTABILIZING and SCARY moment': REACTION to U.S. striking Cuba",
+          "url": "https://www.youtube.com/watch?v=xwxuqb5vMyo",
+          "metric": 35432,
           "meta": {
-            "channel": "WQAD News 8",
-            "channel_url": "https://www.youtube.com/@Wqadnews8",
-            "duration_seconds": 99,
-            "published": "10 hours ago",
+            "channel": "MS NOW",
+            "channel_url": "https://www.youtube.com/@msnow",
+            "duration_seconds": 666,
+            "published": "48 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "US Navy warship SPOTTED just miles off of Cuba’s coast",
-          "url": "https://www.youtube.com/watch?v=0Cw5PBUDX2o",
-          "metric": 136915,
+          "title": "Cuban resistance group issues statement after US military strikes",
+          "url": "https://www.youtube.com/watch?v=Bu8MnLhOKc0",
+          "metric": 3662,
           "meta": {
-            "channel": "Fox News",
-            "channel_url": "https://www.youtube.com/@FoxNews",
-            "duration_seconds": 419,
-            "published": "11 hours ago",
+            "channel": "WCNC",
+            "channel_url": "https://www.youtube.com/@WCNC",
+            "duration_seconds": 259,
+            "published": "41 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "LIVE: Dateline 24/7",
-          "url": "https://www.youtube.com/watch?v=wJz2hdgnIlA",
-          "metric": 3476,
-          "meta": {
-            "channel": "Dateline NBC",
-            "channel_url": "https://www.youtube.com/@DatelineNBC",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 22
-        },
-        {
-          "rank": 14,
-          "title": "LIVE: ABC 7 New York Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
-          "metric": 1499,
-          "meta": {
-            "channel": "Eyewitness News ABC7NY",
-            "channel_url": "https://www.youtube.com/@abc7NY",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 23
-        },
-        {
-          "rank": 15,
-          "title": "Local & National News Updates | North Carolina Forecast & What's #trending",
-          "url": "https://www.youtube.com/watch?v=PeTHS4MivaE",
-          "metric": 834,
-          "meta": {
-            "channel": "WRAL",
-            "channel_url": "https://www.youtube.com/@WRAL5",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 23
-        },
-        {
-          "rank": 16,
-          "title": "Local 10 News South Florida, Miami, Fort Lauderdale and the Keys",
-          "url": "https://www.youtube.com/watch?v=fPQYv3QD4_I",
-          "metric": 1042,
-          "meta": {
-            "channel": "WPLG Local 10",
-            "channel_url": "https://www.youtube.com/@WPLGLocal10",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 19
-        },
-        {
-          "rank": 17,
-          "title": "LIVE: 6abc Philadelphia",
-          "url": "https://www.youtube.com/watch?v=sNi1KbGCJ3o",
-          "metric": 549,
-          "meta": {
-            "channel": "6abc Philadelphia",
-            "channel_url": "https://www.youtube.com/@6abcActionNews",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 16
-        },
-        {
-          "rank": 18,
-          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
-          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "metric": 757,
-          "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 19,
-          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
-          "metric": 923,
+          "title": "LIVE: U.S. launched \"precision strike\" against Cuba, President Trump says l ABC News Special Report",
+          "url": "https://www.youtube.com/watch?v=l5I_6Ls1cLE",
+          "metric": 20679,
           "meta": {
             "channel": "ABC News",
             "channel_url": "https://www.youtube.com/@ABCNews",
@@ -465,83 +381,41 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 24
+          "days_on_list": 1
         },
         {
-          "rank": 20,
-          "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts",
-          "url": "https://www.youtube.com/watch?v=wt6SIE7BXS8",
-          "metric": 541,
+          "rank": 14,
+          "title": "LIVE: Trump speaks after US launched strikes on Cuba",
+          "url": "https://www.youtube.com/watch?v=_zXrsrb_Z1k",
+          "metric": 29471,
           "meta": {
-            "channel": "FOX Weather",
-            "channel_url": "https://www.youtube.com/@Foxweather",
+            "channel": "Associated Press",
+            "channel_url": "https://www.youtube.com/@AssociatedPress",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 24
+          "days_on_list": 1
         },
         {
-          "rank": 21,
-          "title": "LIVE: News 12 New York — Breaking News, Weather & Local Stories (NY, NJ, CT)",
-          "url": "https://www.youtube.com/watch?v=JEtvLd4B-AY",
-          "metric": 494,
+          "rank": 15,
+          "title": "LIVE NEWS: Trump delivers remarks after US strike on Cuba",
+          "url": "https://www.youtube.com/watch?v=cnHkblaYb48",
+          "metric": 14023,
           "meta": {
-            "channel": "News 12",
-            "channel_url": "https://www.youtube.com/@news12",
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 20
+          "days_on_list": 1
         },
         {
-          "rank": 22,
-          "title": "ABC13 Houston | Live Local News and Weather",
-          "url": "https://www.youtube.com/watch?v=1fcNf0CnHb8",
-          "metric": 503,
-          "meta": {
-            "channel": "ABC13 Houston",
-            "channel_url": "https://www.youtube.com/@ABC13Houston",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 23
-        },
-        {
-          "rank": 23,
-          "title": "Bloomberg Business News Live",
-          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
-          "metric": 1326,
-          "meta": {
-            "channel": "Bloomberg Television",
-            "channel_url": "https://www.youtube.com/@markets",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 19
-        },
-        {
-          "rank": 24,
-          "title": "CNN Headlines: 24/7 Live News",
-          "url": "https://www.youtube.com/watch?v=GotlA1KKWoo",
-          "metric": 1370,
-          "meta": {
-            "channel": "CNN",
-            "channel_url": "https://www.youtube.com/@CNN",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 24
-        },
-        {
-          "rank": 25,
-          "title": "LIVE: NBC News NOW",
-          "url": "https://www.youtube.com/watch?v=NgpfFUWr7Z0",
-          "metric": 604,
+          "rank": 16,
+          "title": "SPECIAL REPORT: President Trump holds news conference on 'precision strike' on Cuba | NBC News Now",
+          "url": "https://www.youtube.com/watch?v=EwXNAwQ4c6k",
+          "metric": 11025,
           "meta": {
             "channel": "NBC News",
             "channel_url": "https://www.youtube.com/@NBCNews",
@@ -549,16 +423,142 @@
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 9
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
+          "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes",
+          "url": "https://www.youtube.com/watch?v=ZE3fs4a_J-s",
+          "metric": 11410,
+          "meta": {
+            "channel": "Fox News",
+            "channel_url": "https://www.youtube.com/@FoxNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 18,
+          "title": "Bloomberg Business News Live",
+          "url": "https://www.youtube.com/watch?v=QB5BNdBFujE",
+          "metric": 11360,
+          "meta": {
+            "channel": "Bloomberg Television",
+            "channel_url": "https://www.youtube.com/@markets",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 20
+        },
+        {
+          "rank": 19,
+          "title": "LIVE: Trump addresses nation hours after U.S. launches military strike on Cuba",
+          "url": "https://www.youtube.com/watch?v=UT7LpgI4mJI",
+          "metric": 7361,
+          "meta": {
+            "channel": "MS NOW",
+            "channel_url": "https://www.youtube.com/@msnow",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 20,
+          "title": "WATCH LIVE: Trump holds news conference after U.S. military strike on Cuba",
+          "url": "https://www.youtube.com/watch?v=Ho4Ssoa82gs",
+          "metric": 5360,
+          "meta": {
+            "channel": "PBS NewsHour",
+            "channel_url": "https://www.youtube.com/@PBSNewsHour",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 21,
+          "title": "Live: President Trump speaks on Cuba strikes",
+          "url": "https://www.youtube.com/watch?v=MDp1tyqdWc8",
+          "metric": 8458,
+          "meta": {
+            "channel": "CNN",
+            "channel_url": "https://www.youtube.com/@CNN",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 22,
+          "title": "LIVE NEWS: LiveNOW FOX 24/7 LIVE STREAM",
+          "url": "https://www.youtube.com/watch?v=C96oohpWBGw",
+          "metric": 4907,
+          "meta": {
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 25
+        },
+        {
+          "rank": 23,
+          "title": "LIVE: ABC News Live - Monday, December 28",
+          "url": "https://www.youtube.com/watch?v=nvlsWI8ijjo",
+          "metric": 4568,
+          "meta": {
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 24,
+          "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
+          "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s",
+          "metric": 4618,
+          "meta": {
+            "channel": "LiveNOW from FOX",
+            "channel_url": "https://www.youtube.com/@livenowfox",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 25,
+          "title": "President Donald Trump on Strikes Against Cuba",
+          "url": "https://www.youtube.com/watch?v=_pUXawZmqKA",
+          "metric": 4461,
+          "meta": {
+            "channel": "C-SPAN",
+            "channel_url": "https://www.youtube.com/@CSPAN",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "LIVE UPDATES: NFL investigating play by Packers' Zaire Franklin that injured Bears' Kyle Monangai",
-          "url": "https://www.youtube.com/watch?v=sj2cWegO1OU",
-          "metric": 384,
+          "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes",
+          "url": "https://www.youtube.com/watch?v=L4ASDxUD7VY",
+          "metric": 4943,
           "meta": {
-            "channel": "ABC 7 Chicago",
-            "channel_url": "https://www.youtube.com/@ABC7Chicago",
+            "channel": "Fox Business",
+            "channel_url": "https://www.youtube.com/@FoxBusiness",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -567,26 +567,26 @@
         },
         {
           "rank": 27,
-          "title": "LIVE: ABC11 Raleigh-Durham",
-          "url": "https://www.youtube.com/watch?v=ueregi3uBNQ",
-          "metric": 287,
+          "title": "President Trump holds a news conference in Florida following a U.S. strike on Cuba— 12/28/2026",
+          "url": "https://www.youtube.com/watch?v=PbYF6UP5iho",
+          "metric": 3525,
           "meta": {
-            "channel": "ABC11",
-            "channel_url": "https://www.youtube.com/@ABC11WTVD",
+            "channel": "CNBC Television",
+            "channel_url": "https://www.youtube.com/@CNBCtelevision",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
-          "url": "https://www.youtube.com/watch?v=shzHk3RKDpg",
-          "metric": 367,
+          "title": "EN VIVO: Lo último del ataque de Estados Unidos a Cuba",
+          "url": "https://www.youtube.com/watch?v=1E8VJviaH_Y",
+          "metric": 40516,
           "meta": {
-            "channel": "LiveNOW from FOX",
-            "channel_url": "https://www.youtube.com/@livenowfox",
+            "channel": "Noticias Telemundo",
+            "channel_url": "https://www.youtube.com/@noticias",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -595,96 +595,54 @@
         },
         {
           "rank": 29,
-          "title": "WINK News Live",
-          "url": "https://www.youtube.com/watch?v=mk9vPn0bEfM",
-          "metric": 239,
+          "title": "LIVE: President Trump holds press conference following U.S. strikes on Cuba | NBC News",
+          "url": "https://www.youtube.com/watch?v=LbTKros210g",
+          "metric": 2707,
           "meta": {
-            "channel": "WINK News",
-            "channel_url": "https://www.youtube.com/@WINKNewsTV",
+            "channel": "NBC News",
+            "channel_url": "https://www.youtube.com/@NBCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 10
+          "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "LIVE: NBC10 Philadelphia News 24/7 Streaming Channel",
-          "url": "https://www.youtube.com/watch?v=SDIgu9pkcMA",
-          "metric": 232,
+          "title": "Trump Just Attacked Cuba And The Reason is CRAZY + Congress Is Directly Provoking China - WTH?!",
+          "url": "https://www.youtube.com/watch?v=FpvglHGu6q0",
+          "metric": 3189,
           "meta": {
-            "channel": "NBC10 Philadelphia",
-            "channel_url": "https://www.youtube.com/@NBC10Philadelphia",
+            "channel": "Tom Bilyeu",
+            "channel_url": "https://www.youtube.com/@TomBilyeu",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 5
+          "days_on_list": 1
         },
         {
           "rank": 31,
-          "title": "LIVE NEWS: FOX LOCAL Tampa Bay 24/7 Live Stream",
-          "url": "https://www.youtube.com/watch?v=OY1dcr-zr6Q",
-          "metric": 283,
+          "title": "LIVE: Dateline 24/7",
+          "url": "https://www.youtube.com/watch?v=wJz2hdgnIlA",
+          "metric": 1449,
           "meta": {
-            "channel": "FOX 13 Tampa Bay",
-            "channel_url": "https://www.youtube.com/@fox13tampa",
+            "channel": "Dateline NBC",
+            "channel_url": "https://www.youtube.com/@DatelineNBC",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 14
+          "days_on_list": 23
         },
         {
           "rank": 32,
-          "title": "LIVE NEWS: FOX LOCAL Atlanta 24/7 Live Stream",
-          "url": "https://www.youtube.com/watch?v=egVaFAi74cI",
-          "metric": 229,
+          "title": "Bloomberg Live: Business, Finance, Earnings & Investment News | Watch 7AM - 6PM ET Weekdays",
+          "url": "https://www.youtube.com/watch?v=f39oHo6vFLg",
+          "metric": 2221,
           "meta": {
-            "channel": "FOX 5 Atlanta",
-            "channel_url": "https://www.youtube.com/@fox5atlanta",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 10
-        },
-        {
-          "rank": 33,
-          "title": "LIVE: ABC7 Eyewitness News",
-          "url": "https://www.youtube.com/watch?v=s3iVFJoxrYc",
-          "metric": 230,
-          "meta": {
-            "channel": "ABC7",
-            "channel_url": "https://www.youtube.com/@ABC7",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 20
-        },
-        {
-          "rank": 34,
-          "title": "Roland Martin Unfiltered | Black Star Network 24/7",
-          "url": "https://www.youtube.com/watch?v=FiJ_a7zHFQI",
-          "metric": 141,
-          "meta": {
-            "channel": "Roland S. Martin",
-            "channel_url": "https://www.youtube.com/@rolandsmartin",
-            "duration_seconds": null,
-            "published": null,
-            "views_approximate": false
-          },
-          "days_on_list": 12
-        },
-        {
-          "rank": 35,
-          "title": "Noticias Telemundo AHORA - Noticias en español 24/7",
-          "url": "https://www.youtube.com/watch?v=c660thEPeeY",
-          "metric": 2411,
-          "meta": {
-            "channel": "Noticias Telemundo",
-            "channel_url": "https://www.youtube.com/@noticias",
+            "channel": "Bloomberg Podcasts",
+            "channel_url": "https://www.youtube.com/@BloombergPodcasts",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
@@ -692,211 +650,253 @@
           "days_on_list": 18
         },
         {
-          "rank": 36,
-          "title": "[Station] Inside Trump's Head 24/7",
-          "url": "https://www.youtube.com/watch?v=5oSP0HpGNUQ",
-          "metric": 206,
+          "rank": 33,
+          "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+          "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
+          "metric": 2698,
           "meta": {
-            "channel": "The Daily Beast",
-            "channel_url": "https://www.youtube.com/@TheDailyBeast",
+            "channel": "ABC News",
+            "channel_url": "https://www.youtube.com/@ABCNews",
             "duration_seconds": null,
             "published": null,
             "views_approximate": false
           },
-          "days_on_list": 8
+          "days_on_list": 25
+        },
+        {
+          "rank": 34,
+          "title": "LIVE: ABC 7 New York Eyewitness News",
+          "url": "https://www.youtube.com/watch?v=VrhYz4CL70I",
+          "metric": 1644,
+          "meta": {
+            "channel": "Eyewitness News ABC7NY",
+            "channel_url": "https://www.youtube.com/@abc7NY",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 24
+        },
+        {
+          "rank": 35,
+          "title": "🚨Watch Schwab Network LIVE 🚨",
+          "url": "https://www.youtube.com/watch?v=Sj1NLE3MRI8",
+          "metric": 1764,
+          "meta": {
+            "channel": "Schwab Network",
+            "channel_url": "https://www.youtube.com/@SchwabNetwork",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 10
+        },
+        {
+          "rank": 36,
+          "title": "Watch live: Trump speaks after U.S. launches strikes on Cuba overnight",
+          "url": "https://www.youtube.com/watch?v=pa0kUoyafq8",
+          "metric": 1835,
+          "meta": {
+            "channel": "CBS News",
+            "channel_url": "https://www.youtube.com/@CBSNews",
+            "duration_seconds": null,
+            "published": null,
+            "views_approximate": false
+          },
+          "days_on_list": 1
         },
         {
           "rank": 37,
-          "title": "Protesters rally in Tel Aviv",
-          "url": "https://www.youtube.com/watch?v=PMtKSfojBWw",
-          "metric": 19613,
+          "title": "Delays, cancellations piling up as Nor'easter disrupts holiday travel",
+          "url": "https://www.youtube.com/watch?v=Jt89dqpOUZg",
+          "metric": 2242,
           "meta": {
-            "channel": "First Alert 6",
-            "channel_url": "https://www.youtube.com/@wowt6",
-            "duration_seconds": 46,
-            "published": "10 hours ago",
+            "channel": "FOX 13 Seattle",
+            "channel_url": "https://www.youtube.com/@fox13seattle",
+            "duration_seconds": 113,
+            "published": "44 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 38,
-          "title": "Anti-Eisenkot Demonstrators And Israeli Police Scuffle In Tel Aviv, Israel",
-          "url": "https://www.youtube.com/watch?v=FwcM2w1cDzs",
-          "metric": 72439,
+          "title": "News9+: Nor'easter bringing heavy rain, snow & gusty winds into NH; U.S. launches strikes on Cuba",
+          "url": "https://www.youtube.com/watch?v=rsl0eMxo2OM",
+          "metric": 1506,
           "meta": {
-            "channel": "Forbes Breaking News",
-            "channel_url": "https://www.youtube.com/@ForbesBreakingNews",
-            "duration_seconds": 196,
-            "published": "11 hours ago",
+            "channel": "WMUR-TV",
+            "channel_url": "https://www.youtube.com/@WMUR",
+            "duration_seconds": 364,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 39,
-          "title": "Protesters gather for third week of protests in Israel",
-          "url": "https://www.youtube.com/watch?v=-wKfMMAscFo",
-          "metric": 2368,
+          "title": "How NYC prepared for post-Christmas nor'easter: Flash flood plan & travel advisory",
+          "url": "https://www.youtube.com/watch?v=Q7d96BJ5ea4",
+          "metric": 2410,
           "meta": {
-            "channel": "KTVN 2 News Nevada",
-            "channel_url": "https://www.youtube.com/@KTVN2NewsNevada",
-            "duration_seconds": 23,
-            "published": "11 hours ago",
+            "channel": "FOX 5 New York",
+            "channel_url": "https://www.youtube.com/@fox5ny",
+            "duration_seconds": 281,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 40,
-          "title": "Clashes erupt between protesters and police during anti-government protest in Israel",
-          "url": "https://www.youtube.com/watch?v=UWhF3mvFKQA",
-          "metric": 152014,
+          "title": "Powerful Nor'easter causes travel snags on East Coast as West Coast sees major floods",
+          "url": "https://www.youtube.com/watch?v=pxrLLbMMTHE",
+          "metric": 1415,
           "meta": {
-            "channel": "Associated Press",
-            "channel_url": "https://www.youtube.com/@AssociatedPress",
-            "duration_seconds": 62,
-            "published": "13 hours ago",
+            "channel": "CBS Mornings",
+            "channel_url": "https://www.youtube.com/@CBSMornings",
+            "duration_seconds": 173,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 41,
-          "title": "Israel right-wing demonstrators against the new government",
-          "url": "https://www.youtube.com/watch?v=IhPVBcICKgc",
-          "metric": 820,
+          "title": "Mass. nor’easter timeline: See when damaging winds, flooding peak today",
+          "url": "https://www.youtube.com/watch?v=qxnBeP67OKE",
+          "metric": 2322,
           "meta": {
-            "channel": "KFDM YouTube",
-            "channel_url": "https://www.youtube.com/@newsonkfdm",
-            "duration_seconds": 52,
-            "published": "13 hours ago",
+            "channel": "Boston 25 News",
+            "channel_url": "https://www.youtube.com/@Boston25News",
+            "duration_seconds": 116,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 42,
-          "title": "Fireworks, Bonfires and Water Cannons as Protesters Block Tel Aviv’s Main Highway",
-          "url": "https://www.youtube.com/watch?v=nyJiTxgYQb8",
-          "metric": 13080,
+          "title": "Nor'easter storm bears down on Philly area, bringing flooding threats, flight disruptions",
+          "url": "https://www.youtube.com/watch?v=C015ZllJwoA",
+          "metric": 1363,
           "meta": {
-            "channel": "New York Post",
-            "channel_url": "https://www.youtube.com/@nypost",
-            "duration_seconds": 188,
-            "published": "15 hours ago",
+            "channel": "CBS Philadelphia",
+            "channel_url": "https://www.youtube.com/@cbsphiladelphia",
+            "duration_seconds": 529,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 43,
-          "title": "Residents of Arab village of Abu Gosh, Israel reflect on tensions amid ongoing anti-government demos",
-          "url": "https://www.youtube.com/watch?v=-mGWSKfG3Dg",
-          "metric": 7916,
+          "title": "States of emergency declared as powerful nor'easter slams I-95",
+          "url": "https://www.youtube.com/watch?v=l-YK_FeeZkw",
+          "metric": 1040,
           "meta": {
-            "channel": "AP Archive",
-            "channel_url": "https://www.youtube.com/@APArchive",
-            "duration_seconds": 208,
-            "published": "1 day ago",
+            "channel": "Good Morning America",
+            "channel_url": "https://www.youtube.com/@GMA",
+            "duration_seconds": 101,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 44,
-          "title": "Israeli police disperse anti-government protest in Jerusalem",
-          "url": "https://www.youtube.com/watch?v=t5w7fp8YTCc",
-          "metric": 10434,
+          "title": "Strong nor'easter barreling up the East Coast",
+          "url": "https://www.youtube.com/watch?v=8ITImAPcsHI",
+          "metric": 493,
           "meta": {
-            "channel": "Reuters",
-            "channel_url": "https://www.youtube.com/@Reuters",
-            "duration_seconds": 34,
-            "published": "2 days ago",
+            "channel": "WHAS11",
+            "channel_url": "https://www.youtube.com/@WHAS11News",
+            "duration_seconds": 118,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 45,
-          "title": "Israeli police BRACE for another night of protests",
-          "url": "https://www.youtube.com/watch?v=9sbe_KPGxlE",
-          "metric": 83256,
+          "title": "Nor’easter disrupts holiday flights as delays and cancellations mount",
+          "url": "https://www.youtube.com/watch?v=htVrTmWtX84",
+          "metric": 219,
           "meta": {
-            "channel": "Fox News",
-            "channel_url": "https://www.youtube.com/@FoxNews",
-            "duration_seconds": 482,
-            "published": "2 days ago",
+            "channel": "FOX 9 Minneapolis-St. Paul",
+            "channel_url": "https://www.youtube.com/@fox9",
+            "duration_seconds": 121,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 46,
-          "title": "Netanyahu says Israel protests about 'unprecedented deceit' by Eisenkot, addresses Hamas and Iran",
-          "url": "https://www.youtube.com/watch?v=H5bM8q_vyH4",
-          "metric": 42273,
+          "title": "Nasty nor'easter brings heavy rain and high winds to northeast U.S.",
+          "url": "https://www.youtube.com/watch?v=x7OFQqKc9RU",
+          "metric": 1162,
           "meta": {
-            "channel": "USA TODAY",
-            "channel_url": "https://www.youtube.com/@USATODAY",
-            "duration_seconds": 1733,
-            "published": "2 days ago",
+            "channel": "WBFF FOX45 Baltimore",
+            "channel_url": "https://www.youtube.com/@FOXBaltimore",
+            "duration_seconds": 367,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 47,
-          "title": "Pro-Netanyahu protests target Arabs",
-          "url": "https://www.youtube.com/watch?v=izvRRQr-UoY",
-          "metric": 7498,
+          "title": "Major storm prompts state of emergency in Northeast",
+          "url": "https://www.youtube.com/watch?v=oILPxCkxoVU",
+          "metric": 946,
           "meta": {
-            "channel": "Democracy Now!",
-            "channel_url": "https://www.youtube.com/@DemocracyNow",
-            "duration_seconds": 25,
-            "published": "3 days ago",
+            "channel": "WQAD News 8",
+            "channel_url": "https://www.youtube.com/@Wqadnews8",
+            "duration_seconds": 108,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 48,
-          "title": "Israelis TARGET Arab Citizens Again in Street Riots! They’re Stopped by PREGNANT ISRAELI WOMAN",
-          "url": "https://www.youtube.com/watch?v=csZWz13f-h8",
-          "metric": 204156,
+          "title": "Winter storm threatens travel for millions heading home after Christmas",
+          "url": "https://www.youtube.com/watch?v=_RmKyvlo4hA",
+          "metric": 2945,
           "meta": {
-            "channel": null,
-            "channel_url": null,
-            "duration_seconds": 1563,
-            "published": "4 days ago",
+            "channel": "KENS 5: Your San Antonio News Source",
+            "channel_url": "https://www.youtube.com/@kens5",
+            "duration_seconds": 102,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 49,
-          "title": "AccuWeather: When will the nor'easter hit and how much rain will fall?",
-          "url": "https://www.youtube.com/watch?v=69tx5GbY5zQ",
-          "metric": 305,
+          "title": "Multiple hospitalized in California Sikh temple shooting; 1 detained",
+          "url": "https://www.youtube.com/watch?v=jX1b0Y9qC8k",
+          "metric": 216,
           "meta": {
-            "channel": "Eyewitness News ABC7NY",
-            "channel_url": "https://www.youtube.com/@abc7NY",
-            "duration_seconds": 276,
-            "published": "11 minutes ago",
+            "channel": "USA TODAY",
+            "channel_url": "https://www.youtube.com/@USATODAY",
+            "duration_seconds": 32,
+            "published": "29 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 50,
-          "title": "Lingering Nor'easter To Bring Snow Through Tuesday",
-          "url": "https://www.youtube.com/watch?v=9L9hclAtYJo",
-          "metric": 295,
+          "title": "Police investigate shooting at Sikh temple in California",
+          "url": "https://www.youtube.com/watch?v=RWMqC2iPGO4",
+          "metric": 2067,
           "meta": {
-            "channel": "FOX Weather",
-            "channel_url": "https://www.youtube.com/@Foxweather",
-            "duration_seconds": 190,
-            "published": "25 minutes ago",
+            "channel": "CBS Mornings",
+            "channel_url": "https://www.youtube.com/@CBSMornings",
+            "duration_seconds": 76,
+            "published": "1 hour ago",
             "views_approximate": false
           },
           "days_on_list": 1
@@ -912,9 +912,51 @@
       "items": [
         {
           "rank": 1,
+          "title": "One Of The Greatest Matches We've Ever Had! (Bob Does Sports Vs Jackson Koivun)",
+          "url": "https://www.youtube.com/watch?v=bGL8rYw_3So",
+          "metric": 1700816,
+          "meta": {
+            "channel": "Bob Does Sports",
+            "channel_url": "https://www.youtube.com/@Bobdoessports",
+            "duration_seconds": 4636,
+            "published": "10 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 2,
+          "title": "Manchester City v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+          "url": "https://www.youtube.com/watch?v=snD7BXMRfrc",
+          "metric": 678854,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 771,
+            "published": "8 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 3,
+          "title": "Chelsea v. Aston Villa | PREMIER LEAGUE HIGHLIGHTS | 12/21/2026",
+          "url": "https://www.youtube.com/watch?v=aelJR2v5Zls",
+          "metric": 704402,
+          "meta": {
+            "channel": "NBC Sports",
+            "channel_url": "https://www.youtube.com/@NBCSports",
+            "duration_seconds": 778,
+            "published": "6 days ago",
+            "views_approximate": false
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 4,
           "title": "Manchester City v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
           "url": "https://www.youtube.com/watch?v=XD68umVcSxU",
-          "metric": 1779169,
+          "metric": 1784915,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
@@ -922,158 +964,116 @@
             "published": "2 weeks ago",
             "views_approximate": false
           },
-          "days_on_list": 13
+          "days_on_list": 14
         },
         {
-          "rank": 2,
-          "title": "One Of The Greatest Matches We've Ever Had! (Bob Does Sports Vs Jackson Koivun)",
-          "url": "https://www.youtube.com/watch?v=bGL8rYw_3So",
-          "metric": 1669996,
+          "rank": 5,
+          "title": "Tom Brady's Week 15 NFL Power Rankings",
+          "url": "https://www.youtube.com/watch?v=mR-Bo2JD79c",
+          "metric": 758603,
           "meta": {
-            "channel": "Bob Does Sports",
-            "channel_url": "https://www.youtube.com/@Bobdoessports",
-            "duration_seconds": 4636,
-            "published": "9 days ago",
+            "channel": "FOX Sports",
+            "channel_url": "https://www.youtube.com/@foxsports",
+            "duration_seconds": 355,
+            "published": "4 days ago",
             "views_approximate": false
           },
-          "days_on_list": 6
+          "days_on_list": 1
         },
         {
-          "rank": 3,
-          "title": "Deontay Wilder vs. Martin Bakole FULL Highlights | Netflix",
-          "url": "https://www.youtube.com/watch?v=d_JIPhIXIi0",
-          "metric": 5303143,
-          "meta": {
-            "channel": null,
-            "channel_url": null,
-            "duration_seconds": 175,
-            "published": "2 weeks ago",
-            "views_approximate": false
-          },
-          "days_on_list": 11
-        },
-        {
-          "rank": 4,
-          "title": "Manchester City v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
-          "url": "https://www.youtube.com/watch?v=snD7BXMRfrc",
-          "metric": 677370,
+          "rank": 6,
+          "title": "Hull City v. Tottenham Hotspur | PREMIER LEAGUE HIGHLIGHTS | 12/14/2026",
+          "url": "https://www.youtube.com/watch?v=2g95W_vWXKI",
+          "metric": 494733,
           "meta": {
             "channel": "NBC Sports",
             "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 771,
-            "published": "7 days ago",
+            "duration_seconds": 745,
+            "published": "13 days ago",
             "views_approximate": false
           },
           "days_on_list": 3
         },
         {
-          "rank": 5,
-          "title": "Chelsea v. Aston Villa | PREMIER LEAGUE HIGHLIGHTS | 12/21/2026",
-          "url": "https://www.youtube.com/watch?v=aelJR2v5Zls",
-          "metric": 698177,
-          "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 778,
-            "published": "5 days ago",
-            "views_approximate": false
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 6,
-          "title": "Liverpool v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
-          "url": "https://www.youtube.com/watch?v=AkmqbRpRQJc",
-          "metric": 499666,
-          "meta": {
-            "channel": "NBC Sports",
-            "channel_url": "https://www.youtube.com/@NBCSports",
-            "duration_seconds": 555,
-            "published": "2 weeks ago",
-            "views_approximate": false
-          },
-          "days_on_list": 6
-        },
-        {
           "rank": 7,
-          "title": "Washington’s thrilling 17-10 road upset over the Minnesota Vikings",
-          "url": "https://www.youtube.com/watch?v=wbiLqmnvdQA",
-          "metric": 152,
+          "title": "Who will the Dolphins draft with the No. 1 pick?",
+          "url": "https://www.youtube.com/watch?v=oBVRDRskgso",
+          "metric": 18,
           "meta": {
-            "channel": "FOX 5 Washington DC",
-            "channel_url": "https://www.youtube.com/@fox5dc",
-            "duration_seconds": 593,
-            "published": "50 minutes ago",
+            "channel": "Yahoo! Sports",
+            "channel_url": "https://www.youtube.com/@YahooSports",
+            "duration_seconds": 949,
+            "published": "21 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "John Harbaugh talks Christmas, kicker situation, health updates, Giants MNF matchup with Lions",
-          "url": "https://www.youtube.com/watch?v=rF3-LUGcpzc",
-          "metric": 8738,
+          "title": "How can the Patriots rebound after being shut out by the Jets?",
+          "url": "https://www.youtube.com/watch?v=SOt6gOMVl8o",
+          "metric": 18,
           "meta": {
-            "channel": "SNY",
-            "channel_url": "https://www.youtube.com/@snytv",
-            "duration_seconds": 219,
-            "published": "16 hours ago",
+            "channel": "CBS Boston",
+            "channel_url": "https://www.youtube.com/@cbsboston",
+            "duration_seconds": 452,
+            "published": "19 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Seahawks defeat Rams, 20-13, in Christmas Day grudge match",
-          "url": "https://www.youtube.com/watch?v=20vRnHC1pGM",
-          "metric": 799,
+          "title": "FIRST & 10 Postgame: Raiders  Beat Titans in Home Finale",
+          "url": "https://www.youtube.com/watch?v=CmrAeUPa2WI",
+          "metric": 2236,
           "meta": {
-            "channel": "KIRO 7 News",
-            "channel_url": "https://www.youtube.com/@kiro7",
-            "duration_seconds": 164,
-            "published": "10 hours ago",
+            "channel": "Las Vegas Review-Journal",
+            "channel_url": "https://www.youtube.com/@reviewjournal",
+            "duration_seconds": 2115,
+            "published": "9 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "INSTANT REACTION: Bruins Snap 4-Game Losing Streak",
-          "url": "https://www.youtube.com/watch?v=Ot-mS2ZlH7E",
-          "metric": 628,
+          "title": "Chiefs take down 49ers behind dominant defensive performance",
+          "url": "https://www.youtube.com/watch?v=i2L0XSFbc1I",
+          "metric": 201,
           "meta": {
-            "channel": "NESN",
-            "channel_url": "https://www.youtube.com/@NESN",
-            "duration_seconds": 638,
-            "published": "8 hours ago",
+            "channel": "KOAM News Now",
+            "channel_url": "https://www.youtube.com/@KOAMNewsNow",
+            "duration_seconds": 158,
+            "published": "10 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "POSTGAME REACTION: Pelicans lose 7th straight game, fall to Brooklyn 113-110",
-          "url": "https://www.youtube.com/watch?v=5mlEVM4cZ6k",
-          "metric": 310,
+          "title": "The Chiefs Are Back, JSN's MVP Case + NFL Week 16 Breakdown | The Domonique Foxworth Show",
+          "url": "https://www.youtube.com/watch?v=7K9ymVtaN_s",
+          "metric": 494,
           "meta": {
-            "channel": "WDSU News",
-            "channel_url": "https://www.youtube.com/@WDSU",
-            "duration_seconds": 244,
-            "published": "8 hours ago",
+            "channel": "ESPN",
+            "channel_url": "https://www.youtube.com/@espn",
+            "duration_seconds": 4408,
+            "published": "30 minutes ago",
             "views_approximate": false
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Illini players react to breakout bowl win from Dane Eisenmenger",
-          "url": "https://www.youtube.com/watch?v=PyhWuIIOxSo",
-          "metric": 312,
+          "title": "Panthers force 5 INTs in dominant victory vs lifeless Pittsburgh Steelers",
+          "url": "https://www.youtube.com/watch?v=Yx9_yI_byWc",
+          "metric": 61,
           "meta": {
-            "channel": "WCIA News",
-            "channel_url": "https://www.youtube.com/@wcia3news",
-            "duration_seconds": 113,
-            "published": "7 hours ago",
+            "channel": "WCNC",
+            "channel_url": "https://www.youtube.com/@WCNC",
+            "duration_seconds": 49,
+            "published": "2 hours ago",
             "views_approximate": false
           },
           "days_on_list": 1
