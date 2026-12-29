@@ -1986,3 +1986,79 @@ date,group,rank,title,url,metric
 2026-12-28,SaaS,8,ChatGPT sent us more visitors than Reddit and Hacker News combined,https://www.reddit.com/r/SaaS/comments/1yvjn5h/chatgpt_sent_us_more_visitors_than_reddit_and/,9
 2026-12-28,SaaS,9,"What makes something ""AI slop"" to you? I'm thinking of building one free open-source tool every week",https://www.reddit.com/r/SaaS/comments/1yvimyj/what_makes_something_ai_slop_to_you_im_thinking/,9
 2026-12-28,SaaS,10,"I'm a marketer, not an engineer. Nine months in, here's what it took to get my SaaS past MVP.",https://www.reddit.com/r/SaaS/comments/1yuz14y/im_a_marketer_not_an_engineer_nine_months_in/,9
+2026-12-29,programming,1,End Of An Era,https://www.reddit.com/r/programming/comments/1yw3ejw/end_of_an_era/,870
+2026-12-29,programming,2,Insecure RSA Keys in China's Passport-issuing certificates,https://www.reddit.com/r/programming/comments/1yw1lqs/insecure_rsa_keys_in_chinas_passportissuing/,27
+2026-12-29,programming,3,Scaling Service-to-Service Authorization at Uber,https://www.reddit.com/r/programming/comments/1yvoh4i/scaling_servicetoservice_authorization_at_uber/,23
+2026-12-29,programming,4,Right to Left Styling 101,https://www.reddit.com/r/programming/comments/1yvpiv2/right_to_left_styling_101/,12
+2026-12-29,programming,5,Our first year unbothered by leap seconds,https://www.reddit.com/r/programming/comments/1yweyj1/our_first_year_unbothered_by_leap_seconds/,7
+2026-12-29,programming,6,I friggin love CloudFlare,https://www.reddit.com/r/programming/comments/1ywbc08/i_friggin_love_cloudflare/,5
+2026-12-29,programming,7,"Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",https://www.reddit.com/r/programming/comments/1ywevff/rearchitecting_githubs_dns_building_a_simpler/,4
+2026-12-29,programming,8,Embedding libmpv inside an immediate-mode egui desktop loop: lessons from building a cross-platform Rust media client,https://www.reddit.com/r/programming/comments/1yvxnhl/embedding_libmpv_inside_an_immediatemode_egui/,2
+2026-12-29,programming,9,Special Edition: Quantum Threat Forces Global Encryption Deadlines,https://www.reddit.com/r/programming/comments/1yw8cmz/special_edition_quantum_threat_forces_global/,0
+2026-12-29,webdev,1,is it good design to keep ctrl k menu and / search separate,https://www.reddit.com/r/webdev/comments/1yvvri6/is_it_good_design_to_keep_ctrl_k_menu_and_search/,9
+2026-12-29,webdev,2,Thoughts on TanStack-Start?,https://www.reddit.com/r/webdev/comments/1yvvudv/thoughts_on_tanstackstart/,0
+2026-12-29,MachineLearning,1,Brain fog in the era of LLMs? [D],https://www.reddit.com/r/MachineLearning/comments/1yvozeo/brain_fog_in_the_era_of_llms_d/,327
+2026-12-29,MachineLearning,2,Turnseer: Achieving superhuman performance in Magic: The Gathering and Riftbound through self-play reinforcement learning [P],https://www.reddit.com/r/MachineLearning/comments/1yw1y8u/turnseer_achieving_superhuman_performance_in/,20
+2026-12-29,MachineLearning,3,P-hacking protection practise in ICML [D],https://www.reddit.com/r/MachineLearning/comments/1yvwdq7/phacking_protection_practise_in_icml_d/,20
+2026-12-29,MachineLearning,4,[R] Stem Fission: Source Separation Using Pre-learned Embeddings,https://www.reddit.com/r/MachineLearning/comments/1yvyi3o/r_stem_fission_source_separation_using_prelearned/,10
+2026-12-29,MachineLearning,5,AAAI 2027: Canadian VISA application rejected. What now? [D],https://www.reddit.com/r/MachineLearning/comments/1ywazpb/aaai_2027_canadian_visa_application_rejected_what/,5
+2026-12-29,MachineLearning,6,Training smaller ASR models to stream with stable prefixes: where does the 0.6B fall short compared to 1.7B? [R],https://www.reddit.com/r/MachineLearning/comments/1ywf87t/training_smaller_asr_models_to_stream_with_stable/,2
+2026-12-29,MachineLearning,7,Explainable multi-omics model (microbiome + diet + rare variants) for African populations: feedback welcome [R],https://www.reddit.com/r/MachineLearning/comments/1ywdmuq/explainable_multiomics_model_microbiome_diet_rare/,1
+2026-12-29,MachineLearning,8,Two-phase explainable ML for PCOS screening where ultrasound and lab tests are unaffordable [R],https://www.reddit.com/r/MachineLearning/comments/1ywdjum/twophase_explainable_ml_for_pcos_screening_where/,0
+2026-12-29,MachineLearning,9,"FlashAttention's tiled online softmax as real RTL, running in your browser [P]",https://www.reddit.com/r/MachineLearning/comments/1ywcms6/flashattentions_tiled_online_softmax_as_real_rtl/,0
+2026-12-29,MachineLearning,10,Test data selection [D],https://www.reddit.com/r/MachineLearning/comments/1yw5fhh/test_data_selection_d/,0
+2026-12-29,LocalLLaMA,1,Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture,https://www.reddit.com/r/LocalLLaMA/comments/1yw158n/yale_management_professor_american_companies_must/,1223
+2026-12-29,LocalLLaMA,2,"Moore Threads Launches China's Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5090 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That Surpasses DLSS In Quality",https://www.reddit.com/r/LocalLLaMA/comments/1yw9w4i/moore_threads_launches_chinas_fastest_gaming_gpu/,884
+2026-12-29,LocalLLaMA,3,Yet another reason to run LLMs locally,https://www.reddit.com/r/LocalLLaMA/comments/1yvsts0/yet_another_reason_to_run_llms_locally/,836
+2026-12-29,LocalLLaMA,4,Introducing Qwen4 Dynamic v3.5 Unsloth GGUFs,https://www.reddit.com/r/LocalLLaMA/comments/1yvptcd/introducing_qwen4_dynamic_v35_unsloth_ggufs/,641
+2026-12-29,LocalLLaMA,5,Mistral 5 Nano getting tired,https://www.reddit.com/r/LocalLLaMA/comments/1ywc229/mistral_5_nano_getting_tired/,592
+2026-12-29,LocalLLaMA,6,Very unpopular post: Geoffrey Hinton has no idea what he's talking about,https://www.reddit.com/r/LocalLLaMA/comments/1ywe03a/very_unpopular_post_geoffrey_hinton_has_no_idea/,331
+2026-12-29,LocalLLaMA,7,"2027, I might finally be able to cancel my Claude subscription.",https://www.reddit.com/r/LocalLLaMA/comments/1yvohqw/2027_i_might_finally_be_able_to_cancel_my_claude/,327
+2026-12-29,LocalLLaMA,8,Unpopular Opinion: I hate the new FP4-only trend.,https://www.reddit.com/r/LocalLLaMA/comments/1yvnbz7/unpopular_opinion_i_hate_the_new_fp4only_trend/,271
+2026-12-29,LocalLLaMA,9,"Introducing the LLM Roleplay & World Simulation Leaderboard (Open Weights Edition) — first benchmark that ranks LLMs on their ability to orchestrate continuous, long-context roleplay worlds with real users",https://www.reddit.com/r/LocalLLaMA/comments/1yvqgm9/introducing_the_llm_roleplay_world_simulation/,209
+2026-12-29,LocalLLaMA,10,"This has been one of the most helpful communities on Reddit. Truly, thank you all!",https://www.reddit.com/r/LocalLLaMA/comments/1yvw3nd/this_has_been_one_of_the_most_helpful_communities/,197
+2026-12-29,artificial,1,"""Everyone is building software, but no one is using it.""",https://www.reddit.com/r/artificial/comments/1yvszo3/everyone_is_building_software_but_no_one_is_using/,254
+2026-12-29,artificial,2,Claude Desktop secret device-scanning module sparks backlash,https://www.reddit.com/r/artificial/comments/1yvpqsu/claude_desktop_secret_devicescanning_module/,200
+2026-12-29,artificial,3,Perma bans by AI companies will be a huge deal in the future.,https://www.reddit.com/r/artificial/comments/1yw07mg/perma_bans_by_ai_companies_will_be_a_huge_deal_in/,59
+2026-12-29,artificial,4,"Moore Threads Launches China's Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5090 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That Surpasses DLSS In Quality",https://www.reddit.com/r/artificial/comments/1ywa69c/moore_threads_launches_chinas_fastest_gaming_gpu/,48
+2026-12-29,artificial,5,GPT-6.3 Astra beats Fable 5.2 in solve rate and cost per task according to Ramp,https://www.reddit.com/r/artificial/comments/1yvyj96/gpt63_astra_beats_fable_52_in_solve_rate_and_cost/,43
+2026-12-29,artificial,6,"Pokemon Go Was Not a CIA Project, but the Technology Behind It Was CIA-Funded",https://www.reddit.com/r/artificial/comments/1yvv0xo/pokemon_go_was_not_a_cia_project_but_the/,29
+2026-12-29,artificial,7,Post-AI tech job market,https://www.reddit.com/r/artificial/comments/1ywa9ub/postai_tech_job_market/,23
+2026-12-29,artificial,8,The AI Race: Asia Applies the Brakes While Silicon Valley Hits the Accelerator,https://www.reddit.com/r/artificial/comments/1yvqqgh/the_ai_race_asia_applies_the_brakes_while_silicon/,12
+2026-12-29,artificial,9,What do you think will actually change in AI in 2027?,https://www.reddit.com/r/artificial/comments/1ywd94c/what_do_you_think_will_actually_change_in_ai_in/,9
+2026-12-29,artificial,10,Could world models like JEPA complement language models?,https://www.reddit.com/r/artificial/comments/1yw40xp/could_world_models_like_jepa_complement_language/,8
+2026-12-29,ChatGPT,1,"Daily reset, also today.",https://www.reddit.com/r/ChatGPT/comments/1yvzu6y/daily_reset_also_today/,893
+2026-12-29,ChatGPT,2,"Been having fun with this prompt lately: ""Create a realistic depiction of what you would see if you opened the gallery on the phone of Donald Trump""",https://www.reddit.com/r/ChatGPT/comments/1yvykbz/been_having_fun_with_this_prompt_lately_create_a/,766
+2026-12-29,ChatGPT,3,What AI is gonna do,https://www.reddit.com/r/ChatGPT/comments/1yvyscs/what_ai_is_gonna_do/,614
+2026-12-29,ChatGPT,4,"Microsoft CEO admits he's not convinced AI is improving people's lives: ""I sometimes catch myself wondering whether any of this will actually leave people better off""",https://www.reddit.com/r/ChatGPT/comments/1yvw9k2/microsoft_ceo_admits_hes_not_convinced_ai_is/,463
+2026-12-29,ChatGPT,5,Here is to new beginnings,https://www.reddit.com/r/ChatGPT/comments/1yvrec2/here_is_to_new_beginnings/,352
+2026-12-29,ChatGPT,6,I think ChatGPT is resetting every day until 2027,https://www.reddit.com/r/ChatGPT/comments/1yw0dnw/i_think_chatgpt_is_resetting_every_day_until_2027/,140
+2026-12-29,ChatGPT,7,"Codex will happily generate a truckload of insecure code for me, but refuses to scan it for security holes. How the hell am I supposed to protect my own application?",https://www.reddit.com/r/ChatGPT/comments/1yvqj75/codex_will_happily_generate_a_truckload_of/,77
+2026-12-29,ChatGPT,8,Hoping the limits really do reset every day,https://www.reddit.com/r/ChatGPT/comments/1yvtvr7/hoping_the_limits_really_do_reset_every_day/,71
+2026-12-29,ChatGPT,9,"ChatGPT is becoming surprisingly personal, and I really like it",https://www.reddit.com/r/ChatGPT/comments/1yw10uq/chatgpt_is_becoming_surprisingly_personal_and_i/,65
+2026-12-29,ChatGPT,10,Asked “If you could be human for one day what would you do?”,https://www.reddit.com/r/ChatGPT/comments/1yvtznv/asked_if_you_could_be_human_for_one_day_what/,63
+2026-12-29,datascience,1,Best use of claude for Data science,https://www.reddit.com/r/datascience/comments/1yw6836/best_use_of_claude_for_data_science/,0
+2026-12-29,technology,1,Suspicious bets on Cuba strike flagged on Polymarket,https://www.reddit.com/r/technology/comments/1yvsfom/suspicious_bets_on_cuba_strike_flagged_on/,28644
+2026-12-29,technology,2,"Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",https://www.reddit.com/r/technology/comments/1yvpb9c/seagate_apologizes_for_destroying_youtubers_1000/,17966
+2026-12-29,technology,3,"Microsoft CEO admits he's not convinced AI is improving people's lives: ""I sometimes catch myself wondering whether any of this will actually leave people better off""",https://www.reddit.com/r/technology/comments/1yvs162/microsoft_ceo_admits_hes_not_convinced_ai_is/,6132
+2026-12-29,technology,4,"Meta CEO Mark Zuckerberg is building a sprawling, $100 million compound in Hawaii—complete with plans for a huge underground bunker.",https://www.reddit.com/r/technology/comments/1yvp2yl/meta_ceo_mark_zuckerberg_is_building_a_sprawling/,4430
+2026-12-29,technology,5,Netherlands bans the sale of Meta glasses,https://www.reddit.com/r/technology/comments/1ywbmz1/netherlands_bans_the_sale_of_meta_glasses/,3872
+2026-12-29,technology,6,King Charles warns AI should never 'eclipse humanity' as he breaks tradition in Christmas message,https://www.reddit.com/r/technology/comments/1yvwjki/king_charles_warns_ai_should_never_eclipse/,2514
+2026-12-29,technology,7,Sony Pictures Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement,https://www.reddit.com/r/technology/comments/1yvv14f/sony_pictures_takes_down_demon_slayer_aigenerated/,2068
+2026-12-29,technology,8,"Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",https://www.reddit.com/r/technology/comments/1yvu5h6/anthropic_disables_hidden_claude_desktop/,1911
+2026-12-29,technology,9,"Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and congressionally authorized acts of war",https://www.reddit.com/r/technology/comments/1yw3mkr/anthropic_engineer_says_claude_should_be_allowed/,1715
+2026-12-29,technology,10,"New Bill Would Force Americans to Hand Over Their Name, Phone Number, and IP Address to Download Chinese AI",https://www.reddit.com/r/technology/comments/1yw40zi/new_bill_would_force_americans_to_hand_over_their/,1316
+2026-12-29,startups,1,Early Stage Startup Wants my Brother to design and build its product’s UI Without Pay (I will not promote),https://www.reddit.com/r/startups/comments/1yw8pyx/early_stage_startup_wants_my_brother_to_design/,7
+2026-12-29,startups,2,What do you think is the biggest untapped opportunity in fintech right now? I will not promote,https://www.reddit.com/r/startups/comments/1yvvfih/what_do_you_think_is_the_biggest_untapped/,5
+2026-12-29,startups,3,25–33% equity in a €600K–€1M AI agency vs. 33% starting from scratch with engineers. Which would you choose? I will not promote,https://www.reddit.com/r/startups/comments/1ywe2pl/2533_equity_in_a_600k1m_ai_agency_vs_33_starting/,1
+2026-12-29,startups,4,Where can i find job postings? I will not promote,https://www.reddit.com/r/startups/comments/1yw5wuk/where_can_i_find_job_postings_i_will_not_promote/,0
+2026-12-29,SaaS,1,This sub is a fucking disgrace. Absolutely depressing.,https://www.reddit.com/r/SaaS/comments/1yvs0vt/this_sub_is_a_fucking_disgrace_absolutely/,482
+2026-12-29,SaaS,2,I was paying $840/year for a dashboard... the end of UI,https://www.reddit.com/r/SaaS/comments/1yvp42f/i_was_paying_840year_for_a_dashboard_the_end_of_ui/,39
+2026-12-29,SaaS,3,"Sponsored 10k USD on tutorial, got 3 Pro users | frustrating",https://www.reddit.com/r/SaaS/comments/1ywbziz/sponsored_10k_usd_on_tutorial_got_3_pro_users/,18
+2026-12-29,SaaS,4,SaaS isn't actually dead,https://www.reddit.com/r/SaaS/comments/1yw3ej1/saas_isnt_actually_dead/,18
+2026-12-29,SaaS,5,What's the best organic channel for SaaS and why?,https://www.reddit.com/r/SaaS/comments/1yvnytu/whats_the_best_organic_channel_for_saas_and_why/,16
+2026-12-29,SaaS,6,Which free app hosting plans let you charge for your SaaS?,https://www.reddit.com/r/SaaS/comments/1yvr8fn/which_free_app_hosting_plans_let_you_charge_for/,11
+2026-12-29,SaaS,7,"Is anyone actually making videos for AI search, or is it just a Google thing?",https://www.reddit.com/r/SaaS/comments/1yw7ef8/is_anyone_actually_making_videos_for_ai_search_or/,10
+2026-12-29,SaaS,8,"The longer the hustle (15 years), the greater the reward ($5M+ in annual revenue).",https://www.reddit.com/r/SaaS/comments/1ywcpuc/the_longer_the_hustle_15_years_the_greater_the/,9
+2026-12-29,SaaS,9,How do you convert free users into paying customers in a freemium SaaS?,https://www.reddit.com/r/SaaS/comments/1yw6nya/how_do_you_convert_free_users_into_paying/,7
+2026-12-29,SaaS,10,Solopreneur asking here,https://www.reddit.com/r/SaaS/comments/1yvyuxk/solopreneur_asking_here/,7
