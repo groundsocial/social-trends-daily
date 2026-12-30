@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-29T14:29:04.127Z",
-  "days_collected": 28,
+  "updated_at": "2026-12-30T13:37:24.588Z",
+  "days_collected": 29,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
-          "title": "Jake Tapper's Cuba drone report",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3feefda277dd",
-          "metric": 4149,
+          "title": "Russia strikes Ukraine before truce",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/db66e9a1eaac",
+          "metric": 202,
           "meta": {
-            "status": "trending",
+            "status": "saturating",
             "category": "politics",
-            "started_at": "2026-12-28T21:14:36.700638+00:00",
-            "description": "The CNN anchor cited an administration source tying US action on Cuba to Houthi drone threats."
+            "started_at": "2026-12-30T10:34:20.876161+00:00",
+            "description": "Russian missiles and drones hit Kyiv and other cities hours before a New Year's ceasefire, causing blackouts."
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Netanyahu official residence dispute",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f34ebdde70d6",
-          "metric": 117,
+          "title": "Meta defends Alexandr Wang's leaked remarks",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f994e1e3d22b",
+          "metric": 2168,
           "meta": {
-            "status": "trending",
-            "category": "politics",
-            "started_at": "2026-12-28T23:34:20.716369+00:00",
-            "description": "Dispute over Benjamin Netanyahu and Israel's prime ministerial residence after the Israeli election"
+            "status": "cooling",
+            "category": "science-tech",
+            "started_at": "2026-12-29T20:54:21.936543+00:00",
+            "description": "Greenoaks calls the recorded founder talk \"intentionally provocative\" after the Times reported a slur."
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "New Year's Eve welcomes 2027",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a9aa481a353f",
-          "metric": 1707,
+          "title": "Fetterman named to Foreign Relations Committee",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/15d4c0e3be6e",
+          "metric": 5341,
           "meta": {
-            "status": "trending",
-            "category": "culture",
-            "started_at": "2026-12-28T15:04:46.350619+00:00",
-            "description": "Users share holiday wishes, calendars, reading challenges, and outlooks as 2026 comes to a close."
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-29T17:44:20.710148+00:00",
+            "description": "Senate Democrats draw criticism over the assignment; users cite John Fetterman's stances on Iran and Israel."
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Neurotype test results",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2a9f7884144c",
-          "metric": 356,
+          "title": "One TV show for four days",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f5374217957c",
+          "metric": 1151,
           "meta": {
-            "status": "saturating",
-            "category": "culture",
-            "started_at": "2026-12-28T08:24:18.629940+00:00",
-            "description": "Users share their scores for autistic, ADHD, dyslexic, gifted and other traits from a viral online quiz."
+            "status": "cooling",
+            "category": "entertainment",
+            "started_at": "2026-12-29T23:34:22.945107+00:00",
+            "description": "Users pick the single series they would binge nonstop if paid $2 million to do it."
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "Mark Kelly op-ed on Cuba attack",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0efcf95997a6",
-          "metric": 2364,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-28T23:04:23.579156+00:00",
-            "description": "Sen. Mark Kelly calls Trump reckless and urges public hearings on his rationale for attacking Cuba."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "UK silence on US actions",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de7cfcb91802",
-          "metric": 157,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-29T09:04:23.903653+00:00",
-            "description": "Labour MPs and critics urge the UK government to condemn US actions they call illegal."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "J.K. Rowling and the Harry Potter show",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
-          "metric": 4562,
-          "meta": {
-            "status": "cooling",
-            "category": "entertainment",
-            "started_at": "2026-12-22T14:34:23.026983+00:00",
-            "description": "The author's website FAQ, which mentions mold and transphobia, circulates as HBO's series airs."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Pope Leo XIV has a dog",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d7fa3481f057",
-          "metric": 605,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-27T21:24:23.107366+00:00",
-            "description": "Italian media say a white chow chow puppy named Max, a gift from Peru, lives in the papal flat."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "Age yourself with a cinema",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4681a2be9b02",
-          "metric": 1074,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-28T16:54:23.631249+00:00",
-            "description": "Users share then-and-now photos of old movie theaters they visited and the films they saw there."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "Pacific storm hits the West",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
-          "metric": 221,
-          "meta": {
-            "status": "stale",
-            "category": "other",
-            "started_at": "2026-12-28T21:14:36.700638+00:00",
-            "description": "National Weather Service issues winter storm and flood watches across California, Washington, and Nevada."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
           "title": "Rubio family's Cuba exile story",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9f7fdbf00503",
-          "metric": 767,
+          "metric": 2037,
           "meta": {
             "status": "cooling",
             "category": "politics",
             "started_at": "2026-12-28T19:04:29.644519+00:00",
             "description": "Users point out that Marco Rubio's parents left Cuba in 1956, years before Castro took power."
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
-          "rank": 12,
-          "title": "Justice Department withholds Epstein files",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1a982283946d",
-          "metric": 7470,
+          "rank": 6,
+          "title": "Pacific storm hits the West",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+          "metric": 1070,
           "meta": {
             "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-20T14:47:21.725057+00:00",
-            "description": "Todd Blanche rejected Robert Garcia's Oversight Committee request for unredacted records."
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 13,
-          "title": "Trump says US \"hanging around\" Iran",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c22165976cda",
-          "metric": 1167,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-28T14:54:21.620921+00:00",
-            "description": "Donald Trump claims American forces aren't fighting and the conflict is in its \"final period.\""
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "First video game you remember",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/33447c2cfcc7",
-          "metric": 3555,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-27T14:04:24.006827+00:00",
-            "description": "Users repost a prompt sharing their earliest gaming memories, like Ecco the Dolphin and Pokémon."
+            "category": "other",
+            "started_at": "2026-12-28T21:14:36.700638+00:00",
+            "description": "National Weather Service issues winter storm and flood watches across California, Washington, and Nevada."
           },
           "days_on_list": 2
         },
         {
-          "rank": 15,
+          "rank": 7,
+          "title": "Congress presses DOJ on Epstein files",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d6c69ff21357",
+          "metric": 537,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-29T17:14:26.199218+00:00",
+            "description": "Lawmakers demand the Justice Department release unredacted Epstein records under transparency law."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Top news stories of 2026",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7b68e6ae13f3",
+          "metric": 241,
+          "meta": {
+            "status": "cooling",
+            "category": "other",
+            "started_at": "2026-12-29T21:14:20.937065+00:00",
+            "description": "Local and regional news outlets look back at their most-read and most memorable stories."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "Age yourself with a movie",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4681a2be9b02",
+          "metric": 2718,
+          "meta": {
+            "status": "cooling",
+            "category": "entertainment",
+            "started_at": "2026-12-28T16:54:23.631249+00:00",
+            "description": "Users share films they saw on the big screen, often first trips to theaters or drive-ins."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
           "title": "Week between the holidays",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
-          "metric": 15658,
+          "metric": 16623,
           "meta": {
             "status": "cooling",
             "category": "culture",
             "started_at": "2026-12-24T15:34:26.676082+00:00",
             "description": "Users describe the strange, timeless stretch after Christmas and before New Year's Day."
           },
+          "days_on_list": 2
+        },
+        {
+          "rank": 11,
+          "title": "Pope Leo urges US-Cuba talks",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97",
+          "metric": 61209,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-16T20:37:22.412521+00:00",
+            "description": "After US military strikes on the island, Pope Leo XIV calls for dialogue and respect for Cuban sovereignty."
+          },
           "days_on_list": 1
         },
         {
-          "rank": 16,
-          "title": "Trump family ties to Cuban cobalt",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6ccd367f0029",
-          "metric": 1303,
+          "rank": 12,
+          "title": "Gemini model code breach",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2b9bcd1ddd72",
+          "metric": 542,
+          "meta": {
+            "status": "stale",
+            "category": "science-tech",
+            "started_at": "2026-12-29T15:04:23.940648+00:00",
+            "description": "Google says a test environment with Gemini 4 Hydrogen and Carbon code was breached at Christmas"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 13,
+          "title": "Boreen daily trivia game",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/83893ab4ce7f",
+          "metric": 337,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2026-12-29T06:14:26.022878+00:00",
+            "description": "Users share scores from a geography quiz where rare correct answers travel further across England, Wales, or Canada."
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 14,
+          "title": "Truth Social previews court case",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3b6bd11028f9",
+          "metric": 291,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-27T18:14:21.383143+00:00",
-            "description": "Users link Trump's threats against Cuba to Donald Trump Jr.'s investment in Vulcan Elements"
+            "started_at": "2026-12-29T21:44:21.107350+00:00",
+            "description": "Judge J. Paul Oetken weighs case over paid Wall Street access to Trump's Truth Social posts"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "Neurotype test results",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2a9f7884144c",
+          "metric": 1799,
+          "meta": {
+            "status": "stale",
+            "category": "culture",
+            "started_at": "2026-12-28T08:24:18.629940+00:00",
+            "description": "Users share their scores for autistic, ADHD, dyslexic, gifted and other traits from a viral online quiz."
           },
           "days_on_list": 2
         },
         {
-          "rank": 17,
-          "title": "Ossoff seeks Rubio, Hegseth subpoenas",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/466420ca6777",
-          "metric": 510,
+          "rank": 16,
+          "title": "Carney rejects US orders",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/56e0bf0da874",
+          "metric": 192,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-28T16:04:29.175947+00:00",
-            "description": "Sen. Jon Ossoff wants Marco Rubio and Pete Hegseth to testify publicly about Cuba and Iran."
+            "started_at": "2026-12-29T16:54:21.782906+00:00",
+            "description": "Prime Minister Mark Carney says Canada now looks to NATO, not the US, as Trump strains ties."
           },
           "days_on_list": 1
         },
         {
-          "rank": 18,
-          "title": "New Polymarket accounts win Cuba bets",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/abaf07a6a0ae",
-          "metric": 677,
+          "rank": 17,
+          "title": "Netanyahu official residence dispute",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f34ebdde70d6",
+          "metric": 862,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-28T16:04:29.175947+00:00",
-            "description": "Wall Street Journal reports at least 61 new accounts placed well-timed bets on U.S. military conflict."
+            "started_at": "2026-12-28T23:34:20.716369+00:00",
+            "description": "Dispute over Benjamin Netanyahu and Israel's prime ministerial residence after the Israeli election"
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 18,
+          "title": "Report on Trump's Iran war",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/838bc5cf375a",
+          "metric": 326,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-29T13:14:25.907560+00:00",
+            "description": "Investigation says Pete Hegseth overruled Navy plans, leaving US troops and Gulf allies exposed."
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Weakness of the US Constitution",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f63030cd5ce3",
-          "metric": 313,
+          "title": "Fatal police shooting in Oregon",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/81bdf588d14d",
+          "metric": 285,
           "meta": {
             "status": "stale",
             "category": "politics",
-            "started_at": "2026-12-28T15:44:22.587648+00:00",
-            "description": "Users say alleged Trump administration violations show the Constitution lacks enforcement."
+            "started_at": "2026-12-29T01:24:21.679075+00:00",
+            "description": "Oregon State Police say Katie Timmerman was unarmed when Burns officer Dustin Beers shot her."
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Ukrainian missiles hit Bryansk plant",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2a1ded0ec886",
-          "metric": 5544,
+          "title": "Favorite fictional villains",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b35ab6bb2315",
+          "metric": 133,
           "meta": {
             "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-24T09:54:19.438666+00:00",
-            "description": "Zelenskyy says homegrown FP-5, FP-7, Neptune, and Sapsan missiles struck the Elektrodetal factory in Karachev."
+            "category": "entertainment",
+            "started_at": "2026-12-30T00:34:23.633420+00:00",
+            "description": "Users share picture grids of the antagonists they love most from movies, anime, and books."
           },
           "days_on_list": 1
         }

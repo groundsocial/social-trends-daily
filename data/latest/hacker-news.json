@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-29T14:29:04.127Z",
-  "days_collected": 28,
+  "updated_at": "2026-12-30T13:37:24.588Z",
+  "days_collected": 29,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-          "metric": 316,
+          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+          "url": "https://news.ycombinator.com/item?id=51090202",
+          "metric": 512,
           "meta": {
-            "comments": 187,
-            "discussion": "https://news.ycombinator.com/item?id=51102198",
-            "by": "g0xA52A2A"
+            "comments": 337,
+            "discussion": "https://news.ycombinator.com/item?id=51090202",
+            "by": "amarlearning"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-          "metric": 46,
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "metric": 1212,
           "meta": {
-            "comments": 15,
+            "comments": 534,
+            "discussion": "https://news.ycombinator.com/item?id=51109070",
+            "by": "MrFinch"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 3,
+          "title": "Why is it so hard to buy things that work? (2022)",
+          "url": "https://danluu.com/nothing-works/",
+          "metric": 56,
+          "meta": {
+            "comments": 32,
+            "discussion": "https://news.ycombinator.com/item?id=51102019",
+            "by": "mitxela"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 4,
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+          "metric": 109,
+          "meta": {
+            "comments": 71,
+            "discussion": "https://news.ycombinator.com/item?id=51117176",
+            "by": "hubraumhugo"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "metric": 109,
+          "meta": {
+            "comments": 39,
+            "discussion": "https://news.ycombinator.com/item?id=51115843",
+            "by": "matt_d"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 6,
+          "title": "Ask HN: Best short but information dense books?",
+          "url": "https://news.ycombinator.com/item?id=51109767",
+          "metric": 659,
+          "meta": {
+            "comments": 443,
+            "discussion": "https://news.ycombinator.com/item?id=51109767",
+            "by": "ex-aws-dude"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 7,
+          "title": "Beating Neural Nets with Code",
+          "url": "https://trinkle23897.github.io/beating-neural-nets/",
+          "metric": 168,
+          "meta": {
+            "comments": 63,
+            "discussion": "https://news.ycombinator.com/item?id=51115249",
+            "by": "piyh"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 8,
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "metric": 776,
+          "meta": {
+            "comments": 303,
+            "discussion": "https://news.ycombinator.com/item?id=51114459",
+            "by": "fireflysentinel"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 9,
+          "title": "The end of coding, and the beginning of doing",
+          "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+          "metric": 23,
+          "meta": {
+            "comments": 18,
+            "discussion": "https://news.ycombinator.com/item?id=51118354",
+            "by": "Fizzadar"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 10,
+          "title": "Europe's Electricity, Live",
+          "url": "https://380kv.eu/",
+          "metric": 805,
+          "meta": {
+            "comments": 371,
+            "discussion": "https://news.ycombinator.com/item?id=51106419",
+            "by": "plurby"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 11,
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "metric": 315,
+          "meta": {
+            "comments": 26,
+            "discussion": "https://news.ycombinator.com/item?id=51111927",
+            "by": "notfried"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 12,
+          "title": "Ttf.wtf – Lying with Ligatures",
+          "url": "https://ttf.wtf/",
+          "metric": 64,
+          "meta": {
+            "comments": 32,
+            "discussion": "https://news.ycombinator.com/item?id=51073518",
+            "by": "beepp"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 13,
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+          "metric": 342,
+          "meta": {
+            "comments": 54,
+            "discussion": "https://news.ycombinator.com/item?id=51106581",
+            "by": "giuliomagnifico"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "The next wave of software innovation will come from removing layers",
+          "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+          "metric": 330,
+          "meta": {
+            "comments": 203,
+            "discussion": "https://news.ycombinator.com/item?id=51105149",
+            "by": "theanonymousone"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "ARMing Java: digging into an obscure hardware JVM",
+          "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+          "metric": 50,
+          "meta": {
+            "comments": 9,
+            "discussion": "https://news.ycombinator.com/item?id=51076195",
+            "by": "mands"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+          "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+          "metric": 223,
+          "meta": {
+            "comments": 183,
+            "discussion": "https://news.ycombinator.com/item?id=51094394",
+            "by": "882542F3884314B"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "metric": 1702,
+          "meta": {
+            "comments": 855,
             "discussion": "https://news.ycombinator.com/item?id=51104011",
             "by": "acossta"
           },
           "days_on_list": 1
         },
         {
-          "rank": 3,
-          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-          "url": "https://github.com/constantterm/gln/tree/main",
-          "metric": 42,
-          "meta": {
-            "comments": 6,
-            "discussion": "https://news.ycombinator.com/item?id=51103319",
-            "by": "hedgehog0"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 4,
-          "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-          "metric": 60,
-          "meta": {
-            "comments": 5,
-            "discussion": "https://news.ycombinator.com/item?id=51063549",
-            "by": "tosh"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 5,
-          "title": "Those times the US military tried to shoot down the planet Venus",
-          "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-          "metric": 136,
-          "meta": {
-            "comments": 38,
-            "discussion": "https://news.ycombinator.com/item?id=51101836",
-            "by": "vincengomes"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 6,
-          "title": "Removing a fraud prevention test from Claude",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "metric": 900,
-          "meta": {
-            "comments": 645,
-            "discussion": "https://news.ycombinator.com/item?id=51097445",
-            "by": "matthieu_bl"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-          "url": "https://github.com/constantterm/gln",
-          "metric": 60,
-          "meta": {
-            "comments": 17,
-            "discussion": "https://news.ycombinator.com/item?id=51102377",
-            "by": "eab-"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 8,
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "metric": 248,
-          "meta": {
-            "comments": 91,
-            "discussion": "https://news.ycombinator.com/item?id=51101985",
-            "by": "frabjoused"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "OpenRouter for Uncensored Models",
-          "url": "https://openuncensored.com",
-          "metric": 512,
-          "meta": {
-            "comments": 175,
-            "discussion": "https://news.ycombinator.com/item?id=51097527",
-            "by": "mmh0000"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 10,
-          "title": "The Mind of a DeepSeek Engineer",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "metric": 770,
-          "meta": {
-            "comments": 354,
-            "discussion": "https://news.ycombinator.com/item?id=51093131",
-            "by": "airhangerf15"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 11,
-          "title": "Claymation with Three.js",
-          "url": "https://github.com/fournarin/claymation",
-          "metric": 913,
-          "meta": {
-            "comments": 153,
-            "discussion": "https://news.ycombinator.com/item?id=51090336",
-            "by": "_doctor_love"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-          "url": "https://github.com/ReBIOS-Project/ReBIOS",
-          "metric": 49,
-          "meta": {
-            "comments": 10,
-            "discussion": "https://news.ycombinator.com/item?id=51046697",
-            "by": "userbinator"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 13,
-          "title": "What will enter the public domain in 2027?",
-          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-          "metric": 530,
-          "meta": {
-            "comments": 193,
-            "discussion": "https://news.ycombinator.com/item?id=51092981",
-            "by": "ChrisArchitect"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 14,
-          "title": "The recovery of the Morris Worm's original source code, after 38 years",
-          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-          "metric": 297,
-          "meta": {
-            "comments": 59,
-            "discussion": "https://news.ycombinator.com/item?id=51095312",
-            "by": "WaluigiBSOD"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "Major breach of Ansible's official registry",
-          "url": "https://lava.security/blog/ansible-galaxy-compromise",
-          "metric": 624,
-          "meta": {
-            "comments": 176,
-            "discussion": "https://news.ycombinator.com/item?id=51090466",
-            "by": "geerlingguy"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "Humane",
-          "url": "https://www.yanirnulman.com/humane",
-          "metric": 281,
-          "meta": {
-            "comments": 106,
-            "discussion": "https://news.ycombinator.com/item?id=51097400",
-            "by": "jxmorris12"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 17,
-          "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-          "url": "https://iamtechartist.com/medical-imaging/",
-          "metric": 67,
-          "meta": {
-            "comments": 35,
-            "discussion": "https://news.ycombinator.com/item?id=51085018",
-            "by": "Diraan"
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 18,
-          "title": "Gratitude in the Time of Private Equity",
-          "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-          "metric": 129,
+          "title": "Beating Super Mario Bros. In Under 1 Minute",
+          "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+          "metric": 76,
           "meta": {
-            "comments": 55,
-            "discussion": "https://news.ycombinator.com/item?id=51098599",
-            "by": "zdw"
+            "comments": 37,
+            "discussion": "https://news.ycombinator.com/item?id=51114644",
+            "by": "33a"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Time to DeClaude",
-          "url": "https://de-claude.net/",
-          "metric": 1888,
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "url": "https://github.com/simeronAI/marlin",
+          "metric": 557,
           "meta": {
-            "comments": 471,
-            "discussion": "https://news.ycombinator.com/item?id=51093837",
-            "by": "hdjY28"
+            "comments": 140,
+            "discussion": "https://news.ycombinator.com/item?id=51105330",
+            "by": "CostasSarantino"
           },
           "days_on_list": 1
         },
         {
           "rank": 20,
-          "title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
-          "url": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
-          "metric": 4,
+          "title": "A £6 radar motion sensor that detects people through a closed door",
+          "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+          "metric": 180,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=51063393",
-            "by": "zdw"
+            "comments": 40,
+            "discussion": "https://news.ycombinator.com/item?id=51098506",
+            "by": "titusblair"
           },
           "days_on_list": 1
         },
         {
           "rank": 21,
-          "title": "NetBSD: The operating system that refuses to retire",
-          "url": "https://yespress.io/netbsd",
-          "metric": 128,
+          "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+          "url": "https://john-leitch.github.io/win31.html",
+          "metric": 219,
           "meta": {
-            "comments": 75,
-            "discussion": "https://news.ycombinator.com/item?id=51071582",
-            "by": "jaypatelani"
+            "comments": 101,
+            "discussion": "https://news.ycombinator.com/item?id=51104864",
+            "by": "JohnLeitch"
           },
           "days_on_list": 1
         },
         {
           "rank": 22,
-          "title": "Check if Claude Desktop's hidden device check ran on your computer",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
-          "metric": 1051,
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "metric": 263,
           "meta": {
-            "comments": 348,
-            "discussion": "https://news.ycombinator.com/item?id=51093851",
-            "by": "prototo3"
+            "comments": 41,
+            "discussion": "https://news.ycombinator.com/item?id=51109304",
+            "by": "agusnicco"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "ESPC386: An ESP32-Powered PC Emulator",
-          "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
-          "metric": 53,
+          "title": "We have forgotten that privacy is a means, not a goal [video]",
+          "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+          "metric": 238,
           "meta": {
-            "comments": 16,
-            "discussion": "https://news.ycombinator.com/item?id=51087520",
-            "by": "shuss"
+            "comments": 144,
+            "discussion": "https://news.ycombinator.com/item?id=51108394",
+            "by": "layer8"
           },
           "days_on_list": 1
         },
         {
           "rank": 24,
-          "title": "Sinclair's Mysterious Japanese Laptop",
-          "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
-          "metric": 45,
+          "title": "String operations are evil",
+          "url": "https://boppreh.com/strings",
+          "metric": 212,
           "meta": {
-            "comments": 12,
-            "discussion": "https://news.ycombinator.com/item?id=51086682",
-            "by": "rbanffy"
+            "comments": 106,
+            "discussion": "https://news.ycombinator.com/item?id=51110347",
+            "by": "BoppreH"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "rm -rf /usr (2011)",
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-          "metric": 129,
+          "title": "The Usefulness of Useless Knowledge (1939)",
+          "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+          "metric": 65,
           "meta": {
-            "comments": 60,
-            "discussion": "https://news.ycombinator.com/item?id=51099356",
-            "by": "frostbyte64"
+            "comments": 12,
+            "discussion": "https://news.ycombinator.com/item?id=51091116",
+            "by": "ferryth"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-          "metric": 915,
+          "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+          "url": "https://pentester.ca/blog/troomi",
+          "metric": 231,
           "meta": {
-            "comments": 409,
-            "discussion": "https://news.ycombinator.com/item?id=51093501",
-            "by": "LawnGnome"
+            "comments": 79,
+            "discussion": "https://news.ycombinator.com/item?id=51108351",
+            "by": "usdogu"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "Milk and Cookies: An Abstract Algebra",
-          "url": "https://xorvoid.com/milk_and_cookies.html",
-          "metric": 56,
+          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+          "metric": 4,
           "meta": {
-            "comments": 4,
-            "discussion": "https://news.ycombinator.com/item?id=51084377",
-            "by": "oersted"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 28,
-          "title": "Mosquito biting preferences at a large music festival",
-          "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-          "metric": 226,
-          "meta": {
-            "comments": 125,
-            "discussion": "https://news.ycombinator.com/item?id=51092939",
+            "comments": 1,
+            "discussion": "https://news.ycombinator.com/item?id=51077779",
             "by": "bookofjoe"
           },
           "days_on_list": 1
         },
         {
-          "rank": 29,
-          "title": "Lockfree Programming: A Mental Model",
-          "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-          "metric": 185,
+          "rank": 28,
+          "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+          "url": "https://www.youtube.com/watch?v=JqJ159pngY8",
+          "metric": 6,
           "meta": {
-            "comments": 53,
-            "discussion": "https://news.ycombinator.com/item?id=51069475",
-            "by": "ibobev"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51118309",
+            "by": "rebeccapowell"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 29,
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "metric": 147,
+          "meta": {
+            "comments": 38,
+            "discussion": "https://news.ycombinator.com/item?id=51102137",
+            "by": "champike"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-          "url": "https://github.com/JacksonDam/32Silicon",
-          "metric": 52,
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "metric": 282,
           "meta": {
-            "comments": 17,
-            "discussion": "https://news.ycombinator.com/item?id=51099304",
-            "by": "Diraan"
+            "comments": 38,
+            "discussion": "https://news.ycombinator.com/item?id=51106023",
+            "by": "freelaptops"
           },
           "days_on_list": 1
         }

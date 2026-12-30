@@ -6,8 +6,8 @@
   "endpoint": "github.trending.repositories",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-29T14:29:04.127Z",
-  "days_collected": 28,
+  "updated_at": "2026-12-30T13:37:24.588Z",
+  "days_collected": 29,
   "groups": [
     {
       "group": "all",
@@ -18,146 +18,211 @@
       "items": [
         {
           "rank": 1,
-          "title": "0x0funky/agent-sprite-forge",
-          "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "metric": 2028,
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "metric": 2631,
           "meta": {
-            "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-            "language": "Python",
-            "stars": 12325,
-            "forks": 1022
+            "description": "Cursor plugin specification and official plugins",
+            "language": "TypeScript",
+            "stars": 31774,
+            "forks": 3370
           },
-          "days_on_list": 5
+          "days_on_list": 6
         },
         {
           "rank": 2,
-          "title": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "metric": 2514,
+          "title": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "metric": 2252,
           "meta": {
-            "description": "Autonomous Hacking Agent for Red Team",
+            "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
             "language": "Python",
-            "stars": 29536,
-            "forks": 5212
+            "stars": 14360,
+            "forks": 1154
           },
-          "days_on_list": 8
+          "days_on_list": 6
         },
         {
           "rank": 3,
-          "title": "Thysrael/Horizon",
-          "url": "https://github.com/Thysrael/Horizon",
-          "metric": 1223,
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "metric": 1703,
           "meta": {
-            "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-            "language": "Python",
-            "stars": 23371,
-            "forks": 3033
+            "description": "Skills for Real Engineers. Straight from my .agents directory.",
+            "language": "Shell",
+            "stars": 361810,
+            "forks": 30600
           },
-          "days_on_list": 4
+          "days_on_list": 9
         },
         {
           "rank": 4,
-          "title": "thisnick/agent-wechat",
-          "url": "https://github.com/thisnick/agent-wechat",
-          "metric": 1875,
+          "title": "OpenBMB/VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM",
+          "metric": 864,
           "meta": {
-            "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+            "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+            "language": "Python",
+            "stars": 46395,
+            "forks": 5257
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 5,
+          "title": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "metric": 1077,
+          "meta": {
+            "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
             "language": "Rust",
-            "stars": 4886,
-            "forks": 2048
+            "stars": 133574,
+            "forks": 8178
           },
           "days_on_list": 2
         },
         {
-          "rank": 5,
-          "title": "shinyobjectz/raea",
-          "url": "https://github.com/shinyobjectz/raea",
-          "metric": 222,
-          "meta": {
-            "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-            "language": "TypeScript",
-            "stars": 7216,
-            "forks": 572
-          },
-          "days_on_list": 1
-        },
-        {
           "rank": 6,
-          "title": "infiniflow/ragflow",
-          "url": "https://github.com/infiniflow/ragflow",
-          "metric": 273,
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "metric": 2028,
           "meta": {
-            "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-            "language": "Go",
-            "stars": 96454,
-            "forks": 11831
+            "description": "Autonomous Hacking Agent for Red Team",
+            "language": "Python",
+            "stars": 31388,
+            "forks": 5504
           },
-          "days_on_list": 1
+          "days_on_list": 9
         },
         {
           "rank": 7,
-          "title": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "metric": 1682,
+          "title": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "metric": 626,
           "meta": {
-            "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-            "language": "Python",
-            "stars": 129728,
-            "forks": 11657
+            "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+            "language": "Go",
+            "stars": 97031,
+            "forks": 11898
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 8,
+          "title": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "metric": 978,
+          "meta": {
+            "description": "Paused. Updates: thisnick.me/updates",
+            "language": "HTML",
+            "stars": 5713,
+            "forks": 2303
           },
           "days_on_list": 3
         },
         {
-          "rank": 8,
-          "title": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "metric": 1073,
-          "meta": {
-            "description": "Skills for Real Engineers. Straight from my .agents directory.",
-            "language": "Shell",
-            "stars": 360253,
-            "forks": 30497
-          },
-          "days_on_list": 8
-        },
-        {
           "rank": 9,
-          "title": "pbakaus/impeccable",
-          "url": "https://github.com/pbakaus/impeccable",
-          "metric": 528,
+          "title": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "metric": 375,
           "meta": {
-            "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-            "language": "Rust",
-            "stars": 132597,
-            "forks": 8134
+            "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+            "language": "JavaScript",
+            "stars": 69638,
+            "forks": 10451
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "HeyPuter/everything",
-          "url": "https://github.com/HeyPuter/everything",
-          "metric": 2380,
+          "title": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "metric": 1025,
           "meta": {
-            "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-            "language": "JavaScript",
-            "stars": 16641,
-            "forks": 1637
+            "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+            "language": "Python",
+            "stars": 89353,
+            "forks": 7208
           },
-          "days_on_list": 2
+          "days_on_list": 4
         },
         {
           "rank": 11,
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "metric": 504,
+          "meta": {
+            "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+            "language": "TypeScript",
+            "stars": 225874,
+            "forks": 11780
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 12,
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "metric": 584,
+          "meta": {
+            "description": "An agentic skills framework & software development methodology that works.",
+            "language": "Shell",
+            "stars": 345862,
+            "forks": 30645
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 13,
+          "title": "physicsdolphin/nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "metric": 1217,
+          "meta": {
+            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+            "language": "Rust",
+            "stars": 5207,
+            "forks": 419
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "yushui2022/Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "metric": 480,
+          "meta": {
+            "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+            "language": "Python",
+            "stars": 2565,
+            "forks": 406
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
           "title": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
-          "metric": 365,
+          "metric": 779,
           "meta": {
             "description": "The agent that grows with you",
             "language": "Python",
-            "stars": 277220,
-            "forks": 63762
+            "stars": 277916,
+            "forks": 63895
           },
-          "days_on_list": 6
+          "days_on_list": 7
+        },
+        {
+          "rank": 16,
+          "title": "togg53192-cmd/jailbreaks",
+          "url": "https://github.com/togg53192-cmd/jailbreaks",
+          "metric": 1158,
+          "meta": {
+            "description": "LIST OF ALL MY JAILBREAKS",
+            "language": null,
+            "stars": 32366,
+            "forks": 6723
+          },
+          "days_on_list": 1
         }
       ]
     },
@@ -172,194 +237,207 @@
           "rank": 1,
           "title": "0x0funky/agent-sprite-forge",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "metric": 2028,
+          "metric": 2252,
           "meta": {
             "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
             "language": "Python",
-            "stars": 12325,
-            "forks": 1022
+            "stars": 14360,
+            "forks": 1154
           },
-          "days_on_list": 5
+          "days_on_list": 6
         },
         {
           "rank": 2,
-          "title": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "metric": 2514,
+          "title": "OpenBMB/VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM",
+          "metric": 864,
           "meta": {
-            "description": "Autonomous Hacking Agent for Red Team",
+            "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
             "language": "Python",
-            "stars": 29536,
-            "forks": 5212
+            "stars": 46395,
+            "forks": 5257
           },
-          "days_on_list": 10
+          "days_on_list": 4
         },
         {
           "rank": 3,
-          "title": "Thysrael/Horizon",
-          "url": "https://github.com/Thysrael/Horizon",
-          "metric": 1223,
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "metric": 2028,
           "meta": {
-            "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+            "description": "Autonomous Hacking Agent for Red Team",
             "language": "Python",
-            "stars": 23371,
-            "forks": 3033
+            "stars": 31388,
+            "forks": 5504
           },
-          "days_on_list": 4
+          "days_on_list": 11
         },
         {
           "rank": 4,
-          "title": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "metric": 1682,
+          "title": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "metric": 1025,
           "meta": {
-            "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+            "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
             "language": "Python",
-            "stars": 129728,
-            "forks": 11657
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 5,
-          "title": "NousResearch/hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "metric": 365,
-          "meta": {
-            "description": "The agent that grows with you",
-            "language": "Python",
-            "stars": 277220,
-            "forks": 63762
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 6,
-          "title": "bytedance/deer-flow",
-          "url": "https://github.com/bytedance/deer-flow",
-          "metric": 448,
-          "meta": {
-            "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-            "language": "Python",
-            "stars": 87357,
-            "forks": 12507
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 7,
-          "title": "Alishahryar1/free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "metric": 219,
-          "meta": {
-            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-            "language": "Python",
-            "stars": 82680,
-            "forks": 12770
+            "stars": 89353,
+            "forks": 7208
           },
           "days_on_list": 5
         },
         {
-          "rank": 8,
-          "title": "OpenBMB/VoxCPM",
-          "url": "https://github.com/OpenBMB/VoxCPM",
-          "metric": 861,
+          "rank": 5,
+          "title": "yushui2022/Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "metric": 480,
           "meta": {
-            "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+            "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
             "language": "Python",
-            "stars": 45945,
-            "forks": 5212
+            "stars": 2565,
+            "forks": 406
           },
           "days_on_list": 3
         },
         {
-          "rank": 9,
-          "title": "google/langextract",
-          "url": "https://github.com/google/langextract",
-          "metric": 122,
+          "rank": 6,
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "metric": 779,
           "meta": {
-            "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+            "description": "The agent that grows with you",
             "language": "Python",
-            "stars": 40092,
-            "forks": 2840
+            "stars": 277916,
+            "forks": 63895
           },
-          "days_on_list": 1
+          "days_on_list": 8
         },
         {
-          "rank": 10,
-          "title": "usestrix/strix",
-          "url": "https://github.com/usestrix/strix",
-          "metric": 268,
+          "rank": 7,
+          "title": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "metric": 401,
           "meta": {
-            "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+            "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
             "language": "Python",
-            "stars": 83174,
-            "forks": 9849
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 11,
-          "title": "yushui2022/Moltskin-Browser",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "metric": 532,
-          "meta": {
-            "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-            "language": "Python",
-            "stars": 2012,
-            "forks": 305
+            "stars": 87661,
+            "forks": 12557
           },
           "days_on_list": 2
         },
         {
-          "rank": 12,
-          "title": "opendatalab/MinerU",
-          "url": "https://github.com/opendatalab/MinerU",
-          "metric": 1150,
+          "rank": 8,
+          "title": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "metric": 161,
           "meta": {
-            "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+            "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
             "language": "Python",
-            "stars": 88932,
-            "forks": 7189
+            "stars": 17417,
+            "forks": 3517
           },
-          "days_on_list": 4
+          "days_on_list": 5
         },
         {
-          "rank": 13,
-          "title": "ComposioHQ/awesome-claude-skills",
-          "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-          "metric": 71,
+          "rank": 9,
+          "title": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "metric": 1464,
           "meta": {
-            "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+            "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
             "language": "Python",
-            "stars": 82445,
-            "forks": 10635
+            "stars": 131028,
+            "forks": 11747
+          },
+          "days_on_list": 5
+        },
+        {
+          "rank": 10,
+          "title": "tradermonty/claude-trading-skills",
+          "url": "https://github.com/tradermonty/claude-trading-skills",
+          "metric": 67,
+          "meta": {
+            "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+            "language": "Python",
+            "stars": 11451,
+            "forks": 1599
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 11,
+          "title": "DenisSergeevitch/ex-ussr-kinship-research",
+          "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+          "metric": 126,
+          "meta": {
+            "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+            "language": "Python",
+            "stars": 3894,
+            "forks": 407
           },
           "days_on_list": 3
         },
         {
-          "rank": 14,
-          "title": "0x4m4/hexstrike-ai",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "metric": 172,
+          "rank": 12,
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "metric": 154,
           "meta": {
-            "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+            "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
             "language": "Python",
-            "stars": 17231,
-            "forks": 3486
+            "stars": 85832,
+            "forks": 8064
           },
-          "days_on_list": 4
+          "days_on_list": 6
+        },
+        {
+          "rank": 13,
+          "title": "earthtojake/text-to-cad",
+          "url": "https://github.com/earthtojake/text-to-cad",
+          "metric": 73,
+          "meta": {
+            "description": "Design physical products with AI",
+            "language": "Python",
+            "stars": 29610,
+            "forks": 2837
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 14,
+          "title": "psf/black",
+          "url": "https://github.com/psf/black",
+          "metric": 8,
+          "meta": {
+            "description": "The uncompromising Python code formatter",
+            "language": "Python",
+            "stars": 42363,
+            "forks": 3174
+          },
+          "days_on_list": 2
         },
         {
           "rank": 15,
-          "title": "MatthewPDingle/GTOpen",
-          "url": "https://github.com/MatthewPDingle/GTOpen",
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "metric": 121,
+          "meta": {
+            "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+            "language": "Python",
+            "stars": 31218,
+            "forks": 2878
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "rlaope/oh-my-hermes",
+          "url": "https://github.com/rlaope/oh-my-hermes",
           "metric": 25,
           "meta": {
-            "description": "GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.",
+            "description": "⚚ The engineering intelligence packages built for hermes-agent",
             "language": "Python",
-            "stars": 242,
-            "forks": 72
+            "stars": 6959,
+            "forks": 598
           },
           "days_on_list": 1
         }
@@ -374,224 +452,224 @@
       "items": [
         {
           "rank": 1,
-          "title": "shinyobjectz/raea",
-          "url": "https://github.com/shinyobjectz/raea",
-          "metric": 222,
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "metric": 2631,
           "meta": {
-            "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+            "description": "Cursor plugin specification and official plugins",
             "language": "TypeScript",
-            "stars": 7216,
-            "forks": 572
+            "stars": 31774,
+            "forks": 3370
           },
-          "days_on_list": 1
+          "days_on_list": 8
         },
         {
           "rank": 2,
-          "title": "lusor-ai/lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "metric": 816,
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "metric": 504,
           "meta": {
-            "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+            "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
             "language": "TypeScript",
-            "stars": 3012,
-            "forks": 431
+            "stars": 225874,
+            "forks": 11780
           },
-          "days_on_list": 3
+          "days_on_list": 4
         },
         {
           "rank": 3,
-          "title": "anhao/ai-pose-gallery-zh",
-          "url": "https://github.com/anhao/ai-pose-gallery-zh",
-          "metric": 800,
+          "title": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "metric": 179,
           "meta": {
-            "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+            "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
             "language": "TypeScript",
-            "stars": 12992,
-            "forks": 3321
+            "stars": 17143,
+            "forks": 2197
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 4,
+          "title": "flyhero/antumi",
+          "url": "https://github.com/flyhero/antumi",
+          "metric": 66,
+          "meta": {
+            "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+            "language": "TypeScript",
+            "stars": 1636,
+            "forks": 234
           },
           "days_on_list": 3
         },
         {
-          "rank": 4,
-          "title": "MiniMax-AI/minimax-code",
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "metric": 268,
-          "meta": {
-            "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-            "language": "TypeScript",
-            "stars": 4477,
-            "forks": 487
-          },
-          "days_on_list": 5
-        },
-        {
           "rank": 5,
-          "title": "EthanYoQ/Pagekin",
-          "url": "https://github.com/EthanYoQ/Pagekin",
-          "metric": 122,
+          "title": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "metric": 1575,
           "meta": {
-            "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
+            "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
             "language": "TypeScript",
-            "stars": 3918,
-            "forks": 450
+            "stars": 8650,
+            "forks": 635
           },
           "days_on_list": 2
         },
         {
           "rank": 6,
-          "title": "Bennettxai/FounderOS",
-          "url": "https://github.com/Bennettxai/FounderOS",
-          "metric": 128,
+          "title": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "metric": 1615,
           "meta": {
-            "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
             "language": "TypeScript",
-            "stars": 2814,
-            "forks": 652
+            "stars": 516630,
+            "forks": 122169
           },
-          "days_on_list": 5
+          "days_on_list": 4
         },
         {
           "rank": 7,
-          "title": "heygen-com/hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "metric": 674,
+          "title": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "metric": 141,
           "meta": {
-            "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+            "description": "The open agent skills tool - npx skills",
             "language": "TypeScript",
-            "stars": 116104,
-            "forks": 11219
-          },
-          "days_on_list": 7
-        },
-        {
-          "rank": 8,
-          "title": "remotion-dev/remotion",
-          "url": "https://github.com/remotion-dev/remotion",
-          "metric": 214,
-          "meta": {
-            "description": "🎥 Make videos programmatically with React",
-            "language": "TypeScript",
-            "stars": 82254,
-            "forks": 7343
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 9,
-          "title": "BytePioneer-AI/codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host",
-          "metric": 78,
-          "meta": {
-            "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
-            "language": "TypeScript",
-            "stars": 4635,
-            "forks": 496
+            "stars": 45760,
+            "forks": 4218
           },
           "days_on_list": 3
         },
         {
+          "rank": 8,
+          "title": "motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion",
+          "metric": 210,
+          "meta": {
+            "description": "A modern animation library for React and JavaScript",
+            "language": "TypeScript",
+            "stars": 37871,
+            "forks": 1860
+          },
+          "days_on_list": 2
+        },
+        {
+          "rank": 9,
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "metric": 722,
+          "meta": {
+            "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+            "language": "TypeScript",
+            "stars": 116754,
+            "forks": 11337
+          },
+          "days_on_list": 8
+        },
+        {
           "rank": 10,
-          "title": "thesysdev/openui",
-          "url": "https://github.com/thesysdev/openui",
-          "metric": 713,
+          "title": "Bennettxai/FounderOS",
+          "url": "https://github.com/Bennettxai/FounderOS",
+          "metric": 179,
           "meta": {
-            "description": "The Open Standard for Generative UI",
+            "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
             "language": "TypeScript",
-            "stars": 28338,
-            "forks": 1834
-          },
-          "days_on_list": 11
-        },
-        {
-          "rank": 11,
-          "title": "tashfeenahmed/freellmapi",
-          "url": "https://github.com/tashfeenahmed/freellmapi",
-          "metric": 393,
-          "meta": {
-            "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-            "language": "TypeScript",
-            "stars": 70317,
-            "forks": 10910
-          },
-          "days_on_list": 5
-        },
-        {
-          "rank": 12,
-          "title": "ruvnet/ruflo",
-          "url": "https://github.com/ruvnet/ruflo",
-          "metric": 130,
-          "meta": {
-            "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-            "language": "TypeScript",
-            "stars": 85596,
-            "forks": 10063
+            "stars": 2976,
+            "forks": 687
           },
           "days_on_list": 6
         },
         {
-          "rank": 13,
-          "title": "langfuse/langfuse",
-          "url": "https://github.com/langfuse/langfuse",
-          "metric": 46,
+          "rank": 11,
+          "title": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "metric": 372,
           "meta": {
-            "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+            "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
             "language": "TypeScript",
-            "stars": 39183,
-            "forks": 4555
+            "stars": 97913,
+            "forks": 15738
+          },
+          "days_on_list": 6
+        },
+        {
+          "rank": 12,
+          "title": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "metric": 1526,
+          "meta": {
+            "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+            "language": "TypeScript",
+            "stars": 117859,
+            "forks": 19195
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 13,
+          "title": "EveryInc/compound-engineering-plugin",
+          "url": "https://github.com/EveryInc/compound-engineering-plugin",
+          "metric": 6,
+          "meta": {
+            "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+            "language": "TypeScript",
+            "stars": 26587,
+            "forks": 2028
           },
           "days_on_list": 2
         },
         {
           "rank": 14,
-          "title": "tobi/qmd",
-          "url": "https://github.com/tobi/qmd",
-          "metric": 48,
+          "title": "anhao/ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "metric": 377,
           "meta": {
-            "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+            "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
             "language": "TypeScript",
-            "stars": 32394,
-            "forks": 2055
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 15,
-          "title": "agegr/pi-web",
-          "url": "https://github.com/agegr/pi-web",
-          "metric": 254,
-          "meta": {
-            "description": "Web UI for the pi coding agent",
-            "language": "TypeScript",
-            "stars": 9790,
-            "forks": 1477
+            "stars": 13279,
+            "forks": 3380
           },
           "days_on_list": 4
         },
         {
-          "rank": 16,
-          "title": "codeforreal1/compressO",
-          "url": "https://github.com/codeforreal1/compressO",
-          "metric": 23,
+          "rank": 15,
+          "title": "rdev/liquid-glass-react",
+          "url": "https://github.com/rdev/liquid-glass-react",
+          "metric": 132,
           "meta": {
-            "description": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux.",
+            "description": "Apple's Liquid Glass effect for React",
             "language": "TypeScript",
-            "stars": 5229,
-            "forks": 412
+            "stars": 7242,
+            "forks": 482
           },
           "days_on_list": 1
         },
         {
-          "rank": 17,
-          "title": "pingdotgg/t3code",
-          "url": "https://github.com/pingdotgg/t3code",
-          "metric": 1412,
+          "rank": 16,
+          "title": "l0ng-ai/openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "metric": 258,
           "meta": {
-            "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+            "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
             "language": "TypeScript",
-            "stars": 116475,
-            "forks": 19022
+            "stars": 18099,
+            "forks": 1820
           },
-          "days_on_list": 6
+          "days_on_list": 4
+        },
+        {
+          "rank": 17,
+          "title": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "metric": 118,
+          "meta": {
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+            "language": "TypeScript",
+            "stars": 96526,
+            "forks": 14789
+          },
+          "days_on_list": 9
         }
       ]
     },
@@ -604,133 +682,185 @@
       "items": [
         {
           "rank": 1,
-          "title": "thisnick/agent-wechat",
-          "url": "https://github.com/thisnick/agent-wechat",
-          "metric": 1875,
-          "meta": {
-            "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-            "language": "Rust",
-            "stars": 4886,
-            "forks": 2048
-          },
-          "days_on_list": 4
-        },
-        {
-          "rank": 2,
           "title": "pbakaus/impeccable",
           "url": "https://github.com/pbakaus/impeccable",
-          "metric": 528,
+          "metric": 1077,
           "meta": {
             "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
             "language": "Rust",
-            "stars": 132597,
-            "forks": 8134
+            "stars": 133574,
+            "forks": 8178
           },
-          "days_on_list": 6
+          "days_on_list": 7
+        },
+        {
+          "rank": 2,
+          "title": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "metric": 978,
+          "meta": {
+            "description": "Paused. Updates: thisnick.me/updates",
+            "language": "HTML",
+            "stars": 5713,
+            "forks": 2303
+          },
+          "days_on_list": 5
         },
         {
           "rank": 3,
-          "title": "harry0703/MangoDisk",
-          "url": "https://github.com/harry0703/MangoDisk",
-          "metric": 162,
+          "title": "physicsdolphin/nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "metric": 1217,
           "meta": {
-            "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
             "language": "Rust",
-            "stars": 8014,
-            "forks": 537
+            "stars": 5207,
+            "forks": 419
           },
           "days_on_list": 2
         },
         {
           "rank": 4,
-          "title": "physicsdolphin/nv-uefi-unlocker",
-          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-          "metric": 452,
+          "title": "dmtrKovalenko/fframes",
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "metric": 246,
           "meta": {
-            "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+            "description": "programmatic video rendering framework that is actually fast",
             "language": "Rust",
-            "stars": 4037,
-            "forks": 347
+            "stars": 8406,
+            "forks": 352
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 5,
+          "title": "zerx-lab/FluxDown",
+          "url": "https://github.com/zerx-lab/FluxDown",
+          "metric": 139,
+          "meta": {
+            "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
+            "language": "Rust",
+            "stars": 7159,
+            "forks": 388
           },
           "days_on_list": 1
         },
         {
-          "rank": 5,
-          "title": "t8y2/dbx",
-          "url": "https://github.com/t8y2/dbx",
-          "metric": 193,
+          "rank": 6,
+          "title": "ai-dynamo/dynamo",
+          "url": "https://github.com/ai-dynamo/dynamo",
+          "metric": 8,
           "meta": {
-            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+            "description": "A Datacenter Scale Distributed Inference Serving Framework",
             "language": "Rust",
-            "stars": 34994,
-            "forks": 3148
+            "stars": 8795,
+            "forks": 2099
           },
-          "days_on_list": 5
+          "days_on_list": 2
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "flectar/mail",
           "url": "https://github.com/flectar/mail",
-          "metric": 136,
+          "metric": 137,
           "meta": {
             "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
             "language": "Rust",
-            "stars": 5942,
-            "forks": 373
+            "stars": 6064,
+            "forks": 390
+          },
+          "days_on_list": 7
+        },
+        {
+          "rank": 8,
+          "title": "jub0t/Concat",
+          "url": "https://github.com/jub0t/Concat",
+          "metric": 302,
+          "meta": {
+            "description": "The open-source CapCut alternative (with MCP).",
+            "language": "Rust",
+            "stars": 30624,
+            "forks": 3735
+          },
+          "days_on_list": 4
+        },
+        {
+          "rank": 9,
+          "title": "GyulyVGC/sniffnet",
+          "url": "https://github.com/GyulyVGC/sniffnet",
+          "metric": 68,
+          "meta": {
+            "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+            "language": "Rust",
+            "stars": 44435,
+            "forks": 2013
+          },
+          "days_on_list": 3
+        },
+        {
+          "rank": 10,
+          "title": "t8y2/dbx",
+          "url": "https://github.com/t8y2/dbx",
+          "metric": 249,
+          "meta": {
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+            "language": "Rust",
+            "stars": 35243,
+            "forks": 3160
           },
           "days_on_list": 6
         },
         {
-          "rank": 7,
-          "title": "zalify/offdesk",
-          "url": "https://github.com/zalify/offdesk",
-          "metric": 107,
+          "rank": 11,
+          "title": "thtbee/nectarlink",
+          "url": "https://github.com/thtbee/nectarlink",
+          "metric": 137,
           "meta": {
-            "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
+            "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
             "language": "Rust",
-            "stars": 600,
-            "forks": 174
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 8,
-          "title": "herdrdev/herdr-app",
-          "url": "https://github.com/herdrdev/herdr-app",
-          "metric": 30,
-          "meta": {
-            "description": "herdr desktop app",
-            "language": "Rust",
-            "stars": 4437,
-            "forks": 1112
+            "stars": 11398,
+            "forks": 883
           },
           "days_on_list": 1
         },
         {
-          "rank": 9,
-          "title": "AprilNEA/OpenLogi",
-          "url": "https://github.com/AprilNEA/OpenLogi",
-          "metric": 115,
+          "rank": 12,
+          "title": "DayuanJiang/PecoFence",
+          "url": "https://github.com/DayuanJiang/PecoFence",
+          "metric": 122,
           "meta": {
-            "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+            "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
             "language": "Rust",
-            "stars": 27983,
-            "forks": 1158
+            "stars": 2592,
+            "forks": 156
           },
-          "days_on_list": 1
+          "days_on_list": 4
         },
         {
-          "rank": 10,
-          "title": "akitaonrails/ai-memory",
-          "url": "https://github.com/akitaonrails/ai-memory",
-          "metric": 34,
+          "rank": 13,
+          "title": "longbridge/nsh",
+          "url": "https://github.com/longbridge/nsh",
+          "metric": 140,
           "meta": {
-            "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+            "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
             "language": "Rust",
-            "stars": 17420,
-            "forks": 1397
+            "stars": 6030,
+            "forks": 528
           },
-          "days_on_list": 2
+          "days_on_list": 4
+        },
+        {
+          "rank": 14,
+          "title": "huanfeng/WindInput",
+          "url": "https://github.com/huanfeng/WindInput",
+          "metric": 86,
+          "meta": {
+            "description": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
+            "language": "Rust",
+            "stars": 2240,
+            "forks": 149
+          },
+          "days_on_list": 1
         }
       ]
     }
