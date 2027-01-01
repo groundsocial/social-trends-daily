@@ -6,8 +6,8 @@
   "endpoint": "bluesky.trends.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-31T13:51:43.859Z",
-  "days_collected": 30,
+  "updated_at": "2027-01-01T14:27:34.546Z",
+  "days_collected": 31,
   "groups": [
     {
       "group": "now",
@@ -18,261 +18,261 @@
       "items": [
         {
           "rank": 1,
-          "title": "Trump signs Chinese car ban",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fc23c9a6846a",
-          "metric": 248,
+          "title": "Works from 1931 enter public domain",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e36112df7856",
+          "metric": 525,
           "meta": {
             "status": "trending",
-            "category": "politics",
-            "started_at": "2026-12-31T06:44:23.500455+00:00",
-            "description": "New law bars import, sale, and manufacturing of China-linked vehicles in the US until at least 2042."
+            "category": "culture",
+            "started_at": "2027-01-01T05:14:22.379408+00:00",
+            "description": "Dracula, Frankenstein, The Shadow and The Joy of Cooking are now free for anyone to use."
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Happy New Year 2027",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c886fe9a635f",
-          "metric": 2276,
+          "title": "Israeli military campaign in Gaza",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7936adafb8bb",
+          "metric": 283,
           "meta": {
             "status": "trending",
-            "category": "culture",
-            "started_at": "2026-12-30T13:04:28.739647+00:00",
-            "description": "Users trade greetings and wishes for better months ahead as the calendar turns over at midnight."
+            "category": "politics",
+            "started_at": "2027-01-01T08:24:23.261931+00:00",
+            "description": "Reports of Palestinian civilian deaths, including children, continue into the New Year amid strikes."
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "Will Stancil leaves Bluesky",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/aecde157352f",
-          "metric": 357,
+          "title": "HBO's Harry Potter series premieres",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a391f4eaeae8",
+          "metric": 463,
           "meta": {
-            "status": "saturating",
-            "category": "politics",
-            "started_at": "2026-12-31T04:14:20.458515+00:00",
-            "description": "Commentator Will Stancil posts a Substack essay on leaving the left after his account ban."
+            "status": "trending",
+            "category": "entertainment",
+            "started_at": "2026-12-31T09:54:18.399038+00:00",
+            "description": "The show drew 46.8 million viewers in three days despite calls to boycott J.K. Rowling."
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Personal 2026 year in review",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a9aa481a353f",
-          "metric": 7920,
+          "title": "2026 year in reading",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2dc3f802c9fa",
+          "metric": 2355,
           "meta": {
-            "status": "saturating",
+            "status": "trending",
             "category": "culture",
-            "started_at": "2026-12-28T15:04:46.350619+00:00",
-            "description": "Users share photo recaps, highlights, reading lists and memorable moments from the past twelve months."
+            "started_at": "2026-12-31T02:34:20.401399+00:00",
+            "description": "Users post reading challenge totals and favorite titles as the year comes to a close."
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "New Mexico report on Epstein ranch",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a946edea646b",
-          "metric": 736,
+          "title": "New year promosky introductions",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9678d5ad02d8",
+          "metric": 1256,
           "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-30T21:54:20.114818+00:00",
-            "description": "A 328-page state report says Trump's DOJ asked New Mexico in 2019 to stop interviewing Zorro Ranch witnesses."
+            "status": "trending",
+            "category": "culture",
+            "started_at": "2026-12-31T20:04:21.904943+00:00",
+            "description": "Users start 2027 by sharing their pronouns, hobbies, and favorite games to find new mutuals."
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Fetterman named to Foreign Relations Committee",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/15d4c0e3be6e",
-          "metric": 8289,
+          "title": "The 120th Congress prepares to start",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d75722decff",
+          "metric": 669,
           "meta": {
-            "status": "cooling",
+            "status": "trending",
             "category": "politics",
-            "started_at": "2026-12-29T17:44:20.710148+00:00",
-            "description": "Senate Democrats draw criticism over the assignment; users cite John Fetterman's stances on Iran and Israel."
+            "started_at": "2026-12-27T20:14:26.273903+00:00",
+            "description": "New members take their oath soon, and House Democrats outline Medicaid and oversight priorities."
           },
-          "days_on_list": 2
+          "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "Cold, wet New Year's Eve weather",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e0072428829a",
-          "metric": 304,
+          "title": "Tesla humanoid robots video",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1b3f1203af0c",
+          "metric": 1696,
           "meta": {
             "status": "cooling",
-            "category": "other",
-            "started_at": "2026-12-31T09:04:22.147243+00:00",
-            "description": "Rain, near-freezing temperatures and hilltop snow hit parts of the UK on December 31."
+            "category": "science-tech",
+            "started_at": "2026-12-31T18:14:19.595409+00:00",
+            "description": "Users question whether Elon Musk's company showed real machines or people in costumes wearing sneakers."
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "What book are you currently reading?",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2dc3f802c9fa",
-          "metric": 475,
+          "title": "Roberts year-end report urges respect",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3820934b697c",
+          "metric": 1955,
           "meta": {
             "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-31T02:34:20.401399+00:00",
-            "description": "Users share the novels, comics, and audiobooks they are working through right now."
+            "category": "politics",
+            "started_at": "2026-12-31T23:14:27.558148+00:00",
+            "description": "Chief Justice John Roberts calls for civility among government branches and bipartisan court reform."
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Week between the holidays",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
-          "metric": 18162,
+          "title": "UK generational tobacco ban takes effect",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/39046b9b3bb9",
+          "metric": 178,
           "meta": {
             "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-24T15:34:26.676082+00:00",
-            "description": "Users describe the strange, timeless stretch after Christmas and before New Year's Day."
+            "category": "politics",
+            "started_at": "2027-01-01T08:24:23.261931+00:00",
+            "description": "Shops can no longer sell cigarettes to anyone born on or after January 1, 2009."
           },
-          "days_on_list": 3
+          "days_on_list": 1
         },
         {
           "rank": 10,
+          "title": "Yellow ice warnings across UK",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e0072428829a",
+          "metric": 1156,
+          "meta": {
+            "status": "stale",
+            "category": "other",
+            "started_at": "2026-12-31T09:04:22.147243+00:00",
+            "description": "Alerts cover England, Scotland, Wales and Northern Ireland from Friday evening to Saturday morning."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 11,
+          "title": "Trump raises tariffs on Canadian cars",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/eac5d53ce972",
+          "metric": 1283,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-31T22:04:30.987562+00:00",
+            "description": "President Donald Trump targets Canadian autos and parts, restarting a monthslong trade war."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 12,
+          "title": "Ukraine reports Russian truce violations",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/db66e9a1eaac",
+          "metric": 2009,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-30T10:34:20.876161+00:00",
+            "description": "Ukraine's General Staff counts 5,726 breaches and six civilian deaths; Russia denies it."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 13,
+          "title": "Vance silent on Cuba bombing",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97",
+          "metric": 68616,
+          "meta": {
+            "status": "cooling",
+            "category": "politics",
+            "started_at": "2026-12-16T20:37:22.412521+00:00",
+            "description": "Vice President JD Vance has made no public comment on the US strikes on Cuba from five days ago."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 14,
+          "title": "White House eyes Communist Control Act against DSA",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75cac76cc285",
+          "metric": 482,
+          "meta": {
+            "status": "stale",
+            "category": "politics",
+            "started_at": "2026-12-31T15:24:19.343212+00:00",
+            "description": "Trump officials weigh a 1954 McCarthy-era law after Democratic Socialists of America praised Cuba."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 15,
+          "title": "New Year's Eve private fireworks",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5656fa56e168",
+          "metric": 1610,
+          "meta": {
+            "status": "stale",
+            "category": "culture",
+            "started_at": "2026-12-31T16:44:18.703122+00:00",
+            "description": "Users in Finland, Germany and Ireland call for bans on backyard displays that disturb pets and animals."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 16,
+          "title": "Year-end personal stats for 2026",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a9aa481a353f",
+          "metric": 19473,
+          "meta": {
+            "status": "stale",
+            "category": "culture",
+            "started_at": "2026-12-28T15:04:46.350619+00:00",
+            "description": "Users share their running miles, workouts, gaming hours, and career numbers from the past year."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 17,
+          "title": "UK energy price cap rises",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cd919eb4b7c7",
+          "metric": 221,
+          "meta": {
+            "status": "stale",
+            "category": "business",
+            "started_at": "2026-12-31T08:24:20.275583+00:00",
+            "description": "Ofgem's new limit raises household bills by 26%, with a one-off £100 payment for some homes."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 18,
+          "title": "Los Lobos' Louie Pérez dies",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/88b6863b714a",
+          "metric": 193,
+          "meta": {
+            "status": "stale",
+            "category": "entertainment",
+            "started_at": "2027-01-01T00:34:20.397009+00:00",
+            "description": "The band mourns Louie Pérez, its drummer and songwriter of more than five decades."
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 19,
           "title": "Boreen daily trivia game",
           "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/83893ab4ce7f",
-          "metric": 538,
+          "metric": 714,
           "meta": {
             "status": "stale",
             "category": "entertainment",
             "started_at": "2026-12-29T06:14:26.022878+00:00",
             "description": "Users share scores from a geography quiz where rare correct answers travel further across England, Wales, or Canada."
           },
-          "days_on_list": 4
-        },
-        {
-          "rank": 11,
-          "title": "Trump weighs new strikes on Iran",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/262e05aec442",
-          "metric": 634,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-31T00:24:21.479613+00:00",
-            "description": "Administration officials discuss military options while Israel's military stays on high alert."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 12,
-          "title": "Russia strikes Ukraine before truce",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/db66e9a1eaac",
-          "metric": 1106,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-30T10:34:20.876161+00:00",
-            "description": "Russian missiles and drones hit Kyiv and other cities hours before a New Year's ceasefire, causing blackouts."
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 13,
-          "title": "Report on Trump's Iran war",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/838bc5cf375a",
-          "metric": 590,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-29T13:14:25.907560+00:00",
-            "description": "Investigation says Pete Hegseth overruled Navy plans, leaving US troops and Gulf allies exposed."
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 14,
-          "title": "Rising US-Cuba tensions",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6434cd461d97",
-          "metric": 63639,
-          "meta": {
-            "status": "cooling",
-            "category": "politics",
-            "started_at": "2026-12-16T20:37:22.412521+00:00",
-            "description": "Sherritt stock climbs and Polymarket bets draw scrutiny as conflict between Washington and Havana grows."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 15,
-          "title": "Art vs. Artist 2026",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0d5b9ea9de3b",
-          "metric": 5571,
-          "meta": {
-            "status": "cooling",
-            "category": "culture",
-            "started_at": "2026-12-24T11:44:20.139301+00:00",
-            "description": "Users post monthly drawing recaps and self-portrait collages looking back on their year."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 16,
-          "title": "Congress presses DOJ on Epstein files",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d6c69ff21357",
-          "metric": 1075,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-29T17:14:26.199218+00:00",
-            "description": "Lawmakers demand the Justice Department release unredacted Epstein records under transparency law."
-          },
-          "days_on_list": 2
-        },
-        {
-          "rank": 17,
-          "title": "Rubio family's Cuba exile story",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9f7fdbf00503",
-          "metric": 2950,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-28T19:04:29.644519+00:00",
-            "description": "Users point out that Marco Rubio's parents left Cuba in 1956, years before Castro took power."
-          },
-          "days_on_list": 3
-        },
-        {
-          "rank": 18,
-          "title": "New Year Honours list announced",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13fa575ae25e",
-          "metric": 202,
-          "meta": {
-            "status": "stale",
-            "category": "culture",
-            "started_at": "2026-12-31T07:04:28.022664+00:00",
-            "description": "Nick Park, Lando Norris, Shirley Ballas and Winter Olympians are among those given UK awards."
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 19,
-          "title": "Trump says US \"hanging around\" Iran",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c22165976cda",
-          "metric": 2193,
-          "meta": {
-            "status": "stale",
-            "category": "politics",
-            "started_at": "2026-12-28T14:54:21.620921+00:00",
-            "description": "Donald Trump claims American forces aren't fighting and the conflict is in its \"final period.\""
-          },
-          "days_on_list": 2
+          "days_on_list": 5
         },
         {
           "rank": 20,
-          "title": "Car crashes through Hobby Lobby",
-          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/73f16ecbc063",
-          "metric": 790,
+          "title": "New Year's Day runs",
+          "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/697c97546e82",
+          "metric": 11419,
           "meta": {
             "status": "stale",
-            "category": "other",
-            "started_at": "2026-12-30T20:04:22.026891+00:00",
-            "description": "A car drove nearly the length of a Wheat Ridge, Colorado store, and three people were hurt."
+            "category": "sports",
+            "started_at": "2026-12-27T00:24:20.550300+00:00",
+            "description": "Users share stats from their first runs, parkruns, and rides of 2027, plus race plans."
           },
           "days_on_list": 1
         }
