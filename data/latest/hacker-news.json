@@ -6,8 +6,8 @@
   "endpoint": "hackernews.stories.get",
   "collected_with": "https://groundsocial.dev",
   "license": "CC BY 4.0",
-  "updated_at": "2027-01-01T14:27:34.546Z",
-  "days_collected": 31,
+  "updated_at": "2027-01-02T12:58:13.205Z",
+  "days_collected": 32,
   "groups": [
     {
       "group": "top",
@@ -18,361 +18,361 @@
       "items": [
         {
           "rank": 1,
-          "title": "localhost has automatic subdomains",
-          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-          "metric": 135,
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+          "metric": 621,
           "meta": {
-            "comments": 38,
-            "discussion": "https://news.ycombinator.com/item?id=51146184",
-            "by": "michalc"
+            "comments": 109,
+            "discussion": "https://news.ycombinator.com/item?id=51155532",
+            "by": "loganfrederick"
           },
           "days_on_list": 1
         },
         {
           "rank": 2,
-          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "metric": 696,
+          "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+          "url": "https://data.pewdiepie.com/",
+          "metric": 67,
           "meta": {
-            "comments": 159,
-            "discussion": "https://news.ycombinator.com/item?id=51143884",
-            "by": "aiunpacks"
+            "comments": 41,
+            "discussion": "https://news.ycombinator.com/item?id=51159124",
+            "by": "wiradikusuma"
           },
           "days_on_list": 1
         },
         {
           "rank": 3,
-          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-          "url": "https://thelastshelf.org/",
-          "metric": 767,
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "metric": 398,
           "meta": {
-            "comments": 168,
-            "discussion": "https://news.ycombinator.com/item?id=51137492",
-            "by": "rzk"
+            "comments": 150,
+            "discussion": "https://news.ycombinator.com/item?id=51156787",
+            "by": "ai_critic"
           },
           "days_on_list": 1
         },
         {
           "rank": 4,
-          "title": "Tell HN: You can't ever change your Anthropic email",
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "metric": 132,
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+          "url": "https://font.subf.dev/?v=8",
+          "metric": 127,
           "meta": {
-            "comments": 76,
-            "discussion": "https://news.ycombinator.com/item?id=51145835",
-            "by": "azalemeth"
+            "comments": 39,
+            "discussion": "https://news.ycombinator.com/item?id=51157653",
+            "by": "gpessia"
           },
           "days_on_list": 1
         },
         {
           "rank": 5,
-          "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-          "metric": 174,
+          "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+          "metric": 21,
           "meta": {
-            "comments": 52,
-            "discussion": "https://news.ycombinator.com/item?id=51144190",
-            "by": "felineflock"
+            "comments": 11,
+            "discussion": "https://news.ycombinator.com/item?id=51159069",
+            "by": "nemoniac"
           },
           "days_on_list": 1
         },
         {
           "rank": 6,
-          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-          "metric": 325,
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "metric": 609,
           "meta": {
-            "comments": 98,
-            "discussion": "https://news.ycombinator.com/item?id=51143406",
-            "by": "Jimmc414"
+            "comments": 535,
+            "discussion": "https://news.ycombinator.com/item?id=51147014",
+            "by": "newswangerd"
           },
           "days_on_list": 1
         },
         {
           "rank": 7,
-          "title": "How not to release historic source code (2024)",
-          "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-          "metric": 39,
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "url": "https://ghost.hack.build",
+          "metric": 216,
           "meta": {
-            "comments": 12,
-            "discussion": "https://news.ycombinator.com/item?id=51146010",
-            "by": "michalpleban"
+            "comments": 76,
+            "discussion": "https://news.ycombinator.com/item?id=51156201",
+            "by": "virgilvox"
           },
           "days_on_list": 1
         },
         {
           "rank": 8,
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
-          "url": "https://river.ai/river-1-base",
-          "metric": 942,
+          "title": "3D printing: How we print our own server parts",
+          "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+          "metric": 178,
           "meta": {
-            "comments": 241,
-            "discussion": "https://news.ycombinator.com/item?id=51136885",
-            "by": "jasondavies"
+            "comments": 86,
+            "discussion": "https://news.ycombinator.com/item?id=51122560",
+            "by": "_____k"
           },
           "days_on_list": 1
         },
         {
           "rank": 9,
-          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-          "url": "https://news.ycombinator.com/item?id=51139671",
-          "metric": 762,
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "metric": 314,
           "meta": {
-            "comments": 560,
-            "discussion": "https://news.ycombinator.com/item?id=51139671",
-            "by": "matt3210"
+            "comments": 157,
+            "discussion": "https://news.ycombinator.com/item?id=51154827",
+            "by": "simonw"
           },
           "days_on_list": 1
         },
         {
           "rank": 10,
-          "title": "Lisp Interpreter in SQL (2025)",
-          "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-          "metric": 26,
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "metric": 828,
           "meta": {
-            "comments": 0,
-            "discussion": "https://news.ycombinator.com/item?id=51114742",
-            "by": "turtleyacht"
+            "comments": 255,
+            "discussion": "https://news.ycombinator.com/item?id=51148915",
+            "by": "lasajar"
           },
           "days_on_list": 1
         },
         {
           "rank": 11,
-          "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
-          "url": "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
-          "metric": 9,
+          "title": "How many hours does it take to make a friend?",
+          "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+          "metric": 90,
           "meta": {
-            "comments": 1,
-            "discussion": "https://news.ycombinator.com/item?id=51096376",
-            "by": "sxzygz"
+            "comments": 45,
+            "discussion": "https://news.ycombinator.com/item?id=51130398",
+            "by": "AFF87"
           },
           "days_on_list": 1
         },
         {
           "rank": 12,
-          "title": "Bliss lies on the other side of boredom",
-          "url": "https://www.henrikkarlsson.xyz/p/boredom",
-          "metric": 192,
+          "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+          "url": "https://42-decks.vercel.app/",
+          "metric": 5,
           "meta": {
-            "comments": 37,
-            "discussion": "https://news.ycombinator.com/item?id=51136895",
-            "by": "saikatsg"
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=51159201",
+            "by": "NKosmatos"
           },
           "days_on_list": 1
         },
         {
           "rank": 13,
-          "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-          "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-          "metric": 115,
+          "title": "My 250-kilowatt home radar system",
+          "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+          "metric": 111,
           "meta": {
-            "comments": 43,
-            "discussion": "https://news.ycombinator.com/item?id=51114427",
-            "by": "1659447091"
+            "comments": 11,
+            "discussion": "https://news.ycombinator.com/item?id=51126426",
+            "by": "beala"
           },
           "days_on_list": 1
         },
         {
           "rank": 14,
-          "title": "Squid reveal a different evolutionary route to complex nervous systems",
-          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-          "metric": 139,
+          "title": "Fonts Can Do What?",
+          "url": "https://techiavellian.com/fonts-can-do-what",
+          "metric": 26,
           "meta": {
-            "comments": 21,
-            "discussion": "https://news.ycombinator.com/item?id=51139122",
-            "by": "momentmaker"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51120632",
+            "by": "Bluestein"
           },
           "days_on_list": 1
         },
         {
           "rank": 15,
-          "title": "Optimus Gen 3 plays soccer [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "metric": 206,
+          "title": "What if the bottleneck is software demand, not supply?",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+          "metric": 641,
           "meta": {
-            "comments": 280,
-            "discussion": "https://news.ycombinator.com/item?id=51137210",
-            "by": "holler"
+            "comments": 553,
+            "discussion": "https://news.ycombinator.com/item?id=51147917",
+            "by": "lokicik"
           },
           "days_on_list": 1
         },
         {
           "rank": 16,
-          "title": "Open Problems in History",
-          "url": "https://historyproblems.com/about",
-          "metric": 196,
+          "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev/",
+          "metric": 257,
           "meta": {
-            "comments": 52,
-            "discussion": "https://news.ycombinator.com/item?id=51139625",
-            "by": "whythismatters"
+            "comments": 108,
+            "discussion": "https://news.ycombinator.com/item?id=51146566",
+            "by": "mattgodbolt"
           },
           "days_on_list": 1
         },
         {
           "rank": 17,
-          "title": "Espix: A small Unix-like operating system for the ESP32",
-          "url": "https://github.com/RoanBrand/espix",
-          "metric": 108,
+          "title": "Vim flaw allows Linux, macOS command execution when opening files",
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+          "metric": 288,
           "meta": {
-            "comments": 24,
-            "discussion": "https://news.ycombinator.com/item?id=51128948",
-            "by": "sohkamyung"
+            "comments": 77,
+            "discussion": "https://news.ycombinator.com/item?id=51092557",
+            "by": "wondersky"
           },
           "days_on_list": 1
         },
         {
           "rank": 18,
-          "title": "Beating Posits at Their Own Game: Takum Arithmetic",
-          "url": "https://arxiv.org/abs/2404.18603",
-          "metric": 20,
+          "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+          "url": "https://spacexsi.com/legal/terms-of-service",
+          "metric": 231,
           "meta": {
-            "comments": 2,
-            "discussion": "https://news.ycombinator.com/item?id=51100753",
-            "by": "g0xA52A2A"
+            "comments": 41,
+            "discussion": "https://news.ycombinator.com/item?id=51152617",
+            "by": "cwal37"
           },
           "days_on_list": 1
         },
         {
           "rank": 19,
-          "title": "Keeping SSH keys off my laptop",
-          "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-          "metric": 170,
+          "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+          "url": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
+          "metric": 11,
           "meta": {
-            "comments": 79,
-            "discussion": "https://news.ycombinator.com/item?id=51141224",
-            "by": "taubek"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 20,
-          "title": "Grok 5",
-          "url": "https://spacexsi.com/news/grok-5",
-          "metric": 1096,
-          "meta": {
-            "comments": 757,
-            "discussion": "https://news.ycombinator.com/item?id=51138528",
-            "by": "jdoliner"
-          },
-          "days_on_list": 1
-        },
-        {
-          "rank": 21,
-          "title": "\"Read Kierkegaard. And Flush.\"",
-          "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-          "metric": 56,
-          "meta": {
-            "comments": 23,
-            "discussion": "https://news.ycombinator.com/item?id=51108697",
+            "comments": 2,
+            "discussion": "https://news.ycombinator.com/item?id=51137544",
             "by": "NaOH"
           },
           "days_on_list": 1
         },
         {
-          "rank": 22,
-          "title": "The Joy of Kintsugi",
-          "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-          "metric": 97,
+          "rank": 20,
+          "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+          "url": "https://hellojomp.com/sdf/",
+          "metric": 3,
           "meta": {
-            "comments": 26,
-            "discussion": "https://news.ycombinator.com/item?id=51142878",
-            "by": "Curiositry"
+            "comments": 0,
+            "discussion": "https://news.ycombinator.com/item?id=51120015",
+            "by": "hellojomp"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 21,
+          "title": "Turn your Mermaid architecture into claymotion",
+          "url": "https://suvirbhargav.github.io/claymaid/",
+          "metric": 159,
+          "meta": {
+            "comments": 15,
+            "discussion": "https://news.ycombinator.com/item?id=51130128",
+            "by": "suvirb"
+          },
+          "days_on_list": 1
+        },
+        {
+          "rank": 22,
+          "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+          "metric": 234,
+          "meta": {
+            "comments": 74,
+            "discussion": "https://news.ycombinator.com/item?id=51151577",
+            "by": "ChrisArchitect"
           },
           "days_on_list": 1
         },
         {
           "rank": 23,
-          "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-          "url": "https://github.com/ianchitdas/Cadence",
-          "metric": 30,
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "metric": 1127,
           "meta": {
-            "comments": 12,
-            "discussion": "https://news.ycombinator.com/item?id=51145206",
-            "by": "anchit555"
+            "comments": 270,
+            "discussion": "https://news.ycombinator.com/item?id=51136885",
+            "by": "jasondavies"
           },
-          "days_on_list": 1
+          "days_on_list": 2
         },
         {
           "rank": 24,
-          "title": "Ask HN: Good alternatives to Claude?",
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "metric": 447,
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "metric": 257,
           "meta": {
-            "comments": 273,
-            "discussion": "https://news.ycombinator.com/item?id=51139409",
-            "by": "Michelangelo11"
+            "comments": 47,
+            "discussion": "https://news.ycombinator.com/item?id=51152038",
+            "by": "freelaptops"
           },
           "days_on_list": 1
         },
         {
           "rank": 25,
-          "title": "Humans will walk on the Moon again before HS2 is finished",
-          "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-          "metric": 130,
+          "title": "Ask HN: What hidden gems did you ship in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51144935",
+          "metric": 209,
           "meta": {
-            "comments": 185,
-            "discussion": "https://news.ycombinator.com/item?id=51137603",
-            "by": "speckx"
+            "comments": 452,
+            "discussion": "https://news.ycombinator.com/item?id=51144935",
+            "by": "philbo"
           },
           "days_on_list": 1
         },
         {
           "rank": 26,
-          "title": "Nice Plaintext Formats",
-          "url": "https://aartaka.me/plaintext-formats.html",
-          "metric": 155,
+          "title": "The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "metric": 411,
           "meta": {
-            "comments": 78,
-            "discussion": "https://news.ycombinator.com/item?id=51104900",
-            "by": "zdw"
+            "comments": 244,
+            "discussion": "https://news.ycombinator.com/item?id=51147905",
+            "by": "tjansen"
           },
           "days_on_list": 1
         },
         {
           "rank": 27,
-          "title": "TinyGo on a Macintosh Plus",
-          "url": "https://dave.cheney.net/tinygo-m68k/",
-          "metric": 54,
+          "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+          "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+          "metric": 55,
           "meta": {
-            "comments": 8,
-            "discussion": "https://news.ycombinator.com/item?id=51124141",
-            "by": "davecheney"
+            "comments": 28,
+            "discussion": "https://news.ycombinator.com/item?id=51156396",
+            "by": "Jimmc414"
           },
           "days_on_list": 1
         },
         {
           "rank": 28,
-          "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-          "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-          "metric": 67,
+          "title": "Ask HN: Print magazines worth supporting?",
+          "url": "https://news.ycombinator.com/item?id=51149801",
+          "metric": 149,
           "meta": {
-            "comments": 8,
-            "discussion": "https://news.ycombinator.com/item?id=51130173",
-            "by": "thunderbong"
+            "comments": 204,
+            "discussion": "https://news.ycombinator.com/item?id=51149801",
+            "by": "hentrep"
           },
           "days_on_list": 1
         },
         {
           "rank": 29,
-          "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-          "url": "https://omalled.com/projects/apps/uncraq/",
-          "metric": 32,
+          "title": "Is there anything left in the dream of cold fusion?",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+          "metric": 114,
           "meta": {
-            "comments": 4,
-            "discussion": "https://news.ycombinator.com/item?id=51096951",
-            "by": "omalled"
+            "comments": 168,
+            "discussion": "https://news.ycombinator.com/item?id=51153027",
+            "by": "bcaulfield"
           },
           "days_on_list": 1
         },
         {
           "rank": 30,
-          "title": "A new generation of futexes",
-          "url": "https://lwn.net/Articles/1102988/",
-          "metric": 66,
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "metric": 324,
           "meta": {
-            "comments": 9,
-            "discussion": "https://news.ycombinator.com/item?id=51129161",
-            "by": "Georgelemental"
+            "comments": 113,
+            "discussion": "https://news.ycombinator.com/item?id=51148557",
+            "by": "ModelForge"
           },
           "days_on_list": 1
         }

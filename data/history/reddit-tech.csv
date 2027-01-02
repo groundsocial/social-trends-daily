@@ -2266,3 +2266,80 @@ date,group,rank,title,url,metric
 2027-01-01,SaaS,8,"my customers hate using software, so im building erp on whatsapp - am i crazy?",https://www.reddit.com/r/SaaS/comments/1yypwap/my_customers_hate_using_software_so_im_building/,8
 2027-01-01,SaaS,9,Struggling to get the first users for my app. What would you do?,https://www.reddit.com/r/SaaS/comments/1yy84yo/struggling_to_get_the_first_users_for_my_app_what/,8
 2027-01-01,SaaS,10,Founders are brainwashed,https://www.reddit.com/r/SaaS/comments/1yy6w0f/founders_are_brainwashed/,8
+2027-01-02,programming,1,Futhark 1.0 released,https://www.reddit.com/r/programming/comments/1yyz5lp/futhark_10_released/,110
+2027-01-02,programming,2,The Topos of Trees — An introduction to topos theory for computer scientists and mathematicians,https://www.reddit.com/r/programming/comments/1yyz8vu/the_topos_of_trees_an_introduction_to_topos/,24
+2027-01-02,programming,3,"DuckDB, PostgreSQL and one keynote demo",https://www.reddit.com/r/programming/comments/1yzgndz/duckdb_postgresql_and_one_keynote_demo/,15
+2027-01-02,programming,4,Palladium part 2:  it was all an illusion,https://www.reddit.com/r/programming/comments/1yz2zp4/palladium_part_2_it_was_all_an_illusion/,15
+2027-01-02,programming,5,Dependent types on the JVM with Idris,https://www.reddit.com/r/programming/comments/1yz0pyo/dependent_types_on_the_jvm_with_idris/,13
+2027-01-02,programming,6,"I'm 16, where should i start programming?",https://www.reddit.com/r/programming/comments/1yzlqu8/im_16_where_should_i_start_programming/,3
+2027-01-02,programming,7,mainLog.dev 2026 in review,https://www.reddit.com/r/programming/comments/1yze00t/mainlogdev_2026_in_review/,1
+2027-01-02,programming,8,Enabling Security for Hadoop Data Lake on Google Cloud Storage,https://www.reddit.com/r/programming/comments/1yz589a/enabling_security_for_hadoop_data_lake_on_google/,0
+2027-01-02,programming,9,How to Structure an Engineering Bible,https://www.reddit.com/r/programming/comments/1yz1mil/how_to_structure_an_engineering_bible/,0
+2027-01-02,webdev,1,Looking for feedback on my first font,https://www.reddit.com/r/webdev/comments/1yzgnrv/looking_for_feedback_on_my_first_font/,13
+2027-01-02,webdev,2,[Showoff Saturday] open source thrift store finder,https://www.reddit.com/r/webdev/comments/1yzdopz/showoff_saturday_open_source_thrift_store_finder/,11
+2027-01-02,webdev,3,"My personal site, drawn dot by dot like a System 6 Mac",https://www.reddit.com/r/webdev/comments/1yzl17m/my_personal_site_drawn_dot_by_dot_like_a_system_6/,5
+2027-01-02,webdev,4,Speeedy - Test your reading speed and improve it,https://www.reddit.com/r/webdev/comments/1yzlp9u/speeedy_test_your_reading_speed_and_improve_it/,2
+2027-01-02,webdev,5,[Showoff Saturday] Browser testing with minimal dependencies,https://www.reddit.com/r/webdev/comments/1yzeu6p/showoff_saturday_browser_testing_with_minimal/,1
+2027-01-02,webdev,6,I turned my personal site into a koi pond where visitors leave paper boats,https://www.reddit.com/r/webdev/comments/1yzkqgc/i_turned_my_personal_site_into_a_koi_pond_where/,0
+2027-01-02,webdev,7,Looking for beginner-friendly open-source projects to contribute to,https://www.reddit.com/r/webdev/comments/1yzkbmq/looking_for_beginnerfriendly_opensource_projects/,0
+2027-01-02,webdev,8,Quick sanity check: does videojs.github.io/autoplay-tests/ autoplay on your iPhone (iOS Safari)?,https://www.reddit.com/r/webdev/comments/1yzhmqx/quick_sanity_check_does/,0
+2027-01-02,MachineLearning,1,Best Practices in Using AI for Research? [D],https://www.reddit.com/r/MachineLearning/comments/1yz4mu3/best_practices_in_using_ai_for_research_d/,17
+2027-01-02,MachineLearning,2,Exploring LLM inference optimisation through a Rust and C++20 implementation [P],https://www.reddit.com/r/MachineLearning/comments/1yzdp38/exploring_llm_inference_optimisation_through_a/,10
+2027-01-02,MachineLearning,3,"Single-file encrypted hybrid retrieval (93 MiB, 2 ms CPU): BEIR and 1M exact-ID benchmarks vs. DuckDB, LanceDB, Qdrant Edge, and sqlite-vec [P]",https://www.reddit.com/r/MachineLearning/comments/1yyzc1b/singlefile_encrypted_hybrid_retrieval_93_mib_2_ms/,8
+2027-01-02,MachineLearning,4,"We built a small language model for compression, optimized for speed; it is better, faster,  and stronger than libzstd in most cases, while at worst approximately equal[P]",https://www.reddit.com/r/MachineLearning/comments/1yz87j5/we_built_a_small_language_model_for_compression/,6
+2027-01-02,MachineLearning,5,Why so much hype about diffusion LMs? I don't get it [D],https://www.reddit.com/r/MachineLearning/comments/1yz02na/why_so_much_hype_about_diffusion_lms_i_dont_get/,5
+2027-01-02,MachineLearning,6,Singer Separator: fine-tuning Mel-Band RoFormer to isolate one singer from overlapping duets[P],https://www.reddit.com/r/MachineLearning/comments/1yzdcb7/singer_separator_finetuning_melband_roformer_to/,3
+2027-01-02,MachineLearning,7,[D] Simple Questions Thread,https://www.reddit.com/r/MachineLearning/comments/1yyxk96/d_simple_questions_thread/,3
+2027-01-02,LocalLLaMA,1,SkyDive from Alibaba,https://www.reddit.com/r/LocalLLaMA/comments/1yz50xo/skydive_from_alibaba/,916
+2027-01-02,LocalLLaMA,2,Web searches without getting banned?,https://www.reddit.com/r/LocalLLaMA/comments/1yz8toi/web_searches_without_getting_banned/,614
+2027-01-02,LocalLLaMA,3,How to tell if your agent sandbox is actually a sandbox,https://www.reddit.com/r/LocalLLaMA/comments/1yyzko9/how_to_tell_if_your_agent_sandbox_is_actually_a/,358
+2027-01-02,LocalLLaMA,4,arcee-ai/Neo-Lite-Base · Hugging Face,https://www.reddit.com/r/LocalLLaMA/comments/1yyzl9u/arceeaineolitebase_hugging_face/,231
+2027-01-02,LocalLLaMA,5,Rumor : Nemotron 4 announcement Jan 5,https://www.reddit.com/r/LocalLLaMA/comments/1yzhu1u/rumor_nemotron_4_announcement_jan_5/,202
+2027-01-02,LocalLLaMA,6,Open-weight LLMs: end of 2025 vs. end of 2026 — all 5 major labs hit 1M+ context,https://www.reddit.com/r/LocalLLaMA/comments/1yz7v9o/openweight_llms_end_of_2025_vs_end_of_2026_all_5/,144
+2027-01-02,LocalLLaMA,7,I distilled Gemini Neon into Qwen4-35B-A3B so it has an AWESOME voice (8 merged GGUFs + 166 MB LoRA): Zero loops and coding regressions,https://www.reddit.com/r/LocalLLaMA/comments/1yzihid/i_distilled_gemini_neon_into_qwen435ba3b_so_it/,132
+2027-01-02,LocalLLaMA,8,Signs of DeepSeek new model incoming from the API usage traces,https://www.reddit.com/r/LocalLLaMA/comments/1yz777j/signs_of_deepseek_new_model_incoming_from_the_api/,130
+2027-01-02,LocalLLaMA,9,I got Qwen4-35B’s 512K KV cache down from 10 GiB to 1.05 GiB on an RTX 3060,https://www.reddit.com/r/LocalLLaMA/comments/1yz92om/i_got_qwen435bs_512k_kv_cache_down_from_10_gib_to/,119
+2027-01-02,LocalLLaMA,10,"Be careful everyone… Amazon Canada Customer Pays 72% Higher Premium For An RTX 5070 Order, Receives A Dummy GPU With An RTX 5090 Label In Its Place",https://www.reddit.com/r/LocalLLaMA/comments/1yzek4p/be_careful_everyone_amazon_canada_customer_pays/,106
+2027-01-02,artificial,1,"First U.S. court ruling refuses copyright registration for text-prompted, AI-generated image",https://www.reddit.com/r/artificial/comments/1yzfv2k/first_us_court_ruling_refuses_copyright/,53
+2027-01-02,artificial,2,JP Morgan: The next 6-9 months are set to see the fastest rate of compute supply growth since the AI boom began… The newer generation of chips may imply that the amount of compute available will rise by 3x-4x after accounting for greater efficiency and algorithmic gains.,https://www.reddit.com/r/artificial/comments/1yzbugp/jp_morgan_the_next_69_months_are_set_to_see_the/,33
+2027-01-02,artificial,3,AI Innovation: Are We Finally Learning to Read the Minds of Machines?,https://www.reddit.com/r/artificial/comments/1yzcqal/ai_innovation_are_we_finally_learning_to_read_the/,18
+2027-01-02,artificial,4,"AI experts, what new capabilities and breakthroughs can we expect from AI in 2027?",https://www.reddit.com/r/artificial/comments/1yyzlzo/ai_experts_what_new_capabilities_and/,10
+2027-01-02,artificial,5,"BatchBench: GUI agents that batch more actions are faster, but unauthorized edits are their most common violation",https://www.reddit.com/r/artificial/comments/1yzha7c/batchbench_gui_agents_that_batch_more_actions_are/,9
+2027-01-02,artificial,6,Local / Cloud cooperation,https://www.reddit.com/r/artificial/comments/1yz6nyb/local_cloud_cooperation/,8
+2027-01-02,artificial,7,"Would you know if your coding agent sent your uncommitted files somewhere? Codex Desktop did, with analytics off",https://www.reddit.com/r/artificial/comments/1yz2o4o/would_you_know_if_your_coding_agent_sent_your/,8
+2027-01-02,artificial,8,Anthropic's Hand in the Data Jar: And the Story Continues…,https://www.reddit.com/r/artificial/comments/1yz1x69/anthropics_hand_in_the_data_jar_and_the_story/,7
+2027-01-02,artificial,9,ai agents are getting useful but trust is still the hard part,https://www.reddit.com/r/artificial/comments/1yzcztq/ai_agents_are_getting_useful_but_trust_is_still/,6
+2027-01-02,artificial,10,"What action do you refuse to give an agent permission for at all, even with an approval prompt?",https://www.reddit.com/r/artificial/comments/1yz07wq/what_action_do_you_refuse_to_give_an_agent/,5
+2027-01-02,ChatGPT,1,I'm in danger,https://www.reddit.com/r/ChatGPT/comments/1yyvwzi/im_in_danger/,4183
+2027-01-02,ChatGPT,2,What in the actual f*ck is even going on anymore?,https://www.reddit.com/r/ChatGPT/comments/1yz6mmk/what_in_the_actual_fck_is_even_going_on_anymore/,2597
+2027-01-02,ChatGPT,3,"""Man won't fly for a million years""",https://www.reddit.com/r/ChatGPT/comments/1yzcye1/man_wont_fly_for_a_million_years/,1735
+2027-01-02,ChatGPT,4,Is this the new “fake iMessage dialogue” meme format?,https://www.reddit.com/r/ChatGPT/comments/1yz1p8v/is_this_the_new_fake_imessage_dialogue_meme_format/,482
+2027-01-02,ChatGPT,5,Meat puppet,https://www.reddit.com/r/ChatGPT/comments/1yzh3ga/meat_puppet/,436
+2027-01-02,ChatGPT,6,U gais chatgpt is sentient u gais,https://www.reddit.com/r/ChatGPT/comments/1yz65r0/u_gais_chatgpt_is_sentient_u_gais/,187
+2027-01-02,ChatGPT,7,The new usage limits are absolutely insane.,https://www.reddit.com/r/ChatGPT/comments/1yzho8z/the_new_usage_limits_are_absolutely_insane/,185
+2027-01-02,ChatGPT,8,ChatGPT appraently searched my PC without my permission,https://www.reddit.com/r/ChatGPT/comments/1yz5u6n/chatgpt_appraently_searched_my_pc_without_my/,153
+2027-01-02,ChatGPT,9,Random $450 charge from OpenAI,https://www.reddit.com/r/ChatGPT/comments/1yz1tpi/random_450_charge_from_openai/,133
+2027-01-02,ChatGPT,10,"Medieval feudalism, now available for $20/month.",https://www.reddit.com/r/ChatGPT/comments/1yzgb6l/medieval_feudalism_now_available_for_20month/,130
+2027-01-02,datascience,1,Radar DSP engineer trying to move to AI/perception. What got you interviews?,https://www.reddit.com/r/datascience/comments/1yzijsg/radar_dsp_engineer_trying_to_move_to_aiperception/,3
+2027-01-02,technology,1,Iran hit by near-total internet blackout amid US-Israeli strikes,https://www.reddit.com/r/technology/comments/1yz8sm2/iran_hit_by_neartotal_internet_blackout_amid/,7427
+2027-01-02,technology,2,Hakeem Jeffries calls for pause of advanced AI models,https://www.reddit.com/r/technology/comments/1yz36o4/hakeem_jeffries_calls_for_pause_of_advanced_ai/,6377
+2027-01-02,technology,3,France shuts its passport and ID website after a data breach,https://www.reddit.com/r/technology/comments/1yyydke/france_shuts_its_passport_and_id_website_after_a/,4239
+2027-01-02,technology,4,We’re Drowning in AI. Time to Embrace Our Hobbies,https://www.reddit.com/r/technology/comments/1yzcmz9/were_drowning_in_ai_time_to_embrace_our_hobbies/,3190
+2027-01-02,technology,5,"Bots Buying From Bots: A Glimpse Into the Next Internet, Where Agents Run the Show",https://www.reddit.com/r/technology/comments/1yyzj5b/bots_buying_from_bots_a_glimpse_into_the_next/,2477
+2027-01-02,technology,6,Greece becomes first EU country to ban social media for children under 15,https://www.reddit.com/r/technology/comments/1yzgjai/greece_becomes_first_eu_country_to_ban_social/,2309
+2027-01-02,technology,7,"Pope Leo XIV calls for peace and AI regulation in world dominated by ""worship of power"" and thirst for technological progress in New Year's 2027 message",https://www.reddit.com/r/technology/comments/1yzbrww/pope_leo_xiv_calls_for_peace_and_ai_regulation_in/,1234
+2027-01-02,technology,8,Incoming US House Speaker Jeffries Urges AI Pause,https://www.reddit.com/r/technology/comments/1yz4yqi/incoming_us_house_speaker_jeffries_urges_ai_pause/,1041
+2027-01-02,technology,9,"For the first time, scientists pinpoint two types of brain cells linked to depression",https://www.reddit.com/r/technology/comments/1yz6jz4/for_the_first_time_scientists_pinpoint_two_types/,954
+2027-01-02,technology,10,Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font — disguised JavaScript steals details while allowing the purchase to go through,https://www.reddit.com/r/technology/comments/1yzag6b/invisible_1pixel_image_triggers_credit_card/,951
+2027-01-02,startups,1,how did you get clients? I will not promote,https://www.reddit.com/r/startups/comments/1yzakkk/how_did_you_get_clients_i_will_not_promote/,4
+2027-01-02,startups,2,"Finally found a severely underserved niche in tech that could completely reshape the social media and creator platform space- locked in my domain, nervous as hell, but this could finally be my way out (I will not promote)",https://www.reddit.com/r/startups/comments/1yyvdl2/finally_found_a_severely_underserved_niche_in/,0
+2027-01-02,SaaS,1,Widespread breaches - how to protect your SaaS startup,https://www.reddit.com/r/SaaS/comments/1yyzwn5/widespread_breaches_how_to_protect_your_saas/,40
+2027-01-02,SaaS,2,"Hacker abused my AI api and stole 80k credits, for ai sass builders",https://www.reddit.com/r/SaaS/comments/1yzfh5l/hacker_abused_my_ai_api_and_stole_80k_credits_for/,28
+2027-01-02,SaaS,3,I've worked in China's SaaS industry for 15+ years. Ask me anything about how it works here.,https://www.reddit.com/r/SaaS/comments/1yzfcv9/ive_worked_in_chinas_saas_industry_for_15_years/,20
+2027-01-02,SaaS,4,"600 Facebook ad clicks, only 4 signups. Bad traffic with bots or bad UX?",https://www.reddit.com/r/SaaS/comments/1yz6wwz/600_facebook_ad_clicks_only_4_signups_bad_traffic/,16
+2027-01-02,SaaS,5,Should I Buy Domain Before making the app?,https://www.reddit.com/r/SaaS/comments/1yywadj/should_i_buy_domain_before_making_the_app/,15
+2027-01-02,SaaS,6,"What's one underrated distribution channel that worked for you, and how did you discover it?",https://www.reddit.com/r/SaaS/comments/1yzgf2y/whats_one_underrated_distribution_channel_that/,8
+2027-01-02,SaaS,7,Do you prefer going all-in on one product or building multiple smaller SaaS products?,https://www.reddit.com/r/SaaS/comments/1yyynvb/do_you_prefer_going_allin_on_one_product_or/,8
+2027-01-02,SaaS,8,People rarely trust a new tool because of what it promises.,https://www.reddit.com/r/SaaS/comments/1yzi5o6/people_rarely_trust_a_new_tool_because_of_what_it/,5
+2027-01-02,SaaS,9,"I built a SaaS for turf owners, but how do I actually get customers?",https://www.reddit.com/r/SaaS/comments/1yz32kp/i_built_a_saas_for_turf_owners_but_how_do_i/,5
+2027-01-02,SaaS,10,We made a Grokbot alternative to run your business with AI agents,https://www.reddit.com/r/SaaS/comments/1yz05n5/we_made_a_grokbot_alternative_to_run_your/,5
